@@ -1,23 +1,29 @@
 {{ define "main" }}
 {{ partial "readinghub-style.html" . }}
 <section class="readinghub" lang="zh">
-  <h1>Readinghub</h1>
-  <p class="reading-meta">{{ .Description }} 摘要由 AI 辅助整理，</p>
-  {{ $pages := .RegularPages.ByDate.Reverse }}
-  {{ if $pages }}
-    {{ $pager := .Paginate $pages 28 }}
-    {{ range $pager.Pages.GroupByDate "2006-01-02" }}
+  <div class="reading-head">
+    <h1>Glean</h1>
+    <p class="reading-intro">{{ .Description }}</p>
+    <p class="reading-note">摘要由 AI 辅助整理。</p>
+  </div>
+  {{ $days := .RegularPages.ByDate.Reverse }}
+  {{ if $days }}
+    {{/* Each regular page is one day (see _content.gotmpl): 7 whole days per page. */}}
+    {{ $pager := .Paginate $days 7 }}
+    {{ range $pager.Pages }}
       <section class="reading-day">
-        <h2>{{ .Key }}</h2>
+        <h2>{{ .Title }}</h2>
         <ul class="reading-items">
-          {{ range .Pages }}
-          <li>
-            <a class="reading-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
-            <span class="reading-meta">{{ .Params.reading.byline }}</span>
+          {{ range .Params.articles }}
+          <li class="reading-item">
+            <a class="reading-title" href="{{ (index .links 0).url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+            <span class="reading-byline">{{ .byline }}</span>
             <details class="reading-expand">
-              <summary>展开摘要</summary>
-              <p lang="en" class="reading-original">{{ .Params.reading.original }}</p>
-              {{ partial "readinghub-entry.html" .Params.reading }}
+              <summary lang="en"><span class="reading-toggle-closed">More</span><span class="reading-toggle-open">Less</span></summary>
+              <div class="reading-body"><div class="reading-panel">
+                <p lang="en" class="reading-original">{{ .original }}</p>
+                {{ partial "readinghub-entry.html" . }}
+              </div></div>
             </details>
           </li>
           {{ end }}
@@ -27,7 +33,7 @@
     {{ if gt $pager.TotalPages 1 }}
     <nav class="reading-pagination" aria-label="分页">
       {{ with $pager.Prev }}<a href="{{ .URL }}">← 上一页</a>{{ end }}
-      <span class="reading-meta">{{ $pager.PageNumber }} / {{ $pager.TotalPages }}</span>
+      <span class="reading-note">{{ $pager.PageNumber }} / {{ $pager.TotalPages }}</span>
       {{ with $pager.Next }}<a href="{{ .URL }}">下一页 →</a>{{ end }}
     </nav>
     {{ end }}
@@ -35,4 +41,34 @@
   <p>暂时没有阅读记录。</p>
   {{ end }}
 </section>
+<script>
+(() => {
+  const ease = 'cubic-bezier(0.23, 1, 0.32, 1)';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('.reading-expand').forEach((el) => {
+    const summary = el.querySelector('summary');
+    const body = el.querySelector('.reading-body');
+    let anim = null;
+    if (el.open) el.classList.add('is-open');
+    summary.addEventListener('click', (e) => {
+      e.preventDefault();
+      const opening = !el.classList.contains('is-open');
+      const from = anim ? body.getBoundingClientRect().height : (opening ? 0 : body.offsetHeight);
+      const fromOpacity = anim ? getComputedStyle(body).opacity : (opening ? 0 : 1);
+      if (anim) anim.cancel();
+      el.classList.toggle('is-open', opening);
+      if (opening) el.open = true;
+      const to = opening ? body.scrollHeight : 0;
+      const frames = reduce.matches
+        ? [{ opacity: fromOpacity }, { opacity: opening ? 1 : 0 }]
+        : [{ height: from + 'px', opacity: fromOpacity }, { height: to + 'px', opacity: opening ? 1 : 0 }];
+      anim = body.animate(frames, { duration: opening ? 260 : 200, easing: ease });
+      anim.onfinish = () => {
+        anim = null;
+        if (!opening) el.open = false;
+      };
+    });
+  });
+})();
+</script>
 {{ end }}

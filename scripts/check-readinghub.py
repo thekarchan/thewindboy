@@ -40,12 +40,12 @@ for path in sorted(data.glob('*.json')):
                 assert canonical not in urls, (path, canonical)
                 urls.add(canonical)
         if public:
-            assert (public / 'reading' / slug / 'index.html').is_file(), (path, slug)
+            assert not (public / 'reading' / slug).exists(), (path, slug)
 if public:
     assert (public / 'reading/index.html').is_file()
     for feed in list(public.rglob('*.xml')):
         if 'reading' in feed.relative_to(public).parts:
-            raise AssertionError(f'unexpected Readinghub feed: {feed}')
+            raise AssertionError(f'unexpected Glean feed: {feed}')
         if feed.name == 'sitemap.xml':
             continue
         raw = feed.read_text(encoding='utf-8')
@@ -54,4 +54,4 @@ if public:
             assert all('/reading/' not in node.text for node in root.findall('./channel/item/link') if node.text), feed
     for feed in ['rss.xml', 'latest/rss.xml']:
         assert (public / feed).is_file(), f'missing existing RSS feed: {feed}'
-print(f'Readinghub: {len(slugs)} validated articles')
+print(f'Glean: {len(slugs)} validated articles')

@@ -1,8 +1,12 @@
 {{ $entry := . }}
-  <p class="reading-links">{{ range $entry.links }}<a href="{{ .url }}" rel="noopener noreferrer">{{ .label }}</a>{{ end }}</p>
-  <p class="reading-label"><strong>摘要与论证</strong></p>
-  <p class="reading-text">{{ $entry.summary }}</p>
-  <p class="reading-label"><strong>值得质疑</strong></p>
-  <p class="reading-text">{{ $entry.caveat }}</p>
-  {{ with $entry.quickread }}<p class="reading-label"><strong>快速阅读</strong></p><p class="reading-text">{{ . }}</p>{{ end }}
-  {{ with $entry.application }}<p class="reading-label"><strong>如何应用</strong></p><p class="reading-text">{{ . }}</p>{{ end }}
+  <div class="reading-block reading-block-main">
+    <h3 class="reading-label">摘要与论证</h3>
+    <p class="reading-text">{{ $entry.summary }}</p>
+  </div>
+  <div class="reading-block">
+    <h3 class="reading-label">值得质疑</h3>
+    <p class="reading-text">{{ $entry.caveat }}</p>
+  </div>
+  {{ with $entry.quickread }}<div class="reading-block"><h3 class="reading-label">快速阅读</h3><p class="reading-text">{{ . }}</p></div>{{ end }}
+  {{ with $entry.application }}<div class="reading-block"><h3 class="reading-label">如何应用</h3><p class="reading-text">{{ . }}</p></div>{{ end }}
+  <p class="reading-links">{{ range $i, $l := $entry.links }}<a href="{{ $l.url }}" rel="noopener noreferrer"{{ if eq $i 0 }} class="reading-link-primary"{{ end }}>{{ $l.label }} ↗</a>{{ end }}</p>
