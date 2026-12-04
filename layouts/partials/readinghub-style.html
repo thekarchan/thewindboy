@@ -1,23 +1,19 @@
 <style>
 .readinghub { overflow-wrap: anywhere; }
 
-/* Page head: title > intro > note */
-.reading-head { padding-bottom: 1rem; }
-.readinghub h1 { margin-bottom: .5rem; }
-.reading-intro { margin: 0; font-size: .95rem; line-height: 1.7; }
 .reading-note, .reading-meta { font-size: .78rem; opacity: .6; }
-.reading-note { margin: .3rem 0 0; }
 
 /* Date group: a quiet section marker, not a competing heading */
-.reading-day, .reading-related { border-top: 1px dashed #8886; margin-top: 1.2rem; }
+.reading-day + .reading-day, .reading-related { border-top: 1px dashed #8886; margin-top: 1.2rem; }
 .reading-day h2 {
-  margin: 1.1rem 0 .4rem;
+  margin: 0 0 .4rem;
   font-size: .8rem;
   font-weight: 600;
   letter-spacing: .06em;
   opacity: .55;
   font-variant-numeric: tabular-nums;
 }
+.reading-day + .reading-day h2 { margin-top: 1.1rem; }
 
 /* Item, collapsed: title (primary) > byline (secondary) > toggle (tertiary) */
 .reading-items { list-style: none; padding: 0; margin: 0; }

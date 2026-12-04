@@ -1,11 +1,7 @@
 {{ define "main" }}
 {{ partial "readinghub-style.html" . }}
 <section class="readinghub" lang="zh">
-  <div class="reading-head">
-    <h1>Glean</h1>
-    <p class="reading-intro">{{ .Description }}</p>
-    <p class="reading-note">摘要由 AI 辅助整理。</p>
-  </div>
+  <h1>{{ .Title }}</h1>
   {{ $days := .RegularPages.ByDate.Reverse }}
   {{ if $days }}
     {{/* Each regular page is one day (see _content.gotmpl): 7 whole days per page. */}}
