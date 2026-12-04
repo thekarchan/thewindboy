@@ -2,6 +2,6 @@
   <h1>{{ .Title }}</h1>
   {{ .Content }}
   {{ $sevenDaysAgo := now.AddDate 0 0 -7 }}
-  {{ $pages := where .Site.RegularPages "Date" ">=" $sevenDaysAgo }}
+  {{ $pages := where (where .Site.RegularPages "Section" "ne" "reading") "Date" ">=" $sevenDaysAgo }}
   {{ partial "post_list.html" (dict "context" . "pages" $pages) }}
 {{ end }}

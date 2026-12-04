@@ -347,8 +347,10 @@
     </div>
 
     <div class="footer-item footer-right">
+      {{ if ne .Section "reading" }}
       <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans" style="display: inline-flex; align-items: center; gap: 4px; color: inherit; text-decoration: none;"><img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-nd.svg" style="height: 11px; width: auto;" alt="CC BY-NC-ND"><span>承诺非AI创作</span></a>
       <span class="social-sep">·</span>
+      {{ end }}
       {{- if .Site.Params.author -}}
         <span><span class="tree-container"><span class="tree-emoji">🌳</span><div class="tree-tooltip"><div class="tree-tooltip-name">Kar Chan</div><div class="tree-tooltip-bio">INTJ 产品学徒 。博客「Kar's Blog」的仓库创建者以及日常打扫清理。业余走走逛逛文字，正在学习做一个合格的父亲。</div></div></span><span class="author-container"><a class="footer-author" href="mailto:chan4exper@gmail.com" style="color: inherit; text-decoration: none;">{{ .Site.Params.author }}</a><a class="author-tooltip" href="mailto:chan4exper@gmail.com">🎈Send Email</a></span> © {{ now.Format "2006" }}</span>
       {{- end -}}

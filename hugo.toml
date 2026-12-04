@@ -44,6 +44,11 @@ enableGitInfo = true
     pageRef = "/flux"
     weight = 4
 
+  [[menu.main]]
+    name = "Readinghub"
+    pageRef = "/reading"
+    weight = 5
+
 [params]
   description = "A Nothing Big Blog"
   author = "Kar Chan"

@@ -37,6 +37,7 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Build site
         run: |
+          python3 scripts/check-readinghub.py
           python3 scripts/generate-llms.py
           hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
           find public -name "index.md" -type f | while read -r file; do
@@ -55,6 +56,8 @@ jobs:
                   with open(p, "w", encoding="utf-8") as f:
                       f.write(new_content)
           '
+      - name: Verify Readinghub and RSS isolation
+        run: python3 scripts/check-readinghub.py public
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

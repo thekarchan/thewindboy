@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "choose-boring-technology",
+    "title": "选成熟、可预期的技术",
+    "original": "Choose Boring Technology",
+    "date": "2026-12-03T10:00:00+08:00",
+    "byline": "Dan McKinley · 作者博客 · 2015 年 · 约 7 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://mcfunley.com/choose-boring-technology"
+      },
+      {
+        "label": "Hacker News 讨论",
+        "url": "https://news.ycombinator.com/item?id=9291215"
+      }
+    ],
+    "topics": [
+      "软件设计",
+      "决策"
+    ],
+    "summary": "作者把团队能承担的新技术风险比作有限的「创新代币」。他看重成熟技术，不是因为它功能更强，而是因为它出了问题，你更容易知道会坏在哪里、怎么修。他回顾 Etsy 的动态流：沿用现有组件让第一版更难写，但按他的回忆，后来用量涨到原来的 20 倍，团队也没为它专门改造。反过来，现有方案无法合理地做带筛选的全文搜索时，他们就引入了 Solr。这个对照比「永远用旧技术」更有用：看清哪些复杂度值得承担。",
+    "caveat": "这是工程复盘，不是对照实验。动态流扛住了增长，也可能是因为 Etsy 持续维护共享平台，不只是因为那套技术够成熟。对独立开发者来说，自己不熟悉的成熟工具，也未必比熟悉的新工具好维护。",
+    "application": "选型前写下一句：「不用这项新技术，用户会失去什么？」如果答不出来，先用现有方案做可验证的第一版。"
+  },
+  {
+    "slug": "mundanity-of-excellence",
+    "title": "卓越的平凡之处：奥运泳将是怎么练出来的？",
+    "original": "The Mundanity of Excellence: An Ethnographic Report on Stratification and Olympic Swimmers",
+    "date": "2026-12-03T12:00:00+08:00",
+    "byline": "Daniel F. Chambliss ·《Sociological Theory》· 1989 年 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "论文原文（PDF）",
+        "url": "https://academics.hamilton.edu/documents/themundanityofexcellence.pdf"
+      },
+      {
+        "label": "Hacker News 讨论",
+        "url": "https://news.ycombinator.com/item?id=19600440"
+      }
+    ],
+    "topics": [
+      "学习",
+      "实验与证据"
+    ],
+    "summary": "Chambliss 花了约六年观察不同水平的竞技泳者。他区分了两种进步：同样的动作多练几趟，和改变动作本身。蝶泳选手 Mary T. Meagher 回忆，她开始认真对待每一次训练里的转身，像正式比赛一样双手触壁。作者还观察到，更换教练和队友往往会改变选手眼里「什么算练到位」。所以，突破瓶颈不一定要挤出更多时间，有时要先换掉正在重复的方法。",
+    "caveat": "这是田野观察，不是对照实验。进入更好的队伍可能促进进步，也可能是已经进步的人更容易被选中。论文没有证明训练量不重要，更没有证明天赋不存在。",
+    "application": "练习时不必先加时长。录下对同一道口语题的回答，只检查每个观点有没有一个具体例子；补上后再录一遍，对比两版。"
+  },
+  {
+    "slug": "long-term-money",
+    "title": "财富的长远价值：让下一代有别的难题可解",
+    "original": "Long-Term Money",
+    "date": "2026-12-03T14:00:00+08:00",
+    "byline": "Morgan Housel · Collaborative Fund · 2026 年 · 约 5–6 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://collabfund.com/blog/long-term-money/"
+      },
+      {
+        "label": "Substack 讨论",
+        "url": "https://collabfund.substack.com/p/long-term-money"
+      }
+    ],
+    "topics": [
+      "长期主义",
+      "决策"
+    ],
+    "summary": "一位移民家庭的父亲小时候只能从图书馆借书，如今女儿可以买自己喜欢的书。他担心，女儿没经历过自己的拮据，会不会也学不到节俭。Housel 把问题倒过来：祖辈辛苦工作，可能本来就是为了让孙辈不必为了每一本书发愁。他再把这个对照拉到几代人的尺度：生活变好不是从此没有烦恼，而是有余力关心上一代顾不上的事。",
+    "caveat": "文中没有问过那对祖辈，他们真正想给后代什么。况且「不用吃同样的苦」和「不用作取舍」是两回事。资源更多，仍然可以学会等待、选择和珍惜。",
+    "application": "想一想，哪些困难值得替下一代减少，哪些选择仍值得让他们自己练习？可以从让孩子在两本喜欢的书里选一本、说说理由开始。"
+  },
+  {
+    "slug": "illusion-of-speed",
+    "title": "速度的错觉：为什么同样的等待，有时更难熬？",
+    "original": "The Illusion of Speed",
+    "date": "2026-12-03T16:00:00+08:00",
+    "byline": "Paul Bakaus · 作者博客 · 2017 年 · 约 12 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.paulbakaus.com/the-illusion-of-speed/"
+      }
+    ],
+    "topics": [
+      "软件设计",
+      "用户体验"
+    ],
+    "summary": "五秒钟换一个电视频道嫌慢，五秒钟端上一份现做的餐又让人怀疑。Bakaus 用这个反差说明：用户不是拿秒表评价快慢，而是在判断「这个任务值得等多久」和「我刚才的操作有没有生效」。文章用边缓冲边播放举例：视频还没全部下载，用户已经能开始看。提前给到真正可用的结果，比单纯让加载动画更好看，更能缩短只能干等的时间。",
+    "caveat": "即时反馈不等于即时完成。能撤回的点赞可以先在界面上响应，但保存文件这类操作，没写入成功就不该显示「已保存」。主观上显得快，也不能替代对真实耗时和失败率的测量。",
+    "application": "分别测量操作到首次反馈的时间，以及操作到可用结果出现的时间。前者快、后者慢时，优先考虑怎样更早交付结果，而不是再改加载动画。"
+  },
+  {
+    "slug": "in-praise-of-idleness",
+    "title": "闲暇颂",
+    "original": "In Praise of Idleness",
+    "date": "2026-12-03T18:00:00+08:00",
+    "byline": "伯特兰·罗素 · 1932 年首刊于《Harper’s Magazine》· 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读英文全文",
+        "url": "https://humanum.arts.cuhk.edu.hk/humftp/E-text/Russell/praise.htm"
+      },
+      {
+        "label": "Harper’s 的 Substack 重刊节选",
+        "url": "https://harpersmagazine.substack.com/p/in-praise-of-idleness"
+      }
+    ],
+    "topics": [
+      "长期主义",
+      "决策"
+    ],
+    "summary": "罗素想象了一家制针厂：新机器让产量翻倍，但市场不需要两倍的针。可以让每个人少上一半班，也可能让一半人继续长时间工作，另一半人失业。技术带来的效率一样，谁得到时间却完全不同。这就是全文的关键：效率进步不会自动变成闲暇，闲暇怎么分配是另一道题。 他看重闲暇，也不是因为休息完能更卖力，而是因为玩、学习和创作本身就值得花时间。",
+    "caveat": "制针例子预设需求不变，省下的工时也能均匀分摊。现实中，需求、新工作和收入都可能变化；这个思想实验能揭示选择，不能证明四小时工作制到处可行。",
+    "application": "下次提前完成任务，试着把省下的半小时留给散步或阅读，不记产出。观察自己更想多做一点，还是拿回一点时间。"
+  },
+  {
+    "slug": "downtown-is-for-people",
+    "title": "市中心是给人用的",
+    "original": "Downtown Is for People",
+    "date": "2026-12-03T20:00:00+08:00",
+    "byline": "简·雅各布斯（Jane Jacobs）·《Fortune》· 1958 年 · 约 25 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://fortune.com/article/downtown-is-for-people/"
+      }
+    ],
+    "topics": [
+      "用户体验",
+      "实验与证据"
+    ],
+    "summary": "规划图上宽敞、整齐的步道，建成后可能没人走；隔壁有店铺、有去处的街道，反而挤满人。雅各布斯从这些反差出发：不要先画好一条路，再假定人会走上去。她举纽约公共图书馆为例：选分馆地址时，先在候选地点停一辆流动图书车，反应好再租店面试办，最后才考虑盖楼。她反对的不是规划，而是没看过人怎么用，就把方案定死。",
+    "caveat": "「很多人走」不等于「对每个人都好走」。只观察现有行人，会漏掉那些因为台阶、过街不便或缺少休息处而根本没来的人。看使用行为，也要问谁被排除在外。",
+    "application": "测试新手引导时，先不演示，请几位新用户完成一项基本任务。记录他们第一步去哪里找、在哪里停住，再决定是否加提示。"
+  },
+  {
+    "slug": "unreasonable-effectiveness-of-mathematics",
+    "title": "数学在自然科学中为何如此有效？",
+    "original": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+    "date": "2026-12-03T22:00:00+08:00",
+    "byline": "尤金·维格纳（Eugene Wigner）·《Communications on Pure and Applied Mathematics》· 1960 年 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://math.dartmouth.edu/~matc/MathDrama/reading/Wigner.html"
+      },
+      {
+        "label": "Hacker News 讨论",
+        "url": "https://news.ycombinator.com/item?id=8520610"
+      }
+    ],
+    "topics": [
+      "实验与证据",
+      "决策"
+    ],
+    "summary": "维格纳问的不是「数学能不能描述自然」，而是「为什么本来不是为某种现象发明的数学，后来竟能精确预测它？」他举矩阵力学为例：矩阵的运算规则早已存在，物理学家借来描述原子。真正让他惊讶的，不是新理论能解释参与启发它的氢原子，而是它后来还能算准原先那些计算规则处理不了的氦原子。文章随即反问：预测得准，能不能证明这个解释是唯一的？ 在某个范围内管用的理论，出了那个范围仍可能失效。",
+    "caveat": "我们容易记住借用数学后大获成功的故事，却忘了那些没奏效的尝试。筛选效应能解释一部分惊讶，但仍值得追问：为什么某些模型会在它原本没见过的情形里也预测得准？",
+    "application": "指标改善时，先列出两个解释，并写下各自在新数据上的不同预期。比如推荐点击率上升，可以保持标题形式不变，再比较收藏或读完表现。"
+  }
+]

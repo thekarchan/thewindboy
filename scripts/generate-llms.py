@@ -19,7 +19,7 @@ SITE_TITLE = "Kar's Blog"
 AUTHOR = "Kar Chan"
 AUTHOR_ROLE = "INTJ 产品学徒 / Product Apprentice"
 AUTHOR_BIO = "INTJ 产品学徒。博客「Kar's Blog」的仓库创建者以及日常打扫清理。业余走走逛逛文字，正在学习做一个合格的父亲。"
-SITE_DESC = "A Nothing Big Blog — 个人独立博客，记录日常随笔、产品思考与孩子成长观察（飞鸟集）。承诺全站内容为纯手写创作（Non-AI Content）。"
+SITE_DESC = "A Nothing Big Blog — 个人独立博客，记录日常随笔、产品思考与孩子成长观察（飞鸟集）。博客随笔为手写内容（Non-AI Content）；Readinghub 是单独标注的 AI 辅助阅读档案，不包含在本索引内。"
 LICENSE = "CC BY-NC-ND 4.0 (承诺非AI创作 / 100% Human-Written)"
 
 def parse_post(file_path: Path):

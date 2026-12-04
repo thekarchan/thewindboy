@@ -1,0 +1,8 @@
+{{ $entry := . }}
+  <p class="reading-links">{{ range $entry.links }}<a href="{{ .url }}" rel="noopener noreferrer">{{ .label }}</a>{{ end }}</p>
+  <p class="reading-label"><strong>摘要与论证</strong></p>
+  <p class="reading-text">{{ $entry.summary }}</p>
+  <p class="reading-label"><strong>值得质疑</strong></p>
+  <p class="reading-text">{{ $entry.caveat }}</p>
+  {{ with $entry.quickread }}<p class="reading-label"><strong>快速阅读</strong></p><p class="reading-text">{{ . }}</p>{{ end }}
+  {{ with $entry.application }}<p class="reading-label"><strong>如何应用</strong></p><p class="reading-text">{{ . }}</p>{{ end }}

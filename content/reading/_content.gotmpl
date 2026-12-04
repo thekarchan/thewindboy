@@ -1,0 +1,19 @@
+{{- $adapter := . -}}
+{{- $seen := collections.NewScratch -}}
+{{- range $day, $articles := site.Data.readinghub -}}
+  {{- range $articles -}}
+    {{- if $seen.Get .slug -}}
+      {{- errorf "Readinghub: duplicate article slug %q" .slug -}}
+    {{- end -}}
+    {{- $seen.Set .slug true -}}
+    {{- $adapter.AddPage (dict
+      "kind" "page"
+      "path" .slug
+      "title" .title
+      "description" .original
+      "outputs" (slice "HTML")
+      "dates" (dict "date" (time.AsTime .date))
+      "params" (dict "reading" .)
+    ) -}}
+  {{- end -}}
+{{- end -}}

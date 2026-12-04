@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{ partial "readinghub-style.html" . }}
+<section class="readinghub" lang="zh">
+  <h1>Readinghub</h1>
+  <p class="reading-meta">{{ .Description }} 摘要由 AI 辅助整理，</p>
+  {{ $pages := .RegularPages.ByDate.Reverse }}
+  {{ if $pages }}
+    {{ $pager := .Paginate $pages 28 }}
+    {{ range $pager.Pages.GroupByDate "2006-01-02" }}
+      <section class="reading-day">
+        <h2>{{ .Key }}</h2>
+        <ul class="reading-items">
+          {{ range .Pages }}
+          <li>
+            <a class="reading-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <span class="reading-meta">{{ .Params.reading.byline }}</span>
+            <details class="reading-expand">
+              <summary>展开摘要</summary>
+              <p lang="en" class="reading-original">{{ .Params.reading.original }}</p>
+              {{ partial "readinghub-entry.html" .Params.reading }}
+            </details>
+          </li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+    {{ if gt $pager.TotalPages 1 }}
+    <nav class="reading-pagination" aria-label="分页">
+      {{ with $pager.Prev }}<a href="{{ .URL }}">← 上一页</a>{{ end }}
+      <span class="reading-meta">{{ $pager.PageNumber }} / {{ $pager.TotalPages }}</span>
+      {{ with $pager.Next }}<a href="{{ .URL }}">下一页 →</a>{{ end }}
+    </nav>
+    {{ end }}
+  {{ else }}
+  <p>暂时没有阅读记录。</p>
+  {{ end }}
+</section>
+{{ end }}

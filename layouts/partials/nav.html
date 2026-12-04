@@ -3,7 +3,7 @@
 {{ $isParade := false }}
 {{ $isBird := false }}
 
-{{ if $currentPage.IsPage }}
+{{ if and $currentPage.IsPage (ne $currentPage.Section "reading") }}
   {{ if intersect $currentPage.Params.tags (slice "日常") }}
     {{ $isParade = true }}
   {{ else if intersect $currentPage.Params.tags (slice "飞鸟集" "飞鸟记" "Bird" "bird") }}
