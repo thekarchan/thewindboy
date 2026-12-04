@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "information-scent-in-tree-search",
+    "title": "信息气味如何影响查找：一项大型树状结构的实验",
+    "original": "The Effect of Information Scent on Searching Information: Visualizations of Large Tree Structures",
+    "date": "2026-12-04T10:00:00+08:00",
+    "byline": "Peter Pirolli、Stuart K. Card、Mija M. Van Der Wege · ACM AVI 2000 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "论文原文（PDF）",
+        "url": "https://courses.ischool.berkeley.edu/i247/f05/readings/Pirolli_InfoScentHyperbolic_AVI00.pdf"
+      }
+    ],
+    "topics": [
+      "用户体验",
+      "软件设计",
+      "实验与证据"
+    ],
+    "summary": "「信息气味」是点开之前，标签能不能让你猜到里面有什么。研究者先让 48 人只看上层分支，猜目标在哪，再用猜对的比例衡量线索强弱。第一项实验里，能一次显示更多节点的双曲树，整体完成时间并不比普通树状列表快。拆开看才有意思：线索强时，人能更快往下找；线索弱时，密集节点反而让人多花时间扫视。看到更多，不等于更容易找到。",
+    "caveat": "每项主实验只有 8 人，两种浏览器的操作方式也不同，不能把差异都归到布局上。论文研究的是在现成的树里找东西，不是在画布上构思或整理想法。",
+    "application": "做两份布局相同的导航树，只改一级标签。请没见过它的人找同类条目，记录第一次选中的分支和完成时间。每组使用难度相近但不同的目标，避免靠记忆答对。",
+    "quickread": "看 PDF 第 10 页的图 12，再读第 14 页的结论。"
+  },
+  {
+    "slug": "epicc-dialogic-book-sharing",
+    "title": "给孩子读绘本时，什么时候该停下来听？",
+    "original": "Effects of training parents in dialogic book-sharing: the early-years provision in children’s centers (EPICC) study",
+    "date": "2026-12-04T12:00:00+08:00",
+    "byline": "Lynne Murray 等 ·《Early Childhood Research Quarterly》· 2023 年 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "论文原文（PDF）",
+        "url": "https://centaur.reading.ac.uk/106556/33/1-s2.0-S0885200622000692-main.pdf"
+      }
+    ],
+    "topics": [
+      "教育",
+      "亲子共读",
+      "实验与证据"
+    ],
+    "summary": "英国雷丁的 12 家儿童中心分组做了一项试验，涉及 218 个有 2–4 岁孩子的家庭。一组家长参加七周共读训练，另一组照常使用中心服务。训练不是让家长多读几本，而是练习顺着孩子注意到的细节往下聊，把画面和孩子见过的事连起来。最清楚的变化发生在大人身上：研究人员在录像里看到，受训家长更能接住孩子的反应，也更善于顺着孩子的话给一点提示，而不是直接给答案。",
+    "caveat": "按原分组比较，孩子的语言、注意力等指标没有达到统计显著。出席达标的家庭在随访时，孩子的表达能力表现更好，但出席本身并非随机。更不能把这个结果解读成「共读能培养独立思考」：论文没有直接测量这件事。",
+    "application": "共读时，等孩子主动停在一页，再问一句：「你看到了什么，让你这么想？」听完先不公布答案，顺着孩子指出的细节聊一句。",
+    "quickread": "从表 1 看家长到底练了什么，再看表 3，对照大人的变化和孩子的变化。"
+  },
+  {
+    "slug": "beyond-markets-and-states",
+    "title": "市场和政府之外，共用资源还能怎么管？",
+    "original": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+    "date": "2026-12-04T14:00:00+08:00",
+    "byline": "埃莉诺·奥斯特罗姆（Elinor Ostrom）· 2009 年诺贝尔经济学奖演讲 · 约 45–55 分钟",
+    "links": [
+      {
+        "label": "读演讲全文（大学公开 PDF）",
+        "url": "https://faculty.sites.iastate.edu/tesfatsi/archive/tesfatsi/BeyondMarketsAndStates.NobelLecture.EOstrom2009.pdf"
+      }
+    ],
+    "topics": [
+      "制度经济学",
+      "协作",
+      "决策"
+    ],
+    "summary": "你多抽一桶地下水，别人就少一桶，但要把取水的人一一挡在外面又不容易。这类资源既不像私人商品，也不像天气预报那样可以同时给很多人用。奥斯特罗姆比较灌溉、渔业等案例，没找到一条到哪儿都有效的规定，却发现长期运作的制度常有几件事：边界清楚，使用者能参与改规则，有人检查执行，也有成本低的办法处理纠纷。实验里，原本各自多取资源的人，只要有机会面对面商量，就比不能沟通时更常达成并遵守协议。她的结论不是「谁都别管」，而是让了解现场的人有权定一部分规则，再由更大的机构处理跨界问题。",
+    "caveat": "小组里的沟通有效，不代表同一套办法搬到大型平台或跨国治理也有效。读案例时可以追问：谁有资格参与定规则？在场的人能合作，和不在场的人能得到公平对待，是两件事。",
+    "application": "多个团队共用一套测试环境时，可先试行两周：公开预约、用完释放，只在撞期谈不拢时请协调者介入。根据排队时长和闲置预约修订规则。",
+    "quickread": "看 PDF 第 15 页的制度设计原则，再读第 18 页的沟通实验。"
+  },
+  {
+    "slug": "how-complex-systems-fail",
+    "title": "复杂系统是怎么出故障的？",
+    "original": "How Complex Systems Fail",
+    "date": "2026-12-04T16:00:00+08:00",
+    "byline": "Richard I. Cook · 芝加哥大学认知技术实验室 · 1998 年初版 · 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://how.complexsystems.fail/"
+      },
+      {
+        "label": "大学公开 PDF",
+        "url": "https://web.eecs.umich.edu/~ryanph/jhu/cs624/spring22/readings/how-complex-systems-fail.pdf"
+      }
+    ],
+    "topics": [
+      "软件设计",
+      "可靠性",
+      "决策"
+    ],
+    "summary": "Cook 从医疗、交通等高风险系统出发，提出一个反直觉的判断：系统今天没出事，不一定是因为它没出错，而可能是有人及时接住了错误。 平时，备份、流程和一线人员的临时调整能拦住许多小故障；严重事故往往发生在几层防线恰好同时失效时。事后只盯着最后一个出错的人，就会漏掉那些平时让系统正常运转、那天却没能起作用的条件。",
+    "caveat": "这篇是从实践归纳出来的 18 条观察，不是说每个 bug 都有复杂的成因。能稳定复现的代码错误，当然应该直接修。更值得追问的是：即使这个错误再发生一次，哪道防线应该阻止它伤到用户？",
+    "application": "为保存功能补一个失败情境：让第一次写入失败，再刷新或重开。检查状态是保留、明确提示失败，还是静默丢失。"
+  },
+  {
+    "slug": "what-makes-a-life-significant",
+    "title": "什么让一种生活有意义？",
+    "original": "What Makes a Life Significant",
+    "date": "2026-12-04T18:00:00+08:00",
+    "byline": "威廉·詹姆斯（William James）·《Talks to Teachers on Psychology》· 1899 年 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（加州大学伯克利分校图书馆扫描版）",
+        "url": "https://digicoll.lib.berkeley.edu/record/206362/files/b22239948_C006745896.pdf#page=51"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "人生意义"
+    ],
+    "summary": "詹姆斯在一个舒适、井然有序的夏日集会上住了一周，离开时却嫌那里缺少他想象中的英雄气概。直到火车经过一处高空钢架，他看见一个工人在边缘作业，才发现自己一直把勇气当成故事里的东西，忽略了日常劳动已经在用它。他接着反过来质疑自己：难道越辛苦就越有意义？他借一位亲身做过拆除工的观察者提醒读者，劳作也可能只是为领下一笔工资而忍耐。他最终看重的，不是地位，也不是吃苦本身，而是一个人认为什么值得做，以及怎样把它做进日常生活。",
+    "caveat": "詹姆斯写得最有说服力的地方，是承认旁观者看不见别人为什么坚持；写得最可疑的地方，是他仍试图替旁观者找一套评判标准。一个人每天只是撑过手头的困难，没有说得出口的理想，这真的让他的生活少了什么，还是只让我们少看见了什么？",
+    "application": "做阶段回顾时，选一件没有外部评价却反复做的小事。记下当初为什么愿意做，以及以后是否仍愿意这样做；答案变了也值得记录。",
+    "quickread": "从 PDF 第 62 页的火车场景读起，再跳到第 87 页，看他为什么把理想和实际行动放在一起。"
+  },
+  {
+    "slug": "hidden-technical-debt-in-ml-systems",
+    "title": "机器学习里看不见的技术债",
+    "original": "Hidden Technical Debt in Machine Learning Systems",
+    "date": "2026-12-04T20:00:00+08:00",
+    "byline": "D. Sculley 等 · NeurIPS 2015 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "论文原文（公开 PDF）",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf"
+      }
+    ],
+    "topics": [
+      "软件设计",
+      "机器学习",
+      "实验与证据"
+    ],
+    "summary": "模型跑起来快，不等于以后换得动。论文举了一个例子：商品换了编号，迁移时新旧编号都喂给模型。很久以后，旧字段看起来没人用，工程师把它删掉，才发现模型仍依赖它。另一种债更隐蔽：模型决定用户先看到什么，而这些曝光又决定它下一轮能从哪些点击里学习。排序不只是使用数据，也在改变未来能收集到什么数据。 作者因此建议追踪数据依赖，并保留不受当前模型影响的对照数据。",
+    "caveat": "这是来自大型生产系统的工程经验，不是说独立开发者也该先建一整套模型平台。图 1 画的是系统组成，不是工作量统计。先找出哪一步改了之后最难查、最贵重跑，再决定需要哪些记录。",
+    "application": "做文章分类时，先保留一批固定样本。每次仅改一个变量，比较哪些条目被重新归类，并保存原文 ID、模型和提示词版本，方便定位并重跑受影响批次。",
+    "quickread": "看 PDF 第 3 页的旧编号例子，以及第 4 页的反馈回路。"
+  },
+  {
+    "slug": "the-lesson-to-unlearn",
+    "title": "有一课需要忘掉：别把高分当成学会",
+    "original": "The Lesson to Unlearn",
+    "date": "2026-12-04T22:00:00+08:00",
+    "byline": "Paul Graham · 作者网站 · 2019 年 · 约 13–16 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://paulgraham.com/lesson.html"
+      },
+      {
+        "label": "Hacker News 讨论",
+        "url": "https://news.ycombinator.com/item?id=21729619"
+      }
+    ],
+    "topics": [
+      "学习",
+      "教育",
+      "决策"
+    ],
+    "summary": "如果中世纪史的期末考试只剩两天，读一本好史书未必比背老师讲过的三条结论更容易拿高分。Graham 不怪学生，因为分数不只用来反馈哪里没学会，还决定升学和机会。问题是，这种习惯会跟着人走出学校。他在 Y Combinator 看到，创始人常先问哪天发布、找谁背书，仿佛有一个答对了就能过关的考官。当得分和真正的目标分开，努力的人也可能越做越偏。",
+    "caveat": "他对创业市场太乐观。好产品也可能没人知道，发布和分销不总是在走捷径；反过来，一场要求学生用陌生材料当场论证的考试，也能测出真本事。关键不是有没有考官，而是能不能在没把事情做好的情况下，照样拿到好成绩。",
+    "application": "跟完教程后，隔天合上原例，用相同概念解决一道没见过的问题。把卡住的一步记下来，它比重复照做更能说明哪里还没掌握。"
+  }
+]
