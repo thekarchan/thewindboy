@@ -1,0 +1,159 @@
+[
+  {
+    "slug": "the-minimal-manual",
+    "title": "新手引导，应该教人怎么按错键吗？",
+    "original": "The Minimal Manual",
+    "date": "2026-12-05T10:00:00+08:00",
+    "byline": "John M. Carroll、Penny L. Smith-Kerker、James R. Ford、Sandra A. Mazur-Rimetz ·《Human–Computer Interaction》· 1987 年 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "读论文全文（公开 PDF）",
+        "url": "https://swcarpentry.github.io/swc-releases/2017.02/instructor-training/files/papers/carroll-minimal-manual-1987.pdf#page=3"
+      }
+    ],
+    "topics": [
+      "用户体验",
+      "学习",
+      "实验与证据"
+    ],
+    "summary": "研究者发现，第一次用文字处理器的人，往往不愿先读完菜单说明，只想赶紧写出一封信。他们就把手册改成从真实任务出发：先动手，再看屏幕有没有出现预期的结果；如果没有，就在当前步骤告诉你怎么退回来。比如选错菜单时，只打错字母和已经按了回车，需要两种不同的恢复办法。第二项实验有 32 人，使用简明手册的人比使用商业手册的人多正确完成了 58% 的子任务，也更常成功用上手册教的恢复方法。",
+    "caveat": "这不是「字越少，引导越好」的证据。研究把真实任务、短说明、错误提示一起改了，不能把提升归给其中一项。实验还用的是当年的文字处理器，值得迁移的是观察错误的方法，不是照搬数字或给每一步都加提示。",
+    "application": "请第一次用工具的人独立完成一个真实任务。观察误操作后用户是否发现结果不对、能否自己撤销并继续，再决定该改界面反馈还是补一条恢复提示。",
+    "quickread": "看 PDF 第 13 页的手册示例，再看第 24 页的图 7。"
+  },
+  {
+    "slug": "the-use-of-knowledge-in-society",
+    "title": "一个价格，能告诉我们什么？",
+    "original": "The Use of Knowledge in Society",
+    "date": "2026-12-05T12:00:00+08:00",
+    "byline": "弗里德里希·哈耶克（F. A. Hayek）·《American Economic Review》· 1945 年 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读论文全文（耶鲁大学公开 PDF）",
+        "url": "https://german.yale.edu/sites/default/files/hayek_-_the_use_of_knowledge_in_society.pdf"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "决策",
+      "信息"
+    ],
+    "summary": "哈耶克先拆开两个问题：如果所有事实都已知，怎样分配资源？如果没人掌握全部事实，又怎样让大家及时调整？他用锡举例：无论是某个矿源断供，还是突然出现更赚钱的新用途，锡价上涨都会让部分用户寻找替代品。他们不用先查清涨价原因，也能改变用量，让原本局限在一处的变化传到其他行业。价格的用处，恰恰在于不必把整个故事传给每个人。",
+    "caveat": "能协调行动，不等于能告诉你这样分配是否公平，也不保证没被计价的成本会反映在价格里。可以和昨天的奥斯特罗姆对读：哈耶克让我们看价格能传递什么，奥斯特罗姆让我们看什么时候还需要沟通和共同制定规则。",
+    "application": "指标出现变化时，写下两个都能解释它的原因，再各找一条能区分它们的证据。例如客服工单变少，可能是问题解决了，也可能是反馈门槛升高了。",
+    "quickread": "从第 IV 节看为什么汇总数据会丢掉现场细节，再到第 V 节读锡的例子。"
+  },
+  {
+    "slug": "politics-and-the-english-language",
+    "title": "政治与英语：套话怎样替我们思考",
+    "original": "Politics and the English Language",
+    "date": "2026-12-05T14:00:00+08:00",
+    "byline": "乔治·奥威尔（George Orwell）·《Horizon》1946 年 4 月刊 · 约 18–22 分钟",
+    "links": [
+      {
+        "label": "读原文（奥威尔基金会授权全文）",
+        "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/"
+      }
+    ],
+    "topics": [
+      "写作",
+      "独立思考",
+      "语言"
+    ],
+    "summary": "奥威尔先挑出五段真实文字，看陈旧比喻、虚词和抽象词怎样让读者说不清到底发生了什么。接着，他把《传道书》里有赛跑、战斗和面包的一段话，改写成一段貌似严谨的术语：字数更少，能想象的东西也更少。他借此说明一条反馈回路：想得含糊时，最容易借用现成话；借得多了，连写的人也不容易发现自己没想清楚。在政治写作里，这种含糊还有一个作用：把责任和后果藏在听起来中性的词背后。",
+    "caveat": "句子短不代表说得真，术语长也不代表在遮掩。同行讨论时，一个定义清楚的术语可能比一串日常词更准确。奥威尔最后也允许打破前面的规则：要判断的是改完以后有没有更清楚，不是删了几个字。",
+    "application": "把模糊的产品需求改写成可验收的行为，说清楚谁做了什么、结果在哪里能看到。写不出来时，先厘清行为，不急着润色。",
+    "quickread": "先找文中对《传道书》的改写，再读末尾六条规则，尤其是最后一条。"
+  },
+  {
+    "slug": "local-first-software",
+    "title": "本地优先：服务停了，你的作品还能打开吗？",
+    "original": "Local-first software: You own your data, in spite of the cloud",
+    "date": "2026-12-05T16:00:00+08:00",
+    "byline": "Martin Kleppmann、Adam Wiggins、Peter van Hardenberg、Mark McGranaghan · Ink & Switch / ACM Onward! 2019 · 约 40–50 分钟",
+    "links": [
+      {
+        "label": "读原文（作者网站）",
+        "url": "https://www.inkandswitch.com/essay/local-first/"
+      },
+      {
+        "label": "论文 PDF",
+        "url": "https://www.inkandswitch.com/essay/local-first/local-first.pdf"
+      }
+    ],
+    "topics": [
+      "软件设计",
+      "数据所有权",
+      "长期主义"
+    ],
+    "summary": "作者不主张回到靠邮件来回传附件的时代。他们想保留云软件的协作，同时不让服务器决定你能不能打开、编辑自己的作品。他们列了七个检验标准，从断网还能用，到服务关停后数据仍可读，再用几个原型验证。一个看板实验里，两个人离线分别给同一张卡片留言、移动位置，重新连上后，两项改动都能保留。但如果两人都移动同一个对象，算法即使能定出最终位置，也解释不了为什么画布突然变了。这就是他们探索版本回看界面的原因之一。",
+    "caveat": "这是原型研究，不是说所有产品都该上自动合并。团队用原型做真实项目时，逐字积累的编辑历史就带来了性能和存储问题。做给单人用的工具，文件能离线打开、用通用格式导出，可能比多人同步更值得先做好。",
+    "application": "把本地优先写进发布验收：断网新建文档，退出后重开并继续编辑，再用另一款工具打开导出的文件。逐项标出哪里还需要登录或联网。",
+    "quickread": "先看「Seven ideals」里的长期保存和控制权，再跳到「Ink & Switch prototypes」看合并与版本回看的例子。"
+  },
+  {
+    "slug": "how-should-one-read-a-book",
+    "title": "该怎样读一本书？先理解，再判断",
+    "original": "How Should One Read a Book?",
+    "date": "2026-12-05T18:00:00+08:00",
+    "byline": "弗吉尼亚·伍尔夫（Virginia Woolf）·《The Yale Review》1926 年版 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读原文（Cita Press 公开 PDF，第 37 页起）",
+        "url": "https://citapress.org/downloads/a-luminous-halo.pdf#page=37"
+      }
+    ],
+    "topics": [
+      "阅读",
+      "独立思考",
+      "文学"
+    ],
+    "summary": "伍尔夫请读者想象，笛福、简·奥斯汀、哈代会怎么写同一件事：在街上遇见一个乞丐。换一个作者，值得写下来的细节就变了。她借这个例子说，第一次读，先跟着作者看他选了什么、舍了什么，不要拿自己的标准抢在前面。待合上书，去散步或做点别的，等零散的印象在脑子里拼成整本书，再来判断它做成了什么。这个判断也不必借别人的权威，甚至不必证明读书有什么用。",
+    "caveat": "把判断留到读后，适合用来进入小说的世界，不代表读论文时也该先收起怀疑。隔天留下来的还可能只是最鲜明的一幕。形成印象靠记忆，验证印象仍要回到原文。",
+    "application": "挑一篇立场不同的文章，读完先用一句话复述作者最强的理由。隔天回到原文，核对记住的是他的论证，还是最想反驳的一句。"
+  },
+  {
+    "slug": "leverage-points-places-to-intervene-in-a-system",
+    "title": "杠杆点：改数字之前，先问谁看得见结果",
+    "original": "Leverage Points: Places to Intervene in a System",
+    "date": "2026-12-05T20:00:00+08:00",
+    "byline": "多内拉·梅多斯（Donella H. Meadows）· Sustainability Institute · 1999 年 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（公开 PDF）",
+        "url": "https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf"
+      }
+    ],
+    "topics": [
+      "系统思考",
+      "决策",
+      "反馈"
+    ],
+    "summary": "梅多斯讲了一个电表的故事：有的住户只能下地下室看电表，有的在门厅随时看得见。电价没变，后者却用电更少。她用这个例子区分两种改变：调价格，是改一个参数；让住户及时看见自己用掉多少电，是把信息送到了能采取行动的人手里。从这里，她再追问一层：如果反馈已经很快，结果还是不对，问题会不会出在规则奖励了错误的行为，甚至一开始就设错了目标？",
+    "caveat": "电表是她用来讲机制的例子，不是说把数字摆在眼前一定有效。看见变化却没能力采取行动，反馈就接不上。她也把十二个杠杆点视为启发，不是固定排名；有时一个硬性阈值就能改变结果，没必要先重做整套规则。",
+    "application": "想减少无意识刷手机时，可以先把当天打开某个应用的次数放到容易看到的地方，观察一周，再决定是否值得加一道限制。",
+    "quickread": "先看 PDF 第 5 页的总表，再读第 14 页的电表例子。"
+  },
+  {
+    "slug": "moral-luck-nagel",
+    "title": "道德运气：同样的疏忽，为什么有人更该受责备？",
+    "original": "Moral Luck",
+    "date": "2026-12-05T22:00:00+08:00",
+    "byline": "托马斯·内格尔（Thomas Nagel）·《Mortal Questions》1979 年收录版 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读原文（科罗拉多大学博尔德分校课程 PDF）",
+        "url": "https://rintintin.colorado.edu/~vancecd/phil1100/Nagel1.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "伦理",
+      "决策"
+    ],
+    "summary": "想象两名司机都忘了检查刹车。一人一路无事，另一人遇到突然冲出来的行人，而刹车的疏忽造成了伤害。我们一方面认为，人只该为能控制的事受责备；另一方面，两人的疏忽相同，我们却很难把他们的责任看作一样。内格尔再把问题往前推：不只是结果，连我们会遇到什么考验、以什么性情面对它，也不全由自己决定。如果把所有不受控制的成分都扣掉，最后还有多少能算是「我做的」？他没有替这两种直觉选一个赢家。",
+    "caveat": "也许我们把两件事都叫作「责任」了：一是这个人有多该受责备，二是谁应该回应已经造成的伤害。可以要求第二位司机弥补更多，同时认为第一位的疏忽同样值得纠正。这个区分能缓和结果带来的矛盾，却还没回答内格尔关于性情和处境的追问。",
+    "application": "复盘时把当时知道什么、能选什么，与实际影响、现在该怎么补救分开记录。也检查那些存在同样疏忽但侥幸没出问题的情况。",
+    "quickread": "看 PDF 第 4 页的刹车例子，再到第 8 页读「遇到什么考验」这一层。"
+  }
+]
