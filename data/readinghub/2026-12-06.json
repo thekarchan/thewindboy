@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "augmenting-long-term-memory",
+    "title": "增强长期记忆：别先背很多，先记住下一步用得上的东西",
+    "original": "Augmenting Long-term Memory",
+    "date": "2026-12-06T10:00:00+08:00",
+    "byline": "迈克尔·尼尔森（Michael Nielsen）· Y Combinator Research · 2018 年 · 约 45–60 分钟",
+    "links": [
+      {
+        "label": "读原文（作者网站）",
+        "url": "https://augmentingcognition.com/ltm.html"
+      }
+    ],
+    "topics": [
+      "学习",
+      "记忆",
+      "认知"
+    ],
+    "summary": "尼尔森为了给《Quanta Magazine》写文章，得从头弄懂 AlphaGo。他没从第一段硬啃到底，而是快速读了好几遍：先用 Anki 记住训练数据从哪来、用了哪两类神经网络之类的基础事实，再回头读需要这些背景的段落。约一年后，他自述读后续论文时还能接上思路。他看重的不是多背几条，而是掌握足够多的背景，让下一次理解不必从零开始。他也发现，为手头真想做成的事制卡，比为了「以后可能有用」囤卡更容易坚持。",
+    "caveat": "AlphaGo 是个人复盘，没有对照组。反复阅读、写作和查资料都可能是原因，不能把效果都算给 Anki。作者也承认，答得出一条命令和能在陌生场景里用它解决问题，是两种能力。",
+    "quickread": "先读 AlphaGo 的例子，再找「Procedural versus declarative memory」那一段。"
+  },
+  {
+    "slug": "superinvestors-of-graham-and-doddsville",
+    "title": "格雷厄姆和多德村的超级投资者：连续赢，是运气还是本事？",
+    "original": "The Superinvestors of Graham-and-Doddsville",
+    "date": "2026-12-06T12:00:00+08:00",
+    "byline": "沃伦·巴菲特（Warren Buffett）· 哥伦比亚商学院《Hermes》· 1984 年 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文（哥伦比亚商学院，含业绩表）",
+        "url": "https://business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville"
+      }
+    ],
+    "topics": [
+      "价值投资",
+      "决策",
+      "实验与证据"
+    ],
+    "summary": "巴菲特先替反方算一笔账：如果两亿多人每天猜硬币，只让猜对的人继续，光凭运气也会剩下两百多人连赢二十次。真正让他在意的是，长期赢家是否异常集中在同一个师门，而且他们并没有买同一批股票。沃尔特·施洛斯持仓很分散，查理·芒格却很集中；两人共享的是一条原则：把市场报价和企业本身的估值分开看，给估值可能出错留余地。",
+    "caveat": "巴菲特说自己早就看好这些经理，不是临时翻榜单挑赢家。这比纯粹事后挑选有说服力，但文章仍没列出所有采用类似方法的人，包括没跑赢的。持仓不同也不代表风险来源独立。这个样本值得研究，却不能告诉我们照做有多大胜算。",
+    "quickread": "读开头的抛硬币推演，再对比表 1 的施洛斯和表 5 的芒格。"
+  },
+  {
+    "slug": "managing-copyright-information-in-free-software",
+    "title": "开源前，别把版权声明当成品牌残留",
+    "original": "Managing Copyright Information within a Free Software Project",
+    "date": "2026-12-06T14:00:00+08:00",
+    "byline": "Software Freedom Law Center · 2012 年 · 约 15–20 分钟",
+    "links": [
+      {
+        "label": "读指南全文（机构官网）",
+        "url": "https://softwarefreedom.org/resources/2012/ManagingCopyrightInformation.html"
+      },
+      {
+        "label": "MIT 许可证原文",
+        "url": "https://opensource.org/license/mit"
+      }
+    ],
+    "topics": [
+      "开源",
+      "软件开发"
+    ],
+    "summary": "指南区分了两份记录：版权声明说明谁对代码享有权利，许可证说明别人能怎么使用。Git 能记录谁提交了文件，却不一定知道一段粘贴进来的代码是谁写的；文件头跟着代码走，却可能因多年修改变得不准确。作者因此比较了逐文件标注、集中记录和混合做法。对包含第三方组件的项目，关键不是所有文件头看起来一致，而是下游读者能查到：哪段代码来自哪里，哪份许可适用于它，要保留什么声明。",
+    "caveat": "指南给的是维护方法，不是判定某个仓库合规的结论。把声明集中起来是否足够，要看实际条款和分发方式。比如 MIT 原文要求在软件的副本或实质性部分中保留原版权声明和许可声明；项目根目录加一份 GPLv3，并不替代这项要求。",
+    "quickread": "先读「When to add and remove copyright notices」，再读「Centralizing license notices」。"
+  },
+  {
+    "slug": "inside-the-black-box",
+    "title": "打开课堂的黑箱：学生答错之后，下一步怎么教？",
+    "original": "Inside the Black Box: Raising Standards Through Classroom Assessment",
+    "date": "2026-12-06T16:00:00+08:00",
+    "byline": "Paul Black、Dylan Wiliam ·《Phi Delta Kappan》· 1998 · 约 20 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://kappanonline.org/inside-the-black-box-raising-standards-through-classroom-assessment/"
+      },
+      {
+        "label": "公开全文 PDF",
+        "url": "https://files.eric.ed.gov/fulltext/ED431027.pdf#page=18"
+      }
+    ],
+    "topics": [
+      "教育",
+      "学习",
+      "实验与证据"
+    ],
+    "summary": "两位作者把课堂比作黑箱：考试能告诉你结果变了，却不一定能告诉你学生卡在哪里、下一节课该怎么教。他们回顾了不同学科和年龄段的研究，发现不少把反馈用于调整教学的做法能改善学习，一些研究中，原本成绩落后的学生获益更大。关键不在于多考几次，而在于答案能不能改变下一步。比如，别让最快举手的人替全班作答，先让每个人写下理由。这样老师才能区分：是少数人没跟上，还是全班都误解了同一个概念。",
+    "caveat": "这些研究里的干预常常同时改变提问、反馈和补练方式。整体有效，不代表随便挑出一招，都能在自己的课堂复现同样的收益。也要问：学生是把原题改对了，还是换个情境也能做对？"
+  },
+  {
+    "slug": "carrier-bag-theory-of-fiction",
+    "title": "小说的提袋理论：如果故事不必围着英雄转？",
+    "original": "The Carrier Bag Theory of Fiction",
+    "date": "2026-12-06T18:00:00+08:00",
+    "byline": "厄休拉·勒古恩（Ursula K. Le Guin）· 写于 1986 年，收录于《Dancing at the Edge of the World》· 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文（公开扫描版）",
+        "url": "https://monoskop.org/images/9/96/Le_Guin_Ursula_K_1986_1989_The_Carrier_Bag_Theory_of_Fiction.pdf"
+      },
+      {
+        "label": "网页全文",
+        "url": "https://notionparallax.co.uk/2019/carrier-bag"
+      }
+    ],
+    "topics": [
+      "文学",
+      "叙事",
+      "独立思考"
+    ],
+    "summary": "猎人带回一场好讲的冒险，采集者带回明天还有得吃的燕麦。勒古恩问：为什么前者更容易成为我们讲述文明起源的方式？她借用伊丽莎白·费舍尔关于早期容器的假说，把叙事也想成一个提袋：小说可以把照料、失误、物件和人物的关系装在一起，不必把一切都变成某个英雄取胜的铺垫。她不主张删掉冲突，而是把冲突放回生活里，让故事在胜负之外还有东西可讲。",
+    "caveat": "这篇最有说服力的是它对叙事的观察，不是「容器一定比武器更早」的考古结论。反过来，提袋也不能什么都装：不靠胜负来筛选材料时，哪些细节之间的关系值得让读者看见？"
+  },
+  {
+    "slug": "end-to-end-arguments-in-system-design",
+    "title": "系统设计的端到端论证：收到请求，不等于办成了",
+    "original": "End-to-End Arguments in System Design",
+    "date": "2026-12-06T20:00:00+08:00",
+    "byline": "Jerome H. Saltzer、David P. Reed、David D. Clark · ACM Transactions on Computer Systems · 1984 · 约 25 分钟",
+    "links": [
+      {
+        "label": "读原文（MIT 公开 PDF）",
+        "url": "https://web.mit.edu/saltzer/www/publications/endtoend/endtoend.pdf"
+      }
+    ],
+    "topics": [
+      "软件设计",
+      "可靠性"
+    ],
+    "summary": "网络能确认数据包送达，却不知道接收端有没有把文件正确写到磁盘。作者用文件传输说明：要确认最终结果，接收端得读回实际写入的文件并计算校验值，再与原文件比对。底层重传并非多余，它能避免一个小错误就让整份文件重来。但减少失败的机制，不能替代有足够信息判断成败的那一层。",
+    "caveat": "哪一层才是「终点」，取决于你承诺了什么。作者对比了实时通话和语音留言：通话宁可偶尔漏掉一点声音，也不愿卡住等重传；留言可以等，完整性反而更重要。同一种数据，换个用途，就不能照搬同一条保证。"
+  },
+  {
+    "slug": "the-market-for-lemons",
+    "title": "柠檬市场：为什么好货反而卖不出去？",
+    "original": "The Market for “Lemons”: Quality Uncertainty and the Market Mechanism",
+    "date": "2026-12-06T22:00:00+08:00",
+    "byline": "乔治·阿克洛夫（George A. Akerlof）·《The Quarterly Journal of Economics》· 1970 · 约 30 分钟",
+    "links": [
+      {
+        "label": "读原文（PIMS 公开 PDF）",
+        "url": "https://pims.math.ca/files/Akerlof1970.pdf"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "信息不对称",
+      "商业思维"
+    ],
+    "summary": "在阿克洛夫的二手车模型里，卖家比买家更了解车况。买家分不清好车和坏车，只愿按自己预期的平均车况出价。好车车主觉得不值，索性不卖。留下的车变差，买家愿出的价又更低，甚至可能没有交易。欺骗的成本因此不只是有人买到坏车，还包括原本对双方都有利、最后却没发生的交易。论文最后也解释了保修为什么有用：它让卖家为质量不达标承担一部分代价，而不只是再说一遍「车很好」。",
+    "caveat": "二手车是为突出信息差而简化的模型，不是对真实车市的测量。有可信的验车渠道，好车就不必和坏车一起按均价卖。值得问的是：一项保证究竟让买家知道了什么？如果判断错了，谁付代价？",
+    "quickread": "读第 II 节 A 小节的二手车例子，再跳到第 IV 节看保修和品牌，可以先略过公式。"
+  }
+]
