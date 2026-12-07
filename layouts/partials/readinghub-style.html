@@ -3,17 +3,9 @@
 
 .reading-note, .reading-meta { font-size: .78rem; opacity: .6; }
 
-/* Date group: a quiet section marker, not a competing heading */
-.reading-day + .reading-day, .reading-related { border-top: 1px dashed #8886; margin-top: 1.2rem; }
-.reading-day h2 {
-  margin: 0 0 .4rem;
-  font-size: .8rem;
-  font-weight: 600;
-  letter-spacing: .06em;
-  opacity: .55;
-  font-variant-numeric: tabular-nums;
-}
-.reading-day + .reading-day h2 { margin-top: 1.1rem; }
+/* Date as the page title */
+.readinghub h1.reading-date { font-variant-numeric: tabular-nums; margin-bottom: .4rem; }
+.readinghub h1.reading-date time { font: inherit; }
 
 /* Item, collapsed: title (primary) > byline (secondary) > toggle (tertiary) */
 .reading-items { list-style: none; padding: 0; margin: 0; }
@@ -88,7 +80,14 @@
 .reading-links a { opacity: .65; }
 .reading-links a:hover { opacity: 1; }
 .readinghub .reading-links a.reading-link-primary { opacity: 1; font-weight: 700; }
-.reading-pagination { margin-top: 1.5rem; }
+.reading-pagination {
+  margin-top: 1.8rem;
+  padding-top: 1rem;
+  border-top: 1px dashed #8886;
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+}
+.reading-older { margin-left: auto; }
 
 @media (prefers-reduced-motion: reduce) {
   .reading-expand summary, .reading-expand summary::before { transition: none; }

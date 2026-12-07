@@ -1,39 +1,37 @@
 {{ define "main" }}
 {{ partial "readinghub-style.html" . }}
 <section class="readinghub" lang="zh">
-  <h1>{{ .Title }}</h1>
   {{ $days := .RegularPages.ByDate.Reverse }}
   {{ if $days }}
-    {{/* Each regular page is one day (see _content.gotmpl): 7 whole days per page. */}}
-    {{ $pager := .Paginate $days 7 }}
+    {{/* Each regular page is one day (see _content.gotmpl): one day per page, date as the title. */}}
+    {{ $pager := .Paginate $days 1 }}
     {{ range $pager.Pages }}
-      <section class="reading-day">
-        <h2>{{ .Title }}</h2>
-        <ul class="reading-items">
-          {{ range .Params.articles }}
-          <li class="reading-item">
-            <a class="reading-title" href="{{ (index .links 0).url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
-            <span class="reading-byline">{{ .byline }}</span>
-            <details class="reading-expand">
-              <summary lang="en"><span class="reading-toggle-closed">More</span><span class="reading-toggle-open">Less</span></summary>
-              <div class="reading-body"><div class="reading-panel">
-                <p lang="en" class="reading-original">{{ .original }}</p>
-                {{ partial "readinghub-entry.html" . }}
-              </div></div>
-            </details>
-          </li>
-          {{ end }}
-        </ul>
-      </section>
+      <h1 class="reading-date"><time datetime="{{ .Title }}">{{ .Title }}</time></h1>
+      <ul class="reading-items">
+        {{ range .Params.articles }}
+        <li class="reading-item">
+          <a class="reading-title" href="{{ (index .links 0).url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+          <span class="reading-byline">{{ .byline }}</span>
+          <details class="reading-expand">
+            <summary lang="en"><span class="reading-toggle-closed">More</span><span class="reading-toggle-open">Less</span></summary>
+            <div class="reading-body"><div class="reading-panel">
+              <p lang="en" class="reading-original">{{ .original }}</p>
+              {{ partial "readinghub-entry.html" . }}
+            </div></div>
+          </details>
+        </li>
+        {{ end }}
+      </ul>
     {{ end }}
     {{ if gt $pager.TotalPages 1 }}
+    {{ $n := $pager.PageNumber }}
     <nav class="reading-pagination" aria-label="分页">
-      {{ with $pager.Prev }}<a href="{{ .URL }}">← 上一页</a>{{ end }}
-      <span class="reading-note">{{ $pager.PageNumber }} / {{ $pager.TotalPages }}</span>
-      {{ with $pager.Next }}<a href="{{ .URL }}">下一页 →</a>{{ end }}
+      {{ with $pager.Prev }}<a class="reading-newer" href="{{ .URL }}" rel="prev">← {{ (index $days (sub $n 2)).Title }}</a>{{ end }}
+      {{ with $pager.Next }}<a class="reading-older" href="{{ .URL }}" rel="next">{{ (index $days $n).Title }} →</a>{{ end }}
     </nav>
     {{ end }}
   {{ else }}
+  <h1>{{ .Title }}</h1>
   <p>暂时没有阅读记录。</p>
   {{ end }}
 </section>
