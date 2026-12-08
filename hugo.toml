@@ -50,7 +50,7 @@ enableGitInfo = true
     weight = 4
 
 [params]
-  description = "A Nothing Big Blog"
+  description = "Kar Chan 的个人博客，记录生活、育儿、阅读与产品思考。"
   author = "Kar Chan"
   authorJobTitle = "产品学徒"
   authorBio = "INTJ 产品学徒 。博客「Kar's Blog」的仓库创建者以及日常打扫清理。业余走走逛逛文字，正在学习做一个合格的父亲。"
