@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "direct-manipulation",
+    "title": "直接操控：流程图什么时候比代码好懂？",
+    "original": "Direct Manipulation: A Step Beyond Programming Languages",
+    "date": "2026-12-08T10:00:00+08:00",
+    "byline": "本·施奈德曼（Ben Shneiderman）·《IEEE Computer》· 1983 年 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（作者公开 PDF）",
+        "url": "https://www.cs.umd.edu/~ben/papers/Shneiderman1983Direct.pdf"
+      }
+    ],
+    "summary": "施奈德曼用早期的全屏编辑器说明直接操控的好处：你看得见正在改的东西，做一个小动作就看到结果，错了也能退回来，不必先背一套命令。他随即举了一个反例：早期实验里，拿到详细流程图的人，在理解、调试或修改程序上并没有比只看代码的人表现更好。他认为，图的价值在于把多个对象之间的关系摆到眼前，或者藏掉当前任务不需要的细节。把每行代码都换成一个方框，未必省力。",
+    "caveat": "那些实验比较的是静态资料，没测试今天可以搜索、折叠、双向编辑的画布。它们也没有证明文字必然胜过图。该比较的是同一项任务在两种视图下的耗时和错误，而不只是用户觉得哪一个更直观。",
+    "quickread": "先看 PDF 第 8 页的「Problems with direct manipulation」，再读下一节的设计原则。",
+    "topics": [
+      "用户体验",
+      "交互设计",
+      "软件设计"
+    ]
+  },
+  {
+    "slug": "conditions-for-intuitive-expertise",
+    "title": "专家的直觉，什么时候值得信？",
+    "original": "Conditions for Intuitive Expertise: A Failure to Disagree",
+    "date": "2026-12-08T12:00:00+08:00",
+    "byline": "丹尼尔·卡尼曼（Daniel Kahneman）、加里·克莱因（Gary Klein）·《American Psychologist》· 2009 年 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "读原文（卢布尔雅那大学公开 PDF）",
+        "url": "https://www.pef.uni-lj.si/wp-content/uploads/2026/05/Kahneman_Klein_2009_Conditions-for-Intuitive-Expertise_A-Failure-to-disagree_Am_Psi.pdf"
+      }
+    ],
+    "summary": "卡尼曼研究人怎样自信地犯错，克莱因研究消防指挥员怎样在压力下迅速做出好判断。两人最后同意：直觉要练得准，得有两个条件。第一，眼前的线索和后来的结果之间，有相对稳定的联系；第二，你有机会反复判断，并及时知道自己哪里对、哪里错。消防员可能说不清是哪条线索让他觉得不对，却能从过去的经历里识别危险。反过来，在长期政治预测这类结果难预料、反馈又慢的任务里，做得久并不意味着直觉会越来越准。两种判断都可能让人觉得很有把握，光凭这种感觉分不出来。",
+    "caveat": "这篇文章综合了不同研究，给的是判断框架，并没有提供一把通用尺子，告诉你某个场景的规律有多稳定。连同一份工作里的两种任务也可能差很多：能判断一家公司的业务做得好，不代表能判断它的股票被低估。判断反馈是否有用，也要看它是不是你真正想预测的结果。",
+    "quickread": "先看 PDF 第 6 页的「Skilled Intuition as Recognition」，再看第 10–11 页的结论。",
+    "topics": [
+      "决策",
+      "认知",
+      "实验与证据"
+    ]
+  },
+  {
+    "slug": "why-have-there-been-no-great-women-artists",
+    "title": "为什么没有伟大的女性艺术家？先看看谁能进画室",
+    "original": "Why Have There Been No Great Women Artists?",
+    "date": "2026-12-08T14:00:00+08:00",
+    "byline": "琳达·诺克林（Linda Nochlin）· 1971 年初刊于《ARTnews》· 约 40–50 分钟",
+    "links": [
+      {
+        "label": "读原文（宾夕法尼亚大学公开 PDF）",
+        "url": "https://writing.upenn.edu/library/Nochlin-Linda_Why-Have-There-Been-No-Great-Women-Artists.pdf"
+      }
+    ],
+    "summary": "这个标题是诺克林要拆解的问题，不是她的结论。她把目光从「谁有天赋」移到「谁能接受什么训练」：欧洲学院曾把人体写生视为创作大型历史画的基本功，却长期限制女学生进入这类课堂。女人可以成为画室里的模特，却不一定能站在画架前。到了最后，艺术史再以同一套作品标准评价受过不同训练的人，就很容易把机会差异误认为能力差异。她还写到擅长画动物的罗莎·博纳尔：除了训练和个人努力，新兴买家对动物画的需求也给了她此前较少有的职业机会。",
+    "caveat": "文章的历史例证主要来自欧美，不能直接套到所有时代和地方。它也留下另一条线索：即使训练机会更平等，为什么历史画曾被视为比肖像或静物更值得写进艺术史？谁能达到标准，与谁制定标准，是两个不同的问题。",
+    "quickread": "先找「The Question of the Nude」，再读末尾的「Conclusions」。",
+    "topics": [
+      "艺术史",
+      "教育",
+      "社会制度"
+    ]
+  },
+  {
+    "slug": "how-i-use-llms-to-help-me-write-code",
+    "title": "我怎样用大模型写代码：网页上线了，为什么还不能收工？",
+    "original": "Here’s how I use LLMs to help me write code",
+    "date": "2026-12-08T16:00:00+08:00",
+    "byline": "Simon Willison · 作者博客 · 2025 年 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://simonwillison.net/2025/Mar/11/using-llms-for-code/"
+      }
+    ],
+    "summary": "Willison 把用 AI 写代码分成两种场合。还在探索时，他让模型给备选方案、做小原型；知道要什么之后，他会把输入、输出和异常写清楚，再检查实际结果。最有意思的例子是给自己的工具网站做更新记录页。AI 写的流程让网页成功上线，但他看到后台有两次部署：旧流程和新流程都在跑。他怀疑网页只是碰巧被新版最后覆盖，于是检查 Pages 设置，切换部署来源，再跑一次确认。",
+    "caveat": "这是熟练开发者的个人复盘，不是生产力对照实验。换成陌生代码库，检查和返工的时间可能比生成代码更长。文章里的模型和价格已经有年代，值得保留的是做法：验收要能区分「刚好看起来对」和「确实按预期运行」。",
+    "quickread": "直接看「A detailed example using Claude Code」里网页上线、却出现两次部署的那一段。",
+    "topics": [
+      "人工智能",
+      "软件开发",
+      "验收"
+    ]
+  },
+  {
+    "slug": "the-usefulness-of-useless-knowledge",
+    "title": "无用知识的用处：一定要先知道有什么用，才值得学吗？",
+    "original": "The Usefulness of Useless Knowledge",
+    "date": "2026-12-08T18:00:00+08:00",
+    "byline": "亚伯拉罕·弗莱克斯纳（Abraham Flexner）·《Harper’s Magazine》· 1939 年 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "读原文（路易斯安那州立大学公开扫描版）",
+        "url": "https://faculty.lsu.edu/kharms/files/flexner_1939.pdf"
+      },
+      {
+        "label": "网页版全文（普林斯顿高等研究院）",
+        "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge"
+      }
+    ],
+    "summary": "柯达创办人乔治·伊士曼认为，无线电发明家马可尼是最有用的科学工作者。弗莱克斯纳却把故事往前推：麦克斯韦研究电磁理论，赫兹用实验验证电磁波，他们追问的并不是「怎么把消息发到远方」。如果资助人当年只肯投能说清用途的项目，后来做无线通信的人可能少了一块重要的基础。文章后半段走得更远：求知和艺术即使没有变成技术或商品，也能让人的生活更充实，不必靠未来的回报来证明价值。",
+    "caveat": "从无线电往回看，很容易挑出后来有用的研究，却很难看见那些没有产生应用的探索。这个故事说明用途难以事先预测，不说明所有探索都值得长期投入，也不必因此低估工程师把原理做成可靠产品的贡献。",
+    "topics": [
+      "学习",
+      "科学史",
+      "好奇心"
+    ]
+  },
+  {
+    "slug": "how-to-write-a-spelling-corrector",
+    "title": "怎么写一个拼写纠错器：字都没错，句子为什么还是错了？",
+    "original": "How to Write a Spelling Corrector",
+    "date": "2026-12-08T20:00:00+08:00",
+    "byline": "彼得·诺维格（Peter Norvig）· 作者网站 · 2007 年初稿，2016 年修订 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.norvig.com/spell-correct.html"
+      }
+    ],
+    "summary": "诺维格把纠错拆成两件事：「作者本来可能想写哪个词？」和「那个词有多容易被打成眼前这样？」他的简版先做增删、替换或交换相邻字母，找到离输入最近的一组已知词，再选其中最常见的。它能把 speling 改成 spelling，却不会改 They where going 里的 where，因为 where 本身就在词典里。要抓到这第二类错，得把前后几个词一起看。作者把用来调程序的样本和最终测试分开，结果正确率从 75% 降到 68%，没达到他原先的目标。",
+    "caveat": "68% 测的是给已知拼错的英文词选出正确替换，不是检测真实文章的准确率。它没回答一项更影响写作体验的问题：原本没错的句子，会被打扰多少次？",
+    "quickread": "先看「Evaluation」的两组结果，再看「Future Work」第 4 点如何引入上下文。",
+    "topics": [
+      "自然语言处理",
+      "软件开发",
+      "实验与证据"
+    ]
+  },
+  {
+    "slug": "the-economics-of-superstars",
+    "title": "超级明星的经济学：为什么只好一点，收入却差很多？",
+    "original": "The Economics of Superstars",
+    "date": "2026-12-08T22:00:00+08:00",
+    "byline": "舍温·罗森（Sherwin Rosen）·《American Economic Review》· 1981 年 · 约 45–60 分钟",
+    "links": [
+      {
+        "label": "读原文（佛蒙特大学公开 PDF）",
+        "url": "https://pdodds.w3.uvm.edu/files/papers/others/1981/rosen1981a.pdf"
+      }
+    ],
+    "summary": "罗森用两个条件解释为什么有些行业的收入特别集中。第一，数量不总能弥补质量。听三场平庸的演出，未必抵得上一场你真正想听的演出。第二，同一场表演可以通过广播或录音触达更多人，演出成本不必随听众人数一起涨。两个条件凑在一起，观众更愿意付钱的那个人，也能服务更多观众。价格和销量同时变化，原本不大的质量差距，就可能变成很大的收入差距。",
+    "caveat": "模型假设买家能看见质量差异。现实里，销量也受榜单、口碑、推荐位置影响，有时只是因为大家更容易找到同一个人。看到收入差距，不能反过来推断能力差距。况且听众如果本来就想要多样性，市场变大也不一定让他们涌向同一个选择。",
+    "quickread": "先看论文页码 846–847 的两个前提，再跳到第六节结论。",
+    "topics": [
+      "经济学",
+      "商业模式",
+      "规模经济"
+    ]
+  }
+]
