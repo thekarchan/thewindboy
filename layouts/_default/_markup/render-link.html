@@ -1,1 +1,2 @@
-<a href="{{ if eq .Page.Section "reading" }}{{ .Destination }}{{ else }}{{ .Destination | safeURL }}{{ end }}"{{ with .Title}} title="{{ . }}"{{ end }} target="_blank" rel="noopener noreferrer">{{ .Text | safeHTML }}</a>
+{{- $isReading := eq .Page.Section "reading" -}}
+<a href="{{ if $isReading }}{{ .Destination }}{{ else }}{{ .Destination | safeURL }}{{ end }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if not (and $isReading (hasPrefix .Destination "#")) }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Text | safeHTML }}</a>

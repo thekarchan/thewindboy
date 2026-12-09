@@ -11,6 +11,6 @@
 | `rights_url` | 可核实权利状态或授权条件的 HTTPS 链接 |
 | `blocks` | 按原文顺序排列。每项的 `original` 为一段正文、标题、列表或代码，以 Markdown 表达。英文原文加 `zh`。中文原文只保留 `original`。其他语言同时保留 `original`、`zh` 和 `en`。 |
 
-逐段翻译，保留小标题、链接、列表与代码，不包含原始 HTML 和 Hugo shortcode。正文从二级标题开始。原站图片仅在图片许可也明确时用 HTTPS Markdown 图片链接。文章无法完整取得、权利不明或遇到付费墙时，保留摘要、阅读线索和原文链接，省略 `body`。
+从首段到结尾逐段翻译，保留章节、小标题、注释、链接、列表与代码。每个原文段落和对应译文放在同一个区块。正文从二级标题开始，不包含原始 HTML 和 Hugo shortcode。原站图片仅在图片许可也明确时用 HTTPS Markdown 图片链接。文章无法完整取得、权利不明或遇到付费墙时，保留摘要、阅读线索和原文链接，省略 `body`。
 
 提交前运行 `python3 scripts/check-readinghub.py`。沿用原有 Git 推送及网站构建流程，发布后检查列表标题能打开 `/reading/<slug>/`，原文能在新标签页打开。Glean 不进入博客 RSS。

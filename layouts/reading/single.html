@@ -2,33 +2,40 @@
 {{ partial "readinghub-style.html" . }}
 {{ $page := . }}
 {{ $entry := .Params.entry }}
+{{ $byline := split $entry.byline " · " }}
+{{ $language := "en" }}
+{{ with $entry.body }}{{ $language = .language }}{{ end }}
+{{ $primaryLanguage := index (split $language "-") 0 }}
 <article class="readinghub reading-article" lang="zh">
   <a class="reading-back" href="{{ .CurrentSection.RelPermalink }}">← Glean</a>
-  <header>
-    <h1>{{ .Title }}</h1>
+  <header class="reading-header">
+    <h1>{{ .Title }}{{ if and $entry.body (ne $primaryLanguage "zh") }}<span class="reading-edition">{{ if eq $primaryLanguage "en" }}（中英对照）{{ else }}（多语对照）{{ end }}</span>{{ end }}</h1>
     {{ if ne $entry.original $entry.title }}
-      <p class="reading-original" lang="{{ with $entry.body }}{{ .language }}{{ else }}en{{ end }}">{{ $entry.original }}</p>
+      <h2 class="reading-original-title" lang="{{ $language }}">{{ $entry.original }}</h2>
     {{ end }}
-    <p class="reading-byline">{{ $entry.byline }}</p>
-    {{ partial "readinghub-links.html" $entry.links }}
+    <dl class="reading-metadata">
+      <div><dt>作者</dt><dd>{{ index $byline 0 }}</dd></div>
+      {{ with after 1 $byline }}<div><dt>出处</dt><dd>{{ delimit . " · " }}</dd></div>{{ end }}
+      <div><dt>原文链接</dt><dd>{{ partial "readinghub-links.html" $entry.links }}</dd></div>
+    </dl>
   </header>
   {{ with $entry.body }}
-    {{ $language := .language }}
-    <p class="reading-note">
-      {{ if not (hasPrefix $language "zh") }}中文译文由 AI 辅助生成 · {{ end }}
-      <a href="{{ .rights_url }}" target="_blank" rel="noopener noreferrer">{{ .rights }}</a>
-    </p>
-    <div class="reading-article-body">
+    <div class="reading-article-body reading-fulltext">
       {{ range .blocks }}
         <div class="reading-passage">
           <div lang="{{ $language }}">{{ $page.RenderString (dict "display" "block") .original }}</div>
-          {{ with .zh }}<div class="reading-translation" lang="zh">{{ $page.RenderString (dict "display" "block") . }}</div>{{ end }}
-          {{ with .en }}<div class="reading-translation" lang="en">{{ $page.RenderString (dict "display" "block") . }}</div>{{ end }}
+          {{ if and .zh (ne .zh .original) }}<div class="reading-translation" lang="zh">{{ $page.RenderString (dict "display" "block") .zh }}</div>{{ end }}
+          {{ if and .en (ne .en .original) }}<div class="reading-translation" lang="en">{{ $page.RenderString (dict "display" "block") .en }}</div>{{ end }}
         </div>
       {{ end }}
     </div>
+    <p class="reading-note">
+      {{ if ne $primaryLanguage "zh" }}AI 辅助翻译 · {{ end }}
+      <a href="{{ .rights_url }}" target="_blank" rel="noopener noreferrer">{{ .rights }}</a>
+    </p>
   {{ else }}
     <div class="reading-article-body">
+      <h2 class="reading-original-title">阅读摘要</h2>
       {{ partial "readinghub-entry.html" $entry }}
     </div>
   {{ end }}

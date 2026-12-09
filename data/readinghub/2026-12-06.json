@@ -46,7 +46,7 @@
     "title": "开源前，别把版权声明当成品牌残留",
     "original": "Managing Copyright Information within a Free Software Project",
     "date": "2026-12-06T14:00:00+08:00",
-    "byline": "Software Freedom Law Center · 2012 年 · 约 15–20 分钟",
+    "byline": "Software Freedom Law Center · 2012 年 9 月 12 日 · 约 15–20 分钟",
     "links": [
       {
         "label": "读指南全文（机构官网）",
@@ -63,7 +63,242 @@
     ],
     "summary": "指南区分了两份记录：版权声明说明谁对代码享有权利，许可证说明别人能怎么使用。Git 能记录谁提交了文件，却不一定知道一段粘贴进来的代码是谁写的；文件头跟着代码走，却可能因多年修改变得不准确。作者因此比较了逐文件标注、集中记录和混合做法。对包含第三方组件的项目，关键不是所有文件头看起来一致，而是下游读者能查到：哪段代码来自哪里，哪份许可适用于它，要保留什么声明。",
     "caveat": "指南给的是维护方法，不是判定某个仓库合规的结论。把声明集中起来是否足够，要看实际条款和分发方式。比如 MIT 原文要求在软件的副本或实质性部分中保留原版权声明和许可声明；项目根目录加一份 GPLv3，并不替代这项要求。",
-    "quickread": "先读「When to add and remove copyright notices」，再读「Centralizing license notices」。"
+    "quickread": "先读「When to add and remove copyright notices」，再读「Centralizing license notices」。",
+    "body": {
+      "language": "en",
+      "rights": "© 2012 Software Freedom Law Center · 原文及中文译文采用 CC BY-SA 3.0 US",
+      "rights_url": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+      "blocks": [
+        {
+          "original": "## Introduction and purpose",
+          "zh": "## 引言与目的"
+        },
+        {
+          "original": "Nearly every free software project includes two types of legal information with its source code: the license(s) of the code and the copyright notices of contributing authors. As important as it is to maintain this information, it’s not always easy in a collaborative development process. With multiple developers contributing regularly to the code, some information can be left out or buried, and other information can be retained after it is no longer accurate. We wrote this guide to help projects minimize the problems and improve the usefulness of their legal information. It explains the purpose of license and copyright notices, the legal requirements behind them, and the current best practices for maintaining this information in a free software project’s source distribution.[1](#note-1)",
+          "zh": "几乎每个自由软件项目都会随源代码附上两类法律信息：代码适用的许可证，以及贡献者的版权声明。维护这些信息很重要，但在协作开发中并不容易。多人持续贡献代码时，有些信息可能被遗漏或淹没，另一些可能早已失准却仍被保留。我们编写这份指南，希望减少这些问题，使项目的法律信息更有用。本文说明许可证声明与版权声明的用途、背后的法律要求，以及在自由软件项目的源码发行包中维护这些信息的现行最佳实践。[1](#note-1)"
+        },
+        {
+          "original": "License notices tell downstream developers and users what they are permitted to do with the code. We are sometimes asked by new participants in free software development how to “open source” a piece of software; usually the answer is that the copyright holders should make the source code available with a free software license applied to it. Without license information, third parties may (and should) assume that the default rules of copyright apply, i.e. that they have no permission to copy, modify, or redistribute the code. In a project where different licenses apply to different portions of the codebase, the license information should clearly delineate which licenses apply to which source files. Preserving third-party notices not only helps clarify what terms apply to those individual components—it is also required by almost all free software licenses.",
+          "zh": "许可证声明告诉下游开发者与用户可以对代码做什么。刚参与自由软件开发的人有时会问，如何把一款软件「开源」。通常的做法是由著作权人以自由软件许可证发布源代码。缺少许可信息时，第三方可以而且应当认定适用版权的默认规则，也就是他们未获准复制、修改或重新分发代码。如果代码库的不同部分适用不同的许可证，许可信息应清楚标明每种许可证分别适用于哪些源文件。保留第三方声明有助于厘清各个组件适用的条款，也是几乎所有自由软件许可证的要求。"
+        },
+        {
+          "original": "## The importance of good revision control practices",
+          "zh": "## 良好版本控制实践的重要性"
+        },
+        {
+          "original": "While manually maintained license and copyright notices have served these purposes reasonably well, they are prone to human error and cannot precisely identify the work of multiple contributors within a single file. For this reason, a revision control system (more commonly referred to as a version control system or VCS) is required to maintain accurate records of a project’s copyright ownership structure.[2](#note-2)",
+          "zh": "手工维护的许可证与版权声明大体能起到上述作用，但容易出错，也无法准确识别同一文件里多位贡献者各自的工作。因此，要准确记录项目中各部分版权的归属，需要使用修订控制系统，也就是通常所说的版本控制系统（VCS）。[2](#note-2)"
+        },
+        {
+          "original": "Tracking authorship with a centralized VCS like SVN or CVS requires some manual intervention. Projects using centralized VCSs typically have a relatively small number of maintainers with commit access to the project’s canonical repository. The maintainers receive contributions from non-committers in the form of patch/diff files, merge patches they like into their own checkouts of the repository, and then commit them under their own names (perhaps with a comment noting that the change is merged on behalf of the contributor). If kept consistently, these comments can provide relatively complete authorship data, so if your project uses a centralized VCS, you should carefully record the origin of each contribution. But because they’re entered manually they’re prone to omissions, misspellings, or misattribution. SFLC has been called on to audit projects’ code to verify the origin of contributions, and if neither the metadata nor the logs associated with commits reliably identifies the authors, it’s a painstaking and often inconclusive process.",
+          "zh": "使用 SVN 或 CVS 等集中式 VCS 跟踪作者身份，需要人工参与。采用集中式 VCS 的项目，通常只有少量维护者能向项目的正式仓库提交。没有提交权限的贡献者以补丁或差异文件提供修改。维护者把认可的补丁合入自己的仓库副本，再用自己的名字提交，有时在说明中注明是代贡献者合并。持续保留这类说明，能形成相对完整的作者记录。所以，使用集中式 VCS 的项目应仔细记录每项贡献的来源。但人工录入容易遗漏、拼错名字或认错作者。曾有项目请 SFLC 审计代码、核实贡献来源。当提交的元数据和日志都无法可靠地指出作者时，这工作既费力，也常常得不出结论。"
+        },
+        {
+          "original": "Modern distributed version control systems (DVCSs) like Git and Mercurial keep better records for attribution purposes than centralized systems. When contributions are merged from one developer’s repository into another, metadata identifying the contributor is preserved, so maintainers need not rely on manually produced commit logs to record who wrote what.",
+          "zh": "Git 和 Mercurial 等现代分布式版本控制系统（DVCS）比集中式系统更善于记录贡献归属。贡献从一位开发者的仓库合并到另一个仓库时，标识贡献者的元数据也会保留下来，维护者无需依赖手写的提交日志记录每部分是谁写的。"
+        },
+        {
+          "original": "But though DVCSs keep better contributor data than centralized VCSs, they can’t do everything – developers must observe some best practices to get really accurate authorship information out of them. First, when moving code around within a project, use DVCS commands to do it whenever possible. For example, on DVCSs that implement a true `move` command (rather than just an `add` followed by a `remove`), use that command rather than copying the file on the file system and using the `add` and `remove` commands to commit it. Second, commit messages should still be used to identify any third-party code. If a commit is made up both original code and code copied and pasted from another free software project, the metadata won’t reflect the authorship of the third-party code. In the commit message, identify the author, origin, and license of the code. Do the same for code moving from one file to another; if one developer moves code written by another developer into a library, for example, the metadata will identify the commit to the library with the developer who moved the code. Use commit logs to identify the code’s actual author. Finally, keep a good Changelog that identifies contributors with significant commits; a curated summary of the project’s history will serve as a helpful index to the VCS logs, should an audit ever be necessary.",
+          "zh": "不过，DVCS 即使比集中式 VCS 保存了更详尽的贡献者数据，也有局限。要获得准确的作者信息，开发者必须遵循一些做法。第一，在项目内移动代码时，尽量用 DVCS 的命令。如果系统提供真正的 `move` 命令，而非先 `add` 再 `remove`，应使用该命令，避免在文件系统中复制文件后再用 `add` 和 `remove` 来提交。第二，仍要用提交说明标明第三方代码。一笔提交如果同时包含原创代码和从另一自由软件项目复制来的代码，元数据不会反映第三方代码的作者。请在提交说明里写清作者、来源和许可证。在文件之间转移代码时也同样处理。例如，某位开发者将别人写的代码移入库中，元数据记录的是谁将代码提交进库，应通过提交历史追溯代码的实际作者。最后，维护一份好的更新日志，标注重要提交的贡献者。经过整理的项目历史，可以在审计时为 VCS 日志提供索引。"
+        },
+        {
+          "original": "Proper use of a VCS is good development practice as well as good administrative practice. While keeping thorough commit logs may seem tedious at times, it is far less tedious than combing through poorly versioned code trying to establish its provenance. And particularly for large projects that use lots of third-party free software, it can make it drastically easier to track compliance with all of those licenses.",
+          "zh": "正确使用 VCS 既有利于开发，也有利于项目管理。保留详尽的提交记录有时显得繁琐，但仍比在版本记录欠佳的代码里追溯来源省力得多。大型项目如果用了大量第三方自由软件，尤其能借此简化对各个许可证合规情况的跟踪。"
+        },
+        {
+          "original": "## Best practices for maintaining copyright notices",
+          "zh": "## 维护版权声明的最佳实践"
+        },
+        {
+          "original": "Contrary to popular belief, copyright notices aren’t required to secure copyright. Each developer holds copyright in his or her code the moment it is written, and because all the world’s major copyright systems—including the US after 1976—do not require notices, publishing code without a copyright notice doesn’t change this. However, notices do have some legal effect. For example, someone who infringes the copyright of a program published without a notice may be able to claim that the infringement was “innocent” because he or she had no notice of the developers’ copyright claim, and thus seek reduced damages.",
+          "zh": "与许多人的认识不同，获得版权并不需要版权声明。开发者写下代码时便拥有相应的版权。各主要版权制度，包括 1976 年之后的美国制度，都不要求附上声明，因此发布时没有版权声明也不会改变这一点。不过，声明仍有一定的法律作用。例如，有人侵犯了一个没有附版权声明的程序的版权，可能主张自己事先不知道开发者主张权利，属于「无过错侵权」，并以此请求减少赔偿。"
+        },
+        {
+          "original": "There are other good reasons to include copyright notices as well. They acknowledge the developers’ contributions to the project. They also serve as a record of people who claim rights in the codebase, which may be needed if the project later wishes to seek the contributors’ permission to change its license. Finally, when you incorporate third-party free software into your project, you must include the corresponding copyright notices—nearly every free software license requires it.",
+          "zh": "附上版权声明还有其他好处。它承认开发者对项目的贡献，也记录了哪些人主张对代码库享有权利。如果项目日后想更换许可证，这份记录可帮助联系贡献者征求同意。此外，纳入第三方自由软件时必须保留相应的版权声明，几乎所有自由软件许可证都有这一要求。"
+        },
+        {
+          "original": "### When to add and remove copyright notices[3](#note-3)",
+          "zh": "### 什么时候添加或移除版权声明[3](#note-3)"
+        },
+        {
+          "original": "Not every contribution to a free software project is copyrightable—some may exhibit too little originality, usually because they represent one of very few means of expressing particular functionality. The originality requirements are out of the scope of this document, but are covered thoroughly by our publication *Originality Requirements under U.S. and E.U. Copyright Law*.[4](#note-4) In short, there’s no clear rule by which to judge whether a contribution is copyrightable.",
+          "zh": "自由软件项目中的贡献并非都受版权保护。有些贡献的独创性可能不足，往往是因为实现某项功能的表达方式本来就只有寥寥几种。独创性的具体要求不在本文讨论范围，我们出版的《美国与欧盟版权法中的独创性要求》有详尽说明。[4](#note-4) 简而言之，判断某项贡献能否受版权保护，没有一条简单明确的规则。"
+        },
+        {
+          "original": "Since copyright notices are not mandatory, there is generally no harm in under-using them, particularly if authorship is recorded in VCS logs. Over-use, however, can cause problems. Some developers configure their text editors to insert copyright notices into every file they touch in a given commit; if all they did was move or rename the file, this is almost certainly improper. A proliferation of unwarranted copyright notices can cause the project administrative headaches, for example if it ever needs to contact all of the copyright holders for consent to a change in the license. It’s a good idea to have developers add their own copyright notices, since a copyright notice is a legal representation being made regarding the developer’s rights, but the project should also discourage contributors from indiscriminately adding notices.",
+          "zh": "既然声明并非强制，少加一些通常无妨，尤其是作者归属已经记在 VCS 日志里时。加得太多却可能带来问题。有的开发者把编辑器设成向一次提交里改过的所有文件自动插入版权声明。如果只是移动文件或给它改名，这样做几乎肯定不合适。无根据的声明泛滥会给项目带来管理负担，例如日后改许可证时，项目可能得联系所有列名的著作权人征求同意。让开发者自己添加版权声明是好做法，因为这是他们就自身权利作出的法律陈述。但项目也应劝阻贡献者不加区分地添加声明。"
+        },
+        {
+          "original": "But be careful when removing the notices of other developers. Since free software licenses require licensees to preserve notices, wrongfully removing one is a violation of the license from that contributor and may be copyright infringement. If it’s absolutely clear that every remnant of a developer’s contribution has been removed, then it is probably OK to remove the associated copyright notice; otherwise, it’s best to keep it around. However, a requirement to “preserve” or “reproduce” a developer’s copyright notice does not necessarily require that the notice be kept in exactly the same place it started; it’s usually acceptable to move notices from individual source files to a central attribution file, for example.",
+          "zh": "移除其他开发者的声明则要谨慎。自由软件许可证要求被许可人保留声明。错误移除一份声明，会违反该贡献者提供的许可，也可能构成版权侵权。如果能够确定该开发者留下的贡献已全部移除，通常也可以移除相应的版权声明。否则，最好保留。「保留」或「重现」版权声明的要求未必意味着必须把声明留在原处。比如，把各源文件里的声明移到集中记录署名的文件，通常是可以接受的。"
+        },
+        {
+          "original": "### Comparing two systems: file-scope and centralized notices",
+          "zh": "### 两种方式的比较：按文件声明与集中声明"
+        },
+        {
+          "original": "One common system for maintaining copyright information in a free software distribution is to include copyright notices at the top of every file for each developer who contributed code to that file—we’ll call this the “file-scope” approach. The other system is a “centralized” approach, where copyright notices are collected in a single top-level file (e.g. AUTHORS or COPYRIGHT). We’ll describe best practices for each, as well as their respective strengths and weaknesses.",
+          "zh": "自由软件发行包维护版权信息的一种常见方式，是在文件顶部列出对该文件贡献过代码的开发者及其版权声明。我们称之为「按文件声明」。另一种是「集中声明」，把声明汇集到一个顶层文件里，例如 AUTHORS 或 COPYRIGHT。下面分别说明两种方式的最佳实践和各自的优缺点。"
+        },
+        {
+          "original": "#### Maintaining file-scope copyright notices",
+          "zh": "#### 维护按文件的版权声明"
+        },
+        {
+          "original": "According to the file-scope notice approach, each time a contributor modifies a file significantly, his or her copyright notice should be added to the top of the file. If a notice for that developer already exists, it should be updated as necessary to reflect the year the new contribution was made.The developer may include a description of the modification along with the notice:",
+          "zh": "采用按文件声明时，每当贡献者对一个文件作出实质性的修改，就应把该贡献者的版权声明加到文件顶部。如果已有其声明，应视情况更新，注明新贡献的年份。开发者也可以在声明中附上对改动的描述："
+        },
+        {
+          "original": "> Copyright 2012 Jane Hacker &lt;jhacker@example.org&gt; Fixed random number generator to output numbers other than 9.",
+          "zh": "> 版权所有 2012 Jane Hacker &lt;jhacker@example.org&gt;。修复了随机数生成器，使其能输出 9 以外的数字。"
+        },
+        {
+          "original": "Well-maintained file-scope copyright notices make it possible to tell at a glance which developers made modifications to a given file. This eases the task of auditing the code in the case of an authorship dispute and can provide useful evidence in license enforcement actions. If a file is used separately from the rest of the codebase, its authors can still be clearly identified.",
+          "zh": "维护良好的按文件声明，可以让人一眼看出哪些开发者修改过某个文件。遇到作者归属争议时，这有助于审计代码，也能为执行许可证提供证据。即使文件被从代码库中取出单独使用，仍能清楚识别它的作者。"
+        },
+        {
+          "original": "However, there are also several problems with file-scope notices, particularly in large projects. They require a considerable amount of maintenance and attention over time as the size and developer base of the project increase. In a small program consisting of a few files, file-scope copyright notices are relatively easy to maintain. In a large project with dozens of developers and several committers, it is more likely that notices will be left off. File-scope notices can also become outdated when developers’ contributions disappear as a result of subsequent modifications. The result is an inaccurate record of a file’s contributors. Even if well-kept, file-scope notices may present a misleading picture of a project’s copyright ownership structure. A single contribution may involve changes to several files, all related to a single task (e.g. a new feature, a bug fix, a reorganization). If the contribution is copyrightable, the copyright is in the contribution as a whole (or possibly multiple contributions to a single version of the program)[5](#note-5) rather than in individual changes to separate files. File-scope notices imply the opposite.",
+          "zh": "但按文件声明也有一些问题，在大型项目中尤其明显。项目规模和开发者人数越大，日常维护所需的工夫就越多。对于只有几个文件的小程序，按文件维护版权声明相对容易。对于有几十位开发者和多位提交者的大项目，遗漏声明的可能性更高。后续改动还可能抹去某位开发者的贡献，让声明过时，造成文件贡献者记录失准。即使维护得当，声明也可能让人误解项目的版权归属结构。一次贡献可能涉及多个文件，因为它们都是为同一项任务服务，例如新增功能、修复缺陷或重组代码。如果这项贡献受版权保护，版权针对的是整项贡献，也可能是组成某一程序版本的多项贡献，[5](#note-5)并不分别附着在不同文件的个别改动上。按文件声明却容易给人相反的印象。"
+        },
+        {
+          "original": "File-scope notices became customary before the rise of DVCSs. Most of the things that file-scope notices do well, DVCSs do better: they record with much finer granularity which developers contributed to which files, and they allow comments describing modifications to be associated with individual commits rather than entire files. They also make it possible to determine conclusively when a given developer’s code has disappeared from a file or from the project entirely. (These benefits assume that commits are always associated with their authors. If committers commonly submit code “on behalf of” contributors, the evidentiary benefits of DVCSs decrease, but this practice appears less common among projects that use DVCSs than those that use centralized VCSs.)",
+          "zh": "按文件声明在 DVCS 普及前便已是惯例。在它擅长的多数方面，DVCS 的表现更好。DVCS 能更细致地记录谁对哪些文件作过贡献，还能把修改说明关联到具体提交，而非整个文件。它也能明确地判断某位开发者的代码何时已从某个文件，甚至从整个项目移除。这些好处有一个前提，提交记录能正确对应实际作者。如果提交者经常「代替」贡献者提交代码，DVCS 的证据价值就会降低。采用 DVCS 的项目似乎比采用集中式 VCS 的项目更少这样做。"
+        },
+        {
+          "original": "There is one advantage of file-scope notices that using a DVCS can’t substitute for: if a file is separated from the codebase using a mechanism other than the DVCS (i.e. it is manually copied elsewhere), the individual authorship information will not be preserved. We discuss below how to address this system in a centralized-notice system.",
+          "zh": "按文件声明也有一项 DVCS 无法替代的优势。如果文件通过 DVCS 之外的方式脱离代码库，例如被手工复制到别处，单靠 DVCS 无法随文件保留作者信息。下文会讲如何在集中声明体系中解决这个问题。"
+        },
+        {
+          "original": "#### Maintaining centralized copyright notices",
+          "zh": "#### 维护集中式版权声明"
+        },
+        {
+          "original": "The centralized notice approach consolidates all copyright notices in a single location, usually a top-level file. This file should contain all of the copyright notices provided project contributors, unless the contribution was clearly insignificant. It may also credit—without a copyright notice—anyone who helped with the project but did not contribute code or other copyrighted material.",
+          "zh": "集中声明把所有版权声明汇集到同一个位置，通常是顶层文件。除非贡献明显微不足道，该文件应包含项目贡献者提供的所有版权声明。也可以在不添加版权声明的情况下，向帮过忙但未贡献代码或其他受版权保护材料的人致谢。"
+        },
+        {
+          "original": "This approach captures less information about contributions within individual files, recognizing that the DVCS is better equipped to record those details. As we mentioned before, it does have one disadvantage as compared to the file-scope approach: if a single file is separated from the distribution, the recipient won’t see the contributors’ copyright notices. But this can be easily remedied by including a single copyright notice in each file’s header, pointing to the top-level file:",
+          "zh": "这种方式较少记录单个文件的贡献细节，因为 DVCS 更擅长记录这些信息。前文提到，它有一项不及按文件声明之处：如果有人拿到从发行包里分离出来的文件，就看不到贡献者的版权声明。解决方法很简单，在每个文件的顶部放一条版权声明，指向顶层文件："
+        },
+        {
+          "original": "> Copyright 2012 The Foo Project Developers. See the COPYRIGHT file at the top-level directory of this distribution and at http://example.org/project/COPYRIGHT.",
+          "zh": "> 版权所有 2012 Foo 项目的开发者。请查阅本发行包顶层目录中的 COPYRIGHT 文件，或访问 http://example.org/project/COPYRIGHT。"
+        },
+        {
+          "original": "## Best practices for maintaining license information",
+          "zh": "## 维护许可信息的最佳实践"
+        },
+        {
+          "original": "License information can also be maintained in individual files, in a central location, or in some combination of both. Most projects use a hybrid approach, placing the primary license in a top-level COPYING or LICENSE file, and also including some license information in each file’s header.",
+          "zh": "许可信息也可以逐文件维护、集中维护，或两种方式并用。大多数项目采用混合方式，把主要许可证放在顶层的 COPYING 或 LICENSE 文件里，也在每个文件的顶部放一部分许可信息。"
+        },
+        {
+          "original": "### Maintaining file-scope license information",
+          "zh": "### 维护按文件的许可信息"
+        },
+        {
+          "original": "There are two common approaches to providing file-scope license information in file headers. The first is the one recommended by the Free Software Foundation in the GPL’s epilogue “How to Apply These Terms to Your New Programs.”[6](#note-6) The FSF recommends placing the following information in each source file’s header: 1) one sentence naming and describing the program; 2) the copyright notice of the author(s); 3) a statement that the program is free software and naming the license(s) under which it is available; 4) a brief warranty disclaimer; and 5) a URL pointing to a full copy of the license. The Apache Software Foundation recommends a very similar notice for Apache-licensed projects.[7](#note-7)",
+          "zh": "在文件顶部写许可信息有两种常见做法。第一种由自由软件基金会在 GPL 末尾的《如何把这些条款应用到你的新程序》中推荐。[6](#note-6) 基金会建议在每个源文件顶部放上以下信息：1）一句话写明程序名及其用途；2）作者的版权声明；3）说明程序是自由软件，并列出适用的许可证；4）简短的担保免责声明；5）指向许可证全文的 URL。Apache 软件基金会也为使用 Apache 许可证的项目推荐了非常相似的声明。[7](#note-7)"
+        },
+        {
+          "original": "The other popular approach is to include the entire license in the file’s header. For obvious reasons, this is much more common for projects that use very short licenses, such as BSD or MIT variants—longer licenses such as the GPL, MPL, or even Apache make impractical headers. Both approaches to file-scope license information are intended to serve basically the same goals—to ensure that no matter where the code ends up, recipients will be aware of their rights and obligations under the license, and the developers’ warranty disclaimer will still protect them from liability. File-scope license notices also make it possible to distinguish individual files that are licensed under different free software licenses from the distribution as a whole.[8](#note-8)",
+          "zh": "另一种流行做法，是将许可证全文放在文件顶部。出于篇幅原因，这在使用极简许可证的项目里更常见，比如 BSD 或 MIT 的变体。GPL、MPL 乃至 Apache 这类篇幅较长的许可证并不适合放在每个文件顶部。两种做法的根本目的相同：无论代码最终流转到哪里，接收者都知道自己根据许可证享有的权利及承担的义务，开发者也能继续得到担保免责声明的保护。按文件添加许可信息，还能将单独采用不同自由软件许可证的文件，与发行包整体区分开来。[8](#note-8)"
+        },
+        {
+          "original": "File-scope license information, like file-scope copyright notices, can degrade or become difficult to manage over time. When each file has only one license, file-scope notices work well. When code under another license is introduced, the license header not only grows but becomes less useful, because it can’t define which license applies to which portions of the file. File-scope licenses also make changing or qualifying the project’s license cumbersome, requiring a change to every file in the code base. If any files are missed, the licensing of the whole code base can become unclear. Finally, scattered license information can make it difficult for downstream users to determine the license of the project; keeping a definitive collection of all applicable licenses in one place makes this easier, and may encourage adoption by risk-averse consumers.",
+          "zh": "与按文件的版权声明一样，按文件的许可信息也会逐渐失准或变得难以维护。每个文件只有一种许可证时，这种声明很好用。一旦纳入另一种许可证下的代码，文件头变长，作用却会减弱，因为它无法界定文件的哪一部分适用哪种许可证。这种方式还会让更换项目许可证或说明其适用条件变得繁琐，往往要修改代码库的每个文件。若遗漏部分文件，整个代码库的许可状态可能变得不清楚。分散的许可信息也让下游用户难以判断项目的许可。把适用的许可证集中列齐，可以降低核对难度，也可能促使对风险更敏感的使用者采用项目。"
+        },
+        {
+          "original": "The problem of license proliferation within individual files can be avoided by keeping third-party code distinct in your codebase. SFLC’s whitepaper *Maintaining Permissive-Licensed Files in a GPL-Licensed Project: Guidelines for Developers*[9](#note-9) provides guidance on this. However, the other issues already discussed are endemic to the file-scope approach; their seriousness is directly proportional to the project’s scale and complexity. Centralizing this information can make it easier to maintain.",
+          "zh": "将第三方代码独立存放，可以避免单个文件中许可证越积越多。SFLC 的白皮书《在 GPL 项目中维护宽松许可文件：开发者指南》[9](#note-9)对此提供了指引。不过，前面谈到的其他问题仍是按文件声明的固有难题。项目越大、结构越复杂，问题越严重。集中维护这些信息可以降低维护成本。"
+        },
+        {
+          "original": "### Centralizing license notices",
+          "zh": "### 集中维护许可声明"
+        },
+        {
+          "original": "A centralized approach to license notices addresses the inherent problems with file-scope notices by trading specificity of file-level information for manageability. All licenses that apply to the code are collected in a central location, usually in a file or files at the top level of the code. For projects with only one license, one file (COPYING is traditional, but LICENSE is perhaps less ambiguous) is sufficient. A project with a more complex licensing structure might prefer to keep a handful of files—a central LICENSE file explaining the overall license of the project, listing the applicable component licenses and describing any exceptions, and separate files (linked or referred to by the central file) containing the actual text of the individual licenses. File notices are bare-bones, leaving most of the work to the top-level LICENSE file. For example:",
+          "zh": "集中式许可声明牺牲一些文件级信息的具体程度，换来更易维护，借此应对按文件声明的固有难题。适用于代码的全部许可证会被收集在一个位置，通常是代码库顶层的一个或多个文件。仅有一种许可证的项目，一个文件就够，传统做法用 COPYING，LICENSE 这个名字可能更清楚。许可结构复杂的项目可以保留几个文件：一个中央 LICENSE 文件，解释项目整体适用的许可证，列出各组件适用的许可证，并说明任何例外；另用若干文件保存各许可证全文，由中央文件链接或引用。源文件中的声明只保留最必要的信息，其余交给顶层 LICENSE 文件。例如："
+        },
+        {
+          "original": "> This file is part of Foo Project. It is subject to the license terms in the LICENSE file found in the top-level directory of this distribution and at http://www.example.org/foo/license.html. No part of Foo Project, including this file, may be copied, modified, propagated, or distributed except according to the terms contained in the LICENSE file.",
+          "zh": "> 本文件属于 Foo 项目，适用本发行包顶层目录中 LICENSE 文件以及 http://www.example.org/foo/license.html 所载的许可条款。除该 LICENSE 文件所载条款允许外，禁止复制、修改、传播或分发 Foo 项目的任何部分，包括本文件。"
+        },
+        {
+          "original": "As long as the license at that URL is maintained, this notice directs anyone with a copy of the file (even if it has been separated from the rest of the distribution) to the project’s license information as reliably as a file-scope notice, but it also has two advantages: it means that changes to the LICENSE file propagate without a cross-file find-and-replace, and it’s much shorter than typical file-scope notices. While brevity may not be essential for compiled languages, which discard comments (including notices) in compilation, it can be important for Javascript libraries and other interpreted code.",
+          "zh": "只要该网址上的许可证持续维护，这类声明就能像按文件声明一样，把持有该文件的人可靠地引向项目的许可信息，即使该文件已经脱离发行包。它还有两个好处：更新 LICENSE 文件无需在多个文件里搜索替换，而且声明比通常的按文件声明短得多。编译型语言会在编译时去掉注释，包括声明，所以篇幅未必重要。但对 JavaScript 库和其他解释执行的代码，篇幅可能就很重要。"
+        },
+        {
+          "original": "In many situations, a semi-centralized approach will work best. Consider a GPL-licensed project whose codebase contains a number of permissively-licensed libraries with custom modifications. While the license of the resulting program will be GPL, because of GPL’s copyleft provision, the source for the libraries can be maintained under their individual licenses.[10](#note-10) In this scenario, it makes sense to keep license information for the individual libraries at the top level of the directories they’re kept in, as well as in the license information for the entire project.",
+          "zh": "许多情况下，部分集中的方式效果最佳。以一个采用 GPL 的项目为例，它的代码库包含一些由团队修改过、原先采用宽松许可证的库。根据 GPL 的著佐权条款，最终程序采用 GPL，但各个库的源码仍可依其各自的许可证维护。[10](#note-10) 在这种情况下，将许可信息放在各库目录的顶层，并在整个项目的许可信息中一并说明，是合理的做法。"
+        },
+        {
+          "original": "### Handling license exceptions",
+          "zh": "### 处理许可例外"
+        },
+        {
+          "original": "Many copyleft-licensed projects offer an exception allowing their code to be linked to a particular library or other application with an incompatible free software license.[11](#note-11) If your project offers a linking exception and your license information is centralized, you should include the exception in the LICENSE file (either verbatim or by reference to a separate file containing the exception, as with longer license texts). If you are using file-scope license information the exception should be referenced in all of the license notices.",
+          "zh": "很多采用著佐权许可证的项目会提供例外，允许其代码与某个受不兼容自由软件许可证约束的库或其他应用链接。[11](#note-11) 如果项目提供链接例外，且许可信息采用集中方式，应在 LICENSE 文件里写明例外。可以载入原文，也可以像处理长许可证文本一样，引用另一份含例外条款的文件。如果采用按文件维护许可信息，应在所有许可声明中引用这项例外。"
+        },
+        {
+          "original": "## Conclusion",
+          "zh": "## 结语"
+        },
+        {
+          "original": "The copyright and license information maintained by a free software project is the primary record of the project’s ownership and license structure. By following the guidelines above, projects can improve that record’s usefulness and hopefully save effort down the road, should a license change become necessary or a license dispute arise. If your project encounters issues related to license and copyright notices that aren’t addressed in this guide and would like help with your specific situation, please contact the Software Freedom Law Center at [help@softwarefreedom.org](mailto:help@softwarefreedom.org).",
+          "zh": "自由软件项目维护的版权和许可信息，是记录项目权利归属和许可结构的主要依据。遵循以上指南，能让这份记录更实用，也能在日后需要更换许可证或发生许可争议时省下工夫。如果项目遇到本指南未涵盖的许可证或版权声明问题，需要针对自身情况获得帮助，请联系软件自由法律中心：[help@softwarefreedom.org](mailto:help@softwarefreedom.org)。"
+        },
+        {
+          "original": "## Notes",
+          "zh": "## 注释"
+        },
+        {
+          "original": "#### Note 1\n\nWhile this document discusses copyright licenses and other legal concepts, it is not intended as legal advice. Application of free software license requirements to the circumstances of any specific distribution is beyond the scope of this document. If you have need of specific legal advice, please contact the [Software Freedom Law Center](http://www.softwarefreedom.org/) or other legal counsel.",
+          "zh": "本文讨论版权许可和其他法律概念，旨在介绍一般信息。指南的范围不包括自由软件许可要求如何适用于某一次具体的分发。如需具体法律建议，可联系[软件自由法律中心](http://www.softwarefreedom.org/)或其他法律顾问。"
+        },
+        {
+          "original": "#### Note 2\n\nThe only exceptions to this rule are projects that will only ever have one developer, and will not use any third-party code.",
+          "zh": "这条规则的唯一例外，是项目始终只有一位开发者，且完全不会使用第三方代码。"
+        },
+        {
+          "original": "#### Note 3\n\nUnder U.S. law, a properly formatted copyright notice should include: 1) the © symbol, the word “Copyright”, or the abbreviation “Copr.”; 2) the year of the work’s first publication; and 3) the name of the copyright owner. For example, “Copyright 2012 Jane Hacker.” If contributions were made during several years, use commas to separate nonconsecutive years and hyphens to indicate contributions over several consecutive years, e.g.: “Copyright 2007, 2009, 2010 – 2012 Jane Hacker.”",
+          "zh": "按照美国法律，规范的版权声明应包括：1）© 符号、「Copyright」一词或缩写「Copr.」；2）作品首次发表的年份；3）著作权人姓名。例如「Copyright 2012 Jane Hacker」。如贡献跨越多年，用逗号分隔不连续的年份，用连接号标明连续年份的区间，例如「Copyright 2007, 2009, 2010 – 2012 Jane Hacker」。"
+        },
+        {
+          "original": "#### Note 4\n\n[http://softwarefreedom.org/resources/2007/originality-requirements.html](http://softwarefreedom.org/resources/2007/originality-requirements.html)",
+          "zh": "[阅读《美国与欧盟版权法中的独创性要求》](http://softwarefreedom.org/resources/2007/originality-requirements.html)"
+        },
+        {
+          "original": "#### Note 5\n\nU.S. Copyright law wasn’t designed with free software in mind. Its model is the one-time or occasional publication of “editions” or installments of a work, not the near-constant publication of small changes to a publicly available work. Because of this, it’s difficult to generalize about what the copyrightable unit of a free software project or contribution is.",
+          "zh": "美国版权法制定时并未考虑自由软件。它以一次性或偶尔出版某件作品的不同「版本」或分册为模型，和对公开作品几乎不停地发布小幅修改的模式不同。因此，很难笼统地断定自由软件项目或某次贡献应以什么为单位受到版权保护。"
+        },
+        {
+          "original": "#### Note 6\n\n[http://www.gnu.org/licenses/gpl.html#howto](http://www.gnu.org/licenses/gpl.html#howto)",
+          "zh": "[查看 GPL 的适用指南](http://www.gnu.org/licenses/gpl.html#howto)"
+        },
+        {
+          "original": "#### Note 7\n\n[http://www.apache.org/licenses/LICENSE-2.0.html#apply](http://www.apache.org/licenses/LICENSE-2.0.html#apply)",
+          "zh": "[查看 Apache License 2.0 的适用指南](http://www.apache.org/licenses/LICENSE-2.0.html#apply)"
+        },
+        {
+          "original": "#### Note 8\n\nFor an example, see the SFLC white paper *Maintaining Permissive-Licensed Files in a GPL-Licensed Project: Guidelines for Developers*, [http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html](http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html).",
+          "zh": "例如，可参阅 SFLC 白皮书[《在 GPL 项目中维护宽松许可文件：开发者指南》](http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html)。"
+        },
+        {
+          "original": "#### Note 9\n\n[http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html](http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html)",
+          "zh": "[阅读 SFLC 的开发者指南](http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html)"
+        },
+        {
+          "original": "#### Note 10\n\nSee *Maintaining Permissive-Licensed Files in a GPL-Licensed Project: Guidelines for Developers*, [http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html](http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html)",
+          "zh": "参见[《在 GPL 项目中维护宽松许可文件：开发者指南》](http://www.softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html)。"
+        },
+        {
+          "original": "#### Note 11\n\n[http://www.gnu.org/licenses/gpl-faq.html#GPLIncompatibleLibs](http://www.gnu.org/licenses/gpl-faq.html#GPLIncompatibleLibs)",
+          "zh": "[查看 GPL 常见问题中关于不兼容程序库的说明](http://www.gnu.org/licenses/gpl-faq.html#GPLIncompatibleLibs)"
+        }
+      ]
+    }
   },
   {
     "slug": "inside-the-black-box",
