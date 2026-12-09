@@ -1,7 +1,6 @@
-{{- /* Daily pages drive pagination. Article pages are rendered by slug. */ -}}
 {{- $adapter := . -}}
 {{- $seen := collections.NewScratch -}}
-{{- range $day, $articles := site.Data.readinghub -}}
+{{- range $articles := site.Data.readinghub -}}
   {{- range $articles -}}
     {{- if $seen.Get .slug -}}
       {{- errorf "Glean: duplicate article slug %q" .slug -}}
@@ -10,19 +9,11 @@
     {{- $adapter.AddPage (dict
       "kind" "page"
       "path" .slug
-      "title" .title
+      "title" (printf "[阅读] %s" .title)
       "description" .summary
       "outputs" (slice "HTML")
       "dates" (dict "date" (time.AsTime .date))
-      "params" (dict "entry" .)
+      "params" (dict "entry" . "tags" (slice "阅读"))
     ) -}}
   {{- end -}}
-  {{- $adapter.AddPage (dict
-    "kind" "page"
-    "path" (printf "day-%s" $day)
-    "title" $day
-    "build" (dict "render" "never" "list" "always")
-    "dates" (dict "date" (time.AsTime (printf "%sT00:00:00+08:00" $day)))
-    "params" (dict "glean_day" true "articles" (sort $articles "date" "desc") "noindex" true)
-  ) -}}
 {{- end -}}

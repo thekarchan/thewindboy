@@ -6,7 +6,7 @@
   <a class="reading-back" href="{{ .CurrentSection.RelPermalink }}">← Glean</a>
   <header>
     <h1>{{ .Title }}</h1>
-    {{ if ne $entry.original .Title }}
+    {{ if ne $entry.original $entry.title }}
       <p class="reading-original" lang="{{ with $entry.body }}{{ .language }}{{ else }}en{{ end }}">{{ $entry.original }}</p>
     {{ end }}
     <p class="reading-byline">{{ $entry.byline }}</p>
@@ -32,5 +32,10 @@
       {{ partial "readinghub-entry.html" $entry }}
     </div>
   {{ end }}
+  <p class="tags" style="margin-top: 2rem;">
+    {{ range .GetTerms "tags" }}
+      <a href="{{ .Permalink }}">{{ .LinkTitle }}</a>
+    {{ end }}
+  </p>
 </article>
 {{ end }}

@@ -6,12 +6,14 @@ from pathlib import Path
 import json
 import re
 import sys
-from urllib.parse import urlsplit
+import tomllib
+from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 required = {'slug', 'title', 'original', 'date', 'byline', 'links', 'topics', 'summary', 'caveat'}
 optional = {'quickread', 'application', 'body'}
 slugs, urls = set(), set()
+articles = {}
 data = Path('data/readinghub')
 public = Path(sys.argv[1]) if len(sys.argv) > 1 else None
 
@@ -59,21 +61,17 @@ class LinkCollector(HTMLParser):
                    and 'noopener' in link.get('rel', '').split() for link in self.links)
 
     def has_internal(self, path):
-        return any(urlsplit(link.get('href', '')).path.endswith(path) and not link.get('target')
+        return any(unquote(urlsplit(link.get('href', '')).path).endswith(path) and not link.get('target')
                    for link in self.links)
 
 
-for day_number, path in enumerate(sorted(data.glob('*.json'), reverse=True), 1):
+for path in sorted(data.glob('*.json')):
     entries = json.loads(path.read_text(encoding='utf-8'))
     assert isinstance(entries, list) and entries, f'{path}: expected nonempty array'
-    if public:
-        day_page = 'reading/index.html' if day_number == 1 else f'reading/page/{day_number}/index.html'
-        day_links = LinkCollector(public / day_page)
     for item in entries:
         assert required <= item.keys() <= required | optional, f'{path}: unexpected public fields'
         slug = item['slug']
         assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug) and len(slug) <= 100 and slug not in slugs, (path, slug)
-        assert not re.fullmatch(r'day-\d{4}-\d{2}-\d{2}', slug), (path, slug)
         slugs.add(slug)
         date = datetime.fromisoformat(item['date'])
         assert date.utcoffset() == timedelta(hours=8) and date.date().isoformat() == path.stem, (path, date)
@@ -95,12 +93,36 @@ for day_number, path in enumerate(sorted(data.glob('*.json'), reverse=True), 1):
         if public:
             article_path = f'/reading/{slug}/'
             article_links = LinkCollector(public / article_path.lstrip('/') / 'index.html')
-            original_url = links[0]['url']
-            assert day_links.has_internal(article_path), (path, article_path)
-            assert day_links.has_external(original_url), (path, original_url)
             assert all(article_links.has_external(link['url']) for link in links), article_path
+            assert article_links.has_internal('/tags/阅读/'), article_path
+            articles[article_path] = (date, links[0]['url'])
 if public:
-    assert (public / 'reading/index.html').is_file()
+    archive = public / 'reading'
+    page_size = tomllib.loads(Path('hugo.toml').read_text())['pagination']['pagerSize']
+    page_count = max(1, (len(articles) + page_size - 1) // page_size)
+    rendered = []
+    for page_number in range(1, page_count + 1):
+        path = archive if page_number == 1 else archive / 'page' / str(page_number)
+        page_links = LinkCollector(path / 'index.html')
+        rows = [urlsplit(link['href']).path for link in page_links.links
+                if 'post-link' in link.get('class', '').split() and not link.get('target')]
+        assert len(rows) == min(page_size, len(articles) - len(rendered)), path
+        for row in rows:
+            assert row in articles and page_links.has_external(articles[row][1]), row
+        rendered.extend(rows)
+    assert len(rendered) == len(articles) and set(rendered) == set(articles), 'missing or duplicate list entries'
+    dates = [articles[row][0] for row in rendered]
+    assert dates == sorted(dates, reverse=True), 'Glean list dates are out of order'
+
+    tag_archive = public / 'tags' / '阅读'
+    assert not list(tag_archive.rglob('*.xml')), 'unexpected 阅读 tag feed'
+    tag_pages = [tag_archive / 'index.html', *tag_archive.glob('page/*/index.html')]
+    tagged = set()
+    for page in tag_pages:
+        tag_links = LinkCollector(page)
+        tagged.update(unquote(urlsplit(link.get('href', '')).path)
+                      for link in tag_links.links if not link.get('target'))
+    assert set(articles) <= tagged, 'missing articles in 阅读 tag'
     for feed in list(public.rglob('*.xml')):
         if 'reading' in feed.relative_to(public).parts:
             raise AssertionError(f'unexpected Glean feed: {feed}')
