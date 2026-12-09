@@ -1,3 +1,10 @@
+{{- if eq .Page.Section "reading" -}}
+  {{- if hasPrefix .Destination "https://" -}}
+    <img src="{{ .Destination }}" alt="{{ .PlainText }}" loading="lazy" />
+  {{- else -}}
+    {{- .PlainText -}}
+  {{- end -}}
+{{- else -}}
 {{- $u := urls.Parse .Destination -}}
 {{- if $u.IsAbs -}}
   <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }} loading="lazy" style="max-width: 100%; height: auto;" />
@@ -28,4 +35,5 @@
     {{- end -}}
     <img src="{{ $src | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }} loading="lazy" style="max-width: 100%; height: auto;" />
   {{- end -}}
+{{- end -}}
 {{- end -}}

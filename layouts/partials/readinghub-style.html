@@ -1,7 +1,7 @@
 <style>
 .readinghub { overflow-wrap: anywhere; }
 
-.reading-note, .reading-meta { font-size: .78rem; opacity: .6; }
+.reading-note, .reading-back { font-size: .8rem; opacity: .75; }
 
 /* Date as the page title */
 .readinghub h1.reading-date { font-variant-numeric: tabular-nums; margin-bottom: .4rem; }
@@ -76,10 +76,18 @@
 .reading-block-main .reading-label { opacity: .75; }
 
 .reading-links, .reading-pagination { display: flex; align-items: baseline; flex-wrap: wrap; gap: .45rem 1.1rem; }
-.reading-links { margin: 1rem 0 .2rem; font-size: .8rem; }
-.reading-links a { opacity: .65; }
-.reading-links a:hover { opacity: 1; }
-.readinghub .reading-links a.reading-link-primary { opacity: 1; font-weight: 700; }
+.reading-links { margin: .35rem 0 .2rem; font-size: .8rem; }
+.reading-panel .reading-links { margin-top: .8rem; }
+.reading-article header h1 { margin: .75rem 0 .25rem; }
+.reading-article-body {
+  margin-top: 1.35rem;
+  padding-top: .75rem;
+  border-top: 1px solid #8884;
+}
+.reading-passage { margin-block: 1.2rem; }
+.reading-translation { margin-top: .55rem; }
+.reading-passage > div > :first-child { margin-top: 0; }
+.reading-passage > div > :last-child { margin-bottom: 0; }
 .reading-pagination {
   margin-top: 1.8rem;
   padding-top: 1rem;

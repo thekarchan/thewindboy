@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ partial "readinghub-style.html" . }}
 <section class="readinghub" lang="zh">
-  {{ $days := .RegularPages.ByDate.Reverse }}
+  {{ $days := where .RegularPages.ByDate.Reverse "Params.glean_day" true }}
   {{ if $days }}
     {{/* Each regular page is one day (see _content.gotmpl): one day per page, date as the title. */}}
     {{ $pager := .Paginate $days 1 }}
@@ -10,13 +10,15 @@
       <ul class="reading-items">
         {{ range .Params.articles }}
         <li class="reading-item">
-          <a class="reading-title" href="{{ (index .links 0).url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+          <a class="reading-title" href="{{ (site.GetPage (printf "/reading/%s" .slug)).RelPermalink }}">{{ .title }}</a>
           <span class="reading-byline">{{ .byline }}</span>
+          {{ partial "readinghub-links.html" (first 1 .links) }}
           <details class="reading-expand">
             <summary lang="en"><span class="reading-toggle-closed">More</span><span class="reading-toggle-open">Less</span></summary>
             <div class="reading-body"><div class="reading-panel">
-              <p lang="en" class="reading-original">{{ .original }}</p>
+              <p lang="{{ with .body }}{{ .language }}{{ else }}en{{ end }}" class="reading-original">{{ .original }}</p>
               {{ partial "readinghub-entry.html" . }}
+              {{ partial "readinghub-links.html" (after 1 .links) }}
             </div></div>
           </details>
         </li>

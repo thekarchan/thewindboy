@@ -9,4 +9,3 @@
   </div>
   {{ with $entry.quickread }}<div class="reading-block"><h3 class="reading-label">快速阅读</h3><p class="reading-text">{{ . }}</p></div>{{ end }}
   {{ with $entry.application }}<div class="reading-block"><h3 class="reading-label">如何应用</h3><p class="reading-text">{{ . }}</p></div>{{ end }}
-  <p class="reading-links">{{ range $i, $l := $entry.links }}<a href="{{ $l.url }}" rel="noopener noreferrer"{{ if eq $i 0 }} class="reading-link-primary"{{ end }}>{{ $l.label }} ↗</a>{{ end }}</p>

@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ partial "readinghub-style.html" . }}
+{{ $page := . }}
+{{ $entry := .Params.entry }}
+<article class="readinghub reading-article" lang="zh">
+  <a class="reading-back" href="{{ .CurrentSection.RelPermalink }}">← Glean</a>
+  <header>
+    <h1>{{ .Title }}</h1>
+    {{ if ne $entry.original .Title }}
+      <p class="reading-original" lang="{{ with $entry.body }}{{ .language }}{{ else }}en{{ end }}">{{ $entry.original }}</p>
+    {{ end }}
+    <p class="reading-byline">{{ $entry.byline }}</p>
+    {{ partial "readinghub-links.html" $entry.links }}
+  </header>
+  {{ with $entry.body }}
+    {{ $language := .language }}
+    <p class="reading-note">
+      {{ if not (hasPrefix $language "zh") }}中文译文由 AI 辅助生成 · {{ end }}
+      <a href="{{ .rights_url }}" target="_blank" rel="noopener noreferrer">{{ .rights }}</a>
+    </p>
+    <div class="reading-article-body">
+      {{ range .blocks }}
+        <div class="reading-passage">
+          <div lang="{{ $language }}">{{ $page.RenderString (dict "display" "block") .original }}</div>
+          {{ with .zh }}<div class="reading-translation" lang="zh">{{ $page.RenderString (dict "display" "block") . }}</div>{{ end }}
+          {{ with .en }}<div class="reading-translation" lang="en">{{ $page.RenderString (dict "display" "block") . }}</div>{{ end }}
+        </div>
+      {{ end }}
+    </div>
+  {{ else }}
+    <div class="reading-article-body">
+      {{ partial "readinghub-entry.html" $entry }}
+    </div>
+  {{ end }}
+</article>
+{{ end }}
