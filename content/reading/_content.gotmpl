@@ -9,7 +9,7 @@
     {{- $adapter.AddPage (dict
       "kind" "page"
       "path" .slug
-      "title" (printf "[阅读] %s" .title)
+      "title" .title
       "description" .summary
       "outputs" (slice "HTML")
       "dates" (dict "date" (time.AsTime .date))
