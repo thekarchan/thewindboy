@@ -1,0 +1,464 @@
+[
+  {
+    "slug": "nature-and-directed-attention",
+    "title": "同样是散步，为什么走过树荫和走过闹市，回来后不一样？",
+    "original": "The Cognitive Benefits of Interacting With Nature",
+    "date": "2026-12-10T10:00:00+08:00",
+    "byline": "Marc G. Berman、John Jonides、Stephen Kaplan ·《Psychological Science》· 2008 · 约 18–22 分钟",
+    "links": [
+      {
+        "label": "期刊原文（可能需订阅）",
+        "url": "https://journals.sagepub.com/doi/10.1111/j.1467-9280.2008.02225.x"
+      },
+      {
+        "label": "密歇根大学公开 PDF",
+        "url": "https://public.websites.umich.edu/jjonides/pdf/2008_2.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "注意力"
+    ],
+    "summary": "研究者从「环境如何占用注意力」解释休息的差异。同一批大学生先后走植物园和等长的市区路线，顺序交错；植物园路线之后，倒背数字的成绩升幅较大。另一实验让学生在同一间安静屋子看自然或城市照片，差异主要出现在判断时抵抗相邻干扰信号的环节，而非所有注意力指标。",
+    "caveat": "植物园与市区同时有多项环境差异，不能把效果只归给绿植。照片实验只有 12 人，倒背数字在两种条件间的增幅差异也不明确；研究没有追踪效果能维持多久。"
+  },
+  {
+    "slug": "datasette-read-only-data",
+    "title": "Datasette：数据库工具不让你改数据，反而能做好什么？",
+    "original": "The interesting ideas in Datasette",
+    "date": "2026-12-10T12:00:00+08:00",
+    "byline": "Simon Willison · 作者博客 · 2018 · 约 15–18 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://simonwillison.net/2018/oct/4/datasette-ideas/"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "软件开发",
+      "数据库"
+    ],
+    "summary": "作者解释 Datasette 怎样用只读约束换取发布与查询的自由。把 SQLite 快照和查询界面一起部署，各实例可以独立使用副本；内容指纹区分新旧版本，让静态结果可长时间缓存。筛选条件在有限预算内试算，翻页从上一页的最后一条继续查，不必从头跳过大量行。",
+    "caveat": "定期替换快照和实时协同写入是两类任务。只读只防数据被修改，不等于内容分级可见；发布者仍要检查数据内容、公开范围及查询成本。"
+  },
+  {
+    "slug": "el-farol-bar-problem",
+    "title": "酒吧悖论：为什么大家都预测「今晚人少」，它反而会挤满？",
+    "original": "Inductive Reasoning and Bounded Rationality",
+    "date": "2026-12-10T14:00:00+08:00",
+    "byline": "W. Brian Arthur ·《American Economic Review》年会论文集 · 1994 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "期刊存档（可能需登录）",
+        "url": "https://www.jstor.org/stable/2117868"
+      },
+      {
+        "label": "作者公开的期刊 PDF",
+        "url": "https://sites.santafe.edu/~wbarthur/Papers/El_Farol.pdf"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "决策",
+      "复杂系统"
+    ],
+    "summary": "在作者的酒吧模型里，100 人若都预期店里清静，就都会去，原先那条预测因而落空。模拟中的人各有几套依据历史到场人数的预测规则，选近期最准的一套行动；新一周的实际人流又反过来改变各规则的表现。每周客流有波动，长时间的平均却靠近 60 人；长期稳定的是比例，并不是哪一些人、哪一种模型总能猜中。",
+    "caveat": "这是有限理性的模拟，不是酒吧客流实测。60 是设定的拥挤阈值，结果依赖规则有足够多样性，也依赖参与者不能交流或提前预约等假设。"
+  },
+  {
+    "slug": "rowe-wait-time",
+    "title": "孩子没话说，还是我们太快接话了？",
+    "original": "Wait-Time and Rewards as Instructional Variables: Their Influence on Language, Logic, and Fate Control",
+    "date": "2026-12-10T16:00:00+08:00",
+    "byline": "Mary Budd Rowe · 美国科学教学研究协会会议论文 · 1972 · 约 40–50 分钟",
+    "links": [
+      {
+        "label": "会议论文原文（ERIC PDF）",
+        "url": "https://files.eric.ed.gov/fulltext/ED061103.pdf"
+      },
+      {
+        "label": "ERIC 书目",
+        "url": "https://eric.ed.gov/?id=ED061103"
+      }
+    ],
+    "topics": [
+      "教育",
+      "认知"
+    ],
+    "summary": "作者用课堂录音分辨两段等待：教师提问后的沉默，以及学生开口之后教师留给他的空当。后一种让说完第一截的学生有机会补出证据或推论。在达到平均等待至少三秒的 76 位教师样本中，训练前后学生平均回答长度由 8 个词变为 27 个，连接证据和推论的发言也更常见。",
+    "caveat": "这组数字是达到训练目标的教师在前后的对照，不能视为随机分组或全样本的因果估计。研究里的三秒是训练标准，不是各种课堂和年龄一概适用的固定处方。",
+    "quickread": "先看 PDF 第 8–10 页的停顿类型，再看末页的表 1。"
+  },
+  {
+    "slug": "the-ethics-of-belief",
+    "title": "信念的伦理：碰巧猜对，算不算判断得好？",
+    "original": "The Ethics of Belief",
+    "date": "2026-12-10T18:00:00+08:00",
+    "byline": "威廉·金登·克利福德（W. K. Clifford）·《Contemporary Review》· 1877 · 约 40–50 分钟",
+    "links": [
+      {
+        "label": "1879 年文集原文（扫描，第 177 页起）",
+        "url": "https://archive.org/details/lecturesessays02clif/page/177/mode/2up"
+      },
+      {
+        "label": "英文全文（网页转录）",
+        "url": "https://ditext.com/clifford/belief.html"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "证据",
+      "判断"
+    ],
+    "summary": "克利福德以一位拒绝检修老船的船主开篇：即使航程平安，也不能用好运为当时压下疑虑的决定辩护。随后分别论证何时有理由听信别人、何时能借推论超出亲身经验；他把证人的诚实、实际掌握的信息和使用证据的判断力区分开来，也承认证据不足时仍可依概率行动。",
+    "caveat": "论文从高风险事例推导一条普遍的相信义务，却没有给所有场景设定同一套可执行的门槛。历史文本中含维多利亚时代的宗教与族群表述，应与今天的事实判断区分开来。",
+    "body": {
+      "language": "en",
+      "rights": "公版（Public Domain Mark 1.0）。W. K. Clifford（1845–1879），1877 年首发于《Contemporary Review》；英文据 1879 年 Macmillan《Lectures and Essays》卷二第 177–211 页，并校对公开转录。中文为本页逐段新译。",
+      "rights_url": "https://commons.wikimedia.org/wiki/File%3ALectures_and_essays_%28IA_lecturesessays02clif%29.pdf",
+      "blocks": [
+        {
+          "original": "## I. THE DUTY OF INQUIRY",
+          "zh": "## 一、探究的义务"
+        },
+        {
+          "original": "A shipowner was about to send to sea an emigrant-ship. He knew that she was old, and not overwell built at the first; that she had seen many seas and climes, and often had needed repairs. Doubts had been suggested to him that possibly she was not seaworthy. These doubts preyed upon his mind, and made him unhappy; he thought that perhaps he ought to have her thoroughly overhauled and refitted, even though this should put him at great expense. Before the ship sailed, however, he succeeded in overcoming these melancholy reflections. He said to himself that she had gone safely through so many voyages and weathered so many storms that it was idle to suppose she would not come safely home from this trip also. He would put his trust in Providence, which could hardly fail to protect all these unhappy families that were leaving their fatherland to seek for better times elsewhere. He would dismiss from his mind all ungenerous suspicions about the honesty of builders and contractors. In such ways he acquired a sincere and comfortable conviction that his vessel was thoroughly safe and seaworthy; he watched her departure with a light heart, and benevolent wishes for the success of the exiles in their strange new home that was to be; and he got his insurance-money when she went down in mid-ocean and told no tales.",
+          "zh": "一位船主正打算让一艘载着移民的船出海。他知道，这艘船年久，造得原本也不大结实；它横越过许多海域，经过不同气候，也屡屡需要维修。有人向他提出，这艘船也许已不适航。这疑虑让他心神不宁；他想，或许应该彻底检查并整修这艘船，即使得花一大笔钱。可是临开船前，他设法摆脱了这些令人烦恼的念头。他对自己说，这艘船已安全航行过这么多趟，经历过这么多风浪，凭什么认为它这趟不能平安回来？不如信赖天意；上天想必会保佑这些背井离乡、到别处谋求好日子的苦命家庭。也不该再对造船人和承包商的诚实抱有那些刻薄的猜疑。就这样，他真诚而安心地相信自己的船十分安全，足以远航。他心情轻松地目送它启程，诚心祝愿移民们能在陌生的新家安顿下来。船沉没于大洋中，再没传回消息，而他领到了保险金。"
+        },
+        {
+          "original": "What shall we say of him? Surely this, that he was verily guilty of the death of those men. It is admitted that he did sincerely believe in the soundness of his ship; but the sincerity of his conviction can in no wise help him, because *he had no right to believe on such evidence as was before him*. He had acquired his belief not by honestly earning it in patient investigation, but by stifling his doubts. And although in the end he may have felt so sure about it that he could not think otherwise, yet inasmuch as he had knowingly and willingly worked himself into that frame of mind, he must be held responsible for it.",
+          "zh": "该怎样评价这个人？他无疑要为那些人的死负责。我们承认，他确实相信自己的船没有问题；可是这种信念再真诚，也丝毫不能为他开脱，因为*凭当时掌握的证据，他没有理由相信这艘船安全*。他不是耐心调查、诚实地得出这个信念，而是把疑虑压了下去。即便到最后他已确信得无法另作他想，那也是他明知自己在做什么，却主动说服自己相信；因此，他必须为此负责。"
+        },
+        {
+          "original": "Let us alter the case a little, and suppose that the ship was not unsound after all; that she made her voyage safely, and many others after it. Will that diminish the guilt of her owner? Not one jot. When an action is once done, it is right or wrong for ever; no accidental failure of its good or evil fruits can possibly alter that. The man would not have been innocent, he would only have been not found out. The question of right or wrong has to do with the origin of his belief, not the matter of it; not what it was, but how he got it; not whether it turned out to be true or false, but whether he had a right to believe on such evidence as was before him.",
+          "zh": "不妨稍改一下这个例子：假定船其实没有毛病，不但平安完成这次航行，后来还安全航行了许多次。这样会减轻船主的过错吗？一点也不会。一件事做了，对错就已确定；碰巧没有产生好结果或坏结果，不能改变它的性质。这个人并非没有过失，只是没有被发觉。判断对错，要看信念的来历，而不是它的内容；要问的不是他信了什么，而是他怎么信的；不是它后来是真是假，而是凭他当时掌握的证据，他有没有理由相信。"
+        },
+        {
+          "original": "There was once an island in which some of the inhabitants professed a religion teaching neither the doctrine of original sin nor that of eternal punishment. A suspicion got abroad that the professors of this religion had made use of unfair means to get their doctrines taught to children. They were accused of wresting the laws of their country in such a way as to remove children from the care of their natural and legal guardians; and even of stealing them away and keeping them concealed from their friends and relations. A certain number of men formed themselves into a society for the purpose of agitating the public about this matter. They published grave accusations against individual citizens of the highest position and character, and did all in their power to injure these citizens in their exercise of their professions. So great was the noise they made, that a Commission was appointed to investigate the facts; but after the Commission had carefully inquired into all the evidence that could be got, it appeared that the accused were innocent. Not only had they been accused on insufficient evidence, but the evidence of their innocence was such as the agitators might easily have obtained, if they had attempted a fair inquiry. After these disclosures the inhabitants of that country looked upon the members of the agitating society, not only as persons whose judgment was to be distrusted, but also as no longer to be counted honourable men. For although they had sincerely and conscientiously believed in the charges they had made, *yet they had no right to believe on such evidence as was before them*. Their sincere convictions, instead of being honestly earned by patient inquiring, were stolen by listening to the voice of prejudice and passion.",
+          "zh": "从前有一座岛，岛上有些人信奉一种宗教，既不讲原罪，也不讲永罚。有人散布怀疑，说这些信徒用不正当的手段把教义灌输给孩子。他们被指歪曲本国法律，把孩子从亲生或合法监护人身边夺走；甚至被指偷偷带走孩子，把他们藏起来，不让亲友找到。一群人成立了协会，想就此鼓动公众。他们公开重罪指控，矛头指向一些地位显赫、品行端正的公民，并竭力破坏这些人的生计。他们闹得沸沸扬扬，终于有个委员会奉命调查；可是委员会认真查遍搜集得到的证据之后，发现被指控的人是无辜的。控诉者不但证据不足，只要肯公正调查，其实不难找到证明对方无罪的证据。事情揭开以后，当地人不仅不再信任协会成员的判断，也不再视他们为正直的人。即便他们真诚而笃定地相信自己的指控，*凭他们当时掌握的证据，也没有理由相信*。这种确信不是耐心查问、诚实求得的，而是听从偏见和激情窃取来的。"
+        },
+        {
+          "original": "Let us vary this case also, and suppose, other things remaining as before, that a still more accurate investigation proved the accused to have been really guilty. Would this make any difference in the guilt of the accusers? Clearly not; the question is not whether their belief was true or false, but whether they entertained it on wrong grounds. They would no doubt say, \\\"Now you see that we were right after all; next time perhaps you will believe us.\\\" And they might be believed, but they would not thereby become honourable men. They would not be innocent, they would only be not found out. Every one of them, if he chose to examine himself *in foro conscientiae*, would know that he had acquired and nourished a belief, when he had no right to believe on such evidence as was before him; and therein he would know that he had done a wrong thing.",
+          "zh": "也稍改一下这个例子吧。假定其余条件不变，但一次更细致的调查证明，被指控者确实有罪。控诉者的过错会因此不同吗？显然不会。问题不在于他们信得对不对，而在于他们是否根据错误的理由相信。他们当然会说：「现在你们知道我们毕竟是对的了；下回或许就肯信我们了。」旁人也许真会相信他们，但他们并不会因此成为正直的人。他们并非清白，不过是没有被发觉。只要他们中任何一个肯在*良心的法庭*上自省，就会知道：手头的证据不足以支持信念，他却取得并一再加深了这个信念；他也就会明白，自己做错了。"
+        },
+        {
+          "original": "It may be said, however, that in both these supposed cases it is not the belief which is judged to be wrong, but the action following upon it. The shipowner might say, \\\"I am perfectly certain that my ship is sound, but still I feel it my duty to have her examined, before trusting the lives of so many people to her.\\\" And it might be said to the agitator, \\\"However convinced you were of the justice of your cause and the truth of your convictions, you ought not to have made a public attack upon any man\\'s character until you had examined the evidence on both sides with the utmost patience and care.\\\"",
+          "zh": "不过有人也许会说，这两个设例中，受谴责的并不是信念本身，而是由信念引起的行动。船主可以说：「我完全相信我的船没有问题，可我还是有责任让人把它检查一遍，然后才把这么多人的性命托付给它。」人们也可以对鼓动者说：「无论你多么相信自己的事业是正当的、自己的看法是真的，都不该在极耐心、极仔细地审视双方的证据之前，公开攻击他人的品格。」"
+        },
+        {
+          "original": "In the first place, let us admit that, so far as it goes, this view of the case is right and necessary; right, because even when a man\\'s belief is so fixed that he cannot think otherwise, he still has a choice in the action suggested by it, and so cannot escape the duty of investigating on the ground of the strength of his convictions; and necessary, because those who are not yet capable of controlling their feelings and thoughts must have a plain rule dealing with overt acts.\\\"",
+          "zh": "首先应当承认，这种说法就它说明的问题而言是对的，也是必要的。说它对，是因为即使一个人的信念固执到不能另作他想，在它所提示的行动上，他仍有选择；因此不能借口自己十分确信，就免去调查的责任。说它有必要，是因为一时还管不住感情和思想的人，至少应有一条明白的准则来约束外在行为。"
+        },
+        {
+          "original": "But this being premised as necessary, it becomes clear that it is not sufficient, and that our previous judgment is required to supplement it. For it is not possible so to sever the belief from the action it suggests as to condemn the one without condemning the other. No man holding a strong belief on one side of a question, or even wishing to hold a belief on one side, can investigate it with such fairness and completeness as if he were really in doubt and unbiased; so that the existence of a belief not founded on fair inquiry unfits a man for the performance of this necessary duty.",
+          "zh": "但承认它有必要之后，也就看得出它并不够，还得用前面的判断来补足。我们不能把信念与它所提示的行动完全分开，以至于谴责一个而不谴责另一个。一个偏信问题某一面的人，甚至一个只求自己能相信某一面的人，都做不到像真正存疑、没有成见的人那样公正而周全地调查。因此，一个未经公正查问就形成的信念，会使人更难履行这项必要的责任。"
+        },
+        {
+          "original": "Nor is it that truly a belief at all which has not some influence upon the actions of him who holds it. He who truly believes that which prompts him to an action has looked upon the action to lust after it, he has committed it already in his heart. If a belief is not realized immediately in open deeds, it is stored up for the guidance of the future. It goes to make a part of that aggregate of beliefs which is the link between sensation and action at every moment of all our lives, and which is so organized and compacted together that no part of it can be isolated from the rest, but every new addition modifies the structure of the whole. No real belief, however trifling and fragmentary it may seem, is ever truly insignificant; it prepares us to receive more of its like, confirms those which resembled it before, and weakens others; and so gradually it lays a stealthy train in our inmost thoughts, which may someday explode into overt action, and leave its stamp upon our character for ever.",
+          "zh": "倘若某种确信对持有者的行为毫无影响，那就根本称不上信念。真正相信某样事会促使他行动的人，已在心里觊觎那种行动，仿佛自己已经做过。即使一种信念不立刻化为公开行动，也会保存下来支配以后。它并入我们一生中时时联系感觉与行动的信念整体。这个整体联系紧密，无一部分可以脱离其余；每添上一份，都会改变整个结构。不论看起来多么琐碎零散，真正的信念从来不无关紧要：它教我们更容易接受同类信念，巩固原来相近的信念，削弱其他信念。它就这样悄悄在我们思想深处埋下一条引线，终有一天可能化为公开行动，在性格上刻下永远的印记。"
+        },
+        {
+          "original": "And no one man\\'s belief is in any case a private matter which concerns himself alone. Our lives are guided by that general conception of the course of things which has been created by society for social purposes. Our words, our phrases, our forms and processes and modes of thought, are common property, fashioned and perfected from age to age; an heirloom which every succeeding generation inherits as a precious deposit and a sacred trust to be handled on to the next one, not unchanged but enlarged and purified, with some clear marks of its proper handiwork. Into this, for good or ill, is woven every belief of every man who has speech of his fellows. An awful privilege, and an awful responsibility, that we should help to create the world in which posterity will live.",
+          "zh": "此外，任何人的信念都不是只关乎他自己的私事。指导我们生活的，是社会为共同生活所形成的关于万事运行的概括看法。我们的词语、说法、思想形式、过程和路径，都是共有的；它们经世代塑造而趋于完善。每代人把这份传家宝当作珍贵的寄托和庄严的委托承接下来，再交给下一代；并非原封不动，而是有所增益、有所净化，留下这一代的手泽。只要能和同侪交谈，每个人的每个信念，无论好坏，都编织在其中。我们有份创造后世将生活的世界，这是令人敬畏的特权，也是令人敬畏的责任。"
+        },
+        {
+          "original": "In the two supposed cases which have been considered, it has been judged wrong to believe on insufficient evidence, or to nourish belief by suppressing doubts and avoiding investigation. The reason of this judgment is not far to seek: it is that in both these cases the belief held by one man was of great importance to other men. But forasmuch as no belief held by one man, however seemingly trivial the belief, and however obscure the believer, is ever actually insignificant or without its effect on the fate of mankind, we have no choice but to extend our judgment to all cases of belief whatever. Belief, that sacred faculty which prompts the decisions of our will, and knits into harmonious working all the compacted energies of our being, is ours not for ourselves but for humanity. It is rightly used on truths which have been established by long experience and waiting toil, and which have stood in the fierce light of free and fearless questioning. Then it helps to bind men together, and to strengthen and direct their common action. It is desecrated when given to unproved and unquestioned statements, for the solace and private pleasure of the believer; to add a tinsel splendour to the plain straight road of our life and display a bright mirage beyond it; or even to drown the common sorrows of our kind by a self-deception which allows them not only to cast down, but also to degrade us. Whoso would deserve well of his fellows in this matter will guard the purity of his beliefs with a very fanaticism of jealous care, lest at any time it should rest on an unworthy object, and catch a stain which can never be wiped away.",
+          "zh": "前两个设例的判断是：证据不足就信，或压下疑虑、逃避查问来维持信念，都是错的。理由不难找：在两例中，一个人的信念对其他人都很重要。然而不论信念看似多么微不足道，也不论信它的人多么默默无闻，人的信念没有一个实属无关紧要、对人类命运毫无影响；所以我们的判断不得不推及所有信念。信念是神圣的能力，促使意志作出决定，也将人的种种力量联结成协调一致的行动。它属于我们，却并不为我们自己而有，而是为全人类而有。把它用在经长久经验和耐心劳作确立、也经得起自由而无畏的诘问的真理上，就是善用。它能联结人们，增强并引导共同行动。倘若拿它去相信没有证实、也没有质疑过的说法，只为自我宽慰、私下快意；为人生平实的大路镀一层虚华，再在前方投下一片明亮的蜃景；乃至用自欺来淹没人类共同的痛苦，不但让痛苦使我们消沉，也容它让我们卑下，那就是亵渎。愿在这件事上不负同胞的人，会近乎狂热地警醒，守护自己信念的纯洁，以免它落在不值得相信的对象上，留下永不能拭掉的污渍。"
+        },
+        {
+          "original": "It is not only the leader of men, statesmen, philosopher, or poet, that owes this bounden duty to mankind. Every rustic who delivers in the village alehouse his slow, infrequent sentences, may help to kill or keep alive the fatal superstitions which clog his race. Every hard-worked wife of an artisan may transmit to her children beliefs which shall knit society together, or rend it in pieces. No simplicity of mind, no obscurity of station, can escape the universal duty of questioning all that we believe.",
+          "zh": "对人类负有这份义务的，并不只有领袖、政治家、哲学家或诗人。每一个在村中酒馆慢吞吞、偶尔说几句话的人，都可能助长或消除使其族人举步维艰的迷信。每一个劳作辛苦的手艺人之妻，都可能把能将社会凝聚起来、也可能把它撕碎的信念传给孩子。无论心思多么单纯、地位多么卑微，都不能免了这项普遍义务：追问信念的根据。"
+        },
+        {
+          "original": "It is true that this duty is a hard one, and the doubt which comes out of it is often a very bitter thing. It leaves us bare and powerless where we thought that we were safe and strong. To know all about anything is to know how to deal with it under all circumstances. We feel much happier and more secure when we think we know precisely what to do, no matter what happens, than when we have lost our way and do not know where to turn. And if we have supposed ourselves to know all about anything, and to be capable of doing what is fit in regard to it, we naturally do not like to find that we are really ignorant and powerless, that we have to begin again at the beginning, and try to learn what the thing is and how it is to be dealt with\\--if indeed anything can be learnt about it. It is the sense of power attached to a sense of knowledge that makes men desirous of believing, and afraid of doubting.",
+          "zh": "诚然，这份义务很难，随之而来的怀疑也往往十分苦涩。在自以为稳妥而强有力的地方，我们一下暴露而无助。对一件事无所不知，就意味着知道任何情况下该怎样应付。以为无论发生什么都知道怎么办，我们就比迷了路、不知往哪里走时快乐、安心得多。倘若我们原来以为已经弄懂一件事，也知道如何妥善应付，自然不愿发现自己其实既无知又无力，必须从头再学，探明它究竟是什么、该怎样对付它——要是它确实还能让人弄懂的话。我们想要相信而害怕怀疑，正是因为自以为知道，便自觉有了力量。"
+        },
+        {
+          "original": "This sense of power is the highest and best of pleasures when the belief on which it is founded is a true belief, and has been fairly earned by investigation. For then we may justly feel that it is common property, and hold good for others as well as for ourselves. Then we may be glad, not that *I* have learned secrets by which I am safer and stronger, but that *we men* have got mastery over more of the world; and we shall be strong, not for ourselves but in the name of Man and his strength. But if the belief has been accepted on insufficient evidence, the pleasure is a stolen one. Not only does it deceive ourselves by giving us a sense of power which we do not really possess, but it is sinful, because it is stolen in defiance of our duty to mankind. That duty is to guard ourselves from such beliefs as from pestilence, which may shortly master our own body and then spread to the rest of the town. What would be thought of one who, for the sake of a sweet fruit, should deliberately run the risk of delivering a plague upon his family and his neighbours?",
+          "zh": "如果建立这种力量感的信念是真的，也是公正查究得来的，那么这种感觉就是最高、最美好的快乐。那时我们有理由把它看成共同财产，对别人同样有效。令人欣喜的不应是*我*发现了某个秘密，因而更安全、更强大；而是*我们人类*多掌握了一点世界。我们变得强大，不是为了自己，而是以人类及其力量的名义。反之，如果证据不足就接受了信念，这种快乐便是偷来的。它给我们并不真正拥有的力量感，既是自欺，也是违背了对人类的义务，因而是过错。我们应当防备这种信念，像防备瘟疫；它能很快侵袭自己的身体，随即传向整个镇子。一个人为了吃一口甜果，甘冒给家人和邻居带来疫病的危险，人们会怎样看他？"
+        },
+        {
+          "original": "And, as in other such cases, it is not the risk only which has to be considered; for a bad action is always bad at the time when it is done, no matter what happens afterwards. Every time we let ourselves believe for unworthy reasons, we weaken our powers of self-control, of doubting, of judicially and fairly weighing evidence. We all suffer severely enough from the maintenance and support of false beliefs and the fatally wrong actions which they lead to, and the evil born when one such belief is entertained is great and wide. But a greater and wider evil arises when the credulous character is maintained and supported, when a habit of believing for unworthy reasons is fostered and made permanent. If I steal money from any person, there may be no harm done from the mere transfer of possession; he may not feel the loss, or it may prevent him from using the money badly. But I cannot help doing this great wrong towards Man, that I make myself dishonest. What hurts society is not that it should lose its property, but that it should become a den of thieves, for then it must cease to be society. This is why we ought not to do evil, that good may come; for at any rate this great evil has come, that we have done evil and are made wicked thereby. In like manner, if I let myself believe anything on insufficient evidence, there may be no great harm done by the mere belief; it may be true after all, or I may never have occasion to exhibit it in outward acts. But I cannot help doing this great wrong towards Man, that I make myself credulous. The danger to society is not merely that it should believe wrong things, though that is great enough; but that it should become credulous, and lose the habit of testing things and inquiring into them; for then it must sink back into savagery.",
+          "zh": "同其他类似的事情一样，该考虑的也不只是风险。错事在做的时候就是错的，不管后来发生什么。每让自己因为不正当的理由信一次，我们就削弱了一分自制、怀疑和公正权衡证据的能力。固守错误信念、由之做出后果严重的错误行动，已足以让人人深受其害；容纳一种这类信念，祸患又大又广。然而，更大、更广的祸患在于轻信成为性格，在于为不当理由而相信逐渐养成、固定为习惯。假如我偷了别人的钱，单就财物换了主人来说，也许没有造成什么损害：他也许根本不觉损失，也许倒少了乱花钱的机会。可是我仍必然犯下对人类的一件大错，即使自己变得不诚实。伤害社会的并非少了一点财产，而是它变成盗贼窝；那样的社会便不再成其为社会。这就是不能为了好结果而干坏事的理由：至少已有一件大坏事发生，即我们做了恶，也因之变坏。同样，我若让自己在证据不足时便相信某件事，单论信念也许没有多大害处：它也许恰好是真的，或许我始终没有机会把它表现为外在行动。可是我仍必然犯下一件对人类的大错：我使自己变得轻信。社会面对的危险不仅是相信了错误之事，尽管那已经够严重；更在于社会变得轻信，丢掉查验和追问的习惯，就此倒退回作者所谓的野蛮状态。"
+        },
+        {
+          "original": "The harm which is done by credulity in a man is not confined to the fostering of a credulous character in others, and consequent support of false beliefs. Habitual want of care about what I believe leads to habitual want of care in others about the truth of what is told to me. Men speak the truth of one another when each reveres the truth in his own mind and in the other\\'s mind; but how shall my friend revere the truth in my mind when I myself am careless about it, when I believe thing because I want to believe them, and because they are comforting and pleasant? Will he not learn to cry, \\\"Peace,\\\" to me, when there is no peace? By such a course I shall surround myself with a thick atmosphere of falsehood and fraud, and in that I must live. It may matter little to me, in my cloud-castle of sweet illusions and darling lies; but it matters much to Man that I have made my neighbours ready to deceive. The credulous man is father to the liar and the cheat; he lives in the bosom of this his family, and it is no marvel if he should become even as they are. So closely are our duties knit together, that whoso shall keep the whole law, and yet offend in one point, he is guilty of all.",
+          "zh": "一个人的轻信所造成的危害，不仅是鼓励别人也轻信、让错误观念流行。如果我惯于不在乎自己信了什么，别人也会慢慢不在乎告诉我的究竟是不是真话。只有人人都在自己和别人心里敬重真相，大家才会互讲实话。我因为愿意相信、因为某些话听来安慰而悦耳就信了，连自己都不在意真相，我的朋友又怎会在我心中敬重真相？明明不太平，他难道不会学着向我喊「平安」吗？久而久之，我的周围必会充斥虚假和欺骗，我也只好住在里面。身在甜蜜幻想和可心谎言搭成的空中楼阁里，这对我也许无足轻重；但我把邻人教成随时准备骗人，这对人类很重要。轻信之人养活了说谎者和骗子；他活在这样的家人怀里，自己最后也成为他们那样的人，并不奇怪。我们的责任如此紧密相连，正像那句话的意思：哪怕遵守了全部律法，只违背其中一条，也难辞其咎。"
+        },
+        {
+          "original": "To sum up: it is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence.",
+          "zh": "总而言之，无论何时、何地，也无论何人，在证据不足时便相信一件事，都是错的。"
+        },
+        {
+          "original": "If a man, holding a belief which he was taught in childhood or persuaded of afterwards, keeps down and pushes away any doubts which arise about it in his mind, purposely avoids the reading of books and the company of men that call into question or discuss it, and regards as impious those questions which cannot easily be asked without disturbing it\\--the life of that man is one long sin against mankind.",
+          "zh": "一个人可能自幼就接受某种信念，也可能后来才被说服。如果他压制、排斥心头升起的疑虑，故意不读提出质疑或讨论的书，也不与这样的人来往；如果某些问题只要问出口就难免动摇信念，他就视其为不敬，那么他的一生，就是不断地有负于人类。"
+        },
+        {
+          "original": "If this judgment seems harsh when applied to those simple souls who have never known better, who have been brought up from the cradle with a horror of doubt, and taught that their eternal welfare depends on *what* they believe, then it leads to the very serious question, *Who hath made Israel to sin?*",
+          "zh": "把这样的判断用在朴实的人身上，也许显得严厉。他们从来不知道别的做法，从襁褓起就被教得畏惧怀疑，又被告知永远的福祉取决于他们*相信什么*。如果如此，就有一个十分严肃的问题要问：*是谁使以色列人犯了罪？*"
+        },
+        {
+          "original": "It may be permitted me to fortify this judgment with the sentence of Milton〔1〕\\--",
+          "zh": "容我引弥尔顿的话来加强这项判断〔1〕："
+        },
+        {
+          "original": "> A man may be a heretic in the truth; and if he believe things only because his pastor says so, or the assembly so determine, without knowing other reason, though his belief be true, yet the very truth he holds becomes his heresy.",
+          "zh": "> 一个人可能信着真理，却仍是个异端；如果他只因牧师这样说，或议会如此裁定，便相信某件事，不知道其他理由，那么即便信的是真的，他所持的真理本身也成了他的异端。"
+        },
+        {
+          "original": "And with this famous aphorism of Coleridge〔2〕\\--",
+          "zh": "再引柯勒律治的一句名言〔2〕："
+        },
+        {
+          "original": "> He who begins by loving Christianity better than Truth, will proceed by loving his own sect or Church better than Christianity, and end loving himself better than all.",
+          "zh": "> 若一个人起初爱基督教甚于爱真理，后来就会爱自己的教派或教会甚于爱基督教，最后爱自己甚于一切。"
+        },
+        {
+          "original": "Inquiry into the evidence of a doctrine is not to be made once for all, and then taken as finally settled. It is never lawful to stifle a doubt; for either it can be honestly answered by means of the inquiry already made, or else it proves that the inquiry was not complete.",
+          "zh": "对一套学说的证据，不能只调查一次就算永远定案。压下任何一个疑问，都没有道理：要么这样的疑问可以用已有的调查诚实回答，要么它就表明那场调查并未完成。"
+        },
+        {
+          "original": "\\\"But,\\\" says one, \\\"I am a busy man; I have no time for the long course of study which would be necessary to make me in any degree a competent judge of certain questions, or even able to understand the nature of the arguments.\\\" Then he should have no time to believe.",
+          "zh": "有人说：「但我很忙，哪有时间做那样长期的研习，好让我对某些问题多少有点判断资格，甚至只是听明白那些论证？」那么，他也就没有时间去相信。"
+        },
+        {
+          "original": "## II. THE WEIGHT OF AUTHORITY",
+          "zh": "## 二、权威的分量"
+        },
+        {
+          "original": "Are we then to become universal sceptics, doubting everything, afraid always to put one foot before the other until we have personally tested the firmness of the road? Are we to deprive ourselves of the help and guidance of that vast body of knowledge which is daily growing upon the world, because neither we nor any other one person can possibly test a hundredth part of it by immediate experiment or observation, and because it would not be completely proved if we did? Shall we steal and tell lies because we have had no personal experience wide enough to justify the belief that it is wrong to do so?",
+          "zh": "那么，我们是要事事怀疑，变成彻底的怀疑论者吗？难道每走一步，都因为没有亲自试过脚下的路是否结实，就不敢把脚放下？人间的知识每天都在增长，难道只因为我们或任何个人不可能用直接实验或观察检验其中百分之一，即使检验也不能完全证明它，就要舍弃那浩瀚知识的帮助和指引？我们没有足够多的亲身经历证明偷盗和说谎是错的，难道就该去偷盗、去说谎？"
+        },
+        {
+          "original": "There is no practical danger that such consequences will ever follow from scrupulous care and self-control in the matter of belief. Those men who have most nearly done their duty in this respect have found that certain great principles, and these most fitted for the guidance of life, have stood out more and more clearly in proportion to the care and honesty with which they were tested, and have acquired in this way a practical certainty. The beliefs about right and wrong which guide our actions in dealing with men in society, and the beliefs about physical nature which guide our actions in dealing with animate and inanimate bodies, these never suffer from investigation; they can take care of themselves, without being propped up by \\\"acts of faith,\\\" the clamour of paid advocates, or the suppression of contrary evidence. Moreover there are many cases in which it is our duty to act upon probabilities, although the evidence is not such as to justify present belief; because it is precisely by such action, and by observation of its fruits, that evidence is got which may justify future belief. So that we have no reason to fear lest a habit of conscientious inquiry should paralyse the actions of our daily life.",
+          "zh": "认真谨慎地对待信念、约束自己相信的冲动，并不会在现实中导致这些后果。最接近尽到这项责任的人发现，一些最适合指导生活的重要原则，越是仔细诚实地检验，就越清晰，因而取得了一种实际的确定性。在社会中与人打交道，辨别对错的信念指导我们；与有生命或无生命的事物打交道，关于物质世界的信念指导我们。这些信念从不因查究而受损；它们自能站稳，不需要信仰宣言、受雇辩护士的喧嚷，或把反证压下去。再说，也有许多情况，证据还不足以让我们现在就相信，依照概率行动却是我们的责任；恰恰通过这种行动与观察它的结果，才可能取得让我们日后有理由相信的证据。所以，毋须担心诚实追问的习惯会使日常行动陷入瘫痪。"
+        },
+        {
+          "original": "But because it is not enough to say, \\\"It is wrong to believe on unworthy evidence,\\\" without saying also what evidence is worthy, we shall now go on to inquire under what circumstances it is lawful to believe on the testimony of others; and then, further, we shall inquire more generally when and why we may believe that which goes beyond our own experience, or even beyond the experience of mankind.",
+          "zh": "但是只说「凭不可靠的证据便相信是错的」还不够，也该说清什么证据才可靠。接下来我们要探究，在什么条件下，我们可以依据他人的证词相信某事；然后再更一般地问，何时以及凭什么可以相信超出自己经验、甚至超出全人类经验的事。"
+        },
+        {
+          "original": "In what cases, then, let us ask in the first place, is the testimony of a man unworthy of belief? He may say that which is untrue either knowingly or unknowingly. In the first case he is lying, and his moral character is to blame; in the second case he is ignorant or mistaken, and it is only his knowledge or his judgment which is in fault. In order that we may have the right to accept his testimony as ground for believing what he says, we must have reasonable grounds for trusting his *veracity*, that he is really trying to speak the truth so far as he knows it; his *knowledge*, that he has had opportunities of knowing the truth about this matter; and his *judgment*, that he has made proper use of those opportunities in coming to the conclusion which he affirms.",
+          "zh": "那么不妨先问，人的证词在什么情况下不值得相信？一个人可能明知不真实却说了，也可能在不知情时说了不真实的话。前一种是说谎，错在他的品行；后一种是无知或弄错了，出问题的只是他的知识或判断。要有理由接受他的证词，从而相信他说的事，就得有合理根据相信他的*诚实*，即他真在尽其所知说实话；相信他的*知识*，即他有机会知道这件事的真相；也相信他的*判断*，即他恰当地利用了这些机会，才得出他现在断言的结论。"
+        },
+        {
+          "original": "However plain and obvious these reasons may be, so that no man of ordinary intelligence, reflecting upon the matter, could fail to arrive at them, it is nevertheless true that a great many persons do habitually disregard them in weighing testimony. Of the two questions, equally important to the trustworthiness of a witness, \\\"Is he dishonest?\\\" and \\\"May he be mistaken?\\\" the majority of mankind are perfectly satisfied if one can, with some show of probability, be answered in the negative. The excellent moral character of a man is alleged as ground for accepting his statements about things which he cannot possibly have known. A Mohammedan, for example, will tell us that the character of his Prophet was so noble and majestic that it commands the reverence even of those who do not believe in his mission. So admirable was his moral teaching, so wisely put together the great social machine which he created, that his precepts have not only been accepted by a great portion of mankind, but have actually been obeyed. His institutions have on the one hand rescued the negro from savagery, and on the other hand have taught civilization to the advancing West; and although the races which held the highest forms of his faith, and most fully embodied his mind and thought, have all been conquered and swept away by barbaric tribes, yet the history of their marvellous attainments remains as an imperishable glory to Islam. Are we to doubt the word of a man so great and so good? Can we suppose that this magnificent genius, this splendid moral hero, has lied to us about the most solemn and sacred matters? The testimony of Mohammed is clear, that there is but one God, and that he, Mohammed, is his Prophet; that if we believe in him we shall enjoy everlasting felicity, but that if we do not we shall be damned. This testimony rests on the most awful of foundations, the revelation of heaven itself; for was he not visited by the angel Gabriel, as he fasted and prayed in his desert cave, and allowed to enter into the blessed fields of Paradise? Surely God is God and Mohammed is the Prophet of God.",
+          "zh": "这些理由一想就明白，普通智力的人认真想过都能看出，但许多人衡量证词时确实习惯于忽略它们。对证人是否可信，有两个问题同样重要：「他不诚实吗？」「他有可能弄错吗？」大多数人却只要其中一个大概可以答「不」，就心满意足。他们拿一个人的卓越品格来担保他不可能知道的事。比如，一位穆斯林会告诉我们，他们的先知高贵庄严，就连不信其使命的人也为之敬仰。他教的道德何等可敬，创立的庞大社会制度何等明智；他的教导不仅为人类中许多人接受，还真的被践行。按这种说法，这些制度既使黑人脱离所谓的野蛮状态，也曾把文明传给日渐发展的西方。那些最充分体现他的思想、奉行其信仰最高形态的民族虽已被所谓蛮族征服扫灭，他们不凡的成就仍为伊斯兰留下不朽的光荣。我们难道要怀疑这样一位崇高而善良的人？能设想这位非凡的天才、道德上的英雄会在最严肃神圣的问题上骗我们吗？穆罕默德的证词很清楚：只有一位真主，穆罕默德是他的先知；相信，就得永福，不信，便被判罪。这证词有最令人敬畏的根基，也就是上天亲自启示。他不是曾在沙漠洞穴斋戒祈祷时受天使加百列探访，并得以进入天国的乐土吗？上帝当然是真主，穆罕默德当然是他的先知。"
+        },
+        {
+          "original": "What should we answer to this Mussulman? First, no doubt, we should be tempted to take exception against his view of the character of the Prophet and the uniformly beneficial influence of Islam: before we could go with him altogether in these matters it might seem that we should have to forget many terrible things of which we have heard or read. But if we chose to grant him all these assumptions, for the sake of argument, and because it is difficult both for the faithful and for infidels to discuss them fairly and without passion, still we should have something to say which takes away the ground of his belief, and therefore shows that it is wrong to entertain it. Namely this: the character of Mohammed is excellent evidence that he was honest and spoke the truth so far as he knew it; but it is no evidence at all that he knew what the truth was. What means could he have of knowing that the form which appeared to him to be the angel Gabriel was not a hallucination, and that his apparent visit to Paradise was not a dream? Grant that he himself was fully persuaded and honestly believed that he had the guidance of heaven, and was the vehicle of a supernatural revelation, how could he know that this strong conviction was not a mistake? Let us put ourselves in his place; we shall find that the more completely we endeavour to realise what passed through his mind, the more clearly we shall perceive that the Prophet could have had no adequate ground for the belief in his own inspiration. It is most probable that he himself never doubted of the matter, or thought of asking the question; but we are in the position of those to whom the question has been asked, and who are bound to answer it. It is known to medical observers that solitude and want of food are powerful means of producing delusion and of fostering a tendency to mental disease. Let us suppose, then, that I, like Mohammed, go into desert places to fast and pray; what things can happen to me which will give me the right to believe that I am divinely inspired? Suppose that I get information, apparently from a celestial visitor, which upon being tested is found to be correct. I cannot be sure, in the first place, that the celestial visitor is not a figment of my own mind, and that the information did not come to me, unknown at the time to my consciousness, through some subtle channel of sense. But if my visitor were a real visitor, and for a long time gave me information which was found to be trustworthy, this would indeed be good ground for trusting him in the future as to such matters as fall within human powers of verification; but it would not be ground for trusting his testimony as to any other matters. For although his tested character would justify me in believing that he spoke the truth so far as he knew, yet the same question would present itself: what ground is there for supposing that he knows?",
+          "zh": "我们该怎样回答这位穆斯林？首先，我们当然想反驳他对先知品格的看法，以及他认为伊斯兰始终带来益处的判断：若在这些问题上全盘赞同他，仿佛得忘掉我们从耳闻或阅读得来的许多可怕的事。不过，为了论证，也考虑到信徒和不信者都难以公正冷静地谈论这些事，不妨先接受所有假定。我们仍可以提出一个理由，动摇他信念的根据，说明持有这个信念并不妥当。穆罕默德的品格足以有力地证明他诚实，尽其所知地说真话，却丝毫不能证明他知道真相。他怎么能知道，在他眼前显现为天使加百列的形象不是幻觉，自以为到过的乐园不是一场梦？即便他深信自己得到上天的指引，也真诚相信自己传达了超自然的启示，他怎么知道这种确信没有弄错？设身处地想想：越是认真体会他心里发生了什么，就越能看出，先知未必有充分根据相信自己得了启示。他本人很可能从未怀疑，也没想过要问这个问题；但这个问题已经摆在我们面前，我们有责任回答。按当时医学观察者的看法，孤独和缺食很容易引起妄想，也会助长精神疾病的倾向。那么假设我也像穆罕默德一样，到荒漠斋戒祈祷：怎样的经历才足以让我相信自己得到了神启？假设我似乎从一位天外来客那里取得了信息，查证之后发现它是对的。首先，我不能确定这位来客不是我自己的想象，也不能确定这信息没通过某种微妙的感官渠道，在我没有意识到时传给了我。但假如来访者确有其人，他提供的信息长久以来经检验都是可靠的，那么今后凡属人类能力可以验证的事，我确有充分理由信他；这却不是听信他其他证词的理由。即使经过验证的品格足以说明他尽其所知地说了实话，那个问题仍然存在：有什么根据认为他知道呢？"
+        },
+        {
+          "original": "Even if my supposed visitor had given me such information, subsequently verified by me, as proved him to have means of knowledge about verifiable matters far exceeding my own; this would not justify me in believing what he said about matters that are not at present capable of verification by man. It would be ground for interesting conjecture, and for the hope that, as the fruit of our patient inquiry, we might by and by attain to such a means of verification as should rightly turn conjecture into belief. For belief belongs to man, and to the guidance of human affairs: no belief is real unless it guide our actions, and those very actions supply a test of its truth.",
+          "zh": "即使那位假想中的来客给过我一些后来经我验证的信息，证明在可验证的事情上，他获取知识的手段远超我自己，也不足以让我相信他说的目前人类还不能验证的事情。这样只能让人作有趣的推测，并希望耐心探究之后，迟早找到一种查验手段，届时有理由把猜想变成信念。信念是属于人类的，用来指导人类事务；不能指导行动的信念不是真信念，而正是行动给它的真假提供了一种检验。"
+        },
+        {
+          "original": "But, it may be replied, the acceptance of Islam as a system is just that action which is prompted by belief in the mission of the Prophet, and which will serve for a test of its truth. Is it possible to believe that a system which has succeeded so well is really founded upon a delusion? Not only have individual saints found joy and peace in believing, and verified those spiritual experiences which are promised to the faithful, but nations also have been raised from savagery or barbarism to a higher social state. Surely we are at liberty to say that the belief has been acted upon, and that it has been verified.",
+          "zh": "不过，也许有人会反驳：采纳伊斯兰这套体系，正是相信先知的使命而采取的行动，可以用来检验那个信念是否为真。一个如此成功的体系，当真能以错觉为根基吗？不只是个别圣徒从信仰中得到了喜悦与安宁、验证了信徒获许的精神体验；一些民族也从所谓的野蛮或蒙昧进入更高的社会状态。我们总能说，这个信念已经付诸行动，也得到检验了吧。"
+        },
+        {
+          "original": "It requires, however, but little consideration to show that what has really been verified is not at all the supernal character of the Prophet\\'s mission, or the trustworthiness of his authority in matters which we ourselves cannot test, but only his practical wisdom in certain very mundane things. The fact that believers have found joy and peace in believing gives us the right to say that the doctrine is a comfortable doctrine, and pleasant to the soul; but it does not give us the right to say that it is true. And the question which our conscience is always asking about that which we are tempted to believe is not, \\\"Is it comfortable and pleasant?\\\" but, \\\"Is it true?\\\" That the Prophet preached certain doctrines, and predicted that spiritual comfort would be found in them, proves only his sympathy with human nature and his knowledge of it; but it does not prove his superhuman knowledge of theology.",
+          "zh": "不过，稍微想想就知道，实际得到验证的既非先知使命的超凡性质，也非在我们不能亲自检验的问题上他是否权威，只是他在某些尘世事务上的实践智慧。信徒因为相信而感到喜悦、安宁，足以让我们说这种教义给人安慰、使人心里愉悦，却不足以让我们断言它是真的。对于那些让我们动了相信之念的说法，良心始终要问的不是「它让人舒服愉快吗？」而是「它是真的吗？」先知宣扬某些教义，也预见人们能借此获得心灵慰藉，这只能证明他理解、同情人性，不能证明他拥有超人的神学知识。"
+        },
+        {
+          "original": "And if we admit for the sake of argument (for it seems that we cannot do more) that the progress made by Moslem nations in certain cases was really due to the system formed and sent forth into the world by Mohammed, we are not at liberty to conclude from this that he was inspired to declare the truth about things which we cannot verify. We are only at liberty to infer the excellence of his moral precepts, or of the means which he devised for so working upon men as to get them obeyed, or of the social and political machinery which he set up. And it would require a great amount of careful examination into the history of those nations to determine which of these things had the greater share in the result. So that here again it is the Prophet\\'s knowledge of human nature, and his sympathy with it, that are verified; not his divine inspiration or his knowledge of theology.",
+          "zh": "即使为了论证，我们承认某些穆斯林民族取得的进步确实来自穆罕默德建立、传播的体系——看来也只能承认到这一步——我们也不能由此断定，他受启示说出了我们无法验证的事情的真相。我们最多可以推断，他的道德原则有长处，或他使人信服并践行的方法有长处，或他建立的社会政治制度有长处。要知道究竟哪一项对结果贡献更大，还得认真考察这些民族的大量历史。所以这里得到验证的仍然是先知对人性的理解和同情，而非他的神圣启示或神学知识。"
+        },
+        {
+          "original": "If there were only one Prophet, indeed, it might well seem a difficult and even an ungracious task to decide upon what points we would trust him, and on what we would doubt his authority; seeing what help and furtherance all men have gained in all ages from those who saw more clearly, who felt more strongly, and who sought the truth with more single heart than their weaker brethren. But there is not only one Prophet; and while the consent of many upon that which, as men, they had real means of knowing and did know, has endured to the end, and been honourably built into the great fabric of human knowledge, the diverse witness of some about that which they did not and could not know remains as a warning to us that to exaggerate the prophetic authority is to misuse it, and to dishonor those who have sought only to help and further us after their power. It is hardly in human nature that a man should quite accurately gauge the limits of his own insight; but it is the duty of those who profit by his work to consider carefully where he may have been carried beyond it. If we must needs embalm his possible errors along with his solid achievements, and use his authority as an excuse for believing what he cannot have known, we make of his goodness an occasion to sin.",
+          "zh": "如果世上只有一位先知，要分清在哪些地方可以信他、在哪些地方要怀疑他的权威，确实会显得难办，甚至不近人情。毕竟世世代代里，全人类从那些看得更清、感受更深、比其他软弱的同胞更专心求真的人那里得过许多帮助。但是，先知不只一位。许多人对他们以人的能力确有办法知道、也确曾知道的事情所持的共识，长久保留下来，理所当然地汇入人类知识的大厦；他们中的一些人对于不知道、也不可能知道之事所持的不同证词，却告诫我们：夸大先知的权威，既是滥用权威，也是对那些只想尽力帮助我们的人不敬。一个人本来就很难准确衡量自己见识的边界；受惠于他的工作的人，有责任细想他在哪里也许推得过远。如果一定要把他可能犯的错误和他实实在在的成就一并保存，还要借他的权威来相信他不可能知道的事，我们就是把他的善当成了自己犯错的借口。"
+        },
+        {
+          "original": "To consider only one other such witness: the followers of the Buddha have at least as much right to appeal to individual and social experience in support of the authority of the Eastern saviour. The special mark of his religion, it is said, that in which it has never been surpassed, is the comfort and consolation which it gives to the sick and sorrowful, the tender sympathy with which it soothes and assuages all the natural griefs of men. And surely no triumph of social morality can be greater or nobler than that which has kept nearly half the human race from persecuting in the name of religion. If we are to trust the accounts of his early followers, he believed himself to have come upon earth with a divine and cosmic mission to set rolling the wheel of the law. Being a prince, he divested himself of his kingdom, and of his free will became acquainted with misery, that he might learn how to meet and subdue it. Could such a man speak falsely about solemn things? And as for his knowledge, was he not a man miraculous with powers more than man\\'s? He was born of woman without the help of man; he rose into the air and was transfigured before his kinsmen; at last he went up bodily into heaven from the top of Adam\\'s Peak. Is not his word to be believed in when he testifies of heavenly things?",
+          "zh": "只再看一个有此等资格的证人吧。佛陀的追随者至少也同样有理由诉诸个人和社会经验，为这位东方救世者的权威辩护。据说，他的宗教最独特、无人可及的地方，是它慰藉病苦与悲伤的人，以温柔的同情抚平人们种种自然的哀痛。他们还会说，使近一半的人类不以宗教名义迫害他人，这是社会道德至高尚的成就。若相信早期追随者的记述，他相信自己带着神圣而关乎宇宙的使命来到世间，为的是转动法轮。他本是王子，却舍弃王国，心甘情愿去认识苦难，要学会面对并克服它。这样的人，会在庄严的大事上说假话吗？至于他的知识，难道他不曾显现超人的奇能？据说他无父而由女子所生，曾升空在亲人面前显出异相，最后从亚当峰峰顶肉身升天。论及天界之事，他的证词难道不该相信吗？"
+        },
+        {
+          "original": "If there were only he, and no other, with such claims! But there is Mohammed with his testimony; we cannot choose but listen to them both. The Prophet tells us that there is one God, and that we shall live for ever in joy or misery, according as we believe in the Prophet or not. The Buddha says that there is no God, and that we shall be annihilated by and by if we are good enough. Both cannot be infallibly inspired; one or other must have been the victim of a delusion, and thought he knew that which he really did not know. Who shall dare to say which? and how can we justify ourselves in believing that the other was not also deluded?",
+          "zh": "要是只有他一人这样声称、别无他人，该有多好！可是穆罕默德也有自己的证词，我们只能听听两方。先知告诉我们，有一位真主，今后长享极乐还是永受痛苦，要看我们信不信这位先知。在作者列举的另一种说法里，佛陀则说不存在上帝，行善至一定程度，终将归于寂灭。两者不可能都得到无误的启示；总有一位误把幻念当了事实，以为知道了其实不知道的事。谁敢断定是哪一位？又有什么理由肯定另一位没有同样弄错？"
+        },
+        {
+          "original": "We are led, then, to these judgments following. The goodness and greatness of a man do not justify us in accepting a belief upon the warrant of his authority, unless there are reasonable grounds for supposing that he knew the truth of what he was saying. And there can be no grounds for supposing that a man knows that which we, without ceasing to be men, could not be supposed to verify.",
+          "zh": "于是我们得出以下判断：一个人的善与伟大，并不足以使我们凭他的权威而接受某项信念，除非有合理理由认为他说的事确是他知道其真相的。要是有些事以我们为人的能力不可能验证，我们也就没有理由认定某个人知道那些事。"
+        },
+        {
+          "original": "If a chemist tells me, who am no chemist, that a certain substance can be made by putting together other substances in certain proportions and subjecting them to a known process, I am quite justified in believing this upon his authority, unless I know anything against his character or his judgment. For his professional training is one which tends to encourage veracity and the honest pursuit of truth, and to produce a dislike of hasty conclusions and slovenly investigation. And I have reasonable ground for supposing that he knows the truth of what he is saying, for although I am no chemist, I can be made to understand so much of the methods and processes of the science as makes it conceivable to me that, without ceasing to be man, I might verify the statement. I may never actually verify it, or even see any experiment which goes towards verifying it; but still I have quite reason enough to justify me in believing that the verification is within the reach of human appliances and powers, and in particular that it has been actually performed by my informant. His result, the belief to which he has been led by his inquiries, is valid not only for himself but for others; it is watched and tested by those who are working in the same ground, and who know that no greater service can be rendered to science than the purification of accepted results from the errors which may have crept into them. It is in this way that the result becomes common property, a right object of belief, which is a social affair and matter of public business. Thus it is to be observed that his authority is valid because there are those who question it and verify it; that it is precisely this process of examining and purifying that keeps alive among investigators the love of that which shall stand all possible tests, the sense of public responsibility as of those whose work, if well done, shall remain as the enduring heritage of mankind.",
+          "zh": "假如一位化学家告诉我这个外行，把一些物质按一定比例混合，用已知办法处理，就能做出另一种物质；除非我知道他的品行或判断有什么问题，我很有理由相信他的专业证词。他受的专业训练，有助于诚实和真诚地追求真相，也使人厌恶仓促的结论和草率的调查。我有合理的根据认为他了解自己所说的话：虽然我不是化学家，他仍能把这门科学的方法和步骤讲到我也想得明白，知道以人的能力我也有可能验证这句话。我也许永远不会亲自验证，甚至看不见任何与验证有关的实验；但我仍有充分理由相信，人的工具和能力做得到这种验证，而且提出这项证言的人确实做了。由探究得来的结论不只对他有用，对别人也是有效的；同行在观察、检验它，并且深知，清除已被接受的结论里可能混入的错误，是为科学所能做的最大贡献。正是这样，结果变成了公共财产，成为值得相信的对象；相信它是社会性的，也是公共事务。他的权威之所以有效，正在于有人质疑并检验它；也正是这些检验和清理，使研究者保持着对经得起各种检验的结论的热爱，以及对公众的责任感：工作若做好，就会成为人类长久的遗产。"
+        },
+        {
+          "original": "But if my chemist tells me that an atom of oxygen has existed unaltered in weight and rate of vibration throughout all time I have no right to believe this on his authority, for it is a thing which he cannot know without ceasing to be man. He may quite honestly believe that this statement is a fair inference from his experiments, but in that case his judgment is at fault. A very simple consideration of the character of experiments would show him that they never can lead to results of such a kind; that being themselves only approximate and limited, they cannot give us knowledge which is exact and universal. No eminence of character and genius can give a man authority enough to justify us in believing him when he makes statements implying exact or universal knowledge.",
+          "zh": "可是，如果这位化学家告诉我，从古到今，氧原子的重量和振动频率一直没有变过，我没有理由单凭他的权威相信。一个人以其为人的能力无法知道这件事。他也许真心相信这是从实验合理推出来的，但这恰是他的判断出了差错。稍想实验的性质便明白：它永不能得出这种结论；因为实验本来就是近似的、有限的，不能给出绝对精确、适用于一切的知识。不管一个人的品格和天分多么出众，他作出暗含绝对精确或普遍知识的断言时，声望都不足以让我们相信。"
+        },
+        {
+          "original": "Again, an Arctic explorer may tell us that in a given latitude and longitude he has experienced such and such a degree of cold, that the sea was of such a depth, and the ice of such a character. We should be quite right to believe him, in the absence of any stain upon his veracity. It is conceivable that we might, without ceasing to be men, go there and verify his statement; it can be tested by the witness of his companions, and there is adequate ground for supposing that he knows the truth of what he is saying. But if an old whaler tells us that the ice is 300 feet thick all the way up to the Pole, we shall not be justified in believing him. For although the statement may be capable of verification by man, it is certainly not capable of verification by him, with any means and appliances which he has possessed; and he must have persuaded himself of the truth of it by some means which does not attach any credit to his testimony. Even if, therefore, the matter affirmed is within the reach of human knowledge, we have no right to accept it upon authority unless it is within the reach of our informant\\'s knowledge.",
+          "zh": "再如，一位北极探险家可以告诉我们，在某个经纬度，他经历过怎样的低温，海有多深，冰是什么样子。没有理由怀疑他的诚实，我们完全可以相信他。我们可以设想自己也到那里看看，用人的能力验证；也可以与他的同行者的证词互证。我们有充分理由认为，他知道自己说的事情。可如果一个老捕鲸人说，一直到北极点，冰都厚达三百英尺，我们就没有理由相信他。人类也许有办法验证这句话，可他凭自己拥有的手段和设备肯定做不到；他是用某种不能使其证词可信的方式说服自己相信的。因此，即使所断言的事在人类所能知道的范围内，如果它不在证人本人的知识所能达到的范围，我们也无权凭他的权威接受。"
+        },
+        {
+          "original": "What shall we say of that authority, more venerable and august than any individual witness, the time-honoured tradition of the human race? An atmosphere of beliefs and conceptions has been formed by the labours and struggles of our forefathers, which enables us to breathe amid the various and complex circumstances of our life. It is around and about us and within us; we cannot think except in the forms and processes of thought which it supplies. Is it possible to doubt and to test it? and if possible, is it right?",
+          "zh": "还有一种权威，比任何一位证人都更久远、更庄严，那就是人类长期尊奉的传统。对它，我们怎么说呢？先人的劳作和奋斗造就了一种由信念和概念组成的空气，使我们能在生活的纷繁处境中呼吸。它环绕着我们，也在我们之内；我们只能借它提供的形式和过程思考。这样的传统可以质疑和检验吗？如果可以，这样做又是对的吗？"
+        },
+        {
+          "original": "We shall find reason to answer that it is not only possible and right, but our bounden duty; that the main purpose of the tradition itself is to supply us with the means of asking questions, of testing and inquiring into things; that if we misuse it, and take it as a collection of cut-and-dried statements to be accepted without further inquiry, we are not only injuring ourselves here, but, by refusing to do our part towards the building up of the fabric which shall be inherited by our children, we are tending to cut off ourselves and our race from the human line.",
+          "zh": "我们会发现，有理由说这不只可以、也是对的，而且是不能推卸的义务。传统本来的主要用处，就是为我们提供提问、查验、探究的手段。假如滥用它，把它当成一套不必再查便必须接受的现成说法，我们不只在眼下伤害了自己；没有尽自己的一分力去编织孩子们将承接的知识，也就有可能把我们自己以及同胞从人类的传承中割离。"
+        },
+        {
+          "original": "Let us first take care to distinguish a kind of tradition which especially requires to be examined and called in question, because it especially shrinks from inquiry. Suppose that a medicine-man in Central Africa tells his tribe that a certain powerful medicine in his tent will be propitiated if they kill their cattle, and that the tribe believe him. Whether the medicine was propitiated or not there are no means of verifying, but the cattle are gone. Still the belief may be kept up in the tribe that propitiation has been effected in this way; and in a later generation it will be all the easier for another medicine-man to persuade them to a similar act. Here the only reason for belief is that everybody has believed the thing for so long that it must be true. And yet the belief was founded on fraud, and has been propagated by credulity. That man will undoubtedly do right, and be a friend of men, who shall call it in question and see that there is no evidence for it, help his neighbours to see as he does, and even, if need be, go into the holy tent and break the medicine.",
+          "zh": "先辨别一种尤其需要查验和质疑的传统，因为它尤其回避查究。设想一个中非部族的巫医对族人说：如果他们宰掉牛，就能取悦他帐篷里一件强大的法物；族人信了。法物有没有被取悦，无从验证，牛倒是已经没了。可是族中仍可能流传「这样便能取悦法物」的信念；到下一代，另一个巫医就更容易劝他们照样做。所凭的只是「大家信了这么久，一定是真的」。但这个信念起于欺骗，由轻信传开。谁肯质疑它，看出它没有依据，帮助邻人也看明白，必要时甚至走进那座神圣的帐篷打碎法物，谁无疑就在行正道，也是在帮助众人。"
+        },
+        {
+          "original": "The rule which should guide us in such cases is simple and obvious enough: that the aggregate testimony of our neighbours is subject to the same conditions as the testimony of any one of them. Namely, we have no right to believe a thing true because everybody says so unless there are good grounds for believing that some one person at least has the means of knowing what is true, and is speaking the truth so far as he knows it. However many nations and generations of men are brought into the witness-box they cannot testify to anything which they do not know. Every man who has accepted the statement from somebody else, without himself testing and verifying it, is out of court; his word is worth nothing at all. And when we get back at last to the true birth and beginning of the statement, two serious questions must be disposed of in regard to him who first made it: was he mistaken in thinking that he knew about this matter, or was he lying?",
+          "zh": "这类情况下的规则很简单：众人证词的总和，也得符合个别证词应符合的条件。大家都这么说，并不能成为相信它是真的的理由，除非我们有充分根据相信，至少有一个人有办法知道真相，而且尽其所知说了真话。无论传多少民族和世代的人上证人席，他们都不能为自己不知道的事作证。凡从别人那里接来一条说法、自己没有核验过的人，他的转述在这里没有证据价值。追溯到这条说法真正的源头，就必须问第一个说它的人两个严肃的问题：他误以为自己知道这件事，还是在说谎？"
+        },
+        {
+          "original": "This last question is unfortunately a very actual and practical one even to us at this day and in this country. We have no occasion to go to La Salette, or to Central Africa, or to Lourdes, for examples of immoral and debasing superstition. It is only too possible for a child to grow up in London surrounded by an atmosphere of beliefs fit only for the savage, which have in our own time been founded in fraud and propagated by credulity.",
+          "zh": "不幸的是，就算在我们的时代、在我们的国家，最后这个问题仍然十分现实。要寻找使人失德、贬损人的迷信，用不着去拉萨莱特、中非或卢尔德。一个孩子完全可能在伦敦长大，周围充斥着作者称为野蛮的信念；就在我们自己的时代，这些信念起于欺骗，由轻信传开。"
+        },
+        {
+          "original": "Laying aside, then, such tradition as is handed on without testing by successive generations, let us consider that which is truly built up out of the common experience of mankind. This great fabric is for the guidance of our thoughts, and through them of our actions, both in the moral and in the material world. In the moral world, for example, it gives us the conceptions of right in general, of justice, of truth, of beneficence, and the like. These are given as conceptions, not as statements or propositions; they answer to certain definite instincts which are certainly within us, however they came there. That it is right to be beneficent is matter of immediate personal experience; for when a man retires within himself and there finds something, wider and more lasting than his solitary personality, which says, \\\"I want to do right,\\\" as well as, \\\"I want to do good to man,\\\" he can verify by direct observation that one instinct is founded upon and agrees fully with the other. And it is his duty so to verify this and all similar statements.",
+          "zh": "那么，先放下未经检验、仅仅代代相传的传统，来看看真正由人类共同经验积累而成的传统。这座大厦在道德世界和物质世界指导我们的思考，并由此引导行动。在道德世界里，例如，它给予我们关于正当、公正、真诚、行善等概念。给我们的是概念，不是断言或命题；它们对应着我们身上一些确实存在的本能，不论这些本能从哪里来。行善是对的，这是直接的个人经验：一个人回到内心，发现有某种比自己的孤立人格更宽广、更持久的东西，既说「我要做对的事」，也说「我要给人带来好处」。由直接观察，他能查验这两种本能中，一种立足于另一种，也与之完全相合。他有责任如此查验这条说法，以及所有类似的说法。"
+        },
+        {
+          "original": "The tradition says also, at a definite place and time, that such and such actions are just, or true, or beneficent. For all such rules a further inquiry is necessary, since they are sometimes established by an authority other than that of the moral sense founded on experience. Until recently, the moral tradition of our own country \\-- and indeed of all Europe \\-- taught that it was beneficent to give money indiscriminately to beggars. But the questioning of this rule, and investigation into it, led men to see that true beneficence is that which helps a man to do the work which he is most fitted for, not that which keeps and encourages him in idleness; and that to neglect this distinction in the present is to prepare pauperism and misery for the future. By this testing and discussion not only has practice been purified and made more beneficent, but the very conception of beneficence has been made wider and wiser. Now here the great social heirloom consists of two parts: the instinct of beneficence, which makes a certain side of our nature, when predominant, wish to do good to men; and the intellectual conception of beneficence, which we can compare with any proposed course of conduct and ask, \\\"Is this beneficent or not?\\\" By the continual asking and answering of such questions the conception grows in breadth and distinctness, and the instinct becomes strengthened and purified. It appears, then, that the great use of the conception, the intellectual part of the heirloom, is to enable us to ask questions; that it grows and is kept straight by means of these questions; and if we do not use it for that purpose we shall gradually lose it altogether, and be left with a mere code of regulations which cannot rightly be called morality at all.",
+          "zh": "传统也会在特定时地说，某些做法是公正、诚实或有益的。这些准则都还要进一步追问，因为它们有时并非来自扎根于经验的道德感，而是由别的权威所立。直到近来，本国乃至全欧洲的道德传统还说，不加区别地给乞讨者钱就是行善。但有人质疑和调查这条规则，认识到真正的行善是帮人做最适合自己的工作，而非让人闲散下去、甚至鼓励闲散；若在今天不作区别，将为将来的贫困和痛苦埋下根由。经这种检验与讨论，不仅实践有所净化、更加有益，行善的概念也变得更宽广、更明智。这份社会遗产有两部分：一是行善的本能，在我们天性中这一面占上风时，它使我们想对人好；二是理智上的行善概念，我们可以拿它衡量任何拟议的行为，问「这究竟是不是行善？」持续问、持续答，概念就会变得宽广而清晰，本能也愈加坚实纯粹。可见，概念这个遗产中属于理智的部分，最大的用处是让我们能提问；也正是这些问题使概念生长而不偏离正道。不这样用，到头来我们就会丢掉它，只剩下一套规条，根本称不上道德。"
+        },
+        {
+          "original": "Such considerations apply even more obviously and clearly, if possible, to the store of beliefs and conceptions which our fathers have amassed for us in respect of the material world. We are ready to laugh at the rule of thumb of the Australian who continues to tie his hatchet to the side of the handle, although the Birmingham fitter has made a hole on purpose for him to put the handle in. His people have tied up hatchets so for ages: who is he that he should set himself up against their wisdom? He has sunk so low that he cannot do what some of them must have done in the far distant past \\-- call in question an established usage, and invent or learn something better. Yet here, in the dim beginning of knowledge, where science and art are one, we find only the same simple rule which applies to the highest and deepest growths of that cosmic Tree; to its loftiest flower-tipped branches as well as to the profoundest of its hidden roots; the rule, namely, that what is stored up and handed down to us is rightly used by those who act as the makers acted, when they stored it up; those who use it to ask further questions, to examine, to investigate; who try honestly and solemnly to find out what is the right way of looking at things and of dealing with them.",
+          "zh": "这些道理也适用于先人为我们积攒的关于物质世界的信念和概念，甚至更显而易见。我们也许会嘲笑一个澳洲人：尽管伯明翰的工匠专为插入斧柄打了孔，他还按老办法把小斧绑在柄的侧面。他的族人多少代都这样绑斧，他凭什么与祖先的智慧过不去？用作者当年的说法，他已堕落到不能做远古先人一定做过的事：质疑成规，发明或学会更好的办法。不过，就在知识尚蒙昧、科学与技艺尚合一的发端，我们又见到同一条朴素规则。它也适用于那棵宇宙巨树上最高最深的生长，既适用于开花的最高枝，也适用于隐蔽而深远的根：善用前人积存并传下来之物的人，会像积存它的创造者那样做，用它继续发问、考察、查究，并诚实郑重地弄明白，该怎样看待这些事、又该怎样处理它们。"
+        },
+        {
+          "original": "A question rightly asked is already half answered, said Jacobi; we may add that the method of solution is the other half of the answer, and that the actual result counts for nothing by the side of these two. For an example let us go to the telegraph, where theory and practice, grown each to years of discretion, are marvellously wedded for the fruitful service of men. Ohm found that the strength of an electric current is directly proportional to the strength of the battery which produces it, and inversely as the length of the wire along which it has to travel. This is called Ohm\\'s law; but the result, regarded as a statement to be believed, is not the valuable part of it. The first half of the question: what relation holds good between these quantities? So put, the question involves already the conception of strength of current, and of strength of battery, as quantities to be measured and compared; it hints clearly that these are the things to be attended to in the study of electric currents. The second half is the method of investigation; how to measure these quantities, what instruments are required for the experiment, and how are they to be used? The student who begins to learn about electricity is not asked to believe in Ohm\\'s law: he is made to understand the question, he is placed before the apparatus, and he is taught to verify it. He learns to do things, not to think he knows things; to use instruments and to ask questions, not to accept a traditional statement. The question which required a genius to ask it rightly is answered by a tiro. If Ohm\\'s law were suddenly lost and forgotten by all men, while the question and the method of solution remained, the result could be rediscovered in an hour. But the result by itself, if known to a people who could not comprehend the value of the question or the means of solving it, would be like a watch in the hands of a savage who could not wind it up, or an iron steamship worked by Spanish engineers.",
+          "zh": "雅可比说，一个问题只要问得对，就已回答了一半。我们可以补充：答案的另一半是解决它的方法；跟这两者相比，具体的结果反而算不了什么。以电报为例吧。理论与实践各自走向成熟，在这里奇妙地结合，造福于人。欧姆发现，电流的强度与产生它的电池强度成正比，与它所经导线的长度成反比。这叫欧姆定律。但把结论当作一句要人相信的话，并不是这里真正有价值的部分。一半在于提问：这些量之间有什么关系？这样问，就已把电流强度、电池强度当作可测量并比较的量，也指出研究电流应当留意什么。另一半在于探究的方法：这些量怎么测？实验用什么仪器？仪器怎么用？初学电学的学生，并不被要求相信欧姆定律；他先弄明白问题，再到仪器面前学怎样查证它。他学的是怎样做事，而不是自以为什么都知道；学的是用仪器、提问题，而不是接受一条祖传的说法。天才才能问对的问题，一个初学者也能回答。假如人人一下忘了欧姆定律，只要问题和求解方式仍在，不用多久就能重新得出结论。但是，如果一个群体既不懂问题有何价值，也不懂怎样解决它，只拿到了结论，那就像把一块表交给不会上发条的人，或把铁壳蒸汽船交给作者所讥讽的西班牙工程师。"
+        },
+        {
+          "original": "In regard, then, to the sacred tradition of humanity, we learn that it consists, not in propositions or statements which are to be accepted and believed on the authority of the tradition, but in questions rightly asked, in conceptions which enable us to ask further questions, and in methods of answering questions. The value of all these things depends on their being tested day by day. The very sacredness of the precious deposit imposes upon us the duty and the responsibility of testing it, of purifying and enlarging it to the utmost of our power. He who makes use of its results to stifle his own doubts, or to hamper the inquiry of others, is guilty of a sacrilege which centuries shall never be able to blot out. When the labours and questionings of honest and brave men shall have built up the fabric of known truth to a glory which we in this generation can neither hope for nor imagine, in that pure and holy temple he shall have no part nor lot, but his name and his works shall be cast out into the darkness of oblivion for ever.",
+          "zh": "可见，人类值得珍视的传统，不是一组靠传统权威去接受、相信的断言，而是提得恰当的问题、帮助我们进一步发问的概念，以及解答问题的方法。这些事物的价值，取决于我们天天查验它们。这笔珍贵遗产的庄严性质，使我们有责任使尽全力检验、澄清并扩充它。谁用传统的成果去压下自己的疑虑，或妨碍别人的探究，就是亵渎了它；这种过错经过几世纪也抹不去。当勇敢诚实的人通过劳作和追问，把已知真理的大厦建造得辉煌，远超我们这一代的想象与期待时，那人却不能在那座纯洁而神圣的殿堂中占有位置，他的姓名和作为会被永远丢进遗忘的黑暗。"
+        },
+        {
+          "original": "## III. THE LIMITS OF INFERENCE",
+          "zh": "## 三、推论的限度"
+        },
+        {
+          "original": "The question in what cases we may believe that which goes beyond our experience, is a very large and delicate one, extending to the whole range of scientific method, and requiring a considerable increase in the application of it before it can be answered with anything approaching to completeness. But one rule, lying on the threshold of the subject, of extreme simplicity and vast practical importance, may here be touched upon and shortly laid down.",
+          "zh": "在什么情况下，可以相信超出经验的东西？这是一个广大而微妙的问题，涉及科学方法的整个范围。要答得接近完整，还得日益广泛地运用科学方法。但这个课题的门槛上有一条极简单又极具实际意义的规则，这里可以略谈并简要说明。"
+        },
+        {
+          "original": "A little reflection will show us that every belief, even the simplest and most fundamental, goes beyond experience when regarded as a guide to our actions. A burnt child dreads the fire, because it believes that the fire will burn it to-day just as it did yesterday; but this belief goes beyond experience, and assumes that the unknown fire of to-day is like the known fire of yesterday. Even the belief that the child was burnt yesterday goes beyond present experience, which contains only the memory of a burning, and not the burning itself; it assumes, therefore, that this memory is trustworthy, although we know that a memory may often be mistaken. But if it is to be used as a guide to action, as a hint of what the future is to be, it must assume something about that future, namely, that it will be consistent with the supposition that the burning really took place yesterday; which is going beyond experience. Even the fundamental \\\"I am,\\\" which cannot be doubted, is no guide to action until it takes to itself \\\"I shall be,\\\" which goes beyond experience. The question is not, therefore, \\\"May we believe what goes beyond experience?\\\" for this is involved in the very nature of belief; but \\\"How far and in what manner may we add to our experience in forming our beliefs?\\\"",
+          "zh": "略一思索就会看出：每一个信念，即便最简单、最根本的，只要作为行动指南，便会超出经验。被火烫过的孩子怕火，因为他相信今天的火也会像昨天那样烫到他；可是这已经超出经验，假定了今天未知的火就像昨天已知的火。就连「孩子昨天被烫了」这个信念也超出当下的经验：现在只有被烫的记忆，不是昨天那件事本身。因此，它假定了这段记忆可靠，而我们知道记忆常会出错。但是，要让这个信念给行动指路、为未来提供一点线索，它也必须假定：未来不致与「昨天确实发生过灼伤」的假设相冲突。这又越出了经验。即使最根本、不能怀疑的「我现在存在」，也只有在附上超出经验的「我还将存在」时，才能指导行动。因此，问题不是「我们能否相信超出经验的事？」因为信念的本性就包含这一点；真正的问题是：「形成信念时，我们可以怎样、以及在多大程度上推到经验之外？」"
+        },
+        {
+          "original": "And an answer, of utter simplicity and universality, is suggested by the example we have taken: a burnt child dreads the fire. We may go beyond experience by assuming that what we do not know is like what we do know; or, in other words, we may add to our experience on the assumption of a uniformity in nature. What this uniformity precisely is, how we grow in the knowledge of it from generation to generation, these are questions which for the present we lay aside, being content to examine two instances which may serve to make plainer the nature of the rule.",
+          "zh": "这个极其简单而普遍的答案，就在刚才的例子里：被烫过的孩子怕火。我们可以假定不知道的事与知道的事相似，从而超出经验；换言之，可以根据自然具有某种一致性的假定扩展自己的经验。这种一致性究竟是什么，我们怎样一代代加深对它的认识，暂且不谈；这里用两个例子，让这条规则变得更清楚。"
+        },
+        {
+          "original": "From certain observations made with the spectroscope, we infer the existence of hydrogen in the sun. By looking into the spectroscope when the sun is shining on its slit, we see certain definite bright lines: and experiments made upon bodies on the earth have taught us that when these bright lines are seen hydrogen is the source of them. We assume, then, that the unknown bright lines in the sun are like the known bright lines of the laboratory, and that hydrogen in the sun behaves as hydrogen under similar circumstances would behave on the earth.",
+          "zh": "我们通过光谱仪的某些观察推断太阳含有氢。阳光照进光谱仪狭缝时，我们从仪器里看到几条特定的明线；地面上的物质实验告诉我们，出现这种明线时，氢就是它们的来源。于是我们假定，太阳上未知的明线与实验室里已知的明线相同，氢在太阳上的表现，也与地球上相似条件下的氢一致。"
+        },
+        {
+          "original": "But are we not trusting our spectroscope too much? Surely, having found it to be trustworthy for terrestrial substances, where its statements can be verified by man, we are justified in accepting its testimony in other like cases; but not when it gives us information about things in the sun, where its testimony cannot be directly verified by man?",
+          "zh": "可是，我们对光谱仪是不是信得太过了？对地面上的物质，可以用人的办法验证仪器给出的结果。既然在这类事上仪器可靠，照理说我们便可以接受它在其他同类情况中的证词。但它要告诉我们太阳上的事，而人不能直接验证它的证词，这也可以吗？"
+        },
+        {
+          "original": "Certainly, we want to know a little more before this inference can be justified; and fortunately we do know this. The spectroscope testifies to exactly the same thing in the two cases; namely, that light-vibrations of a certain rate are being sent through it. Its construction is such that if it were wrong about this in one case, it would be wrong in the other. When we come to look into the matter, we find that we have really assumed the matter of the sun to be like the matter of the earth, made up of a certain number of distinct substances; and that each of these, when very hot, has a distinct rate of vibration, by which it may be recognised and singled out from the rest. But this is the kind of assumption which we are justified in using when we add to our experience. It is an assumption of uniformity in nature, and can only be checked by comparison with many similar assumptions which we have to make in other such cases.",
+          "zh": "确实，要使这个推论有根据，还得多知道一点；幸好我们知道。光谱仪在两种情况中证明的是同一件事：某个频率的光振动穿过了仪器。它的构造使得它若在一种情况下测错，在另一种情况下也会测错。细想才会发现，我们其实假定了太阳物质像地球物质一样，由若干不同物质组成；每种物质很热时会有独特的振动频率，可借此辨认并从其他物质中区分出来。扩展自己的经验时，这正是可以合理采用的一类假定。它属于自然一致性的假定，只能拿其他同类情况下必须采用的许多类似假定来相互检验。"
+        },
+        {
+          "original": "But is this a true belief, of the existence of hydrogen in the sun? Can it help in the right guidance of human action?",
+          "zh": "可是，「太阳含氢」这个信念是真的吗？它能帮助我们正确指导人类的行动吗？"
+        },
+        {
+          "original": "Certainly not, if it is accepted on unworthy grounds, and without some understanding of the process by which it is got at. But when this process is taken in as the ground of the belief, it becomes a very serious and practical matter. For if there is no hydrogen in the sun, the spectroscope \\-- that is to say, the measurement of rates of vibration \\-- must be an uncertain guide in recognising different substances; and consequently it ought not to be used in chemical analysis \\-- in assaying, for example \\-- to the great saving of time, trouble, and money. Whereas the acceptance of the spectroscopic method as trustworthy has enriched us not only with new metals, which is a great thing, but with new processes of investigation, which is vastly greater.",
+          "zh": "如果只是凭站不住脚的理由接受，又不知道它是怎样推出来的，当然不能。但如果把推论过程本身当作相信的根据，它就成了非常严肃、非常实际的问题。因为如果太阳上没有氢，光谱仪所依据的振动频率测量，就不是辨认不同物质的可靠指南；也就不该用在化学分析上，例如用来检验矿石成分以大量节约时间、精力和钱。反过来，承认光谱法可信，不但让我们获得了新的金属，这已经很重要；还给了我们新的探究办法，而后者重要得多。"
+        },
+        {
+          "original": "For another example, let us consider the way in which we infer the truth of an historical event \\-- say the siege of Syracuse in the Peloponnesian war. Our experience is that manuscripts exist which are said to be and which call themselves manuscripts of the history of Thucydides; that in other manuscripts, stated to be by later historians, he is described as living during the time of the war; and that books, supposed to date from the revival of learning, tell us how these manuscripts had been preserved and were then acquired. We find also that men do not, as a rule, forge books and histories without a special motive; we assume that in this respect men in the past were like men in the present; and we observe that in this case no special motive was present. That is, we add to our experience on the assumption of a uniformity in the characters of men. Because our knowledge of this uniformity is far less complete and exact than our knowledge of that which obtains in physics, inferences of the historical kind are more precarious and less exact than inferences in many other sciences.",
+          "zh": "再举一个例子：我们怎样推断一件历史事件确曾发生，比如伯罗奔尼撒战争中叙拉古被围？在我们的经验中，有若干手稿据说出自修昔底德，也自称是他的史书；被认为出自后世历史学家的其他手稿，说他生活在战争期间；另有据认为成于文艺复兴时期的书，讲述这些手稿怎样保存，后来又怎样被取得。我们还发现，人通常不会没有特殊动机就伪造书籍或史书；我们假定过去的人在这方面与今天的人一样，同时看不出这个例子中有特别的造假动机。也就是以人性具有某种一致性为假设，把判断推到经验之外。对这种一致性的了解，远没有对物理规律的一致性了解得那么完备、精密，所以历史推论比其他许多科学的推论更不确定，也更不精确。"
+        },
+        {
+          "original": "But if there is any special reason to suspect the character of the persons who wrote or transmitted certain books, the case becomes altered. If a group of documents give internal evidence that they were produced among people who forged books in the names of others, and who, in describing events, suppressed those things which did not suit them, while they amplified such as did suit them; who not only committed these crimes, but gloried in them as proofs of humility and zeal; then we must say that upon such documents no true historical inference can be founded, but only unsatisfactory conjecture.",
+          "zh": "但是，如果有特别理由怀疑某些书籍的作者或传抄者的品行，情形就不同了。一批文书若从内容上显露出，它们出自一群会借别人的名字伪造书籍的人；这些人叙述事件时，既隐瞒不合自己心意的事，又夸大符合自己心意的事；而且他们不但这样做，还以为这是谦卑和热忱的证明，引以为荣；那么应当说，以这种文书为据，无法得出真正的历史推论，只能有不令人满意的猜测。"
+        },
+        {
+          "original": "We may, then, add to our experience on the assumption of a uniformity in nature; we may fill in our picture of what is and has been, as experience gives it us, in such a way as to make the whole consistent with this uniformity. And practically demonstrative inference \\-- that which gives us a right to believe in the result of it \\-- is a clear showing that in no other way than by the truth of this result can the uniformity of nature be saved.",
+          "zh": "所以，我们可以以自然具有一致性为假定，把判断推到经验之外。经验告诉我们一些关于现在与过去的事，我们可以填补空白，使整幅图景与这种一致性相符。而在实践上有证明力、足以让我们有理由相信其结果的推论，就是要清楚地表明：除非这个结论为真，否则无法维持自然的一致性。"
+        },
+        {
+          "original": "No evidence, therefore, can justify us in believing the truth of a statement which is contrary to, or outside of, the uniformity of nature. If our experience is such that it cannot be filled up consistently with uniformity, all we have a right to conclude is that there is something wrong somewhere; but the possibility of inference is taken away; we must rest in our experience, and not go beyond it at all. If an event really happened which was not a part of the uniformity of nature, it would have two properties: no evidence could give the right to believe it to any except those whose actual experience it was; and no inference worthy of belief could be founded upon it at all.",
+          "zh": "因此，没有什么证据能让我们有理由相信一个违背或超出自然一致性的断言。如果我们的经验无法按一致性填补，那么有理由得出的结论只有：某处出了问题；作出推论的可能性则不存在，只能留在已有的经验里，不再往外走。如果一个不属于自然一致性的事件确曾发生，它就会有两个特征：除了亲身经历过它的人，任何证据都不能给其他人相信它的理由；而且不能根据它作出任何值得相信的推论。"
+        },
+        {
+          "original": "Are we then bound to believe that nature is absolutely and universally uniform? Certainly not; we have no right to believe anything of this kind. The rule only tells us that in forming beliefs which go beyond our experience, we may make the assumption that nature is practically uniform so far as we are concerned. Within the range of human action and verification, we may form, by help of this assumption, actual beliefs; beyond it, only those hypotheses which serve for the more accurate asking of questions.",
+          "zh": "那么，我们就必须相信自然绝对、普遍地一致吗？当然不必。我们没有理由相信这类命题。这条规则只告诉我们，形成超出经验的信念时，可以假定就我们能接触的范围，实际运作的自然是一致的。在人类行动与验证所及的范围内，我们可以借此建立真正的信念；在范围之外，只能提出假设，让问题问得更准确。"
+        },
+        {
+          "original": "To sum up: \\--",
+          "zh": "总结如下："
+        },
+        {
+          "original": "We may believe what goes beyond our experience, only when it is inferred from that experience by the assumption that what we do not know is like what we know.",
+          "zh": "只有当我们假定未知与已知相似，并且由经验据此推出某事时，才有理由相信那件超出经验的事。"
+        },
+        {
+          "original": "We may believe the statement of another person, when there is reasonable ground for supposing that he knows the matter of which he speaks, and that he is speaking the truth so far as he knows it.",
+          "zh": "当有合理理由认为别人知道自己所讲的事，而且在尽其所知说真话时，我们可以相信他的话。"
+        },
+        {
+          "original": "It is wrong in all cases to believe on insufficient evidence; and where it is presumption to doubt and to investigate, there it is worse than presumption to believe.",
+          "zh": "证据不足时，轻信在任何情况下都是错的；如果怀疑和查究已经算僭越，那贸然相信，就比僭越还严重。"
+        },
+        {
+          "original": "## Notes",
+          "zh": "## 注释"
+        },
+        {
+          "original": "1 *Areopagitica*",
+          "zh": "〔1〕弥尔顿《论出版自由》（*Areopagitica*）。"
+        },
+        {
+          "original": "2 *Aids to Reflections*",
+          "zh": "〔2〕柯勒律治《反思十助》（*Aids to Reflection*；此处的英文本注作 *Aids to Reflections*）。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "demystifying-evals-for-ai-agents",
+    "title": "怎样评估 AI Agent：它说「完成了」，真的就算通过吗？",
+    "original": "Demystifying evals for AI agents",
+    "date": "2026-12-10T20:00:00+08:00",
+    "byline": "Mikaela Grace、Jeremy Hadfield、Rodrigo Olivares、Jiri De Jonghe · Anthropic 工程博客 · 2026 · 约 30–35 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+      }
+    ],
+    "topics": [
+      "AI",
+      "产品管理",
+      "软件测试"
+    ],
+    "summary": "文章将智能体执行的记录和最终留下的结果分开：预订由实际记录验证，而不由一声「办好了」判定。程序适于核验确定状态；开放文本可由写得清楚的规则评分，再用人工样本校准。它还区分多次尝试总有一次成功与每次都成功，并主张用真实失败构造早期测试，同时测该做与不该做的情况。",
+    "caveat": "结果依赖测试覆盖和评分的合理性。固定规则可能误判另一个有效做法；小型离线评估适合找具体问题，不能取代使用真实数据时的观察和人工复核。"
+  },
+  {
+    "slug": "a-dao-of-web-design",
+    "title": "网页设计之道：别把网页做成一张不能放大的纸",
+    "original": "A Dao of Web Design",
+    "date": "2026-12-10T22:00:00+08:00",
+    "byline": "John Allsopp · A List Apart · 2000 · 约 12–16 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://alistapart.com/article/dao/"
+      }
+    ],
+    "topics": [
+      "网页设计",
+      "无障碍",
+      "产品设计"
+    ],
+    "summary": "Allsopp 用早期电视沿用广播旁白说明：新媒介没必要继承旧媒介的限制。印刷品的字号与页面大小固定，网页却可以在读者改变尺寸和阅读方式时重排。与其把强调信息做成一处仅视觉上倾斜的文字，不如在文档中表达它的意义，让文本离开原有视觉样式时仍可理解。",
+    "caveat": "文中的部分单位与浏览器建议属于 2000 年的实现环境。今天仍需验证放大、重新排版、键盘和读屏等具体体验，不能把伸缩排版当成无障碍的充分条件。"
+  }
+]
