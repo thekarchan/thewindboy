@@ -1,0 +1,569 @@
+[
+  {
+    "slug": "digital-garden-history",
+    "title": "数字花园：不按时间排序，想法还能怎样连接？",
+    "original": "A Brief History & Ethos of the Digital Garden",
+    "date": "2026-12-13T10:00:00+08:00",
+    "byline": "Maggie Appleton · 作者个人网站 · 2020 年首发，2021 年更新 · 约 22–28 分钟",
+    "links": [
+      {
+        "label": "读原文（开放全文）",
+        "url": "https://maggieappleton.com/garden-history"
+      }
+    ],
+    "topics": [
+      "数字花园",
+      "知识管理",
+      "写作"
+    ],
+    "summary": "Appleton 回溯了数字花园的不同来历，并把它和按时间倒序更新的动态流区分开：动态流问最近发生了什么，花园用主题和链接串起还在生长的想法。她借种子、萌芽和常青等阶段，说明公开写作可以标出成熟度、回头修订，而不必让每一页看起来都像定稿。",
+    "caveat": "这是一篇写作史与设计理念的个人梳理，不是效果对照研究。成熟度标签不能替代证据，也不必用花园取代全部时间线。",
+    "quickread": "先对照两种组织方式，再读作者提议的六条设计原则。",
+    "application": "挑两篇回答不同问题的笔记，写明用途，再补一条说明二者如何相关的链接。暂时不用改变原来存档。"
+  },
+  {
+    "slug": "parable-of-the-polygons",
+    "title": "多边形的寓言：为什么没人要求分开，大家却越住越分开？",
+    "original": "Parable of the Polygons",
+    "date": "2026-12-13T12:00:00+08:00",
+    "byline": "Vi Hart、Nicky Case · 作者原创互动长文 · 2014 · 约 12–18 分钟（含操作）",
+    "links": [
+      {
+        "label": "读原文（开放全文）",
+        "url": "https://ncase.me/polygons/"
+      }
+    ],
+    "topics": [
+      "社会模拟",
+      "系统思维",
+      "多样性"
+    ],
+    "summary": "三角形和正方形都乐意住在混合社区，却会在同类邻居不足三分之一时搬走。许多看似无害的局部搬迁，足以把图形社会推向隔离。从已隔离的局面开始，把偏好降到零未必改变格局：形状没有搬家的理由。反过来，当形状也愿意因邻里太单一而搬家时，模拟可以重新出现混居。",
+    "caveat": "模型刻意简化了住房选择与历史，不能说明现实中各种机制的因果权重，更不能把滑块阈值直接用来定政策。",
+    "quickread": "打开原站，分别从随机分布和既有隔离开始，改变滑块。此页保留文字叙述和对照译文，模拟可在原站体验。",
+    "application": "在一组读物里给一种有证据支撑、但和多数文章不同的解释留出位置。比较读者能否说清它改变了哪个判断，而不只看点击。",
+    "body": {
+      "language": "en",
+      "rights": "Vi Hart 与 Nicky Case 在项目 README 中将这篇互动文章以 CC0 1.0 公开，并明确允许文字改编。以下为原文叙述及对照译文；互动模拟请打开原文体验。",
+      "rights_url": "https://github.com/ncase/polygons/blob/gh-pages/README.md",
+      "blocks": [
+        {
+          "original": "## Parable of the Polygons",
+          "zh": "## 多边形的寓言"
+        },
+        {
+          "original": "**This is a story of how harmless choices can make a harmful world.**",
+          "zh": "**这是一个关于看似无害的选择如何造就有害世界的故事。**"
+        },
+        {
+          "original": "These little cuties are 50% Triangles, 50% Squares, and 100% slightly shapist. But only slightly! In fact, every polygon *prefers* being in a diverse crowd:",
+          "zh": "这些可爱的小家伙，一半是三角形，一半是正方形，个个都稍微有点形状偏见。但也就一点点！其实，每个多边形都*更喜欢*待在形状多样的人群里："
+        },
+        {
+          "original": "You can only move them if they're unhappy with their immediate neighborhood. Once they're OK where they are, *you can't move them until they're unhappy with their neighbors again*. They've got one, simple rule:",
+          "zh": "只有当它们对眼前的邻里不满意时，你才能移动它们。只要它们觉得现在住得还行，*在它们再次对邻居不满意之前，你都不能移动它们*。它们只有一条简单规则："
+        },
+        {
+          "original": "**“I wanna move if less than 1/3 of my neighbors are like me.”**",
+          "zh": "**“要是跟我同类的邻居不到三分之一，我就想搬家。”**"
+        },
+        {
+          "original": "Harmless, right? Every polygon would be happy with a mixed neighborhood. Surely their small bias can't affect the larger shape society that much? Well...",
+          "zh": "没什么害处吧？每个多边形都乐意住在混合社区里。这点小小的偏见，总不至于对整个形状社会有什么大影响吧？嗯……"
+        },
+        {
+          "original": "drag & drop unhappy polygons until nobody is unhappy:  \n(just move them to random empty spots. don't think too much about it.)",
+          "zh": "拖放不满意的多边形，直到没有谁再不满：  \n（把它们随便拖到空位就行，不用想太多。）"
+        },
+        {
+          "original": "And... our shape society becomes super segregated. Daaaaang.",
+          "zh": "然后……我们的形状社会变得高度隔离。哇哦。"
+        },
+        {
+          "original": "Sometimes a neighborhood just becomes square, and it's not their fault if no triangles wanna stick around. And a triangular neighborhood would welcome a square, but they can't help it if squares ain't interested.",
+          "zh": "有时候，一个社区就这样变得全是正方形。如果没有三角形愿意留下，也不能怪它们。三角形社区本来欢迎正方形，但正方形自己不感兴趣，它们也没办法。"
+        },
+        {
+          "original": "In this next bit, unhappy shapes automatically move to random empty spots. There's also a graph that tracks how much segregation there is over time.",
+          "zh": "接下来的模拟里，不满意的形状会自动搬到随机的空位。还有一张图表会记录隔离程度如何随时间变化。"
+        },
+        {
+          "original": "run this simulation a few times. what happens?",
+          "zh": "多跑几次模拟。发生了什么？"
+        },
+        {
+          "original": "What's up with that? These are good shapes, nice shapes. And yet, though every individual only has a slight bias, the entire shape society cracks and splits.",
+          "zh": "这是怎么回事？这些形状都是好家伙，挺友善的。但哪怕每个个体都只有一点点偏见，整个形状社会还是分裂开了。"
+        },
+        {
+          "original": "**Small individual bias can lead to large collective bias.**",
+          "zh": "**个体的微小偏见，可能导致群体层面的大偏差。**"
+        },
+        {
+          "original": "Equality is an unstable equilibrium. The smallest of bias can push a whole society past the tipping point. Well, what if we taught these shapes to have zero bias? (Or if you're feeling particularly nasty today, more bias?)",
+          "zh": "平等是一种不稳定的均衡。一点点偏见就可能把整个社会推过临界点。那要是教这些形状完全不带偏见呢？（或者，如果你今天特别想使坏，让偏见更大一点呢？）"
+        },
+        {
+          "original": "use the slider to adjust the shapes' individual bias:",
+          "zh": "用滑块调整每个形状的偏见程度："
+        },
+        {
+          "original": "Notice how much more segregated things become, when you increase the bias beyond 33%. What if the threshold was at 50%? Seems reasonable for a shape to prefer not being in the minority...",
+          "zh": "注意，把偏好阈值调到 33% 以上，隔离会严重多少。要是阈值设到 50% 呢？形状不想当少数，好像也说得通……"
+        },
+        {
+          "original": "So yeah, just turn everyone's bias down to zero, right? Haha, NOPE. The real world doesn't start anew with a random shuffling of citizens every day. Everyday, you're not shuffling.",
+          "zh": "所以，把所有形状的偏见都调到零就好了，对吧？哈哈，才不是。现实世界可不会每天把所有居民随机打乱，重新来过。每天，你都没有在重新洗牌。"
+        },
+        {
+          "original": "world starts segregated. what happens when you lower the bias?",
+          "zh": "世界起初就已经隔离。降低偏见后，会发生什么？"
+        },
+        {
+          "original": "See what *doesn't* happen? No change. No mixing back together. In a world where bias ever existed, being unbiased isn't enough! We're gonna need active measures. What if shapes wanted to seek out just a lil' more variety?",
+          "zh": "看到了吗？什么*没*发生？毫无变化。大家没有重新混居。在一个曾有过偏见的世界里，自己没有偏见还不够！我们得采取主动措施。如果形状愿意主动找一点点更多样的环境呢？"
+        },
+        {
+          "original": "Woah. Even though each polygon would be okay with having up to 90% of their neighbors that are like them, they all mix together! Let's see this play out on a larger scale, when we change the amount of bias and anti-bias for all shapes.",
+          "zh": "哇。每个多边形都能接受多达 90% 的邻居和自己同类，但它们还是混居了！把规模放大一点，看看为所有形状改变偏见和主动寻求多样性的程度，会发生什么。"
+        },
+        {
+          "original": "world starts segregated. what happens when shapes demand even the smallest bit of diversity?",
+          "zh": "世界起初就已经隔离。只要形状哪怕要求一点点多样性，会发生什么？"
+        },
+        {
+          "original": "All it takes is a change in the perception of what an acceptable environment looks like. So, fellow shapes, remember it's not about triangles vs squares, it's about deciding what we want the world to look like, and settling for no less.",
+          "zh": "只要换一种眼光，重新想想什么样的环境才算可以接受，就够了。所以，各位形状，记住：要紧的不是三角形对抗正方形，而是想清楚我们希望世界变成什么样，然后不满足于比那更差的结果。"
+        },
+        {
+          "original": "**GET THEM ALL IN THE BOX OF FRIENDSHIP**  \n(hint: don't move them straight to the box; keep the pairs close together)",
+          "zh": "**把它们都送进友谊之盒**  \n（提示：不要直接把它们移到盒子里；让每一对形状挨在一起。）"
+        },
+        {
+          "original": "At first, going out on your own can be isolating... but by working together, step by step, we'll get there.",
+          "zh": "一开始，独自走出去可能会觉得孤单……但只要一起合作，一步一步来，我们就能到达。"
+        },
+        {
+          "original": "finally, a big ol' sandbox to play around in.",
+          "zh": "最后，来个大沙盒，尽情试吧。"
+        },
+        {
+          "original": "**WRAPPING UP:**",
+          "zh": "**小结：**"
+        },
+        {
+          "original": "**1. Small individual bias → Large collective bias.**  \nWhen someone says a culture is shapist, they're not saying the *individuals* in it are shapist. They're not attacking you personally.",
+          "zh": "**1. 从个体的微小偏见，到群体层面的大偏差。**  \n有人说一种文化有形状偏见，并不是说其中的*每一个人*都有形状偏见，也不是在针对你个人。"
+        },
+        {
+          "original": "**2. The past haunts the present.**  \nYour bedroom floor doesn't stop being dirty just coz you stopped dropping food all over the carpet. Creating equality is like staying clean: it takes work. And it's always a work in progress.",
+          "zh": "**2. 过去会一直影响现在。**  \n你不再往地毯上掉食物，卧室地板也不会因此变干净。创造平等就像打扫卫生：得花力气，而且永远没有一劳永逸的一天。"
+        },
+        {
+          "original": "**3. Demand diversity near you.**  \nIf small biases created the mess we're in, small anti-biases might fix it. Look around you. Your friends, your colleagues, that conference you're attending. If you're all triangles, you're missing out on some amazing squares in your life - that's unfair to everyone. Reach out, beyond your immediate neighbors.",
+          "zh": "**3. 主动要求身边有更多样性。**  \n如果一点点偏见造成了眼前的局面，一点点主动抗拒偏见的举动或许能改变它。看看你的周围：朋友、同事，或你正在参加的会议。要是大家全是三角形，你就错过了人生里一些很棒的正方形，这对谁都不公平。试着联系眼前邻里之外的人。"
+        },
+        {
+          "original": "Thank you for playing this blog post!",
+          "zh": "谢谢你玩完这篇博文！"
+        },
+        {
+          "original": "Our cute segregation sim is based off the work of Nobel Prize-winning game theorist, Thomas Schelling. Specifically, his 1971 paper, [Dynamic Models of Segregation.](http://www.stat.berkeley.edu/~aldous/157/Papers/Schelling_Seg_Models.pdf) We built on top of this, and showed how a small demand for diversity can desegregate a neighborhood. In other words, we gave his model a happy ending.",
+          "zh": "我们这个可爱的隔离模拟，源自诺贝尔奖得主、博弈论学者托马斯·谢林（Thomas Schelling）的研究，具体是他 1971 年的论文[《隔离的动态模型》](http://www.stat.berkeley.edu/~aldous/157/Papers/Schelling_Seg_Models.pdf)。我们在此基础上展示：只要对多样性有一点要求，就可能让一个社区从隔离走向混居。换句话说，我们给他的模型加了一个快乐结局。"
+        },
+        {
+          "original": "Schelling's model gets the general gist of it, but of course, real life is more nuanced. You might enjoy looking at real-world data, such as W.A.V. Clark's 1991 paper, [A Test of the Schelling Segregation Model](http://smg.media.mit.edu/library/Clark.ResidentialSegregation.pdf).",
+          "zh": "谢林的模型抓住了大意，但现实当然更复杂。如果你想看看真实世界的数据，可以读 W. A. V. Clark 1991 年的论文[《对谢林隔离模型的检验》](http://smg.media.mit.edu/library/Clark.ResidentialSegregation.pdf)。"
+        },
+        {
+          "original": "There are other mathematical models of institutionalized bias out there! [Male-Female Differences: A Computer Simulation](http://www.ruf.rice.edu/~lane/papers/male_female.pdf) shows how a small gender bias compounds as you move up the corporate ladder. [The Petrie Multiplier](http://iangent.blogspot.com/2013/10/the-petrie-multiplier-why-attack-on.html) shows why an attack on sexism in tech is *not* an attack on men.",
+          "zh": "制度性偏见还有其他数学模型可看！[《男女差异：一项计算机模拟》](http://www.ruf.rice.edu/~lane/papers/male_female.pdf)展示了一点性别偏见怎样在企业层层晋升中累积放大。[《皮特里乘数》](http://iangent.blogspot.com/2013/10/the-petrie-multiplier-why-attack-on.html)说明，反对科技行业的性别歧视，*不等于*攻击男性。"
+        },
+        {
+          "original": "Today's Big Moral Message™ is that demanding a bit of diversity in your spaces makes a huge difference overall. Look at [Plz Diversify Your Panel](http://plzdiversifyyourpanel.tumblr.com/), an initiative where overrepresented speakers pledge not to speak on panels without diverse representation.",
+          "zh": "今天的“重大道德启示™”是：哪怕只要求身边的环境多一点多样性，累积起来也会带来巨大的变化。比如 [Plz Diversify Your Panel](http://plzdiversifyyourpanel.tumblr.com/) 倡议，来自代表性过高群体的演讲者承诺，不参加缺少多元代表的圆桌讨论。"
+        },
+        {
+          "original": "Our \"playable post\" was inspired by Bret Victor's [Explorable Explanations](http://worrydream.com/ExplorableExplanations/) and Ian Bogost's [procedural rhetoric](http://bogost.com/books/persuasive_games/).",
+          "zh": "这篇“可玩的博文”受到了布雷特·维克托（Bret Victor）的[《可探索的解释》](http://worrydream.com/ExplorableExplanations/)和伊恩·博戈斯特（Ian Bogost）的[程序修辞](http://bogost.com/books/persuasive_games/)启发。"
+        },
+        {
+          "original": "**Donate to Diversity!**  \n[Black Girls Code](http://www.blackgirlscode.com/) - gives coding lessons to girls of color  \n[Girls Who Code](http://girlswhocode.com/) - teaches high school girls to code  \n[Code 2040](http://code2040.org/) - helps blacks & latina/os get into tech  \n[Code Liberation](http://codeliberation.org/) - free workshops to help women make videogames  \n[Nicky's Patreon](http://www.patreon.com/ncase) - makes public domain playables (such as this one!)",
+          "zh": "**为多样性捐款！**  \n[Black Girls Code](http://www.blackgirlscode.com/)：给有色人种女孩开设编程课程。  \n[Girls Who Code](http://girlswhocode.com/)：教高中女生编程。  \n[Code 2040](http://code2040.org/)：帮助黑人与拉丁裔人士进入科技行业。  \n[Code Liberation](http://codeliberation.org/)：举办免费工作坊，帮助女性制作电子游戏。  \n[Nicky 的 Patreon](http://www.patreon.com/ncase)：资助制作公有领域的可玩作品，比如这篇！"
+        },
+        {
+          "original": "**Thank you to our beta-readers:**  \nAndrea, Astrid, Catherine, Chris, Emily, Glen, Jocelyn, Laura, Marc, Marko, Zak",
+          "zh": "**感谢参与试读的朋友：**  \nAndrea、Astrid、Catherine、Chris、Emily、Glen、Jocelyn、Laura、Marc、Marko、Zak"
+        },
+        {
+          "original": "**Also Seen On:**  \n[WIRED](http://www.wired.com/2014/12/empzeal-parable-polygons/), [Washington Post](http://www.washingtonpost.com/blogs/wonkblog/wp/2014/12/09/how-tiny-individual-biases-have-huge-cumulative-effects-on-racial-segregation/), [BoingBoing](http://boingboing.net/2014/12/08/parable-of-the-polygons-segre.html), [Creative Commons](http://ccthing.tumblr.com/post/104764760336/parable-of-the-polygons-vi-hart-and-nicky-case), [KillScreen](http://killscreendaily.com/articles/parable-polygons-teaches-us-danger-and-power-individual-bias/), [JayIsGames](http://jayisgames.com/archives/2014/12/parable_of_the_polygons.php), [Hacker News](https://news.ycombinator.com/item?id=8716538), [MetaFilter](http://www.metafilter.com/145147/Parable-of-the-Polygons), [New York Magazine](http://nymag.com/scienceofus/2014/12/these-cartoon-shapes-are-adorable-but-racist.html), [The Atlantic's CityLab](http://www.citylab.com/design/2014/12/an-immersive-game-shows-how-easily-segregation-arisesand-how-we-might-fix-it/383586/), [Salon](http://www.salon.com/2014/12/10/sweet_little_shapes_teach_an_important_lesson_about_segregation/), [Polygon](http://www.polygon.com/2014/12/11/7361201/parable-of-the-polygons-bias), [Gamasutra](http://www.gamasutra.com/view/news/232873/Using_systems_to_explain_systemic_problems_in_Parable_of_the_Polygons.php)",
+          "zh": "**其他报道与讨论：**  \n[WIRED](http://www.wired.com/2014/12/empzeal-parable-polygons/)、[Washington Post](http://www.washingtonpost.com/blogs/wonkblog/wp/2014/12/09/how-tiny-individual-biases-have-huge-cumulative-effects-on-racial-segregation/)、[BoingBoing](http://boingboing.net/2014/12/08/parable-of-the-polygons-segre.html)、[Creative Commons](http://ccthing.tumblr.com/post/104764760336/parable-of-the-polygons-vi-hart-and-nicky-case)、[KillScreen](http://killscreendaily.com/articles/parable-polygons-teaches-us-danger-and-power-individual-bias/)、[JayIsGames](http://jayisgames.com/archives/2014/12/parable_of_the_polygons.php)、[Hacker News](https://news.ycombinator.com/item?id=8716538)、[MetaFilter](http://www.metafilter.com/145147/Parable-of-the-Polygons)、[New York Magazine](http://nymag.com/scienceofus/2014/12/these-cartoon-shapes-are-adorable-but-racist.html)、[The Atlantic's CityLab](http://www.citylab.com/design/2014/12/an-immersive-game-shows-how-easily-segregation-arisesand-how-we-might-fix-it/383586/)、[Salon](http://www.salon.com/2014/12/10/sweet_little_shapes_teach_an_important_lesson_about_segregation/)、[Polygon](http://www.polygon.com/2014/12/11/7361201/parable-of-the-polygons-bias)、[Gamasutra](http://www.gamasutra.com/view/news/232873/Using_systems_to_explain_systemic_problems_in_Parable_of_the_Polygons.php)"
+        },
+        {
+          "original": "**Translations:**  \n[Spanish](http://ncase.me/polygons-es), [French](http://ncase.me/polygons-fr), [German](http://ncase.me/polygons-de), [Portuguese (Brazilian)](http://ncase.me/polygons-pt-br), [Japanese](http://ncase.me/polygons-ja), [Chinese (Simplified)](http://ncase.me/polygons-zh), [Chinese (Traditional)](https://audreyt.github.io/polygons/), [Polish](http://booschie.github.io/polygons-pl), [Italian](http://ncase.me/polygons-it), [Hungarian](http://ncase.me/polygons-hu), [Dutch](http://ncase.me/polygons-nl), [Hindi](http://ncase.me/polygons-hi), [Czech](http://www.bajkaotvarech.cz/), [Russian](https://unkaktus.art/polygons/), [Arabic](https://www.aularon.com/playables/polygons-ar/), [Persian](https://hamed.github.io/polygons/), [Ukrainian](https://zlira.github.io/polygons/), [Hebrew](https://vehpus.github.io/polygons/)",
+          "zh": "**译本：**  \n[西班牙语](http://ncase.me/polygons-es)、[法语](http://ncase.me/polygons-fr)、[德语](http://ncase.me/polygons-de)、[葡萄牙语（巴西）](http://ncase.me/polygons-pt-br)、[日语](http://ncase.me/polygons-ja)、[简体中文](http://ncase.me/polygons-zh)、[繁体中文](https://audreyt.github.io/polygons/)、[波兰语](http://booschie.github.io/polygons-pl)、[意大利语](http://ncase.me/polygons-it)、[匈牙利语](http://ncase.me/polygons-hu)、[荷兰语](http://ncase.me/polygons-nl)、[印地语](http://ncase.me/polygons-hi)、[捷克语](http://www.bajkaotvarech.cz/)、[俄语](https://unkaktus.art/polygons/)、[阿拉伯语](https://www.aularon.com/playables/polygons-ar/)、[波斯语](https://hamed.github.io/polygons/)、[乌克兰语](https://zlira.github.io/polygons/)、[希伯来语](https://vehpus.github.io/polygons/)"
+        },
+        {
+          "original": "**Things Based Off This Thing:**  \n[Polygons with Pentagons](http://ncase.me/polygons-pentagons/play/automatic/automatic_sandbox_frame.html), [Polygons in Snap!](http://snap.berkeley.edu/snapsource/snap.html#present:Username=jens&ProjectName=Parable), [Playthrough Video](https://youtu.be/v02DTSSTc5k)",
+          "zh": "**基于本作的衍生内容：**  \n[加入五边形的《多边形的寓言》](http://ncase.me/polygons-pentagons/play/automatic/automatic_sandbox_frame.html)、[用 Snap! 实现的多边形](http://snap.berkeley.edu/snapsource/snap.html#present:Username=jens&ProjectName=Parable)、[实玩视频](https://youtu.be/v02DTSSTc5k)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-child-and-the-curriculum",
+    "title": "儿童与课程：地图能指路，但不能替孩子走路",
+    "original": "The Child and the Curriculum",
+    "date": "2026-12-13T14:00:00+08:00",
+    "byline": "约翰·杜威（John Dewey） · 芝加哥大学出版社 · 1902 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "读原文（古登堡计划全文）",
+        "url": "https://www.gutenberg.org/files/29259/29259-h/29259-h.htm"
+      }
+    ],
+    "topics": [
+      "教育",
+      "经验学习",
+      "课程设计"
+    ],
+    "summary": "杜威反对把儿童的经验与成人整理好的学科当成性质不同的两样东西。一个像探路者还在发生的经历，一个像多人走过并核对后画成的地图。地图可以指路，却不能替儿童走；儿童的兴趣也是可能向前发展的起点，而非终点。教师能借课程看见下一步，再安排能让儿童从经验中碰到新问题的环境。",
+    "caveat": "这是教育哲学论证，不是适用于各种年龄与课堂的实验配方。成人怎样判断哪些发展值得引导，也是一个价值问题。",
+    "quickread": "读探险者笔记与成品地图的比喻，再读结尾怎样通过环境间接引导。",
+    "application": "让孩子画一条熟悉的路线，交给另一个人辨认。等读图的人在转角处遇到困惑，再一起试着加方向箭头。",
+    "body": {
+      "language": "en",
+      "rights": "杜威原文由芝加哥大学出版社于 1902 年首刊。Project Gutenberg 将本作标注为美国公有领域。此处仅收录作者正文，不搬运电子版的编辑说明，中文为逐段新译。",
+      "rights_url": "https://www.gutenberg.org/ebooks/29259",
+      "blocks": [
+        {
+          "original": "## The Child and the Curriculum",
+          "zh": "## 儿童与课程"
+        },
+        {
+          "original": "Profound differences in theory are never gratuitous or invented. They grow out of conflicting elements in a genuine problem—a problem which is genuine just because the elements, taken as they stand, are conflicting. Any significant problem involves conditions that for the moment contradict each other. Solution comes only by getting away from the meaning of terms that is already fixed upon and coming to see the conditions from another point of view, and hence in a fresh light. But this reconstruction means travail of thought. Easier than thinking with surrender of already formed ideas and detachment from facts already learned is just to stick by what is already said, looking about for something with which to buttress it against attack.",
+          "zh": "理论上的深刻分歧，从来不是凭空出现或杜撰出来的。它们源于一个真实问题内部相互冲突的因素。恰恰是这些因素按其现状彼此冲突，问题才是真的。任何重大的问题，都包含一时互相矛盾的条件。要找到解决办法，只有摆脱对用语含义的成见，换一个立场来看这些条件，让它们显出新的面貌。但这样重新思考是要费力的。比起放下已经形成的见解、同已经掌握的事实拉开一点距离，人们更容易抱住说过的话，四下搜寻能拿来抵挡批评的东西。"
+        },
+        {
+          "original": "Thus sects arise: schools of opinion. Each selects that set of conditions that appeals to it; and then erects them into a complete and independent truth, instead of treating them as a factor in a problem, needing adjustment.",
+          "zh": "学派和意见阵营就是这样形成的。每一派选中一组对自己有吸引力的条件，把它们树立为完整、独立的真理，而不把它们当作一个问题中有待协调的因素。"
+        },
+        {
+          "original": "The fundamental factors in the educative process are an immature, undeveloped being; and certain social aims, meanings, values incarnate in the matured experience of the adult. The educative process is the due interaction of these forces. Such a conception of each in relation to the other as facilitates completest and freest interaction is the essence of educational theory.",
+          "zh": "教育过程的基本因素，一方面是尚未成熟、尚未充分发展的个体，另一方面是体现在成人成熟经验中的某些社会目标、意义和价值。教育过程就是这两股力量恰如其分的相互作用。要在二者的关系中理解每一方，使这种作用尽可能充足、自由，这就是教育理论的实质。"
+        },
+        {
+          "original": "But here comes the effort of thought. It is easier to see the conditions in their separateness, to insist upon one at the expense of the other, to make antagonists of them, than to discover a reality to which each belongs. The easy thing is to seize upon something in the nature of the child, or upon something in the developed consciousness of the adult, and insist upon *that* as the key to the whole problem. When this happens a really serious practical problem—that of interaction—is transformed into an unreal, and hence insoluble, theoretic problem. Instead of seeing the educative steadily and as a whole, we see conflicting terms. We get the case of the child *vs.* the curriculum; of the individual nature *vs.* social culture. Below all other divisions in pedagogic opinion lies this opposition.",
+          "zh": "但这就到了真正需要动脑筋的地方。把这些条件分开来看，坚持一方而牺牲另一方，让它们彼此对立，比发现两方同属的实在容易得多。最省力的做法，是从儿童的天性或成人已发展起来的意识里抓取一点，然后坚称*这一点*就是整个问题的钥匙。一旦如此，一个严肃的实践问题，即如何使两方相互作用，就被改成了一个虚假、因而无解的理论问题。我们不再持守整体、连贯地看教育，眼中只剩下冲突的两端：儿童*对阵*课程，个体天性*对阵*社会文化。在教育见解的种种分歧之下，都潜伏着这一对立。"
+        },
+        {
+          "original": "The child lives in a somewhat narrow world of personal contacts. Things hardly come within his experience unless they touch, intimately and obviously, his own well-being, or that of his family and friends. His world is a world of persons with their personal interests, rather than a realm of facts and laws. Not truth, in the sense of conformity to external fact, but affection and sympathy, is its keynote. As against this, the course of study met in the school presents material stretching back indefinitely in time, and extending outward indefinitely into space. The child is taken out of his familiar physical environment, hardly more than a square mile or so in area, into the wide world—yes, and even to the bounds of the solar system. His little span of personal memory and tradition is overlaid with the long centuries of the history of all peoples.",
+          "zh": "儿童生活在一个范围不大的、人际接触为主的世界。事物如果不明显而切身地关系到他自己或亲友的福祉，就很难进入他的经验。他的世界与其说是事实和规律的领域，不如说是由有着各自利害关切的人组成的世界。它的主调是情感和同情，而不是符合外在事实意义上的真理。与此相对，学校的课程把材料在时间上向往昔延伸，在空间上向远方展开，仿佛都没有尽头。儿童被带出那大约不过一平方英里的熟悉环境，走进广阔的世界，是的，甚至到达太阳系的边缘。他短短的个人记忆和传承，又覆上了各族人民经历的漫长岁月。"
+        },
+        {
+          "original": "Again, the child's life is an integral, a total one. He passes quickly and readily from one topic to another, as from one spot to another, but is not conscious of transition or break. There is no conscious isolation, hardly conscious distinction. The things that occupy him are held together by the unity of the personal and social interests which his life carries along. Whatever is uppermost in his mind constitutes to him, for the time being, the whole universe. That universe is fluid and fluent; its contents dissolve and re-form with amazing rapidity. But, after all, it is the child's own world. It has the unity and completeness of his own life. He goes to school, and various studies divide and fractionize the world for him. Geography selects, it abstracts and analyzes one set of facts, and from one particular point of view. Arithmetic is another division, grammar another department, and so on indefinitely.",
+          "zh": "再者，儿童的生活是一个完整的整体。他从一个话题很自然地跳到另一个，像从这个地方跑到那个地方，并不觉得中间有过渡或断裂。他不会有意识地把事物隔开，甚至很少刻意区分。占据他注意力的种种事物，由贯穿生活的个人兴趣和社会关切连在一起。一时最占据他心思的东西，在当时就构成他的整个宇宙。这个宇宙流动不居，其中的内容以惊人的速度消散、重组。然而，那终归是儿童自己的世界，有着他自身生活的统一与完整。一到学校，各门学科便把世界划分、切碎给他看。地理选出一组事实，把它们抽取出来，从特定的角度分析；算术是另一分支，语法又是另一门类，如此等等。"
+        },
+        {
+          "original": "Again, in school each of these subjects is classified. Facts are torn away from their original place in experience and rearranged with reference to some general principle. Classification is not a matter of child experience; things do not come to the individual pigeonholed. The vital ties of affection, the connecting bonds of activity, hold together the variety of his personal experiences. The adult mind is so familiar with the notion of logically ordered facts that it does not recognize—it cannot realize—the amount of separating and reformulating which the facts of direct experience have to undergo before they can appear as a \"study,\" or branch of learning. A principle, for the intellect, has had to be distinguished and defined; facts have had to be interpreted in relation to this principle, not as they are in themselves. They have had to be regathered about a new center which is wholly abstract and ideal. All this means a development of a special intellectual interest. It means ability to view facts impartially and objectively; that is, without reference to their place and meaning in one's own experience. It means capacity to analyze and to synthesize. It means highly matured intellectual habits and the command of a definite technique and apparatus of scientific inquiry. The studies as classified are the product, in a word, of the science of the ages, not of the experience of the child.",
+          "zh": "再者，在学校里，每门学科都经过分类。人们把事实从原有的经验脉络中抽离，依某个一般原则重新编排。分类不是儿童经验的本来面貌；事物来到一个人面前时，并没有被分门别类。将他各式各样的个人经验维系在一起的，是感情的活纽带和活动的联系。成人的头脑太熟悉按逻辑排列事实的观念，已经看不出、也体会不到：直接经验中的事实要成为一门“学科”或知识分支，得先经历多少分离和重组。人们必须先为理智辨明、界定一项原则，再依据这一原则解释事实，而不只是依其原貌理解它们。这些事实还要重新聚拢在一个完全抽象、观念性的中心周围。这一切意味着一种专门的求知兴趣已经发展起来，意味着能够客观、不偏不倚地看待事实，而不只看到事实在自己经验中的位置和意义；也意味着能够分析和综合，具备成熟的思维习惯，并能熟练使用科学探究的特定方法和工具。一句话，这些按类编排的学科是历代科学的产物，不是儿童经验的产物。"
+        },
+        {
+          "original": "These apparent deviations and differences between child and curriculum might be almost indefinitely widened. But we have here sufficiently fundamental divergences: first, the narrow but personal world of the child against the impersonal but infinitely extended world of space and time; second, the unity, the single wholeheartedness of the child's life, and the specializations and divisions of the curriculum; third, an abstract principle of logical classification and arrangement, and the practical and emotional bonds of child life.",
+          "zh": "儿童和课程之间这些显而易见的差异，还能无休止地列下去。不过，这里已有几条够根本的分歧：第一，儿童世界虽小却切身，时空世界却不以个人为中心而无限展开；第二，儿童生活浑然一体，课程则分科、分工；第三，一边是逻辑分类和编排的抽象原则，另一边则是儿童生活中由实践和情感形成的联系。"
+        },
+        {
+          "original": "From these elements of conflict grow up different educational sects. One school fixes its attention upon the importance of the subject-matter of the curriculum as compared with the contents of the child's own experience. It is as if they said: Is life petty, narrow, and crude? Then studies reveal the great, wide universe with all its fulness and complexity of meaning. Is the life of the child egoistic, self-centered, impulsive? Then in these studies is found an objective universe of truth, law, and order. Is his experience confused, vague, uncertain, at the mercy of the moment's caprice and circumstance? Then studies introduce a world arranged on the basis of eternal and general truth; a world where all is measured and defined. Hence the moral: ignore and minimize the child's individual peculiarities, whims, and experiences. They are what we need to get away from. They are to be obscured or eliminated. As educators our work is precisely to substitute for these superficial and casual affairs stable and well-ordered realities; and these are found in studies and lessons.",
+          "zh": "这些冲突因素生出了不同的教育派别。有一派把目光放在课程的学科内容上，与它相比，儿童自身的经验并不重要。他们仿佛在说：生活是不是琐碎、狭窄、粗糙？那就让学科揭示辽阔的宇宙及其丰富而复杂的意义。儿童的生活是不是自我中心、容易冲动？那么在学科中，正能找到由真理、规律和秩序构成的客观世界。他的经验是不是纷乱、模糊、不确定，任由一时的兴致和处境摆布？那么学科能引他进入一个按永恒、普遍的真理组织起来、凡事都有尺度和界定的世界。于是结论是：不必重视儿童个人的脾性、兴致和经验，尽量把它们看轻。这些正是我们要摆脱的东西，要让它们变得不显眼，乃至消除。教育者的工作恰恰是拿稳定、井然的实际事物替代这些肤浅、偶然的东西；而这种现实就在各门学科和每节课里。"
+        },
+        {
+          "original": "Subdivide each topic into studies; each study into lessons; each lesson into specific facts and formulae. Let the child proceed step by step to master each one of these separate parts, and at last he will have covered the entire ground. The road which looks so long when viewed in its entirety is easily traveled, considered as a series of particular steps. Thus emphasis is put upon the logical subdivisions and consecutions of the subject-matter. Problems of instruction are problems of procuring texts giving logical parts and sequences, and of presenting these portions in class in a similar definite and graded way. Subject-matter furnishes the end, and it determines method. The child is simply the immature being who is to be matured; he is the superficial being who is to be deepened; his is narrow experience which is to be widened. It is his to receive, to accept. His part is fulfilled when he is ductile and docile.",
+          "zh": "把每个主题细分为学科，每门学科分为各课，每课又分为具体的事实和公式。让儿童一步一步掌握这些彼此分开的部分，最后就能把整个领域走完。整条路看起来很长，但只要把它看成一个个脚步，就容易走。这样一来，重点便落在学科内容的逻辑划分和先后次序上。教学问题变成：取得按逻辑分段、排序的课本，再在课堂上同样明确、分级地呈现这些内容。学科内容给出目标，也决定方法。儿童不过是有待成熟的人，是有待加深的浅薄者，有着有待拓宽的狭窄经验。接收、接受就是他的事。他能被塑造、肯顺从，他的那份职责就算尽到了。"
+        },
+        {
+          "original": "Not so, says the other sect. The child is the starting-point, the center, and the end. His development, his growth, is the ideal. It alone furnishes the standard. To the growth of the child all studies are subservient; they are instruments valued as they serve the needs of growth. Personality, character, is more than subject-matter. Not knowledge or information, but self-realization, is the goal. To possess all the world of knowledge and lose one's own self is as awful a fate in education as in religion. Moreover, subject-matter never can be got into the child from without. Learning is active. It involves reaching out of the mind. It involves organic assimilation starting from within. Literally, we must take our stand with the child and our departure from him. It is he and not the subject-matter which determines both quality and quantity of learning.",
+          "zh": "另一派却说，不是这样。儿童是起点、中心，也是终点。他的发展和成长才是理想，也唯有成长提供标准。各门学科都要为儿童的成长服务，它们是工具，价值在于能否满足成长的需要。个性和品格比学科内容更重要。目标不是获得知识或信息，而是实现自我。得着整个知识世界，却失掉自我，在教育中和在宗教中一样是可怕的命运。何况，学科内容从来不能从外面塞进儿童心里。学习是主动发生的，包含心智向外探求，也包含从内部开始的有机吸收。说得直白一点，我们必须站在儿童这一边，从他出发。决定学习质量和数量的，是他，而不是学科内容。"
+        },
+        {
+          "original": "The only significant method is the method of the mind as it reaches out and assimilates. Subject-matter is but spiritual food, possible nutritive material. It cannot digest itself; it cannot of its own accord turn into bone and muscle and blood. The source of whatever is dead, mechanical, and formal in schools is found precisely in the subordination of the life and experience of the child to the curriculum. It is because of this that \"study\" has become a synonym for what is irksome, and a lesson identical with a task.",
+          "zh": "唯一有意义的方法，是心智向外探求并吸收的方式。学科内容不过是精神食粮，是可能提供营养的材料。它不能消化自己，不能自行变成骨骼、肌肉和血液。学校里一切僵死、机械、流于形式的东西，根源恰在让儿童的生活和经验从属于课程。正因为这样，“学习”才成了烦琐的代名词，一节课也就等同于一件苦差事。"
+        },
+        {
+          "original": "This fundamental opposition of child and curriculum set up by these two modes of doctrine can be duplicated in a series of other terms. \"Discipline\" is the watchword of those who magnify the course of study; \"interest\" that of those who blazon \"The Child\" upon their banner. The standpoint of the former is logical; that of the latter psychological. The first emphasizes the necessity of adequate training and scholarship on the part of the teacher; the latter that of need of sympathy with the child, and knowledge of his natural instincts. \"Guidance and control\" are the catchwords of one school; \"freedom and initiative\" of the other. Law is asserted here; spontaneity proclaimed there. The old, the conservation of what has been achieved in the pain and toil of the ages, is dear to the one; the new, change, progress, wins the affection of the other. Inertness and routine, chaos and anarchism, are accusations bandied back and forth. Neglect of the sacred authority of duty is charged by one side, only to be met by counter-charges of suppression of individuality through tyrannical despotism.",
+          "zh": "这两套教义造成的儿童与课程的根本对立，还能换成一系列别的说法。“训练”是那些推崇课程者的口号，“兴趣”则是那些高举“儿童”旗号者的口号。前者从逻辑出发，后者从心理出发。一方强调教师必须有充分的训练和学养，另一方强调要对儿童有同情心、了解其自然本能。“引导与控制”是一派的标语，“自由与主动”是另一派的标语。此处申明规律，彼处宣扬自发性。一派珍视旧事物，珍视保留历经辛劳才取得的成果；另一派钟情于新事物、变革与进步。彼此抛来的责难，是惰性和陈规，或是混乱和无政府状态。一方指责对方怠慢了义务的神圣权威，立刻招来另一方对专横统治、压抑个性的反驳。"
+        },
+        {
+          "original": "Such oppositions are rarely carried to their logical conclusion. Common-sense recoils at the extreme character of these results. They are left to theorists, while common-sense vibrates back and forward in a maze of inconsistent compromise. The need of getting theory and practical common-sense into closer connection suggests a return to our original thesis: that we have here conditions which are necessarily related to each other in the educative process, since this is precisely one of interaction and adjustment.",
+          "zh": "人们很少真把这类对立推到逻辑的尽头。常识一见这些极端的结果就退缩了，把它们留给理论家，自己却在种种不一致的折中方案之间来回摇摆。要让理论与实践中的常识贴得更紧，就该回到开头的主张：我们谈的是在教育过程中必然彼此关联的条件，因为教育恰恰是相互作用、彼此调适的过程。"
+        },
+        {
+          "original": "What, then, is the problem? It is just to get rid of the prejudicial notion that there is some gap in kind (as distinct from degree) between the child's experience and the various forms of subject-matter that make up the course of study. From the side of the child, it is a question of seeing how his experience already contains within itself elements—facts and truths—of just the same sort as those entering into the formulated study; and, what is of more importance, of how it contains within itself the attitudes, the motives, and the interests which have operated in developing and organizing the subject-matter to the plane which it now occupies. From the side of the studies, it is a question of interpreting them as outgrowths of forces operating in the child's life, and of discovering the steps that intervene between the child's present experience and their richer maturity.",
+          "zh": "那么，问题是什么？不过是要摒弃一个带有偏见的观念：儿童经验和构成课程的各种学科内容之间，有一道性质上的鸿沟，而不只是程度上的差别。从儿童这一端看，要看清他的经验里本来就包含与成形的学科同一类的因素，也就是事实和真理。更重要的是，要看清其中已经含有那些曾经推动学科内容发展、把它组织到今天这个层次的态度、动机和兴趣。从学科这一端看，则要把它们理解为儿童生活中已经在起作用的种种力量的生长结果，并找出儿童当前经验通往学科更丰富、更成熟形态的中间步骤。"
+        },
+        {
+          "original": "Abandon the notion of subject-matter as something fixed and ready-made in itself, outside the child's experience; cease thinking of the child's experience as also something hard and fast; see it as something fluent, embryonic, vital; and we realize that the child and the curriculum are simply two limits which define a single process. Just as two points define a straight line, so the present standpoint of the child and the facts and truths of studies define instruction. It is continuous reconstruction, moving from the child's present experience out into that represented by the organized bodies of truth that we call studies.",
+          "zh": "不要再把学科内容看成在儿童经验之外就早已固定、预先制好的东西，也不要再把儿童经验看成坚硬不变的东西。把儿童经验看成正在流动、萌芽、富有生命力的东西，我们就会发现，儿童与课程不过是界定同一过程的两个端点。正如两点确定一条直线，儿童此刻的立足点与学科中的事实和真理共同界定教学。教学是一种持续的重构，从儿童当下的经验走向那些有组织的真理体系所呈现的经验；这样的体系，我们称为学科。"
+        },
+        {
+          "original": "On the face of it, the various studies, arithmetic, geography, language, botany, etc., are themselves experience—they are that of the race. They embody the cumulative outcome of the efforts, the strivings, and the successes of the human race generation after generation. They present this, not as a mere accumulation, not as a miscellaneous heap of separate bits of experience, but in some organized and systematized way—that is, as reflectively formulated.",
+          "zh": "明明白白地说，算术、地理、语言、植物学等各门学科本身就是经验，是人类共同的经验。它们体现了人类一代又一代努力、奋斗与成功的累积成果。学科并不把成果摆成一堆各自分散的经验碎片，而是加以组织、梳理成系统，也就是经过反思后表述出来。"
+        },
+        {
+          "original": "Hence, the facts and truths that enter into the child's present experience, and those contained in the subject-matter of studies, are the initial and final terms of one reality. To oppose one to the other is to oppose the infancy and maturity of the same growing life; it is to set the moving tendency and the final result of the same process over against each other; it is to hold that the nature and the destiny of the child war with each other.",
+          "zh": "因此，儿童当前经验中的事实和真理，和各门学科内容所包含的事实和真理，是同一件实在的起点和终点。把它们对立起来，就像把同一生命的幼年与成熟对立起来，把同一过程正在发展的趋向与最后的结果彼此对立；这等于说儿童的天性竟同他最终能成为的样子打起仗来。"
+        },
+        {
+          "original": "If such be the case, the problem of the relation of the child and the curriculum presents itself in this guise: Of what use, educationally speaking, is it to be able to see the end in the beginning? How does it assist us in dealing with the early stages of growth to be able to anticipate its later phases? The studies, as we have agreed, represent the possibilities of development inherent in the child's immediate crude experience. But, after all, they are not parts of that present and immediate life. Why, then, or how, make account of them?",
+          "zh": "如果是这样，儿童和课程的关系就变成了这样一个问题：在教育上，能从开头看见终点有什么用？能预见成长的后期，怎样帮助我们处理它的早期？我们已同意，各门学科代表儿童当下尚未成熟的经验本来蕴含的发展可能。但毕竟，它们并不是儿童眼前生活的一部分。那又为什么要把它们考虑在内，或者该怎样考虑？"
+        },
+        {
+          "original": "Asking such a question suggests its own answer. To see the outcome is to know in what direction the present experience is moving, provided it move normally and soundly. The far-away point, which is of no significance to us simply as far away, becomes of huge importance the moment we take it as defining a present direction of movement. Taken in this way it is no remote and distant result to be achieved, but a guiding method in dealing with the present. The systematized and defined experience of the adult mind, in other words, is of value to us in interpreting the child's life as it immediately shows itself, and in passing on to guidance or direction.",
+          "zh": "这个问题一问出来，答案也就浮现了。能看到结果，就知道眼前的经验只要正常、健全地发展，正在朝哪里走。远处的一个点，单凭它离得远，对我们毫无意义；一旦用它来判明眼下前进的方向，它就变得十分重要。这时，它不是一个遥远、等着将来实现的结果，而成了处理眼下问题时的指引。换句话说，成人头脑中整理成系统、轮廓明确的经验，能帮助我们解读儿童生活当下的表现，并在此基础上进一步引导它。"
+        },
+        {
+          "original": "Let us look for a moment at these two ideas: interpretation and guidance. The child's present experience is in no way self-explanatory. It is not final, but transitional. It is nothing complete in itself, but just a sign or index of certain growth-tendencies. As long as we confine our gaze to what the child here and now puts forth, we are confused and misled. We cannot read its meaning. Extreme depreciations of the child morally and intellectually, and sentimental idealizations of him, have their root in a common fallacy. Both spring from taking stages of a growth or movement as something cut off and fixed. The first fails to see the promise contained in feelings and deeds which, taken by themselves, are uncompromising and repellent; the second fails to see that even the most pleasing and beautiful exhibitions are but signs, and that they begin to spoil and rot the moment they are treated as achievements.",
+          "zh": "先来看看这两个观念：解读与引导。儿童当下的经验绝不会自己说明自己的意义。它不是最终的，而是过渡的；它不是自成一体的成品，不过是某些成长趋向的迹象或指标。若只盯着儿童此时此刻表现出来的东西，我们就会困惑，也容易误判，看不懂它的含义。无论在道德和智力上极端贬低儿童，还是感情用事地把儿童理想化，都源于同一个错误：把成长或运动中的某一阶段孤立起来，当作固定的东西。前者看不到有些单看起来执拗、令人厌烦的感情和举动，其中还藏着希望；后者看不到哪怕最可爱、最漂亮的表现也只是迹象，一把它们当成已经完成的成就，它们就开始衰败。"
+        },
+        {
+          "original": "What we need is something which will enable us to interpret, to appraise, the elements in the child's present puttings forth and fallings away, his exhibitions of power and weakness, in the light of some larger growth-process in which they have their place. Only in this way can we discriminate. If we isolate the child's present inclinations, purposes, and experiences from the place they occupy and the part they have to perform in a developing experience, all stand upon the same level; all alike are equally good and equally bad. But in the movement of life different elements stand upon different planes of value. Some of the child's deeds are symptoms of a waning tendency; they are survivals in functioning of an organ which has done its part and is passing out of vital use. To give positive attention to such qualities is to arrest development upon a lower level. It is systematically to maintain a rudimentary phase of growth. Other activities are signs of a culminating power and interest; to them applies the maxim of striking while the iron is hot. As regards them, it is perhaps a matter of now or never. Selected, utilized, emphasized, they may mark a turning-point for good in the child's whole career; neglected, an opportunity goes, never to be recalled. Other acts and feelings are prophetic; they represent the dawning of flickering light that will shine steadily only in the far future. As regards them there is little at present to do but give them fair and full chance, waiting for the future for definite direction.",
+          "zh": "我们需要的是一种办法：把儿童现在显露的能力与退缩、强处与弱处，放回它们所属的更大成长过程加以解释和评价。只有这样才分辨得出差别。若把儿童当前的倾向、意图和经验，同它们在发展中所居的位置、所起的作用割裂开来，它们就全落在同一层面，既一样好，也一样坏。然而，在生命的进程里，不同成分有不同的价值。有的举动是某种倾向正在衰退的迹象，如同一个器官已经完成使命、正在退出实际运用，作用却还有所残存。主动鼓励这样的特点，就是让发展停在较低层次，有意维持一个初步阶段。另一些活动，则表明一种能力和兴趣正在达到高峰，正该趁热打铁。对它们来说，可能错过当下就再无机会。选准它们、利用并加以重视，也许能让儿童的整个人生走向一个良好的转折点；忽略它们，机会过去就再也回不来。还有些举动和感受预示着未来，像初现的微光，要到很久以后才会稳定地照耀。现在能做的不多，只要给它们充分、公平的机会，等待未来把方向变得更明确。"
+        },
+        {
+          "original": "Just as, upon the whole, it was the weakness of the \"old education\" that it made invidious comparisons between the immaturity of the child and the maturity of the adult, regarding the former as something to be got away from as soon as possible and as much as possible; so it is the danger of the \"new education\" that it regard the child's present powers and interests as something finally significant in themselves. In truth, his learnings and achievements are fluid and moving. They change from day to day and from hour to hour.",
+          "zh": "大体说来，“旧教育”的弱点，在于硬拿儿童的未成熟同成人的成熟相比，并把前者当成必须尽快、尽量摆脱的东西；同样，“新教育”的危险，在于把儿童当下的能力和兴趣本身看成已经具有终局意义的东西。其实，他学到的东西和取得的成就都在流动、发展，时时刻刻都在改变。"
+        },
+        {
+          "original": "It will do harm if child-study leave in the popular mind the impression that a child of a given age has a positive equipment of purposes and interests to be cultivated just as they stand. Interests in reality are but attitudes toward possible experiences; they are not achievements; their worth is in the leverage they afford, not in the accomplishment they represent. To take the phenomena presented at a given age as in any way self-explanatory or self-contained is inevitably to result in indulgence and spoiling. Any power, whether of child or adult, is indulged when it is taken on its given and present level in consciousness. Its genuine meaning is in the propulsion it affords toward a higher level. It is just something to do with. Appealing to the interest upon the present plane means excitation; it means playing with a power so as continually to stir it up without directing it toward definite achievement. Continuous initiation, continuous starting of activities that do not arrive, is, for all practical purposes, as bad as the continual repression of initiative in conformity with supposed interests of some more perfect thought or will. It is as if the child were forever tasting and never eating; always having his palate tickled upon the emotional side, but never getting the organic satisfaction that comes only with digestion of food and transformation of it into working power.",
+          "zh": "如果儿童研究让大众以为，某个年龄的儿童拥有一套既定的意图和兴趣，原封不动地培养它们就好，那将有害。兴趣其实只是面对某些可能经验的态度，不是已经取得的成就。它的价值在于能撬动什么，而不是它本身代表了何种成果。若认为某个年龄呈现的现象不证自明、可以独立成立，结果必然是放任和娇纵。无论对儿童还是成人，如果一种能力只在它当前的意识层面上受到关照，而不再向前，那便是纵容。这种能力真正的意义在于能推动人登上一个更高的层次；它是可以拿来做事的东西。如果只迎合现有层面的兴趣，那只是刺激，只是在玩弄一种能力，不断把它逗起来，却不引导它实现具体成果。不断引发、不断开启没有下文的活动，从实际效果看，与为了迎合某种自以为更完善的思想或意志而一直压抑主动性一样糟。这就好比让孩子一直尝味，从不真正吃东西；一直挑逗他的情绪味蕾，却得不到只有食物经消化、转化成活动力量之后才会有的切实满足。"
+        },
+        {
+          "original": "As against such a view, the subject-matter of science and history and art serves to reveal the real child to us. We do not know the meaning either of his tendencies or of his performances excepting as we take them as germinating seed, or opening bud, of some fruit to be borne. The whole world of visual nature is all too small an answer to the problem of the meaning of the child's instinct for light and form. The entire science of physics is none too much to interpret adequately to us what is involved in some simple demand of the child for explanation of some casual change that has attracted his attention. The art of Raphael or of Corot is none too much to enable us to value the impulses stirring in the child when he draws and daubs.",
+          "zh": "与这种看法相反，科学、历史和艺术的学科内容，能让我们看见真实的儿童。除非把他的倾向与表现看成正在萌发的种子或初绽的花苞，看见它们将来可能结出的果实，否则我们并不知道这些东西的意义。儿童本能地被光与形吸引，这意味着什么？整个肉眼可见的自然世界来作答，都不嫌大。某个偶然变化吸引了儿童的注意，他提出一个简单的求解要求，其中包含什么？用整门物理学来充分解释，也不算多。儿童涂画时内心生起的冲动有什么价值？即便借助拉斐尔或柯罗的艺术来理解，也不嫌多。"
+        },
+        {
+          "original": "So much for the use of the subject-matter in interpretation. Its further employment in direction or guidance is but an expansion of the same thought. To interpret the fact is to see it in its vital movement, to see it in its relation to growth. But to view it as a part of a normal growth is to secure the basis for guiding it. Guidance is not external imposition. *It is freeing the life-process for its own most adequate fulfilment.* What was said about disregard of the child's present experience because of its remoteness from mature experience; and of the sentimental idealization of the child's naïve caprices and performances, may be repeated here with slightly altered phrase. There are those who see no alternative between forcing the child from without, or leaving him entirely alone. Seeing no alternative, some choose one mode, some another. Both fall into the same fundamental error. Both fail to see that development is a definite process, having its own law which can be fulfilled only when adequate and normal conditions are provided. Really to interpret the child's present crude impulses in counting, measuring, and arranging things in rhythmic series involves mathematical scholarship—a knowledge of the mathematical formulae and relations which have, in the history of the race, grown out of just such crude beginnings. To see the whole history of development which intervenes between these two terms is simply to see what step the child needs to take just here and now; to what use he needs to put his blind impulse in order that it may get clarity and gain force.",
+          "zh": "以上谈的是用学科内容来解读；进一步把它用于指引或引导，不过是把同一个想法往前推。解读一个事实，就是看见它活生生的变化，看见它与成长的关系。把它看成正常成长的一部分，也就找到了引导的依据。引导不是从外面强加什么，*而是让生命过程自由地展开，使它自身尽可能充分地实现*。前面说过，有人因为儿童的当下经验离成熟经验尚远便忽略它，有人却一厢情愿地美化儿童天真的兴致和表现。稍换个说法，这里也适用。有些人认定，不从外面强迫孩子，就只能全然不管。既然看不见第三种办法，有人选这一种，有人选那一种。两者犯的是同一个根本错误：他们都看不到，发展是个有确定脉络的过程，自有其规律，而只有在正常而充分的条件下，这个规律才能实现。要真正解读儿童眼下那些刚萌生的数数、测量、把东西按节奏排成一串的冲动，需要数学上的知识，了解数学公式和关系如何在人类历史上从这种粗浅的起点逐渐发展出来。看清这两个端点之间的整个发展过程，也就看清了儿童此时此地需要迈哪一步，该把那股盲目的冲动用在何处，才能使它变得明确而有力量。"
+        },
+        {
+          "original": "If, once more, the \"old education\" tended to ignore the dynamic quality, the developing force inherent in the child's present experience, and therefore to assume that direction and control were just matters of arbitrarily putting the child in a given path and compelling him to walk there, the \"new education\" is in danger of taking the idea of development in altogether too formal and empty a way. The child is expected to \"develop\" this or that fact or truth out of his own mind. He is told to think things out, or work things out for himself, without being supplied any of the environing conditions which are requisite to start and guide thought. Nothing can be developed from nothing; nothing but the crude can be developed out of the crude—and this is what surely happens when we throw the child back upon his achieved self as a finality, and invite him to spin new truths of nature or of conduct out of that. It is certainly as futile to expect a child to evolve a universe out of his own mere mind as it is for a philosopher to attempt that task. Development does not mean just getting something out of the mind. It is a development of experience and into experience that is really wanted. And this is impossible save as just that educative medium is provided which will enable the powers and interests that have been selected as valuable to function. They must operate, and how they operate will depend almost entirely upon the stimuli which surround them and the material upon which they exercise themselves. The problem of direction is thus the problem of selecting appropriate stimuli for instincts and impulses which it is desired to employ in the gaining of new experience. What new experiences are desirable, and thus what stimuli are needed, it is impossible to tell except as there is some comprehension of the development which is aimed at; except, in a word, as the adult knowledge is drawn upon as revealing the possible career open to the child.",
+          "zh": "再说一次，如果“旧教育”往往忽视儿童当下经验的活力，以及它本身蕴含的发展动力，所以认定所谓引导和控制不过是任意把孩子放上一条指定的路，逼着他走下去，那么“新教育”则有把发展理解得太形式化、太空洞的危险。它期望孩子从自己的头脑里“发展”出这项或那项事实或真理；它叫孩子自己想、自己做，却不给他启动和引导思考所需的任何环境条件。无中不能生有；粗浅的起点，若只有它自己，也只能长出粗浅的东西。把孩子推回到他已经成为的自己，把那当作终局，再请他从里面抽丝般抽出有关自然或行为的新真理，结果必然如此。指望儿童只凭头脑演化出一个宇宙，和哲学家自己来试这份差事一样徒劳。发展并不只是从心智里挖出点什么。我们真正要的是经验本身的发展，以及由此进入新的经验。除非提供恰当的教育环境，使那些已被辨明为有价值的能力和兴趣能够发挥作用，否则这无从发生。它们必须有机会运作，而怎样运作，几乎完全取决于周围有哪些刺激，以及它们接触和作用于什么材料。这样一来，引导的问题，就是为那些希望用于获得新经验的本能和冲动，选择合适的刺激。什么样的新经验值得获得，因而需要哪些刺激？除非多少懂得我们要促成的是何种发展，或者一句话，除非借助成人已有的知识去看清儿童前方可能的发展历程，否则无从知道。"
+        },
+        {
+          "original": "It may be of use to distinguish and to relate to each other the logical and the psychological aspects of experience—the former standing for subject-matter in itself, the latter for it in relation to the child. A psychological statement of experience follows its actual growth; it is historic; it notes steps actually taken, the uncertain and tortuous, as well as the efficient and successful. The logical point of view, on the other hand, assumes that the development has reached a certain positive stage of fulfilment. It neglects the process and considers the outcome. It summarizes and arranges, and thus separates the achieved results from the actual steps by which they were forthcoming in the first instance. We may compare the difference between the logical and the psychological to the difference between the notes which an explorer makes in a new country, blazing a trail and finding his way along as best he may, and the finished map that is constructed after the country has been thoroughly explored. The two are mutually dependent. Without the more or less accidental and devious paths traced by the explorer there would be no facts which could be utilized in the making of the complete and related chart. But no one would get the benefit of the explorer's trip if it was not compared and checked up with similar wanderings undertaken by others; unless the new geographical facts learned, the streams crossed, the mountains climbed, etc., were viewed, not as mere incidents in the journey of the particular traveler, but (quite apart from the individual explorer's life) in relation to other similar facts already known. The map orders individual experiences, connecting them with one another irrespective of the local and temporal circumstances and accidents of their original discovery.",
+          "zh": "可以区分经验的逻辑面与心理面，再看看它们的联系：前者指学科内容本身，后者指学科内容与儿童的关系。从心理上描述经验，要跟随它实际的生长过程；这种描述带有历史性，记录人真正迈过的步子，包括不确定、曲曲折折的，也包括妥当而成功的。逻辑的视角则假定发展已经到了某个明确的完成阶段，略去过程，专看结果。它概括、编排，把已经得到的成果，同最初取得成果时实际走过的步骤分开。逻辑和心理的分别，好比探险者在陌生地方一边开路、尽力找方向时随手记下的笔记，与在那个地方彻底考察后绘成的地图。二者相互依存。没有探险者走过的、或多或少偶然曲折的路线，就拿不到可用来绘制一份完整、相互贯通的图表的事实。但如果不拿他的旅程同别人类似的跋涉相互对照、核实，别人也无法从这趟旅程受益。新知道的地理事实、渡过的河流、爬过的山等等，不能只看成某个旅行者一路碰上的事，而要把它们从探险者个人的经历中抽出来，同已知的其他同类事实联系起来。地图将各人的经验安排起来、彼此相连，不受最初发现它们的时间、地点和偶然遭际所限。"
+        },
+        {
+          "original": "Of what use is this formulated statement of experience? Of what use is the map?",
+          "zh": "这种整理成形的经验陈述有什么用？地图有什么用？"
+        },
+        {
+          "original": "Well, we may first tell what the map is not. The map is not a substitute for a personal experience. The map does not take the place of an actual journey. The logically formulated material of a science or branch of learning, of a study, is no substitute for the having of individual experiences. The mathematical formula for a falling body does not take the place of personal contact and immediate individual experience with the falling thing. But the map, a summary, an arranged and orderly view of previous experiences, serves as a guide to future experience; it gives direction; it facilitates control; it economizes effort, preventing useless wandering, and pointing out the paths which lead most quickly and most certainly to a desired result. Through the map every new traveler may get for his own journey the benefits of the results of others' explorations without the waste of energy and loss of time involved in their wanderings—wanderings which he himself would be obliged to repeat were it not for just the assistance of the objective and generalized record of their performances. That which we call a science or study puts the net product of past experience in the form which makes it most available for the future. It represents a capitalization which may at once be turned to interest. It economizes the workings of the mind in every way. Memory is less taxed because the facts are grouped together about some common principle, instead of being connected solely with the varying incidents of their original discovery. Observation is assisted; we know what to look for and where to look. It is the difference between looking for a needle in a haystack, and searching for a given paper in a well-arranged cabinet. Reasoning is directed, because there is a certain general path or line laid out along which ideas naturally march, instead of moving from one chance association to another.",
+          "zh": "先说地图不是什么。地图代替不了亲身经历，也代替不了真的走一趟。任何一门科学、知识分支或学科中按逻辑整理好的材料，都不能代替个人去获得经验。描述物体下落的数学公式，代替不了人去接触那个下落的东西、直接体会它。但地图作为过去经验的概括，是一幅安排妥当、有秩序的总览，可以指引未来的经验。它指示方向，便于控制进程，节约力气，让人少走无用的路，指出哪些路能最快、最稳妥地到达想去的地方。凭着地图，每个新出发的旅行者都能在自己的路上受惠于别人的探索成果，不必再花他们在绕路时耗去的时间与力气。如果没有那份把他人成果客观记下并加以归纳的记录，他就得亲自把那些弯路再走一遍。所谓科学或学科，就是把过去经验的净成果变成未来最用得上的形式，如同把它积成可以立刻生息的本金。它从各方面节约心力。事实被归到共同的原则之下，不再只和最初发现它们的不同遭际相连，记忆的负担就轻了。观察也得到帮助，我们知道要看什么、去哪里看。这好比在草堆里找针，和在井井有条的档案柜里找一份文件的区别。推理也有了方向，因为有一条大致的路线已经铺好，想法能顺势沿它前进，不再只从一个偶然的联想跳到另一个。"
+        },
+        {
+          "original": "There is, then, nothing final about a logical rendering of experience. Its value is not contained in itself; its significance is that of standpoint, outlook, method. It intervenes between the more casual, tentative, and roundabout experiences of the past, and more controlled and orderly experiences of the future. It gives past experience in that net form which renders it most available and most significant, most fecund for future experience. The abstractions, generalizations, and classifications which it introduces all have prospective meaning.",
+          "zh": "因此，以逻辑形式表述经验，并不意味着给经验画上了句号。价值不在这种表述本身，而在于它提供了立场、眼光与方法；它介于过去较为偶然、试探、曲折的经验，与未来更有控制、更有条理的经验之间。它把过去经验提炼出来，让未来最能用得上它，让它发挥最多的意义、结出更多果实。由它引入的抽象、概括和分类，都朝着未来才有意义。"
+        },
+        {
+          "original": "The formulated result is then not to be opposed to the process of growth. The logical is not set over against the psychological. The surveyed and arranged result occupies a critical position in the process of growth. It marks a turning-point. It shows how we may get the benefit of past effort in controlling future endeavor. In the largest sense the logical standpoint is itself psychological; it has its meaning as a point in the development of experience, and its justification is in its functioning in the future growth which it insures.",
+          "zh": "所以，整理成形的结果不该与成长过程相对立，逻辑也不该与心理相对立。经过审视和编排的结果在成长过程中处于关键的位置，标出了一个转折点。它告诉我们怎样用上过去的努力，以更好地把握未来的尝试。在最宽广的意义上，逻辑立场本身就具有心理意义；它是经验发展中的一个点，之所以说得通，在于它能在由它保证的后续成长中发挥作用。"
+        },
+        {
+          "original": "Hence the need of reinstating into experience the subject-matter of the studies, or branches of learning. It must be restored to the experience from which it has been abstracted. It needs to be *psychologized*; turned over, translated into the immediate and individual experiencing within which it has its origin and significance.",
+          "zh": "因此，要把各门学科或知识分支的学科内容放回经验里，把它们还给当初从中抽象出来的经验。也就是说，要把它*心理化*：转过来看，把它翻译成直接的、个人亲历的体验；它在那里发源，也在那里获得意义。"
+        },
+        {
+          "original": "Every study or subject thus has two aspects: one for the scientist as a scientist; the other for the teacher as a teacher. These two aspects are in no sense opposed or conflicting. But neither are they immediately identical. For the scientist, the subject-matter represents simply a given body of truth to be employed in locating new problems, instituting new researches, and carrying them through to a verified outcome. To him the subject-matter of the science is self-contained. He refers various portions of it to each other; he connects new facts with it. He is not, as a scientist, called upon to travel outside its particular bounds; if he does, it is only to get more facts of the same general sort. The problem of the teacher is a different one. As a teacher he is not concerned with adding new facts to the science he teaches; in propounding new hypotheses or in verifying them. He is concerned with the subject-matter of the science as *representing a given stage and phase of the development of experience*. His problem is that of inducing a vital and personal experiencing. Hence, what concerns him, as teacher, is the ways in which that subject may become a part of experience; what there is in the child's present that is usable with reference to it; how such elements are to be used; how his own knowledge of the subject-matter may assist in interpreting the child's needs and doings, and determine the medium in which the child should be placed in order that his growth may be properly directed. He is concerned, not with the subject-matter as such, but with the subject-matter as a related factor in a total and growing experience. Thus to see it is to psychologize it.",
+          "zh": "所以，每一门学科都有两面：一面对着作为科学家的科学家，另一面对着作为教师的教师。两面并不相反或冲突，但也不是直接就等同。对科学家而言，学科内容就是一套既定的真理，可以用来寻找新的问题、开展新的研究，并使研究得到可核验的结果。对他来说，这门科学的内容自成体系。他把其中各部分相互关联，再把新的事实接上去。以科学家的身份，他无须走出这个领域特有的边界；即便走出去，也只是获取更多同类的事实。教师面对的却是另一回事。作为教师，他不以给自己所教的科学添加新事实为任务，也不以提出或检验新假设为任务。他关心的是学科内容*代表经验发展中的某一个阶段、某一种形态*。他要解决的是怎样促成活生生的个人体验。因此，教师关心的是：这门学科怎样成为经验的一部分，儿童现在有哪些东西可以为此利用，要怎样利用，他对学科内容的了解怎样帮助自己解读儿童的需要和活动，又怎样借此决定给儿童什么样的环境，使成长得到恰当的引导。他关心的不是学科内容本身，而是它作为一个相关因素，怎样嵌在完整、不断增长的经验之中。这样来看它，就是把它心理化。"
+        },
+        {
+          "original": "It is the failure to keep in mind the double aspect of subject-matter which causes the curriculum and child to be set over against each other as described in our early pages. The subject-matter, just as it is for the scientist, has no direct relationship to the child's present experience. It stands outside of it. The danger here is not a merely theoretical one. We are practically threatened on all sides. Textbook and teacher vie with each other in presenting to the child the subject-matter as it stands to the specialist. Such modification and revision as it undergoes are a mere elimination of certain scientific difficulties, and the general reduction to a lower intellectual level. The material is not translated into life-terms, but is directly offered as a substitute for, or an external annex to, the child's present life.",
+          "zh": "我们在开头说的课程和儿童被摆在对立面，原因就在于忘了学科内容的这两个方面。学科内容若只是照科学家眼里的样子来看，与儿童当前的经验没有直接联系，处在他的经验之外。由此而来的危险不只在理论上；现实中我们四面都受到它的威胁。教科书和教师竞相把专家眼里的现成内容照原样呈现给儿童。即便有所修改，也不过是去掉某些科学上的难点，把总体的思维要求放低。材料没有被转化为生活中的东西，而是直接交给孩子，拿来代替他的当下生活，或者硬附加在外面。"
+        },
+        {
+          "original": "Three typical evils result: In the first place, the lack of any organic connection with what the child has already seen and felt and loved makes the material purely formal and symbolic. There is a sense in which it is impossible to value too highly the formal and the symbolic. The genuine form, the real symbol, serve as methods in the holding and discovery of truth. They are tools by which the individual pushes out most surely and widely into unexplored areas. They are means by which he brings to bear whatever of reality he has succeeded in gaining in past searchings. But this happens only when the symbol really symbolizes—when it stands for and sums up in shorthand actual experiences which the individual has already gone through. A symbol which is induced from without, which has not been led up to in preliminary activities, is, as we say, a *bare* or *mere* symbol; it is dead and barren. Now, any fact, whether of arithmetic, or geography, or grammar, which is not led up to and into out of something which has previously occupied a significant position in the child's life for its own sake, is forced into this position. It is not a reality, but just the sign of a reality which *might* be experienced if certain conditions were fulfilled. But the abrupt presentation of the fact as something known by others, and requiring only to be studied and learned by the child, rules out such conditions of fulfilment. It condemns the fact to be a hieroglyph: it would mean something if one only had the key. The clue being lacking, it remains an idle curiosity, to fret and obstruct the mind, a dead weight to burden it.",
+          "zh": "这样会带来三种典型的弊病。第一，与儿童已经见过、感受过、喜爱过的东西没有自然的联系，材料便成了纯粹的形式和符号。从某种意义上说，再怎样重视形式和符号也不为过。真正的形式、真正的符号，是用来把握和发现真理的办法。它们是工具，个体凭借它们能最稳妥、最广泛地探向未知领域，也能把以往探索取得的真知用到眼前。但前提是符号确实起着象征的作用，能代表并简要概括这个人已经亲历过的经验。一个从外面引入、先前没有活动铺垫的符号，只是所谓*空空的*或*徒有其表的*符号，死板而毫无生气。无论是算术、地理还是语法中的事实，如果不是从一件曾在儿童生活中凭自身便有重要意义的事物顺势引出，便会落到这个境地。它不是实在，只是某种实在的标记；要是一些条件得以满足，孩子本来*可能*亲历那种实在。但若突兀地把这个事实作为别人已经知道的东西交给儿童，只要求他学习和记住，就排除了实现这些条件的可能。于是，事实注定成了一个象形谜符：如果手里有解读的钥匙，它原本可能有意义。没有线索，它就只剩一点无用的稀奇，烦扰、阻塞心智，成了沉甸甸的累赘。"
+        },
+        {
+          "original": "The second evil in this external presentation is lack of motivation. There are not only no facts or truths which have been previously felt as such with which to appropriate and assimilate the new, but there is no craving, no need, no demand. When the subject-matter has been psychologized, that is, viewed as an out-growth of present tendencies and activities, it is easy to locate in the present some obstacle, intellectual, practical, or ethical, which can be handled more adequately if the truth in question be mastered. This need supplies motive for the learning. An end which is the child's own carries him on to possess the means of its accomplishment. But when material is directly supplied in the form of a lesson to be learned as a lesson, the connecting links of need and aim are conspicuous for their absence. What we mean by the mechanical and dead in instruction is a result of this lack of motivation. The organic and vital mean interaction—they mean play of mental demand and material supply.",
+          "zh": "这种由外面灌进来的呈现方式，第二个弊病是缺乏动机。儿童不但没有已经切实感受到的事实或真理可用来理解和吸收新的东西，而且没有渴望、需要和求索。如果把学科内容心理化，也就是看作当前倾向和活动发展的结果，便很容易在现状中找出某种求知、实践或伦理上的障碍，而掌握这里有关的真理，就能更好地处理它。这样的需要给了学习以动机。一个属于儿童自己的目标，会推动他去获得实现目标的手段。但若把材料作为非学不可的一课直接交给他，仅仅因为那是一课便要求他学，那么连接材料、需要和目的的环节便明显缺失了。所谓教学的机械和僵死，正是缺乏动机所致；有机而有活力的教学意味着相互作用，意味着心智所求与材料所给能够彼此呼应。"
+        },
+        {
+          "original": "The third evil is that even the most scientific matter, arranged in most logical fashion, loses this quality, when presented in external, ready-made fashion, by the time it gets to the child. It has to undergo some modification in order to shut out some phases too hard to grasp, and to reduce some of the attendant difficulties. What happens? Those things which are most significant to the scientific man, and most valuable in the logic of actual inquiry and classification, drop out. The really thought-provoking character is obscured, and the organizing function disappears. Or, as we commonly say, the child's reasoning powers, the faculty of abstraction and generalization, are not adequately developed. So the subject-matter is evacuated of its logical value, and, though it is what it is only from the logical standpoint, is presented as stuff only for \"memory.\" This is the contradiction: the child gets the advantage neither of the adult logical formulation, nor of his own native competencies of apprehension and response. Hence the logic of the child is hampered and mortified, and we are almost fortunate if he does not get actual non-science, flat and common-place residua of what was gaining scientific vitality a generation or two ago—degenerate reminiscence of what someone else once formulated on the basis of the experience that some further person had, once upon a time, experienced.",
+          "zh": "第三个弊病是，哪怕材料再科学、编排再有逻辑，只要是从外面以现成的方式拿来，它到儿童面前时就已失去这种品质。材料必须动一动，屏蔽过于难懂的部分，减少随之而来的一些困难。结果呢？那些对科学家最具意义、在实际探索与分类的逻辑中最有价值的东西，恰好被滤掉了。内容真正引人思考的性质被遮蔽，组织事实的作用消失。用常见的说法，儿童的推理能力以及抽象、概括的能力，得不到充分发展。学科内容的逻辑价值就这样被抽空。虽然它只有从逻辑上看才成其为这样的内容，到头来却被当作供人“记忆”的材料交给孩子。这就矛盾了：儿童既没有享到成人把材料按逻辑组织起来的好处，自己的领会与应答能力也没有用上。于是，儿童自身的思维逻辑受阻、受损。只要最后没让他得到货真价实的非科学，几乎就算幸运了：那是上一两代曾经刚显出科学活力的东西留下的乏味、平庸残渣，是某个更早的人在某时体验过、另有人据此整理过的东西，如今剩下一点变了样的模糊回声。"
+        },
+        {
+          "original": "The train of evils does not cease. It is all too common for opposed erroneous theories to play straight into each other's hands. Psychological considerations may be slurred or shoved one side; they cannot be crowded out. Put out of the door, they come back through the window. Somehow and somewhere motive must be appealed to, connection must be established between the mind and its material. There is no question of getting along without this bond of connection; the only question is whether it be such as grows out of the material itself in relation to the mind, or be imported and hitched on from some outside source. If the subject-matter of the lessons be such as to have an appropriate place within the expanding consciousness of the child, if it grows out of his own past doings, thinkings, and sufferings, and grows into application in further achievements and receptivities, then no device or trick of method has to be resorted to in order to enlist \"interest.\" The psychologized *is* of interest—that is, it is placed in the whole of conscious life so that it shares the worth of that life. But the externally presented material, conceived and generated in standpoints and attitudes remote from the child, and developed in motives alien to him, has no such place of its own. Hence the recourse to adventitious leverage to push it in, to factitious drill to drive it in, to artificial bribe to lure it in.",
+          "zh": "弊病还不止于此。对立而错误的两种理论，常常恰好帮了对方的忙。心理方面的考虑可以含糊带过，可以推到一边，却不能彻底挤掉；从门口赶出去，它还会从窗户回来。总得在某时某处调动动机，总得把心智和它要面对的材料接起来。问题不在于能不能没有这层联系，而在于它是从材料与心智的关系中自然长成，还是从别处搬来硬接上去。如果课堂的学科内容在儿童不断扩展的意识中有适当的位置，从他过去的所行、所想、所承受中长出来，又能在今后取得进一步成果或接受新事物时用上，那么就不必借助什么招法或技巧去争取他的“兴趣”。心理化的材料*本身就有*趣味，也就是说，它置身于整个有意识的生活之中，因而分享了这种生活的价值。但从外面递过来的材料，不仅在儿童够不着的立场和态度中构思、形成，发展的动机也和他不相干，在他的生活中就没有自己的位置。于是只好临时找个外在的把手把它往里推，靠人为操练把它往里赶，或拿人为的好处把它诱进去。"
+        },
+        {
+          "original": "Three aspects of this recourse to outside ways for giving the subject-matter some psychological meaning may be worth mentioning. Familiarity breeds contempt, but it also breeds something like affection. We get used to the chains we wear, and we miss them when removed. 'Tis an old story that through custom we finally embrace what at first wore a hideous mien. Unpleasant, because meaningless, activities may get agreeable if long enough persisted in. *It is possible for the mind to develop interest in a routine or mechanical procedure if conditions are continually supplied which demand that mode of operation and preclude any other sort.* I frequently hear dulling devices and empty exercises defended and extolled because \"the children take such an 'interest' in them.\" Yes, that is the worst of it; the mind, shut out from worthy employ and missing the taste of adequate performance, comes down to the level of that which is left to it to know and do, and perforce takes an interest in a cabined and cramped experience. To find satisfaction in its own exercise is the normal law of mind, and if large and meaningful business for the mind be denied, it tries to content itself with the formal movements that remain to it—and too often succeeds, save in those cases of more intense activity which cannot accommodate themselves, and that make up the unruly and *declassé* of our school product. An interest in the formal apprehension of symbols and in their memorized reproduction becomes in many pupils a substitute for the original and vital interest in reality; and all because, the subject-matter of the course of study being out of relation to the concrete mind of the individual, some substitute bond to hold it in some kind of working relation to the mind must be discovered and elaborated.",
+          "zh": "借外在办法给学科内容添一点心理意义，有三种做法值得说。熟悉会让人轻视，也会生出近乎喜爱的东西。身上的锁链戴久了会习惯，取下来反倒会想念。习以为常之后，起初面目可憎的事，最后也会被人欣然接受，这早是老故事了。没有意义、因而不快的活动，若坚持得够久，也可能变得让人乐意做。*如果给心智的条件总是要求按某套例行或机械程序行事，而且排除其他路子，它可能对那套程序产生兴趣。*我常听到有人为让人迟钝的办法、空洞的练习辩护，大加赞扬，说“孩子们对这些多有‘兴趣’啊”。不错，这才是最坏的地方。心智没有机会从事值得做的事，也尝不到能力充分发挥的滋味，便跌到剩给它知道和做的那个水平，只好对这种局促、狭窄的经验产生兴趣。从自身的活动中得到满足，本是心智的正常规律；不给它宽广而有意义的工作，它就会勉强拿仅剩的形式动作来满足自己，而且太常成功了。例外是一些活动欲很强、无法适应这套办法的学生，他们成了学校产物里所谓不服管束、被排挤的一群。对不少学生来说，形式上认出符号并靠记忆把它复现的兴趣，成了原本鲜活的、面向现实的兴趣的替身。究其缘由，课程内容同具体个人的心智脱节，只得另找并培植一些替代的纽带，好让课程和心智保持某种能运作的联系。"
+        },
+        {
+          "original": "The second substitute for living motivation in the subject-matter is that of contrast-effects; the material of the lesson is rendered interesting, if not in itself, at least in contrast with some alternative experience. To learn the lesson is more interesting than to take a scolding, be held up to general ridicule, stay after school, receive degradingly low marks, or fail to be promoted. And very much of what goes by the name of \"discipline,\" and prides itself upon opposing the doctrines of a soft pedagogy and upon upholding the banner of effort and duty, is nothing more or less than just this appeal to \"interest\" in its obverse aspect—to fear, to dislike of various kinds of physical, social, and personal pain. The subject-matter does not appeal; it cannot appeal; it lacks origin and bearing in a growing experience. So the appeal is to the thousand and one outside and irrelevant agencies which may serve to throw, by sheer rebuff and rebound, the mind back upon the material from which it is constantly wandering.",
+          "zh": "代替学科内容中活的动机的第二种办法，是制造对比：课堂材料本身不一定有趣，至少跟另一种可能的经历比起来，它比较有趣。学这一课，比挨骂、被众人嘲笑、放学后被留下、拿难堪的低分，或者升不了级，更有吸引力。许多号称“纪律”的做法，自诩反对温和教育的主张，高举努力和义务的旗子，其实恰是让“兴趣”以反面形式发挥作用，通过恐惧，通过人对各种身体、社会及个人痛苦的厌恶来驱动。学科内容不吸引人，也不可能有吸引力，因为它不是从成长中的经验生出来的，也无助于这种经验。于是诉诸种种外在而不相干的手段，只求用反弹的力气，把老往外跑的心思弹回材料上。"
+        },
+        {
+          "original": "Human nature being what it is, however, it tends to seek its motivation in the agreeable rather than in the disagreeable, in direct pleasure rather than in alternative pain. And so has come up the modern theory and practice of the \"interesting,\" in the false sense of that term. The material is still left; so far as its own characteristics are concerned, just material externally selected and formulated. It is still just so much geography and arithmetic and grammar study; not so much potentiality of child-experience with regard to language, earth, and numbered and measured reality. Hence the difficulty of bringing the mind to bear upon it; hence its repulsiveness; the tendency for attention to wander; for other acts and images to crowd in and expel the lesson. The legitimate way out is to transform the material; to psychologize it—that is, once more, to take it and to develop it within the range and scope of the child's life. But it is easier and simpler to leave it as it is, and then by trick of method to *arouse* interest, to *make* it *interesting*; to cover it with sugar-coating; to conceal its barrenness by intermediate and unrelated material; and finally, as it were, to get the child to swallow and digest the unpalatable morsel while he is enjoying tasting something quite different. But alas for the analogy! Mental assimilation is a matter of consciousness; and if the attention has not been playing upon the actual material, that has not been apprehended, nor worked into faculty.",
+          "zh": "然而，人性如此，通常会在愉快而不是不快中找动机，会在直接的快乐而不是另一种痛苦中找动力。于是，形成了现代关于“有趣”的理论和做法，却是这个词的错误用法。就材料自身的性质来说，它依旧是从外面选取、从外面定型的材料，仍只是这么多地理、算术和语法，没有变成儿童体验语言、大地以及可计数、可测量之实在的可能。于是心智难以集中到它上面，觉得它讨厌，注意力游移，别的活动和形象纷纷挤进来，把这一课挤出去。正当的出路是变换材料本身，将它心理化，也就是再说一次，把它放在儿童生活的范围内发展。但让材料原样不动，只用方法上的花招来*唤起*兴趣，*把它弄得有趣*，要容易也简单得多：包上一层糖衣，用夹在中间、不相干的东西遮住它的贫瘠，仿佛趁孩子津津有味地尝着另一种东西，便能叫他把眼前难以下咽的一口吞下、消化。可惜这个比喻行不通！心智的吸收是有意识的活动；注意力若从未真正用在材料上，材料就不会被领会，也不会化为能力。"
+        },
+        {
+          "original": "How, then, stands the case of Child *vs.* Curriculum? What shall the verdict be? The radical fallacy in the original pleadings with which we set out is the supposition that we have no choice save either to leave the child to his own unguided spontaneity or to inspire direction upon him from without. Action is response; it is adaptation, adjustment. There is no such thing as sheer self-activity possible—because all activity takes place in a medium, in a situation, and with reference to its conditions. But, again, no such thing as imposition of truth from without, as insertion of truth from without, is possible. All depends upon the activity which the mind itself undergoes in responding to what is presented from without. Now, the value of the formulated wealth of knowledge that makes up the course of study is that it may enable the educator to *determine the environment of the child*, and thus by indirection to direct. Its primary value, its primary indication, is for the teacher, not for the child. It says to the teacher: Such and such are the capacities, the fulfilments, in truth and beauty and behavior, open to these children. Now see to it that day by day the conditions are such that *their own activities* move inevitably in this direction, toward such culmination of themselves. Let the child's nature fulfil its own destiny, revealed to you in whatever of science and art and industry the world now holds as its own.",
+          "zh": "那么，儿童*对阵*课程这桩案子，现在到了什么地步？该怎样判决？我们开头描述的双方主张有一个根本的谬误：认为我们别无选择，要么任由儿童自己毫无引导地随本性行动，要么把方向从外面灌输给他。行动是回应，是适应和调适。不存在纯然由自身发起、与环境毫不相干的活动，因为一切活动都发生在某种环境、某个处境中，并同相应条件有关系。但同样，真理也无法从外面强加或塞进去。一切取决于心智回应外界所呈现的东西时，它自己经历的活动。课程中那丰富又组织成形的知识，其价值在于能让教育者*决定儿童所处的环境*，从而间接地加以引导。课程知识首先是为教师指路，而不是为儿童。它对教师说：这些孩子在真理、美与行为方面，可以发展出这样的能力，达到这样的成果。那就请你每天给出恰当的条件，使*孩子们自己的活动*自然而必然地朝这个方向前进，走向这样的自我完成。让儿童的天性沿它自身的去向实现自己；当今世界掌握的科学、艺术和实业，会为你显出那条可能的路。"
+        },
+        {
+          "original": "The case is of Child. It is his present powers which are to assert themselves; his present capacities which are to be exercised; his present attitudes which are to be realized. But save as the teacher knows, knows wisely and thoroughly, the race-expression which is embodied in that thing we call the Curriculum, the teacher knows neither what the present power, capacity, or attitude is, nor yet how it is to be asserted, exercised, and realized.",
+          "zh": "这桩案子说的是儿童。要表现出来的，是他当下的力量；要得到运用的，是他当下的能力；要落实的，是他当下的态度。但教师若不深入、明智地理解凝聚于所谓课程中的人类共同经验，就既不知道儿童眼下的力量、能力和态度到底是什么，也不知道怎样让它们表现、得到运用并落到实处。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-state-of-long-term-expectation",
+    "title": "长期预期的状态：你在判断资产值多少，还是在猜别人会出多少钱？",
+    "original": "The State of Long-Term Expectation",
+    "date": "2026-12-13T16:00:00+08:00",
+    "byline": "约翰·梅纳德·凯恩斯（John Maynard Keynes） · 《就业、利息和货币通论》第 12 章 · 1936 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（特拉莫大学存档，完整章节 PDF）",
+        "url": "https://www.unite.it/UniTE/Engine/RAServeFile.php/f/File_Prof/MALAVOLTA_1250/Keynes_L0.pdf"
+      }
+    ],
+    "topics": [
+      "经济思想",
+      "长期投资",
+      "不确定性"
+    ],
+    "summary": "未来难以可靠预测时，投资者可能沿用现行判断，并试着预判别人接下来会怎么看。凯恩斯借报纸选美竞赛说明这种逐层猜测。个人可以卖出持股，但工厂本身不会因此从整个社会的长期投入中消失。流动性易于吸引参与者，也可能让他们更在意眼前意见和价格。",
+    "caveat": "短期预期影响价格，不表示价格完全无用，更不表示反着做必然正确。这一章不是投资建议。",
+    "quickread": "把报纸选美和流动性两段放在一起读，留意作者分别在谈个人头寸与社会投入。",
+    "application": "区分产品发布时的围观与真实需要发生时的再次使用，分别记录获得注意和长期价值的证据。"
+  },
+  {
+    "slug": "being-glue",
+    "title": "做团队的「胶水」：项目离不开你，为什么晋升时却看不见你？",
+    "original": "Being Glue",
+    "date": "2026-12-13T18:00:00+08:00",
+    "byline": "Tanya Reilly · No Idea Blog · 改写自 2019 年演讲 · 约 20–28 分钟",
+    "links": [
+      {
+        "label": "读原文（作者的完整图文稿）",
+        "url": "https://www.noidea.dog/glue"
+      }
+    ],
+    "topics": [
+      "职业发展",
+      "组织协作",
+      "绩效评价"
+    ],
+    "summary": "Reilly 用一个合成故事说明，协调团队、补交接、提前排除障碍，能让项目少出问题，却未必会被记入工程岗位的晋升证据。如果团队总把这种工作留给同一位能者，项目可能更顺畅，此人却会缺少受到认可的实践机会。作者建议明确、分担必要的协调，并认可其结果。",
+    "caveat": "故事不是晋升结果的因果研究。对不同组织与岗位，受到重视的工作并不相同；协调也可以是岗位的核心产出。",
+    "quickread": "跟着故事看一次项目成功与评价落差，再看作者如何建议重新分配必要工作。",
+    "application": "复盘时说清某项协调使谁能够做出哪项决定，再问团队以后怎样共同承担并认可这种工作。"
+  },
+  {
+    "slug": "upwelling-collaborative-writing",
+    "title": "Upwelling：协作写作里，「一起改」不等于「立刻改正文」",
+    "original": "Upwelling: Combining real-time collaboration with version control for writers",
+    "date": "2026-12-13T20:00:00+08:00",
+    "byline": "Karissa Rae McKelvey、Scott Jenson、Eileen Wagner、Blaine Cook、Martin Kleppmann · Ink & Switch · 2023 · 约 45–55 分钟",
+    "links": [
+      {
+        "label": "读原文（英文）",
+        "url": "https://www.inkandswitch.com/upwelling/"
+      }
+    ],
+    "topics": [
+      "协作设计",
+      "编辑工具",
+      "版本管理"
+    ],
+    "summary": "有的写作者会先复制稿件，避免被同事盯着起草，却因此多出需要比对的版本。Upwelling 把私人起草、在草稿里实时共编、把一整组修改并入主文分开。一次通篇改术语可以作为一个单元审阅，不必逐个处理几十条修改。",
+    "caveat": "自动合并可能留下语义冲突，例如一人在新段用了另一人正全篇替换的旧术语。原型没有强制串行合并，并不保证两次并入同时发生时最终文档等于审过的草稿。",
+    "quickread": "先读分歧与收敛，再读如何在并入前把草稿与主正文对齐。",
+    "application": "把同一条产品承诺在新手引导、设置和商店文案中的改动放在一起审；标点和错字另成一组。"
+  },
+  {
+    "slug": "a-piece-of-chalk",
+    "title": "一块白粉笔：白色不是没有颜色",
+    "original": "A Piece of Chalk",
+    "date": "2026-12-13T22:00:00+08:00",
+    "byline": "G. K. Chesterton · 《Tremendous Trifles》 · 1909 年结集 · 约 8–10 分钟",
+    "links": [
+      {
+        "label": "读原文（英文，直达本篇）",
+        "url": "https://www.gutenberg.org/files/8092/8092-h/8092-h.htm#link2H_4_0003"
+      }
+    ],
+    "topics": [
+      "文学随笔",
+      "设计观察",
+      "伦理"
+    ],
+    "summary": "切斯特顿在苏塞克斯拿棕色包装纸作画。不把白色画上去，纸上就不会有它。他将这件事比作仁慈：仁慈不仅是没有残忍，也可以是能被人感受到的主动行为。当他为忘带粉笔懊恼时，他其实一直坐在白垩山丘上。掰下的白垩没买来的粉笔顺手，却已经足以画出亮色。",
+    "caveat": "比喻能区分不添坏处与带来好处，但不能决定何时该行动；克制也可能是一种照顾。关于宗教与美德的解释是作者的立场。",
+    "quickread": "留意棕纸、画出来的白，与找到白垩这三个画面如何接到一起。",
+    "application": "在深色画布比较弱化其他对象与给选中对象加一条亮边。请新人先不点击，预测下一步删除会影响哪个对象。",
+    "body": {
+      "language": "en",
+      "rights": "切斯特顿原作于 1909 年收入《Tremendous Trifles》，Project Gutenberg 将该书标注为美国公有领域。此处为作者正文及逐段新译。",
+      "rights_url": "https://www.gutenberg.org/ebooks/8092",
+      "blocks": [
+        {
+          "original": "## II. A Piece of Chalk",
+          "zh": "## 二、一块白粉笔"
+        },
+        {
+          "original": "I remember one splendid morning, all blue and silver, in the summer holidays when I reluctantly tore myself away from the task of doing nothing in particular, and put on a hat of some sort and picked up a walking-stick, and put six very bright-coloured chalks in my pocket. I then went into the kitchen (which, along with the rest of the house, belonged to a very square and sensible old woman in a Sussex village), and asked the owner and occupant of the kitchen if she had any brown paper. She had a great deal; in fact, she had too much; and she mistook the purpose and the rationale of the existence of brown paper. She seemed to have an idea that if a person wanted brown paper he must be wanting to tie up parcels; which was the last thing I wanted to do; indeed, it is a thing which I have found to be beyond my mental capacity. Hence she dwelt very much on the varying qualities of toughness and endurance in the material. I explained to her that I only wanted to draw pictures on it, and that I did not want them to endure in the least; and that from my point of view, therefore, it was a question, not of tough consistency, but of responsive surface, a thing comparatively irrelevant in a parcel. When she understood that I wanted to draw she offered to overwhelm me with note-paper, apparently supposing that I did my notes and correspondence on old brown paper wrappers from motives of economy.",
+          "zh": "我记得暑假里一个美极了的早晨，满眼都是蓝色和银色。那天我正忙着什么也不干，却还是恋恋不舍地撂下这份差事，随便戴了顶帽子，拿起手杖，往口袋里塞了六支颜色鲜亮的粉笔。然后我进了厨房。这厨房连同整栋房子，都是苏塞克斯一个村里一位规矩又务实的老太太的。我问这厨房的主人兼使用者，有没有棕色包装纸。她有不少，事实上，多得用不完；不过她把棕纸存在的目的和道理弄错了。她好像认定，一个人要棕纸，准是想包东西；而那恰是我最不想干的事，老实说，我已经发现那超出了我的智力所能。所以她详细讲起各种纸的韧性和耐久程度。我解释说，我只想在上面画画，一点也不要求画能保存多久。对我而言，要紧的不是纸够不够结实，而是纸面能不能接得住笔触；包东西时倒不大用得着在意这个。她一听说我要画画，便恨不得拿信笺把我淹没，显然是以为我为了省钱，平日才在旧棕纸上记事写信。"
+        },
+        {
+          "original": "I then tried to explain the rather delicate logical shade, that I not only liked brown paper, but liked the quality of brownness in paper, just as I liked the quality of brownness in October woods, or in beer, or in the peat-streams of the North. Brown paper represents the primal twilight of the first toil of creation, and with a bright-coloured chalk or two you can pick out points of fire in it, sparks of gold, and blood-red, and sea-green, like the first fierce stars that sprang out of divine darkness. All this I said (in an off-hand way) to the old woman; and I put the brown paper in my pocket along with the chalks, and possibly other things. I suppose every one must have reflected how primeval and how poetical are the things that one carries in one’s pocket; the pocket-knife, for instance, the type of all human tools, the infant of the sword. Once I planned to write a book of poems entirely about the things in my pockets. But I found it would be too long; and the age of the great epics is past.",
+          "zh": "我于是试着解释一个颇微妙的区别：我不光喜欢棕纸，还喜欢纸上的那一抹棕，就像我喜欢十月树林的棕、啤酒的棕、北方泥炭溪流的棕。棕纸是创世开始劳作时那一片原初的微光。只消一两支亮色粉笔，就能从中挑出一点点火：金色的火星、血红和海绿，犹如最早那几颗炽烈的星，从神圣的幽暗中迸发。我若无其事地把这一番话说给老太太听，然后把棕纸和粉笔，或许还有别的什么，一起塞进口袋。我想谁都想过，口袋里那些东西多么原始，又多么有诗意。譬如小折刀，一切人间工具的原型，宝剑的幼年。我曾打算写一整本诗，专写口袋里的物件；后来发现篇幅太长，而伟大史诗的时代早已过去了。"
+        },
+        {
+          "original": ".....",
+          "zh": "....."
+        },
+        {
+          "original": "With my stick and my knife, my chalks and my brown paper, I went out on to the great downs. I crawled across those colossal contours that express the best quality of England, because they are at the same time soft and strong. The smoothness of them has the same meaning as the smoothness of great cart-horses, or the smoothness of the beech-tree; it declares in the teeth of our timid and cruel theories that the mighty are merciful. As my eye swept the landscape, the landscape was as kindly as any of its cottages, but for power it was like an earthquake. The villages in the immense valley were safe, one could see, for centuries; yet the lifting of the whole land was like the lifting of one enormous wave to wash them all away.",
+          "zh": "我带着手杖、小刀、粉笔和棕纸，走上开阔的丘原。我在那庞大的曲线上慢慢挪动。那些曲线又柔和，又有力量，把英格兰最好的地方表现了出来。它们的平滑，和高大拉车马的轮廓、山毛榉的光润一样有意味；它们顶着我们胆怯又残酷的种种理论，直说强者也慈悲。我举目望去，整片风景像其中随便一所小屋一样和善，力量却如一场地震。看得出，宽阔谷地里的村落再过几个世纪也会安然无恙；可整片土地隆起的姿态，又像一重巨浪扬起来，要把它们全冲走。"
+        },
+        {
+          "original": "I crossed one swell of living turf after another, looking for a place to sit down and draw. Do not, for heaven’s sake, imagine I was going to sketch from Nature. I was going to draw devils and seraphim, and blind old gods that men worshipped before the dawn of right, and saints in robes of angry crimson, and seas of strange green, and all the sacred or monstrous symbols that look so well in bright colours on brown paper. They are much better worth drawing than Nature; also they are much easier to draw. When a cow came slouching by in the field next to me, a mere artist might have drawn it; but I always get wrong in the hind legs of quadrupeds. So I drew the soul of the cow; which I saw there plainly walking before me in the sunlight; and the soul was all purple and silver, and had seven horns and the mystery that belongs to all the beasts. But though I could not with a crayon get the best out of the landscape, it does not follow that the landscape was not getting the best out of me. And this, I think, is the mistake that people make about the old poets who lived before Wordsworth, and were supposed not to care very much about Nature because they did not describe it much.",
+          "zh": "我越过一处又一处起伏的青草地，想找个能坐下来画画的地方。请千万别以为我是去写生的。我打算画恶魔和炽天使，画人们在正义破晓之前崇拜过的盲眼古神，画披着愤怒般深红长袍的圣徒、泛着诡异绿色的海，还有一切用鲜亮颜色画在棕纸上便格外好看的神圣或怪诞的象征。这些比自然更值得画，也更好画。一头母牛从旁边的田里慢吞吞经过；若只是一个画家，大概会画它，可我一向画不好四足动物的后腿。于是我画了牛的灵魂。我清清楚楚看见它在阳光下从我面前走过，通身紫色和银色，长着七只角，带着所有野兽共有的神秘。虽说我凭一支画笔无法尽取风景的妙处，却不能由此说风景没有把我最好的东西引出来。我想，人们也正是在这一点上误解了华兹华斯以前的老诗人，以为他们不怎么描写自然，就一定不怎么关心自然。"
+        },
+        {
+          "original": "They preferred writing about great men to writing about great hills; but they sat on the great hills to write it. They gave out much less about Nature, but they drank in, perhaps, much more. They painted the white robes of their holy virgins with the blinding snow, at which they had stared all day. They blazoned the shields of their paladins with the purple and gold of many heraldic sunsets. The greenness of a thousand green leaves clustered into the live green figure of Robin Hood. The blueness of a score of forgotten skies became the blue robes of the Virgin. The inspiration went in like sunbeams and came out like Apollo.",
+          "zh": "比起写大山，他们更爱写伟人；可他们正是坐在大山上写的。他们写出来的自然少得多，喝进心里的自然也许反倒多得多。他们用凝望了整整一天的耀眼白雪，画圣洁童贞女的白袍；用无数晚霞如纹章般的紫和金，画勇士盾牌上的纹饰。千片绿叶的绿，聚成了罗宾汉一身活生生的绿。二十片已被遗忘的蓝天，把蓝色给了圣母的衣袍。灵感进去时像日光，出来时像阿波罗。"
+        },
+        {
+          "original": ".....",
+          "zh": "....."
+        },
+        {
+          "original": "But as I sat scrawling these silly figures on the brown paper, it began to dawn on me, to my great disgust, that I had left one chalk, and that a most exquisite and essential chalk, behind. I searched all my pockets, but I could not find any white chalk. Now, those who are acquainted with all the philosophy (nay, religion) which is typified in the art of drawing on brown paper, know that white is positive and essential. I cannot avoid remarking here upon a moral significance. One of the wise and awful truths which this brown-paper art reveals, is this, that white is a colour. It is not a mere absence of colour; it is a shining and affirmative thing, as fierce as red, as definite as black. When, so to speak, your pencil grows red-hot, it draws roses; when it grows white-hot, it draws stars. And one of the two or three defiant verities of the best religious morality, of real Christianity, for example, is exactly this same thing; the chief assertion of religious morality is that white is a colour. Virtue is not the absence of vices or the avoidance of moral dangers; virtue is a vivid and separate thing, like pain or a particular smell. Mercy does not mean not being cruel or sparing people revenge or punishment; it means a plain and positive thing like the sun, which one has either seen or not seen.",
+          "zh": "可是，正当我坐在那儿往棕纸上涂这些傻乎乎的人物，忽然想到有一支粉笔忘了带，顿时懊恼极了。偏偏那是最精妙、最要紧的一支。我把所有口袋都翻了个遍，也找不出白粉笔。凡熟悉在棕纸上画画所体现的一整套哲学，不，宗教的人，都知道白色是主动显现的，而且不可或缺。这当中有一层道德意味，我忍不住要说。棕纸绘画揭开了一个明智而令人敬畏的真相：白是一种颜色。它不是颜色的缺席，而是发亮的、有所肯定的东西，同红色一样炽烈，同黑色一样分明。打个比方，你的笔热到发红，就画出玫瑰；热到发白，就画出星星。最好的宗教道德，比如真正的基督教，其中两三条不肯让步的信念，有一条也正是这个道理。宗教道德最重要的断言就是：白是一种颜色。美德不是没有恶习，也不是躲过道德上的险处。美德是鲜明、独立的事物，像疼痛或某一种气味。仁慈并非不残忍，也不只是不向人报复或施以惩罚；它是一件分明而实在的东西，像太阳，你见过就是见过，没见过就是没见过。"
+        },
+        {
+          "original": "Chastity does not mean abstention from sexual wrong; it means something flaming, like Joan of Arc. In a word, God paints in many colours; but He never paints so gorgeously, I had almost said so gaudily, as when He paints in white. In a sense our age has realised this fact, and expressed it in our sullen costume. For if it were really true that white was a blank and colourless thing, negative and non-committal, then white would be used instead of black and grey for the funeral dress of this pessimistic period. We should see city gentlemen in frock coats of spotless silver linen, with top hats as white as wonderful arum lilies. Which is not the case.",
+          "zh": "贞洁不是不犯性方面的过错，而是像圣女贞德一样燃烧的东西。一句话，上帝用许多颜色作画，却没有哪一种颜色能让祂画得像画白色时那样绚丽，我差点想说，简直艳丽。在某种意义上，我们这个时代已经领会了这件事，并用阴沉的衣服表现了出来。要是白真是空白、无色的，消极而不置可否，那么这个悲观时代的丧服就会用白，代替黑与灰。我们会看见城里的绅士穿着一尘不染的银白亚麻礼服，头戴洁白如奇妙马蹄莲的高礼帽。可事实并非如此。"
+        },
+        {
+          "original": "Meanwhile, I could not find my chalk.",
+          "zh": "与此同时，我还是找不到白粉笔。"
+        },
+        {
+          "original": ".....",
+          "zh": "....."
+        },
+        {
+          "original": "I sat on the hill in a sort of despair. There was no town nearer than Chichester at which it was even remotely probable that there would be such a thing as an artist’s colourman. And yet, without white, my absurd little pictures would be as pointless as the world would be if there were no good people in it. I stared stupidly round, racking my brain for expedients. Then I suddenly stood up and roared with laughter, again and again, so that the cows stared at me and called a committee. Imagine a man in the Sahara regretting that he had no sand for his hour-glass. Imagine a gentleman in mid-ocean wishing that he had brought some salt water with him for his chemical experiments. I was sitting on an immense warehouse of white chalk. The landscape was made entirely out of white chalk. White chalk was piled more miles until it met the sky. I stooped and broke a piece off the rock I sat on; it did not mark so well as the shop chalks do; but it gave the effect. And I stood there in a trance of pleasure, realising that this Southern England is not only a grand peninsula, and a tradition and a civilisation; it is something even more admirable. It is a piece of chalk.",
+          "zh": "我坐在山上，有点绝望。离得最近、有那么一丁点可能找到画材商的城镇，是奇切斯特。可若没有白色，我这些荒唐的小画就失去了味道，正如没有好人的世界也会失去意义。我呆呆地四下张望，绞尽脑汁想办法。忽然，我跳起来放声大笑，笑了一阵又一阵，笑得母牛齐刷刷盯着我，还开起了会。想象一个在撒哈拉的人，惋惜自己没有沙子装沙漏；再想象一个在大洋中央的绅士，后悔出门没带些盐水来做化学实验。我就坐在一个巨大的白垩仓库上。目之所及全是白垩，白垩层层堆了不知多少英里，直到和天空相接。我弯腰从坐着的石头上掰了一小块。它画起来没有店里买的粉笔顺手，可效果有了。我站在那里，快活得出了神，终于明白英格兰南部不只是一个壮美的半岛，不只是一种传统和文明；它还是一种更可赞叹的东西。它是一块白粉笔。"
+        }
+      ]
+    }
+  }
+]
