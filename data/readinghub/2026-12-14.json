@@ -1,0 +1,243 @@
+[
+  {
+    "slug": "curb-cut-effect",
+    "title": "路缘坡道效应：为谁拆掉障碍，谁又意外受益？",
+    "original": "The Curb-Cut Effect",
+    "date": "2026-12-14T10:00:00+08:00",
+    "byline": "Angela Glover Blackwell · Stanford Social Innovation Review · 2017 年冬季刊 · 约 18–24 分钟",
+    "links": [
+      {
+        "label": "读原文（公开全文）",
+        "url": "https://ssir.org/articles/entry/the_curb_cut_effect"
+      }
+    ],
+    "topics": [
+      "无障碍",
+      "公共政策",
+      "产品设计"
+    ],
+    "summary": "伯克利的轮椅使用者争取把高出路面的路缘改成坡道，后来推婴儿车、推货车和拖行李箱的人也用上了。作者借此区分形式上的平等和实际的可达性。退伍军人福利在规则上纳入黑人退伍军人，却可能因地方执行而不能被同样获得。制度或产品是否向所有人开放，要看最初被阻挡的人能否真正到达。",
+    "caveat": "这是一篇政策论说，案例不等于所有无障碍措施的因果证据。有无额外受益者，也不决定原本的障碍值不值得消除。",
+    "quickread": "把城市坡道和退伍军人福利两个例子放在一起读，比较障碍究竟在规则还是在使用路径。",
+    "application": "对同一项任务分别检查依赖无障碍功能和临时受限的人是否能完成，不让总满意度盖过前一组的失败。"
+  },
+  {
+    "slug": "programming-as-theory-building",
+    "title": "编程即构建理论：能改代码，和知道该怎么改，是两回事",
+    "original": "Programming as Theory Building",
+    "date": "2026-12-14T12:00:00+08:00",
+    "byline": "Peter Naur · Microprocessing and Microprogramming · 1985 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（公开全文）",
+        "url": "https://algoritmos-iii.github.io/assets/bibliografia/programming-as-theory-building.pdf"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "知识交接",
+      "设计判断"
+    ],
+    "summary": "接手编译器的团队手里有源码和文档，却在扩展语言时补写了原有结构已能承担的功能。Naur 用这个例子解释，编程不只生成代码，也在团队中形成关于问题与实现的理解：能说明程序对应现实中的什么，为什么这样组织，以及下一次变化可能影响哪里。",
+    "caveat": "两组案例和作者的哲学论证不等于交接永远失败。文档、测试和试改不能保证理解一致，却可以让差异浮出水面。",
+    "quickread": "读开头的编译器交接案例，再看作者具体说的「理论」包含什么。",
+    "application": "交接一项小改动时，先请接手者解释实现位置、可复用规则和测试设计，再对照现有实现。"
+  },
+  {
+    "slug": "learning-versus-performance",
+    "title": "学会了，还是刚才做对了？",
+    "original": "Learning Versus Performance: An Integrative Review",
+    "date": "2026-12-14T14:00:00+08:00",
+    "byline": "Nicholas C. Soderstrom、Robert A. Bjork · Perspectives on Psychological Science · 2015 · 约 55–70 分钟",
+    "links": [
+      {
+        "label": "读原文（公开全文）",
+        "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/11/soderstorm_ra_learningvsperformance.pdf"
+      }
+    ],
+    "topics": [
+      "学习科学",
+      "认知心理",
+      "训练反馈"
+    ],
+    "summary": "作者区分练习时可以观察到的即时表现，以及要靠隔时保留和换一种情境来检验的学习。图 4 汇总的一项实验显示，重读短文的人在 5 分钟后表现较好，闭卷检索的人两天和一周后反超。几何题实验也出现过同类练习当场占优、混合练习延迟测验占优的现象。",
+    "caveat": "困难不一定有益，也不能直接推广到每种任务。初学者仍需足够的提示来练习，撤掉提示要和已经具备的技能匹配。",
+    "quickread": "先看图 4 中两条曲线在哪个时间点反转，再读对迁移的讨论。",
+    "application": "练完当天先确认能完成；隔日换一个等价的新例子、不提示再测一次，分别记录结果。"
+  },
+  {
+    "slug": "economics-of-customer-businesses",
+    "title": "同样增长 10%，为什么一家公司得拉来两倍的新客？",
+    "original": "The Economics of Customer Businesses: Calculating Customer-Based Corporate Valuation",
+    "date": "2026-12-14T16:00:00+08:00",
+    "byline": "Michael J. Mauboussin、Dan Callahan · Morgan Stanley Counterpoint Global · 2021 · 约 55–70 分钟",
+    "links": [
+      {
+        "label": "读原文（公开全文）",
+        "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_theeconomicsofcustomerbusinessesV2_us.pdf"
+      }
+    ],
+    "topics": [
+      "价值投资",
+      "用户留存",
+      "商业分析"
+    ],
+    "summary": "两家公司都从 1,000 名客户增至 1,100 名；流失 100 人的要新增 200 人，流失 300 人的要新增 400 人。若每位新客成本相同，后者获客支出就是前者两倍。作者建议按首次购买时间分组比较留存、购买和服务成本；从客户价值到企业价值还必须考虑企业层面的开支及再投资。",
+    "caveat": "同批客户的结果依赖样本、口径和渠道。不能把某个时期的留存、利润或获客成本直接外推到未来，也不能忽略没有留下的人。",
+    "quickread": "先读客户数相同但流失不同的模拟，再追踪客户终身价值如何映射到全公司的现金流。",
+    "application": "在同一获客口径下拆开净增、流失和新增；用一批有真实重复需求的用户检验留存，不用点击替代。"
+  },
+  {
+    "slug": "inside-libpostal",
+    "title": "一段地址文字，为什么不能靠一条正则拆开？",
+    "original": "Inside Libpostal - a fast, multilingual, international street address parser trained on OpenStreetMap data",
+    "date": "2026-12-14T18:00:00+08:00",
+    "byline": "Al Barrentine · Mapzen · 2016 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（公开全文）",
+        "url": "https://www.mapzen.com/blog/inside-libpostal/"
+      }
+    ],
+    "topics": [
+      "地址解析",
+      "产品设计",
+      "数据工程"
+    ],
+    "summary": "同一个缩写在城市名和街名中可以有不同含义。文章把比较用的规范化与识别城市、街道、门牌等字段的解析分开；两者都不是存在性或可投递验证。Libpostal 利用已有结构的 OpenStreetMap 数据和本地格式模板制造地址文本，省略部分字段或改变写法，使模型能从不规整的输入中学习。",
+    "caveat": "文章的 98.9% 是当时留出数据的完整标记准确率，不等于陌生地区或真实产品表单的成功率。房号、楼层等细节对当地数据质量尤其敏感。",
+    "quickread": "看模板怎样把结构化字段还原为一行地址，再看报告的评估指标究竟数了什么。",
+    "application": "保留粘贴原文，用不同地区和缺字段的样例测试。把不填和自信填错分别计数。"
+  },
+  {
+    "slug": "rational-snacking-marshmallow-environment",
+    "title": "棉花糖实验：孩子不等，可能是因为等了也未必有用",
+    "original": "Rational snacking: Young children’s decision-making on the marshmallow task is moderated by beliefs about environmental reliability",
+    "date": "2026-12-14T20:00:00+08:00",
+    "byline": "Celeste Kidd、Holly Palmeri、Richard N. Aslin · Cognition · 2013 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读原文（公开全文）",
+        "url": "https://www.kiddlab.com/_files/ugd/0975fd_d7e58cfd98604428945ba9afd6d41f64.pdf"
+      }
+    ],
+    "topics": [
+      "发展心理",
+      "教育",
+      "决策"
+    ],
+    "summary": "28 名孩子随机分组，分别经历同一位研究员两次兑现或未兑现带来更好手工材料的承诺。随后在棉花糖任务中，两组分别平均等约 12 分钟和 3 分钟；等满 15 分钟的是 9/14 和 1/14。等待并非只取决于抵抗诱惑，还可能取决于孩子有何理由相信承诺。",
+    "caveat": "样本很小，测到的是行为变化而不是儿童自述的原因；不能据此推断一个孩子的品性、家庭或长期结局。",
+    "quickread": "比较两个阶段的承诺各改变了什么，再看 15 分钟截断如何影响数据解读。",
+    "application": "给孩子提出需要等待的安排时，先做可以核实的小承诺，并在约定时间兑现，不把等待当品格测试。"
+  },
+  {
+    "slug": "street-haunting-a-london-adventure",
+    "title": "夜游伦敦：买一支铅笔，暂时走出熟悉的自己",
+    "original": "Street Haunting: A London Adventure",
+    "date": "2026-12-14T22:00:00+08:00",
+    "byline": "弗吉尼亚·伍尔夫（Virginia Woolf）｜《耶鲁评论》，1927 年 10 月｜约 22–30 分钟",
+    "links": [
+      {
+        "label": "《耶鲁评论》原刊全文",
+        "url": "https://yalereview.org/article/street-haunting-a-london-adventure"
+      },
+      {
+        "label": "《耶鲁评论》1927 年 10 月刊目录",
+        "url": "https://yalereview.org/issues/october-1927"
+      }
+    ],
+    "topics": [
+      "人生",
+      "文学",
+      "注意力"
+    ],
+    "summary": "伍尔夫以买一支铅笔为由，在冬天傍晚步行穿过伦敦。家中的瓷碗和地毯把人拉回熟悉的身份，关上门后，她先被路灯与橱窗吸引，再借试鞋、旧书店和文具店里的片刻想象别人的生活。她无法在泰晤士河边复现半年前的平静，最后买了铅笔，回到同一间屋子。散文来回切换眼前景物、想象和记忆，追问是否只能以一种身份体验世界。",
+    "quickread": "留意三处转折：眼睛只挑漂亮的东西时，伍尔夫为什么走进鞋店？珍珠怎样把冬天的人行道变成夏夜阳台？又是什么使同一个河岸无法带回旧日心境？",
+    "caveat": "想象别人的生活不等于了解他们。原文关于残障、贫穷和族裔的部分措辞带有时代和阶层偏见；人物的动作与叙述者赋予的心理要分开。",
+    "application": "把一次观察记录分成两栏：「实际看到了什么」与「我推测的原因」。不要把第二栏当事实；合适时用开放问题向对方核实。",
+    "body": {
+      "language": "en",
+      "rights": "公版：英文原作 1927 年 10 月首刊于美国《耶鲁评论》，适用美国版权局的 1931 年前美国出版作品公版说明。伍尔夫 1941 年去世，英、新加坡通常适用的身后 70 年期亦已届满。仅转载历史文章正文，中文为本页新译，不含原刊现代页面设计或图片。",
+      "rights_url": "https://www.copyright.gov/what-is-copyright/index.html",
+      "blocks": [
+        {
+          "original": "## Street Haunting: A London Adventure",
+          "zh": "## 夜游伦敦"
+        },
+        {
+          "original": "No one perhaps has ever felt passionately towards a lead pencil. But there are circumstances in which it can become supremely desirable to possess one; moments when we are set upon having an object, a purpose, an excuse for walking half across London between tea and dinner. As the foxhunter hunts in order to preserve the breed of horses, and the golfer plays in order that open spaces may be preserved from the builders, so when the desire comes upon us to go street rambling the pencil does for a pretext, and getting up we say, “Really I must buy a pencil,” as if under cover of this excuse we could indulge safely in the greatest pleasure of town life in winter—rambling the streets of London.",
+          "zh": "也许从来没有人为一支铅笔动过多大的热情。不过，有些时候，一支铅笔却变得非买不可：我们执意要找个目标、一个由头，好在下午茶与晚饭之间穿过半个伦敦。猎狐的人说自己是为了保全马种，高尔夫球手说自己是在替空地抵挡建筑商；同样，等我们想去街上闲逛，一支铅笔就足以做借口。我们站起身说：「我真得去买支铅笔。」仿佛只要有这句话掩护，就能心安理得地享受城市冬日里最大的乐趣：在伦敦街头漫游。"
+        },
+        {
+          "original": "The hour should be evening and the season winter, for in winter the champagne brightness of the air and the sociability of the streets are grateful. We are not then taunted as in summer by the longing for shade and solitude and sweet airs from the hayfields. The evening hour, too, gives us the irresponsibility which darkness and lamplight bestow. We are no longer quite ourselves. As we step out of the house on a fine evening between four and six we shed the self our friends know us by and become part of that vast republican army of anonymous trampers, whose society is so agreeable after the solitude of one’s own room. For there we sit surrounded by objects which perpetually express the oddity of our own temperaments and enforce the memories of our own experience. That bowl on the mantelpiece, for instance, was bought at Mantua on a windy day. We were leaving the shop when the sinister old woman plucked at our skirts and said she would find herself starving one of these days, but “Take it!” she cried, and thrust the blue and white china bowl into our hands as if she never wanted to be reminded of her quixotic generosity. So, guiltily, but suspecting nevertheless how badly we had been fleeced, we carried it back to the little hotel where, in the middle of the night, the innkeeper quarrelled so violently with his wife that we all leant out into the courtyard to look, and saw the vines laced about among the pillars and the stars white in the sky. The moment was stabilized, stamped like a coin indelibly, among a million that slipped by imperceptibly. There, too, was the melancholy Englishman, who rose among the coffee cups and the little iron tables and revealed the secrets of his soul—as travellers do. All this—Italy, the windy morning, the vines laced about the pillars, the Englishman and the secrets of his soul—rise up in a cloud from the China bowl on the mantelpiece. And there, as our eyes fall to the floor, is that brown stamp on the carpet. Mr. Lloyd George made that. “The man’s a devil!” said Mr. Cummings, putting the kettle down with which he was about to fill the teapot so that it burnt a brown ring on the carpet.",
+          "zh": "时辰该是傍晚，季节该是冬天。冬天的空气像香槟一样清亮，街上的热闹也让人受用。到了这个时节，夏日那种想找片树荫、独处一会儿、闻闻干草地上甜香空气的渴望，不再来撩拨人。暮色和街灯还给了我们一种不必负责的自由。我们不再全然是平时的自己了。在一个晴朗的傍晚，四点到六点之间踏出家门，我们褪下朋友熟悉的那个自己，加入由无名行人组成的浩荡队伍；在自己的房间独处之后，这大群同伴格外可亲。因为在家里，围着我们的东西无时无刻不在昭示各人的古怪性情，把亲身经历一遍遍送到眼前。比如壁炉架上的那只碗，是在曼图亚一个刮风的日子买的。我们正要离开店铺，那个神色阴森的老妇人扯住我们的衣摆，说自己有一天准会挨饿，却又喊道：「拿去吧！」她把青花瓷碗猛塞进我们手里，仿佛再也不愿想起自己这番堂吉诃德式的慷慨。于是我们心怀愧疚，又疑心其实被她狠宰了一刀，把碗带回小旅馆。夜半，旅店老板和妻子吵得那样凶，我们都探身往院子里看，于是看见葡萄藤缠绕在柱间，天上的星星一片雪白。无数时刻悄无声息地溜走，唯有这一刻定住了，像铸在硬币上的纹样，擦也擦不掉。那里还有个忧郁的英国人，从咖啡杯和小铁桌之间站起身，袒露了心底的秘密，正如旅人常做的那样。这一切，意大利、有风的早晨、缠着柱子的藤蔓，那英国人和他的秘密，都从壁炉架上的瓷碗里烟云般升起来。视线落到地板上，地毯上还有一处褐色的印子。那是劳合·乔治先生留下的。「那家伙是个魔鬼！」卡明斯先生一边说，一边把正要拿来往茶壶里注水的烧水壶往下一搁，就在地毯上烫出一圈褐痕。"
+        },
+        {
+          "original": "But when the door shuts on us, all that vanishes. The shell-like covering which our souls have excreted to house themselves, to make for themselves a shape distinct from others, is broken, and there is left of all these wrinkles and roughnesses a central oyster of perceptiveness, an enormous eye. How beautiful a street is in winter! It is at once revealed and obscured. Here vaguely one can trace symmetrical straight avenues of doors and windows; here under the lamps are floating islands of pale light through which pass quickly bright men and women, who for all their poverty and shabbiness wear a certain look of unreality, an air of triumph, as if they had given life the slip, so that life, deceived of her prey, blunders on without them. But, after all, we are only gliding smoothly on the surface. The eye is not a miner, not a diver, not a seeker after buried treasure. It floats us smoothly down a stream, resting, pausing, the brain sleeps perhaps as it looks.",
+          "zh": "但门在身后合上，这一切便隐去了。心灵为自己分泌出一个壳，好有处栖身，也好给自己一个与旁人不同的形状；此刻这层壳碎了。皱褶与粗砺的外表之内，剩下一只善于感受的牡蛎，一只硕大的眼睛。冬天的街道多美！它显露着，又遮掩着。这里隐约能看见一排排笔直对称的门窗；那里，灯影下漂着淡白的光岛，明亮的男女从中匆匆穿过。他们虽贫寒破旧，却有一种不真实的神气，一种胜利的模样，仿佛从生活手中溜走了，而生活还不知道猎物已经不见，依然跌跌撞撞往前赶。可说到底，我们只是在表面滑过去。眼睛不是矿工，不是潜水员，也不寻找埋藏的宝物。它带我们顺水漂流，歇一歇，停一停；大脑或许就在它注视的时候睡着了。"
+        },
+        {
+          "original": "How beautiful a London street is then, with its islands of light, and its long groves of darkness, and on one side of it perhaps some tree-sprinkled, grass-grown space where night is folding herself to sleep naturally and, as one passes the iron railing, one hears those little cracklings and stirrings of leaf and twig which seem to suppose the silence of fields all round them, an owl hooting, and far away the rattle of a train in the valley. But this is London, we are reminded; high among the bare trees are hung oblong frames of reddish yellow light—windows; there are points of brilliance burning steady like low stars—lamps; this empty ground which holds the country in it and its peace is only a London square, set about by offices and houses where at this hour fierce lights burn over maps, over documents, over desks where clerks sit turning with wetted forefingers the files of endless correspondences; or more suffusedly the firelight wavers and the lamplight falls upon the privacy of some drawing-room, its easy chairs, its papers, its china, its inlaid table, and the figure of a woman, accurately measuring out the precise number of spoons of tea which— She looks at the door as if she heard a ring downstairs and somebody asking, is she in?",
+          "zh": "这时的伦敦街道多美，有一座座光的岛屿，有绵长如林的黑暗。街的一边，也许有一块长着草、疏疏栽着树的地方，夜色在那里自在地收拢自己，准备入睡。经过铁栏杆，能听见枝叶细微的簌簌声，仿佛四周原是一整片寂静的田野，猫头鹰叫了一声，远处山谷里的火车轰隆驶过。不过，我们又想起来：这里是伦敦。光秃秃的树梢间，高悬着一个个红黄色的长方形，那是窗户；还有一粒粒像低垂的星、稳稳亮着的光，那是路灯。这块容纳着乡野及其宁静的空地，不过是伦敦一处广场。周围是办公楼和住宅。这时，刺亮的灯光照在地图、文件和书桌上，职员们用蘸湿的食指翻着一封封没完没了的公函。再远些，火光柔和地摇曳，灯光落入某间不对外人敞开的客厅，照着安乐椅、报纸、瓷器、镶嵌的桌子，也照着一个女人。她准确地量出若干匙茶叶，正要……她朝门口看了一眼，仿佛听见楼下门铃响，有人问她在不在家。"
+        },
+        {
+          "original": "But here we must stop peremptorily. We are in danger of digging deeper than the eye approves; we are impeding our passage down the smooth stream by catching at some branch or root. At any moment, the sleeping army may stir itself and wake in us a thousand violins and trumpets in response; the army of human beings may rouse itself and assert all its oddities and sufferings and sordidities. Let us dally a little longer, be content still with surfaces only—the glossy brilliance of the motor omnibuses; the carnal splendor of the butchers’ shops with their yellow flanks and their purple steaks; the blue and red bunches of flowers burning so bravely through the plate glass of the florists’ windows.",
+          "zh": "但在这里，我们非停不可。再往深处掘，就越过眼睛所容许的界线了；本来一路顺流而下，却偏去攀抓旁出的枝条和树根。沉睡的队伍随时可能动起来，引得我们心里千把提琴和千支号角一齐响起；人群也许会醒来，把自己的古怪、苦难和污秽全都摆到眼前。且再磨蹭片刻，再看看表面就好：公共汽车光洁的亮漆，肉铺里泛黄的肋肉和紫红牛排所呈现的肉身之美，还有花店厚重的玻璃后面，一束束红花蓝花那样大胆地燃烧。"
+        },
+        {
+          "original": "For the eye has this strange property: it rests only on beauty; like a butterfly it seeks out color and basks in warmth. On a winter’s night like this, when nature has been at pains to polish and preen herself, it brings back the prettiest trophies, breaks off little lumps of emerald and coral as if the whole earth were made of precious stone. The thing it cannot do (one is speaking of the average unprofessional eye) is to compose these trophies in such a way as to bring out their more obscure angles and relationships. Hence after a prolonged diet of this simple, sugary fare, of beauty pure and uncomposed, we become conscious of satiety. We halt at the door of the boot shop and make some little excuse, which has nothing to do with the real reason, for folding up the bright paraphernalia of the streets and withdrawing to some duskier chamber of the being where we may ask, as we raise our left foot obediently upon the stand, “What, then, is it like to be a dwarf?”",
+          "zh": "眼睛有个古怪的本领：它只在美的东西上安歇，像蝴蝶追逐颜色，贪恋暖意。这样的冬夜，大自然费了心思把自己擦亮、梳理整齐，眼睛便采回最漂亮的战利品，掰下小块的祖母绿和珊瑚，仿佛全世界都是宝石做的。但它做不到一件事。我说的是未经训练的普通眼睛：它不会安排这些战利品，让其中不易察觉的侧面和联系显现出来。于是，吃了太久这种单纯甜腻的食物，只尝到纯粹而未加组织的美，我们渐渐觉得饱了。我们在鞋店门口停步，找了个与真正理由毫不相干的小借口，把街上耀眼的陈设收起来，退到内心一间更幽暗的屋子。在那里，当我们顺从地把左脚抬上试鞋凳，可以问一句：「那么，作为一个身材极矮的人，是怎样的感受呢？」"
+        },
+        {
+          "original": "She came in escorted by two women who, being of normal size, looked like benevolent giants beside her. Smiling at the shop girls, they seemed to be at once disclaiming any lot in her deformity and assuring her of their protection. She wore the peevish yet apologetic expression usual on the faces of the deformed. She needed their kindness, yet she resented it. But when the shop girl had been summoned and the giantesses, smiling indulgently, had asked for shoes for “this lady” and the girl had pushed the little stand in front of her, the dwarf stuck her foot out with an impetuosity which seemed to claim all our attention. Look at that! Look at that! she seemed to demand of us all, as she thrust her foot out, for behold it was the shapely, perfectly proportioned foot of a well-grown woman. It was arched; it was aristocratic. Her whole manner changed as she looked at it resting on the stand. She looked soothed and satisfied. Her manner became full of self-confidence. She sent for shoe after shoe; she tried on pair after pair. She got up and pirouetted before a glass which reflected the foot only in yellow shoes, in fawn shoes, in shoes of lizard skin. She raised her little skirts and displayed her little legs. She was thinking that, after all, feet are the most important part of the whole person; women, she said to herself, have been loved for their feet alone. Seeing nothing but her feet, she imagined perhaps that the rest of her body was of a piece with those beautiful feet. She was shabbily dressed, but she was ready to lavish any money upon her shoes. And as this was the only occasion upon which she was not afraid of being looked at but positively craved attention, she was ready to use any device to prolong the choosing and fitting. Look at my feet, look at my feet, she seemed to be saying, as she took a step this way and then a step that way. The shop girl good-humoredly must have said something flattering, for suddenly her face lit up in an ecstasy. But, after all, the giantesses, benevolent though they were, had their own affairs to see to; she must make up her mind; she must decide which to choose. At length, the pair was chosen and, as she walked out between her guardians, with the parcel swinging from her finger, the ecstasy faded, knowledge returned, the old peevishness, the old apology came back, and by the time she had reached the street again she had become a dwarf.",
+          "zh": "她由两个女人陪着进来；两人身形寻常，站在她身旁却像一对慈善的女巨人。她们朝店员微笑，仿佛一面表明她的身体异状与自己无关，一面又向她保证会照看她。她脸上带着身体异于常者常见的那种神情，烦躁却又仿佛在道歉。她需要她们的好意，却又讨厌这份好意。但等店员被叫来、两个女巨人宽厚地笑着替「这位女士」要鞋、姑娘把小凳推到她跟前时，这小个子的女人猛然伸出一只脚，仿佛要把所有人的注意力抢过来。看哪！看哪！她把脚伸出来，像在要求我们大家都看：那是一只匀称端正的脚，属于一个身量长足的女人似的，足弓弯曲，气度高贵。她看着脚搁在凳上，整个人都变了。她显得安适、满足，举止忽然满是自信。她叫人把鞋一双一双拿来，又一双一双试穿。她站起身，在一面镜子前转了个圈；镜中只照见她的脚，套进黄色的鞋、浅棕色的鞋、蜥蜴皮的鞋。她提起短小的裙裾，露出两条小腿。她在想，脚毕竟是人身上最要紧的部分；有些女人，她对自己说，单凭一双脚就有人爱。眼前只看得见脚，她也许想，身体的其余部分和这双美脚原是一样的。她衣着寒酸，买鞋却花多少钱都愿意。这是唯一一次她不怕被看，甚至巴不得人看，便想尽办法拖长挑选和试穿的时间。「看看我的脚，看看我的脚。」她朝这边迈一步，又朝那边迈一步，仿佛这样说。店员想必好心说了句恭维话，她的脸一下子因狂喜而发亮。但女巨人再慈善，也还有自己的事；她得打定主意，选定一双。总算选好了。她从两位护卫中间走出，纸包在指间晃荡；狂喜退去，自觉回来了，从前的烦躁和歉意一同回来。等她重新踏上街道，她又成了一个矮子。"
+        },
+        {
+          "original": "But she had changed the mood; she had called into being an atmosphere which, as we followed her out into the street, seemed actually to create the humped, the twisted, the deformed. Two bearded men, brothers apparently, stone-blind, supporting themselves by resting a hand on the head of a small boy between them, marched down the street. On they came with the unyielding yet tremulous tread of the blind, which seems to lend to their approach something of the terror and inevitability of the fate that has overtaken them. As they passed, holding straight on, the little convoy seemed to cleave asunder the passers-by with the momentum of its silence, its directness, its disaster. Indeed, the dwarf had started a hobbling grotesque dance to which everybody in the street now conformed: the stout lady tightly swathed in shiny sealskin; the feeble-minded boy sucking the silver knob of his stick; the old man squatted on a doorstep as if, suddenly overcome by the absurdity of the human spectacle, he had sat down to look at it—all joined in the hobble and tap of the dwarf’s dance.",
+          "zh": "然而她已经改变了我们的心绪，把一种气氛召了出来。等我们跟着走上街头，这气氛竟像亲手塑成了所有驼背、扭曲、畸异的人。两个蓄须的男人，看来像兄弟，两眼全盲，一人一手搭在中间一个小男孩的头上作支撑，朝街这头走来。他们迈着盲人那种坚定而发颤的步子，这步态仿佛把降在他们身上的命运那份恐惧和不可避免，一同带了过来。他们笔直走过，小小一行凭着沉默、径直和遭难的气势，竟像把行人劈成了两股。那小个子的女人的确开起了一场踉跄怪诞的舞，街上人人都跟着跳：紧裹着油亮海豹皮的胖女士，含吮手杖银柄的心智迟钝的孩子，蹲在门阶上的老人，仿佛忽被人间景象的荒唐压倒，只好坐下来观看。他们全加入了那场一跛一踏的舞。"
+        },
+        {
+          "original": "In what crevices and crannies, one might ask, did they lodge, this maimed company of the halt and the blind? Here, perhaps, in the top rooms of these narrow old houses between Holborn and the Strand, where people have such queer names, and pursue so many curious trades, are gold beaters, accordion pleaters, cover buttons, or others who support life, with even greater fantasticality, upon a traffic in cups without saucers, china umbrella handles, and highly colored pictures of martyred saints. There they lodge, and it seems as if the lady in the sealskin jacket must find life tolerable, passing the time of day with the accordion pleater, or the man who covers buttons; life which is so fantastic cannot be altogether tragic. They do not grudge us, we are musing, our prosperity; when, suddenly, turning the corner, we come upon a bearded Jew, wild, hunger-bitten, glaring out of his misery; or pass the humped body of an old woman flung abandoned on the step of a public building with a cloak over her like the hasty covering thrown over a dead horse or donkey. At such sights, the nerves of the spine seem to stand erect; a sudden flare is brandished in our eyes; a question is asked which is never answered. Often enough these derelicts choose to lie not a stone’s throw from theatres, within hearing of barrel organs, almost, as night draws on, within touch of the sequined cloaks and bright legs of diners and dancers. They lie close to those shop windows where commerce offers to a world of old women laid on doorsteps, of blind men, of hobbling dwarfs, sofas which are supported by the gilt necks of proud swans; tables inlaid with baskets of many colored fruit, sideboards paved with green marble the better to support the weight of boars’ heads, gilt baskets, candelabra; and carpets so softened with age that their carnations have almost vanished in a pale green sea.",
+          "zh": "或许不免要问，这群残损、跛足、失明的人住在哪些夹缝和旮旯里？也许就在这儿，霍尔本和斯特兰德街之间那些窄旧房屋的顶楼。这里的人名字古怪，做的行当也五花八门：打金箔的，给手风琴压褶的，包纽扣的，还有更离奇的，靠倒卖没托碟的茶杯、瓷伞柄、色彩浓艳的殉道圣人画像过活。他们就住在那儿。那位穿海豹皮上衣的女士，也许同压手风琴褶子的人、给纽扣包料的人聊聊天，日子还算过得去。这么离奇的生活，总不至于全是悲剧。我们正想着，他们并不怨我们过得阔绰，突然拐过街角，迎面就是一位蓄须的犹太人，饥饿折磨得他神情凶厉，从苦楚里狠狠瞪过来；又或者从一个老妇人身旁走过。她蜷着身子，被撇在一座公共建筑的台阶上，披风盖在身上，像在死马或死驴身上匆忙搭了一块布。见了这般景象，脊梁里的神经仿佛一根根竖起；一道突如其来的火光在眼前挥过，有个问题被提出来，却始终没有回答。这些被遗弃的人，往往就躺在离剧院不出一石之地、听得到手摇风琴的地方；夜深时，几乎伸手可及用餐跳舞的人身上的亮片披风与光鲜双腿。他们躺在橱窗边。商家在这满是倒在台阶上的老妇、盲人和蹒跚矮个子的世界里，陈列着以骄傲天鹅的镀金脖颈作支撑的沙发，镶着彩色果篮的桌子，铺了绿大理石、好承住野猪头重量的餐具柜，镀金篮子，多枝烛台，还有让岁月磨得柔软的地毯，石竹花的纹样几乎隐没在一片淡绿的海里。"
+        },
+        {
+          "original": "Passing, glimpsing, everything seems accidentally but miraculously sprinkled with beauty, as if the tide of trade which deposits its burden so punctually and prosaically upon the shores of Oxford Street had this night cast up nothing but treasure. With no thought of buying, the eye is sportive and generous; it creates; it adorns; it enhances. Standing out in the street, one may build up all the chambers of a vast imaginary house and furnish them at one’s will with sofa, table, carpet. That rug will do for the hall. That alabaster bowl shall stand on a carved table in the window. Our merrymakings shall be reflected in that thick round mirror. But, having built and furnished the house one is happily under no obligation to possess it; one can dismantle it in the twinkling of an eye, build and furnish another house with other chairs and other glasses. Or let us indulge ourselves at the antique jewellers, among the trays of rings and the hanging necklaces. Let us choose those pearls, for example, and then imagine how, if we put them on, life would be changed. It becomes instantly between two and three in the morning; the lamps are burning very white in the deserted streets of Mayfair. Only motor cars are abroad at this hour, and one has a sense of emptiness, of airiness, of secluded gaiety. Wearing pearls, wearing silk, one steps out on to a balcony which overlooks the gardens of sleeping Mayfair. There are a few lights in the bedrooms of great peers returned from Court, of silk-stockinged footmen, of dowagers who have pressed the hands of statesmen. A cat creeps along the garden wall. Love-making is going on sibilantly, seductively in the darker places of the room behind thick green curtains. Strolling sedately as if he were promenading a terrace beneath which the shires and counties of England lie sunbathed, the aged Prime Minister recounts to Lady So-and-So with the curls and the emeralds the true history of some great crisis in the affairs of the land. We seem to be riding on the top of the highest mast of the tallest ship; and yet at the same time we know that nothing of this sort matters, love is not proved thus, nor great achievements completed thus; so that we sport with the moment and preen our feathers in it lightly, as we stand on the balcony watching the moonlit cat creep along Princess Mary’s garden wall.",
+          "zh": "一路走，一路瞥见，仿佛有美偶然、又奇迹般地洒落各处。商业的潮水平日总是准时而平淡地把货物冲到牛津街岸上，这晚送上来的却件件是宝。只要没打算买，眼睛就变得活泼而慷慨：它创造、装饰，让东西更美。站在大街上，人便能凭空盖起一座大宅的一间间屋子，随意摆上沙发、桌子、地毯。那块毯子正好放在门厅。那只雪花石膏碗就摆在窗边的雕花桌上。我们欢宴的影子，会映在那面厚圆镜里。房子盖好了，家具也齐备了，所幸我们没有非占有它不可的义务，一眨眼就能把它拆掉，另盖一所，换些椅子和镜子。或者到古董珠宝商那里尽情挑一挑，看看成盘的戒指、吊着的项链。比如相中那串珍珠，然后想象一戴上，日子会变成怎样。眨眼便是凌晨两三点；梅费尔空荡荡的街上，灯火亮得雪白。这时出门的只有汽车，四周空阔、轻盈，有一种与世隔绝的欢乐。戴着珍珠，穿着丝绸，我们走到阳台上，俯瞰沉睡的梅费尔花园。零星的灯亮在几间卧房里，那是刚从宫廷回来的贵族、穿丝袜的男仆、握过政治家手的老夫人们的房间。一只猫沿着花园的墙悄悄爬行。厚绿帘后，房间的暗处传来嘶嘶的低语，有人在诱惑缠绵。老首相庄重地踱着步，像走在一座露台上，俯瞰洒满阳光的英格兰各郡，正把国家某次大危机的真相讲给某位鬈发、戴翡翠的夫人听。我们仿佛骑在最高大帆船的最高桅杆顶上，同时也知道，这些都不要紧：爱情不是这样证实的，大事也不是这样做成的。于是我们轻快地与此刻嬉戏，在里面梳一梳自己的羽毛，站在阳台上，看那只被月光照着的猫爬过玛丽公主的花园墙。"
+        },
+        {
+          "original": "But what could be more absurd? It is, in fact, on the stroke of six; it is a winter’s evening; we are walking to the Strand to buy a pencil. How then are we also on a balcony, wearing pearls in June? What could be more absurd? Yet it is nature’s folly, not ours. When she set about her chief masterpiece, the making of man, she should have thought of one thing only. Instead, turning her head, looking over her shoulder, into each one of us she let creep instincts and desires which are utterly at variance with his main being, so that we are streaked, variegated, all of a mixture; the colors have run. Is the true self this which stands on the pavement in January, or that which bends over the balcony in June? Am I here, or am I there? Or is the true self neither this nor that, neither here nor there, but something so varied and wandering that it is only when we give the rein to its wishes and let it take its way unimpeded that we are indeed ourselves? Circumstances compel unity; for convenience’ sake a man must be a whole. The good citizen when he opens his door in the evening must be banker, golfer, husband, father; not a nomad wandering the desert, a mystic staring at the sky, a debauchee in the slums of San Francisco, a soldier heading a revolution, a pariah howling with skepticism and solitude. When he opens his door, he must run his fingers through his hair and put his umbrella in the stand like the rest.",
+          "zh": "还有比这更荒唐的吗？其实时钟刚敲过六下；这是冬日傍晚，我们正往斯特兰德街走，要去买一支铅笔。那么，怎么又在六月里戴着珍珠站在阳台上？还有比这更荒唐的吗？可这是大自然犯傻，不是我们。她动手打造最重要的杰作，也就是造人的时候，本该专心只想一件事。她却转过头往肩后瞧，任凭一些和人的主要性情全然抵触的本能与欲望悄悄混入我们每一个人。于是我们身上有了种种斑纹，各色相杂，颜料串了色。真实的自己，是一月里站在人行道上的这个，还是六月里俯身在阳台上的那个？我在这里，还是在那里？抑或真实的自己既非这个也非那个，既不在此地也不在彼处，而是如此多变、漂游不定，只有松开缰绳，让它顺着自己的心愿畅行无阻，我们才真成了自己？环境强迫人保持统一；为了行事方便，一个人总得是个整体。良民晚上打开自家门，必须是银行家、高尔夫球手、丈夫、父亲，而不能是沙漠里的游牧者、凝望天空的神秘主义者、旧金山贫民窟里的浪荡子、领导革命的士兵，或因怀疑和孤独而号叫的弃民。他一开门，必须像别人一样用手指理理头发，把雨伞插进伞架。"
+        },
+        {
+          "original": "But here, none too soon, are the second-hand bookshops. Here we find anchorage in these thwarting currents of being; here we balance ourselves after the splendors and miseries of the streets. The very sight of the bookseller’s wife with her foot on the fender, sitting beside a good coal fire, screened from the door, is sobering and cheerful. She is never reading, or has only the newspaper; her talk when it leaves bookselling, as it does so gladly, is about hats; she likes a hat to be practical, she says, as well as pretty. Oh no, they don’t live at the shop; they live at Brixton; she must have a bit of green to look at. In summer a jar of flowers grown in her own garden is stood on the top of some dusty pile to enliven the shop. Books are everywhere; and always the same sense of adventure fills us. Second-hand books are wild books, homeless books; they have come together in vast flocks of variegated feather, and have a charm which the domesticated volumes of the library lack. Besides, in this random, miscellaneous company we may rub against some complete stranger who will, with luck, turn into the best friend we have in the world. There is always a hope, as we reach down some grayish-white book from an upper shelf, directed by its air of shabbiness and desertion, of meeting here with a man who set out on horseback over a hundred years ago to explore the woollen market in the midlands and Wales; an unknown traveller, who stayed at inns, drank his pint, noted pretty girls and serious customs, wrote it all down stiffly, laboriously for sheer love of it (the book was published at his own expense); was infinitely prosy, busy, and matter-of-fact, and so let flow in without his knowing it the very scent of the hollyhocks and the hay together with such a portrait of himself as gives him forever a seat in the warm corner of the mind’s inglenook. One may buy him for eighteen pence now. He is marked three and sixpence, but the bookseller’s wife, seeing how shabby the covers are and how long the book has stood there since it was bought at some sale of a gentleman’s library in Suffolk, will let it go at that.",
+          "zh": "旧书店总算到了，来得正是时候。在这些彼此牵制的生命水流里，我们找到了抛锚的地方；从街上的华美和苦楚里出来，终于站稳了。光是看见书店老板娘把一只脚搭在炉栏上，避开门口，坐在一炉炭火旁，就让人清醒而愉快。她从不看书，最多看看报；话题一离开卖书，正是她巴不得的，便转到帽子上。她说帽子既要好看，也得实用。不不，他们不住店里，住布里克斯顿；她总得有一点绿色可看。夏天，她把自家花园里长的花插进罐里，搁在积尘的一堆书上，给店里添些生气。书到处都是，我们心里总涌起一样的探险兴致。旧书是野生的书，无家的书；它们羽色纷杂，成群结队地聚在这里，有一种图书馆里驯养过的书所没有的魅力。还有，在这样偶然凑成的杂队里，我们也许会擦到一位全然陌生的人，运气好，他可能成为此生最亲密的朋友。每当我们因一本书的破旧和孤零零而动心，从高架上取下一册灰白的书，总还抱着一点希望：会遇到一个一百多年前骑马出门、去考察英格兰中部与威尔士羊毛市场的人。那位无名旅人住旅店，喝自己那一品脱酒，留意漂亮姑娘和郑重的风俗；全凭喜爱，一板一眼、辛辛苦苦地记下来，还自费印了书。他不胜其絮叨，忙碌而实事求是，却不知不觉把蜀葵和干草真正的气味送了进来，也把自己的肖像送了进来，从此在我们心炉边暖和的一角永远有一席之地。现在花十八便士就能把他买下。标价是三先令六便士，老板娘见封皮这么破，又见它自从在萨福克一位绅士的藏书拍卖上被买来，不知搁了多久，这个价也就肯让了。"
+        },
+        {
+          "original": "Thus, glancing round the bookshop, we make other such sudden capricious friendships with the unknown and the vanished whose only record is, for example, this little book of poems, so fairly printed, so finely engraved, too, with a portrait of the author. For he was a poet and drowned untimely, and his verse, mild as it is and formal and sententious, sends forth still a frail fluty sound like that of a piano organ played in some back street resignedly by an old Italian organ-grinder in a corduroy jacket. There are travellers, too, row upon row of them, still testifying, indomitable spinsters that they were, to the discomforts that they endured and the sunsets they admired in Greece when Queen Victoria was a girl; a tour in Cornwall with a visit to the tin mines was thought worthy of voluminous record; people went slowly up the Rhine and did portraits of each other in Indian ink, sitting reading on deck beside a coil of rope; they measured the pyramids; were lost to civilization for years; converted negroes in pestilential swamps. This packing up and going off, exploring deserts and catching fevers, settling in India for a lifetime, penetrating even to China and then returning to lead a parochial life at Edmonton, tumbles and tosses upon the dusty floor like an uneasy sea, so restless the English are, with the waves at their very door. The waters of travel and adventure seem to break upon little islands of serious effort and lifelong industry stood in jagged column upon the bookshop floor. In these piles of puce-bound volumes with gilt monograms on the back, thoughtful clergymen expound the gospels; scholars are to be heard with their hammers and their chisels chipping clear the ancient texts of Euripides and Aeschylus. Thinking, annotating, expounding, goes on at a prodigious rate all round us and over everything, like a punctual, everlasting tide, washes the ancient sea of fiction. Innumerable volumes tell how Arthur loved Laura and they were separated and they were unhappy and then they met and they were happy ever after, as was the way when Victoria ruled these islands.",
+          "zh": "就这样，目光在书店里转一圈，又同许多陌生的、已经消失的人，突兀地交上了心血来潮的朋友。他们留存的记录，也许只是这小小的一本诗集，印得清秀，扉页还精细地镌着作者肖像。他原是个诗人，早早溺水而死。诗温吞，有规矩，爱讲几句道理，却仍发出微弱如笛的声音，像一位穿灯芯绒外套的意大利老艺人在僻巷里认命地摇着街头琴。还有一排又一排的旅人。维多利亚女王还是姑娘时，那些不屈不挠的未婚女子就在希腊吃了许多苦，看过许多令她们赞叹的日落，如今仍在作证。游一趟康沃尔，顺便看锡矿，也值得写成浩繁的游记。有人沿莱茵河慢慢往上走，坐在一盘绳索旁读书，执黑墨替彼此画像；有人测量金字塔，数年远离他们所谓的文明，在疫病流行的沼泽里劝黑人改宗。收拾行囊，启程，穿越沙漠，染上热病，在印度度过一生，甚至深入中国，再回埃德蒙顿过狭小地方上的日子：这一切都在积灰的地板上翻滚，像一片不安的海。英国人就是这样坐不住，浪已涌到他们家门口。旅行与探险的海水，仿佛拍打着一座座终身勤勉和认真努力的小岛，它们像参差的石柱立在书店地板上。这一堆堆深紫褐色封皮、书脊印着烫金字样的卷册里，深思的教士阐释福音；听得见学者挥锤凿石，从古老文字中一点点凿出欧里庇得斯和埃斯库罗斯。思想、注解、阐释，在我们四周以惊人的速度进行；古老的小说之海则像准时而无休止的潮水，漫过这一切。无数册书叙说阿瑟如何爱劳拉，他们怎样分离，怎样不快乐，如何又相见，从此幸福地过完余生。维多利亚统治这些岛屿的年代，故事就是这样讲的。"
+        },
+        {
+          "original": "The number of books in the world is infinite, and one is forced to glimpse and nod and go on after a moment of talk, a flash of understanding, as, in the street outside, one catches a word in passing and from a chance phrase fabricates a lifetime. It is about a woman called Kate that they are talking, how “I said to her, quite straight last night. . . if you don’t think I’m worth a penny stamp, I said. . .” But who Kate is, and to what crisis in their friendship the penny stamp refers, we shall never know; for Kate sinks under the warmth of their volubility; and here, at the street corner, another page of the volume of life is laid open by the sight of two men consulting under the lamp post. They are spelling out the latest wire from Newmarket in the stop press news. Do they think, then, that fortune will ever convert their rags into fur and broadcloth, sling them with watch chains, and plant diamond pins where there is now a ragged open shirt? But the main stream of walkers at this hour sweeps too fast to let us ask such questions. They are wrapt, in this short passage from work to home, in some narcotic dream, now that they are free from the desk, and have the fresh air on their cheeks. They put on those bright clothes which they must hang up and lock the key upon all the rest of the day, and are great cricketers, famous actresses, soldiers who have saved their country at the hour of need. Dreaming, gesticulating, often muttering a few words aloud, they sweep over the Strand and across Waterloo Bridge whence they will be swung in long rattling trains, still dreaming, to some prim little villa in Barnes or Surbiton where the sight of the clock in the hall and the smell of the supper in the basement puncture the dream.",
+          "zh": "世上的书无穷无尽，我们不得不瞥一眼、点个头，经过片刻交谈和一闪而过的理解，便接着走。正如外面街上，我们在经过时听见一个词，便拿一句偶然的话编织出一生。他们谈的是一个叫凯特的女人：「昨晚我就直截了当地对她说……你要是觉得我连一便士邮票都不值，我说……」凯特是谁，那一便士的邮票又指他们友谊中的哪场危机，我们永远不会知道；话越说越起劲，凯特反倒沉下去了。就在这个街角，路灯下两个男人低声商量，又翻开了人生这部书的一页。他们正逐字读报纸临印前加上的纽马克特赛马快讯。他们难道以为好运真会把破衣换成皮裘和细呢，给他们挂上表链，在如今敞着的破衬衫上插一枚钻石别针？可是这时候的行人潮走得太快，没工夫容我们追问。由办公室到家的短短一程，没了书桌的束缚，新鲜空气吹拂脸颊，他们裹在一种令人迷醉的梦里。他们穿上白天其余时间不得不挂起、锁好的华服，成了伟大的板球手、著名的女演员、危急关头拯救国家的士兵。他们做着梦、比画着手势，常常低声自语，涌过斯特兰德街和滑铁卢桥，又在梦中被塞进一路咣当的长火车，送往巴恩斯或瑟比顿那一栋栋整饬的小别墅。在那里，一看见门厅的钟，一闻到地下室飘出的晚饭香，梦就破了。"
+        },
+        {
+          "original": "But we are come to the Strand now, and as we hesitate on the curb, a little rod about the length of one’s finger begins to lay its bar across the velocity and abundance of life. “Really I must—really I must”—that is it. Without investigating the demand, the mind cringes to the accustomed tyrant. One must, one always must, do something or other; it is not allowed one simply to enjoy oneself. Was it not for this reason that, some time ago, we fabricated that excuse, and invented the necessity of buying something? But what was it? Ah, we remember, it was a pencil. Let us go then and buy this pencil. But just as we are turning to obey the command, another self disputes the right of the tyrant to insist. The usual conflict comes about. Spread out behind the rod of duty we see the whole breadth of the river Thames—wide, mournful, peaceful. And we see it through the eyes of somebody who is leaning over the Embankment on a summer evening, without a care in the world. Let us put off buying the pencil; let us go in search of this person (and soon it becomes apparent that this person is ourselves). For if we could stand there where we stood six months ago, should we not be again as we were then—calm, aloof, content? Let us try then. But the river is rougher and grayer than we remembered. The tide is running out to sea. It brings down with it a tug and two barges, whose load of straw is tightly bound down beneath tarpaulin covers. There is too, close by us, a couple leaning over the balustrade murmuring with that curious lack of self-consciousness which lovers have, as if the importance of the affair they are engaged on claims without question the indulgence of the human race. The sights we see and the sounds we hear now have none of the quality of the past; nor have we any share in the serenity of the person who, six months ago, stood precisely where we stand now. His is the happiness of death; ours the insecurity of life. He has no future; the future is even now invading our peace. It is only when we look at the past and take from it the element of uncertainty that we can enjoy perfect peace. As it is, we must turn, we must cross the Strand again, we must find a shop where, even at this hour, they will be ready to sell us a pencil.",
+          "zh": "可我们现在已到了斯特兰德街。在路缘踌躇时，一根手指长的小棍开始横起来，要拦住生活奔涌的速度与丰盛。「我真得……我真得……」就是这句话。心灵不去查问这命令是否有道理，就朝熟悉的暴君低头。总得做件什么，总是非做点什么不可；光是自得其乐，不行。我们先前编那个理由，硬说非买点什么不可，不正由于此吗？可买的是什么？啊，想起来了，一支铅笔。那就去买铅笔吧。但正要转身听命，另一个自己质疑暴君凭什么坚持。习见的冲突又来了。横着的那根义务小棍后面，是铺展开来的泰晤士河，宽阔、忧郁而安宁。我们透过一个人的眼睛看它：夏日傍晚，那人凭栏俯看河堤外，全无心事。先缓一缓买铅笔的事，去找找这个人吧。没多久，便看出这个人原来就是我们。只要站在半年前站过的地方，我们难道不能再变回那时的自己，平静、超然、心满意足？那就试试吧。可是河面比记忆中更汹涌、更灰。潮水正在退向大海，挟着一艘拖船、两艘驳船顺流而下；船载的稻草压在篷布底下，扎得牢牢的。离我们很近，还有一对恋人倚着栏杆低语，带着恋人那种奇异的浑然忘我，好像此刻他们之间的事太要紧，世上所有人都理所当然会容让。今日所见所闻全没有过去的质地；半年前正站在这里的那个人拥有的宁静，我们也再分不到一点。他的是死亡的安乐，我们的是活着的不安。他没有未来，而未来此刻就闯进我们的安宁。只有回看过去，并从中剥掉不确定的部分，我们才享有全然的平静。眼下，我们只好转身，再穿过斯特兰德街，找一家到这个时辰还肯卖我们一支铅笔的店。"
+        },
+        {
+          "original": "It is always an adventure to enter a new room; for the lives and characters of its owners have distilled their atmosphere into it, and directly we enter it we breast some new wave of emotion. Here, without a doubt, in the stationer’s shop people had been quarrelling. Their anger shot through the air. They both stopped; the old woman—they were husband and wife evidently—retired to a back room; the old man whose rounded forehead and globular eyes would have looked well on the frontispiece of some Elizabethan folio, stayed to serve us. “A pencil, a pencil,” he repeated, “certainly, certainly.” He spoke with the distraction yet effusiveness of one whose emotions have been roused and checked in full flood. He began opening box after box and shutting them again. He said that it was very difficult to find things when they kept so many different articles. He launched into a story about some legal gentleman who had got into deep waters owing to the conduct of his wife. He had known him for years; he had been connected with the Temple for half a century, he said, as if he wished his wife in the back room to overhear him. He upset a box of rubber bands. At last, exasperated by his incompetence, he pushed the swing door open and called out roughly, “Where d’you keep the pencils?” as if his wife had hidden them. The old lady came in. Looking at nobody, she put her hand with a fine air of righteous severity upon the right box. There were the pencils. How then could he do without her? Was she not indispensable to him? In order to keep them there, standing side by side in forced neutrality, one had to be particular in one’s choice of pencils; this was too soft, that too hard. They stood silently looking on. The longer they stood there, the calmer they grew; their heat was going down, their anger disappearing. Now, without a word said on either side, the quarrel was made up. The old man who would not have disgraced Ben Jonson’s title-page, reached the box back to its proper place, bowed profoundly his good night to us, and they disappeared. She would get out her sewing; he would read his newspaper; the canary would scatter them impartially with seed. The quarrel was over.",
+          "zh": "走进陌生的房间，总是一场探险。主人的生平和性情在里面蒸馏出自己的气息；一踏进去，我们便迎上一阵新涌来的情绪。文具铺里毫无疑问刚吵过架。怒气在空气里窜动。两人都住了口；老妇人退进里屋，两人显然是夫妻；老人留下来招呼我们，他圆鼓鼓的额头和凸起的眼睛，放在一本伊丽莎白时代的对开书扉页上也很称景。「铅笔，铅笔，」他重复道，「当然，当然。」他说话心不在焉，却又格外热切，像是感情刚涌到最高处便被截住。他翻开一个又一个盒子，再一一关上。他说店里卖的东西太多，找东西很难。他讲开了一位法律界先生的事，那人因妻子的行为惹上了大麻烦。他说自己认识那人多年，自己在伦敦坦普尔法律区有半个世纪的交情，仿佛想让里屋的妻子听见。他打翻了一盒橡皮筋。终于，他恼恨自己找不着，推开活动门，粗声喊道：「铅笔让你放哪儿了？」仿佛是妻子把它们藏了起来。老太太进来，谁也不看，带着一股理直气壮的严肃劲儿，把手按在了对的盒子上。铅笔在那里。他怎么能没有她呢？他难道离得开她吗？为了让两个人继续站在那儿，肩并肩地维持着强作的中立，挑铅笔就得分外讲究：这支太软，那支太硬。他们默默站着看。站得越久，两人就越平静；火气渐退，怒意渐消。两边谁也没有开口，架却和好了。这位老人放在本·琼森的书的扉页上也不丢脸。他把盒子放回原处，深深鞠躬道晚安，两人便从眼前消失了。她会拿出针线，他会翻开报纸，金丝雀会不偏不倚地往两人身上撒谷粒。争吵过去了。"
+        },
+        {
+          "original": "During these minutes in which a ghost had been sought for, a quarrel composed, and a pencil bought, the streets had become completely empty. Life had withdrawn to the top floor, and lamps were lit. The pavement was dry and hard; the road was of hammered silver. Walking home through the desolation one could tell oneself the story of the dwarf, of the blind men, of the party in the Mayfair mansion, of the quarrel in the stationer’s shop. Into each of these lives one could penetrate a little way, far enough to give oneself the illusion that one is not tethered to a single mind but can put on briefly for a few minutes the bodies and minds of others. One could become a washerwoman, a publican, a street singer. And what greater delight and wonder can there be than to leave the straight lines of personality and deviate into those footpaths that lead beneath brambles and thick tree trunks into the heart of the forest where live those wild beasts, our fellow men?",
+          "zh": "这几分钟里，找了一回旧日的幽灵，平了一场争吵，买了一支铅笔，街道也空得一个人不剩。生活退到了顶楼，点起了灯。人行道干而硬，车道像锤打出来的银。在这空寂中走回家，可以给自己讲一讲那个矮个子女人、那两个盲人、梅费尔豪宅里的聚会、文具店里那一架的故事。每一种人生，我们都能稍微探进去一点，足以得到一个错觉：我们并不是被拴在一颗心里，倒可以把别人的身体和心思暂且穿在身上，穿个几分钟。可以做个洗衣妇、酒馆老板，或街头卖唱的人。撇开性情刻好的直线，拐上荆棘和粗大树干下的小径，往林子深处走，那里栖着名为同类的野兽，还有什么比这更叫人欢喜和惊异？"
+        },
+        {
+          "original": "That is true: to escape is the greatest of pleasures; street haunting in winter the greatest of adventures. Still as we approach our own doorstep again, it is comforting to feel the old possessions, the old prejudices, fold us round, and shelter and enclose the self which has been blown about at so many street corners, which has battered like a moth at the flame of so many inaccessible lanterns. Here again is the usual door; here the chair turned as we left it and the china bowl and the brown ring on the carpet. And here—let us examine it tenderly, let us touch it with reverence—is the only spoil we have retrieved from the treasures of the city, a lead pencil.",
+          "zh": "的确如此：出走是最大的乐事，冬夜的街头漫游是最大的冒险。不过，当自家门阶重新到了眼前，那些旧物件、旧偏见又合拢来围住我们，给那个在多少街角被风吹来吹去、像飞蛾一样在多少不可及的灯笼火苗前扑撞的自己遮护，此刻也让人觉得安慰。又看见那扇熟门，那把椅子朝着我们离开时的方向，还有瓷碗和地毯上的褐色圆印。还有这一样，让我们爱惜地端详，郑重地摸一下：从整座城市的宝藏中带回来的一件、也是唯一一件战利品，一支铅笔。"
+        }
+      ]
+    }
+  }
+]
