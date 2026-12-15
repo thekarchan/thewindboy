@@ -1,0 +1,225 @@
+[
+  {
+    "slug": "salary-negotiation-patrick-mckenzie",
+    "title": "谈薪不只谈数字：先搞清楚对方在为什么付钱",
+    "original": "Salary Negotiation: Make More Money, Be More Valued",
+    "date": "2026-12-15T10:00:00+08:00",
+    "byline": "Patrick McKenzie · Kalzumeus · 2012 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "阅读原文（作者博客全文）",
+        "url": "https://www.kalzumeus.com/2012/01/23/salary-negotiation/"
+      }
+    ],
+    "topics": [
+      "职业发展",
+      "决策"
+    ],
+    "summary": "比较多一笔薪酬支出与岗位空缺、招错人的成本。麦肯齐建议先确定对方确实想发出聘用邀请，用可核验的成绩说明能解决哪类问题；如果底薪受限，假期等条件也可能有弹性。文中模拟对话以多四天假期为例。",
+    "caveat": "作者主要依据 2012 年美国技术招聘经验。标准化薪带和不同的劳动市场会改变谈判空间，不宜把不先报价或谈判没有下行风险当成定律。",
+    "application": "为一项岗位职责配一条能核验的成果，并区分薪酬、职责和可调整的福利条件。"
+  },
+  {
+    "slug": "how-to-cope-with-noise-wu-axelrod",
+    "title": "一次失误，为什么会变成两边都不愿合作？",
+    "original": "How to Cope with Noise in the Iterated Prisoner's Dilemma",
+    "date": "2026-12-15T12:00:00+08:00",
+    "byline": "Jianzhong Wu、Robert Axelrod · Journal of Conflict Resolution · 1995 · 约 18–25 分钟",
+    "links": [
+      {
+        "label": "阅读原文（作者公开全文 PDF）",
+        "url": "https://public.websites.umich.edu/axe/research/How_to_Cope.pdf"
+      }
+    ],
+    "topics": [
+      "决策",
+      "商业思维"
+    ],
+    "summary": "在重复囚徒困境里，如果双方都回敬对方上一轮的行动，一次随机执行错误就可能带来一连串相互报复。作者比较偶尔放过对方失误的宽容策略，以及自己造成失误后主动恢复合作的策略；表现随对手是否适应、互动设计等条件改变。",
+    "caveat": "论文模拟的是随机执行错误，不等于真实交接中的利益冲突或反复不履约。",
+    "application": "交接失效先核对是否送达并留接收记录，确认后再判断应纠正传递渠道还是处理责任问题。"
+  },
+  {
+    "slug": "the-having-of-wonderful-ideas",
+    "title": "让孩子自己发现一个问题，比把题目出好更难",
+    "original": "The Having of Wonderful Ideas",
+    "date": "2026-12-15T14:00:00+08:00",
+    "byline": "Eleanor Duckworth · 初刊 Harvard Educational Review（1972），链接为作者 1978 年修订版 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "阅读原文（美国教育资料库 ERIC，直达完整章节）",
+        "url": "https://files.eric.ed.gov/fulltext/ED171741.pdf#page=26"
+      }
+    ],
+    "topics": [
+      "教育",
+      "认知"
+    ],
+    "summary": "两名孩子轻松按要求把吸管排序，Kevin 自己提出排序问题，几次试错后反而更投入。Hank 用已有的电路知识区分盒内接法。作者从两例指出，熟悉材料和有机会提出自己的问题，并不矛盾。",
+    "caveat": "课堂个案能说明一种学习机制，不能证明开放探索总优于直接教学；先了解基本操作有时能扩大可探索的范围。",
+    "application": "先教会新手操作，再给两种素材，不指定选哪种，观察他会不会主动比较并说明理由。"
+  },
+  {
+    "slug": "the-relentless-rules-of-humble-arithmetic",
+    "title": "基金涨了，不等于买基金的人赚了",
+    "original": "The Relentless Rules of Humble Arithmetic",
+    "date": "2026-12-15T16:00:00+08:00",
+    "byline": "John C. Bogle · Financial Analysts Journal · 2005 · 约 45–55 分钟",
+    "links": [
+      {
+        "label": "阅读原文（Bogle Center 公开全文 PDF）",
+        "url": "https://boglecenter.net/wp-content/uploads/FAJ-Relentless-Rules-11-05.pdf"
+      }
+    ],
+    "topics": [
+      "价值投资",
+      "经济规律"
+    ],
+    "summary": "博格尔区分市场总回报与投资者扣除成本后的净回报，又区分基金自身与投资者实际资金的收益。表 3 的六只美国行业基金在 1998–2003 年平均时间加权年化收益为 6.6%，考虑资金进出时点后的平均收益为负 4.7%。上涨发生在大量资金进场前，基金业绩与资金体验因而可能背离。",
+    "caveat": "总成本拖累净回报是算术；两个历史样本收益率不会普遍复现。有些成本能换来流动性等服务。",
+    "application": "阅读一张基金业绩图时，注明比较基准、扣除费用以及收益率是否计入实际现金流。"
+  },
+  {
+    "slug": "is-high-quality-software-worth-the-cost",
+    "title": "重构值不值得，算的是下一次改动的成本",
+    "original": "Is High Quality Software Worth the Cost?",
+    "date": "2026-12-15T18:00:00+08:00",
+    "byline": "Martin Fowler · 作者博客 · 2019（2024 补记）· 约 15–20 分钟",
+    "links": [
+      {
+        "label": "阅读原文（作者公开全文）",
+        "url": "https://martinfowler.com/articles/is-quality-worth-cost.html"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "产品管理"
+    ],
+    "summary": "弗勒把顾客看得见的界面和可靠性，与顾客看不见的代码可改动性分开。技术债的利息体现在每次改功能前理解旧逻辑、排查意外破坏所花的时间。小步重构的意义是减轻会重复发生的成本，而不是让代码看起来更整齐。",
+    "caveat": "文章交付曲线是示意，补记中的代码库研究也不能证明某次重构一定回本。低频改动或仍待证实的需求未必值得先重构。",
+    "application": "从一项实际需求倒推范围，例如改一条 PNG 默认规则，检查规则散在哪里以及 SVG、PDF 是否保持既有行为。"
+  },
+  {
+    "slug": "de-l-experience-montaigne",
+    "title": "蒙田《论经验》：过去帮你判断，不替你下结论",
+    "original": "De l’expérience",
+    "date": "2026-12-15T20:00:00+08:00",
+    "byline": "米歇尔·德·蒙田 · 随笔集第三卷第 13 章 · 法文见 1595 年版 · 全章约 90–120 分钟",
+    "links": [
+      {
+        "label": "法语原文（Wikisource）",
+        "url": "https://fr.wikisource.org/wiki/Essais/Livre_III/Chapitre_13"
+      },
+      {
+        "label": "查尔斯·科顿英译全文（Project Gutenberg）",
+        "url": "https://www.gutenberg.org/cache/epub/3599/pg3599-images.html"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "判断力"
+    ],
+    "summary": "蒙田从能分辨不同鸡蛋的人出发，说明相似并不能保证经验可直接搬用。他继而质疑增加法律条文能否消除判断分歧，并从自己的错误中练习重新审视确信。在果园散步的例子里，经验也不是为下次决策收集的数据，而是值得亲自感受的生活。",
+    "caveat": "亲身观察也会受选择性记忆影响。文中身体观察是历史性的自我记录，不是现代医学证据。",
+    "application": "借鉴先例时，写下当初什么条件让做法有效，以及新情境下哪项关键条件需要重试。"
+  },
+  {
+    "slug": "corn-pone-opinions",
+    "title": "马克·吐温：你同意这个观点，还是想被同意？",
+    "original": "Corn-Pone Opinions",
+    "date": "2026-12-15T22:00:00+08:00",
+    "byline": "马克·吐温 · 1900 年写成，收入 1923 年版 Europe and Elsewhere · 约 12–16 分钟",
+    "links": [
+      {
+        "label": "阅读原文（Project Gutenberg 全文）",
+        "url": "https://www.gutenberg.org/cache/epub/68604/pg68604-images.html#Page_399"
+      }
+    ],
+    "topics": [
+      "独立思考",
+      "认知"
+    ],
+    "summary": "杰里说，一个人的饭碗能说明那个容易公开表达的意见从哪里来。吐温进一步区分算计与无意识趋同：人也会把群体赞许当成自己的判断。他以裙撑从受嘲到流行再消失为例，指出看法可能随同伴而变；在公共争论里，只读本派材料也容易误把局部当全貌。",
+    "caveat": "观点受群体影响不代表它为假。可信的专业判断与追随地位不是一回事，区别在于能不能检验理由和证据。",
+    "application": "读到格外认同的主张时，先记下它依赖什么证据，以及什么现象会促使自己改判。",
+    "body": {
+      "language": "en",
+      "rights": "公有领域：马克·吐温于 1910 年去世。本文写于 1900 年，所据英文版于 1923 年在美国出版，已进入美国公有领域。中文为本条新译。",
+      "rights_url": "https://www.gutenberg.org/ebooks/68604",
+      "blocks": [
+        {
+          "original": "## Corn-Pone Opinions",
+          "zh": "## 玉米饼意见"
+        },
+        {
+          "original": "Fifty years ago, when I was a boy of fifteen and helping to inhabit a Missourian village on the banks of the Mississippi, I had a friend whose society was very dear to me because I was forbidden by my mother to partake of it. He was a gay and impudent and satirical and delightful young black man--a slave--who daily preached sermons from the top of his master’s woodpile, with me for sole audience. He imitated the pulpit style of the several clergymen of the village, and did it well, and with fine passion and energy. To me he was a wonder. I believed he was the greatest orator in the United States and would some day be heard from. But it did not happen; in the distribution of rewards he was overlooked. It is the way, in this world.",
+          "zh": "五十年前，我十五岁，是密西西比河畔密苏里州一个小村里的少年。我有个朋友，母亲不准我跟他来往，我便格外喜欢跟他作伴。他是个被奴役的黑人青年，快活、大胆、爱讽刺，惹人喜欢。他每天爬到主人家的柴堆上讲道，我是唯一的听众。他模仿村里几位牧师在讲坛上的腔调，模仿得极好，既有激情又有劲头。在我眼里他真了不起。我相信他是全美国最伟大的演说家，总有一天会名声大噪。结果并没有：分配奖赏的时候，他被漏掉了。世事就是这样。"
+        },
+        {
+          "original": "He interrupted his preaching, now and then, to saw a stick of wood; but the sawing was a pretense--he did it with his mouth; exactly imitating the sound the bucksaw makes in shrieking its way through the wood. But it served its purpose; it kept his master from coming out to see how the work was getting along. I listened to the sermons from the open window of a lumber room at the back of the house. One of his texts was this:",
+          "zh": "他时不时打断自己的布道，锯一截木头；不过锯木头是假装的。他用嘴把框锯切进木头时那声尖啸学得惟妙惟肖。这就够了，可以不让主人出来看活儿干得怎么样。我从屋后木料间敞开的窗口听他讲道。有一回，他拈出的经文是："
+        },
+        {
+          "original": "“You tell me whar a man gits his corn pone, en I’ll tell you what his ’pinions is.“",
+          "zh": "“你告诉我一个人的玉米饼是从哪儿来的，我就能告诉你他有些什么见解。”"
+        },
+        {
+          "original": "I can never forget it. It was deeply impressed upon me. By my mother. Not upon my memory, but elsewhere. She had slipped in upon me while I was absorbed and not watching. The black philosopher’s idea was that a man is not independent, and cannot afford views which might interfere with his bread and butter. If he would prosper, he must train with the majority; in matters of large moment, like politics and religion, he must think and feel with the bulk of his neighbors, or suffer damage in his social standing and in his business prosperities. He must restrict himself to corn-pone opinions--at least on the surface. He must get his opinions from other people; he must reason out none for himself; he must have no first-hand views.",
+          "zh": "我永远忘不了这话。它给我留下了很深的印记。是我母亲留下的。倒不是留在记忆里，而是留在别处。我听得入神，没留意她悄悄走了进来。那位黑人哲人的意思是，人并不能独立，拿不起危及生计的意见。要想日子过得好，他就得跟着多数走；碰到政治、宗教这类大事，他的想法和感受都得同大多数邻居一致，不然社会地位和生意都会受损。他得把自己的意见限制在“玉米饼意见”之内，至少表面上得这样。他的意见必须从别人那里得来，自己不必推敲，也不能有第一手的见解。"
+        },
+        {
+          "original": "I think Jerry was right, in the main, but I think he did not go far enough.",
+          "zh": "我觉得杰里大体说对了，只是还没说到底。"
+        },
+        {
+          "original": "1. It was his idea that a man conforms to the majority view of his locality by calculation and intention.",
+          "zh": "1. 他认为，人附和当地的多数意见，是出于有意的算计。"
+        },
+        {
+          "original": "This happens, but I think it is not the rule.",
+          "zh": "这确实会发生，但我想它不是常态。"
+        },
+        {
+          "original": "2. It was his idea that there is such a thing as a first-hand opinion; an original opinion; an opinion which is coldly reasoned out in a man’s head, by a searching analysis of the facts involved, with the heart unconsulted, and the jury room closed against outside influences. It may be that such an opinion has been born somewhere, at some time or other, but I suppose it got away before they could catch it and stuff it and put it in the museum.",
+          "zh": "2. 他认为，第一手的意见是有的；也就是一个原创的意见，一个人把有关事实挨个仔细分析，冷静地在脑中推演，不请感情参议，也关上陪审室的门，不让外界干预。也许某年某月某处真有过这样的意见，可我猜它早在别人抓住它、做成标本摆进博物馆之前就跑了。"
+        },
+        {
+          "original": "I am persuaded that a coldly-thought-out and independent verdict upon a fashion in clothes, or manners, or literature, or politics, or religion, or any other matter that is projected into the field of our notice and interest, is a most rare thing--if it has indeed ever existed.",
+          "zh": "我确信，不论面对的是服饰、举止、文学、政治、宗教的风尚，还是别的来到我们眼前、引起我们兴趣的事，经过冷静推敲得出的独立判断都极罕见——如果它当真存在过的话。"
+        },
+        {
+          "original": "A new thing in costume appears--the flaring hoopskirt, for example--and the passers-by are shocked, and the irreverent laugh. Six months later everybody is reconciled; the fashion has established itself; it is admired, now, and no one laughs. Public opinion resented it before, public opinion accepts it now, and is happy in it. Why? Was the resentment reasoned out? Was the acceptance reasoned out? No. The instinct that moves to conformity did the work. It is our nature to conform; it is a force which not many can successfully resist. What is its seat? The inborn requirement of self-approval. We all have to bow to that; there are no exceptions. Even the woman who refuses from first to last to wear the hoopskirt comes under that law and is its slave; she could not wear the skirt and have her own approval; and that she must have, she cannot help herself. But as a rule our self-approval has its source in but one place and not elsewhere--the approval of other people. A person of vast consequences can introduce any kind of novelty in dress and the general world will presently adopt it--moved to do it, in the first place, by the natural instinct to passively yield to that vague something recognized as authority, and in the second place by the human instinct to train with the multitude and have its approval. An empress introduced the hoopskirt, and we know the result. A nobody introduced the bloomer, and we know the result. If Eve should come again, in her ripe renown, and reintroduce her quaint styles--well, we know what would happen. And we should be cruelly embarrassed, along at first.",
+          "zh": "服饰里冒出一件新东西，比方说撑得鼓鼓的裙撑；路人看了吓一跳，没那么恭敬的人还会笑。半年一过，人人都已接受；风尚站稳了脚跟，大家现在倒欣赏起来，不笑了。舆论先前嫌恶它，现在接受它，还十分满意。为什么？先前的嫌恶是推理出来的吗？后来的接受是推理出来的吗？不是。起作用的是让人趋同的本能。趋同是我们的天性；很少有人能成功抵挡这股力量。它根源何在？根源是人天生需要自己认可自己。人人都得服从这个要求，没有例外。即使那位从头到尾拒穿裙撑的女士也服从这条规律，也是它的奴隶；她要是穿上，便没法认可自己，而她偏又非有自己的认可不可，由不得她。但通常，我们对自己的认可只有一个来处：别人的认可。一个举足轻重的人可以推出任何一种新装，世人大抵很快就会照穿。一来人天生容易顺从那个隐约被视为权威的东西；二来人天生愿意跟着大伙儿走，讨大伙儿认可。皇后引进了裙撑，结果我们都知道。不起眼的人引进了灯笼裤，结果我们也知道。倘若夏娃凭着她如日中天的名气再回来，重新推出她那套古怪装束——嗯，结果谁都知道。而我们呢，开头少不了窘得要命。"
+        },
+        {
+          "original": "The hoopskirt runs its course and disappears. Nobody reasons about it. One woman abandons the fashion; her neighbor notices this and follows her lead; this influences the next woman; and so on and so on, and presently the skirt has vanished out of the world, no one knows how nor why; nor cares, for that matter. It will come again, by and by; and in due course will go again.",
+          "zh": "裙撑风行一阵便消失了。没人为了这事推敲一番。一个女人不再穿，邻居看见了便跟着不穿，又影响到下一个人；就这样传下去，不久裙撑从世上消失了，没人知道怎么消失的，也没人知道为了什么，更没人关心。迟早它还会回来，到时候又会离开。"
+        },
+        {
+          "original": "Twenty-five years ago, in England, six or eight wine glasses stood grouped by each person’s plate at a dinner party, and they were used, not left idle and empty; to-day there are but three or four in the group, and the average guest sparingly uses about two of them. We have not adopted this new fashion yet, but we shall do it presently. We shall not think it out; we shall merely conform, and let it go at that. We get our notions and habits and opinions from outside influences; we do not have to study them out.",
+          "zh": "二十五年前，英国人赴晚宴，每人的餐盘旁围着六七八只酒杯，杯子可没空着摆样子，只只都派用场；今天只摆三四只，一般客人也就节制地用上两只左右。我们美国还没采用这套新时尚，不过很快也会采用。我们不会去推算一番，只会顺着风尚走，事情就这么过去了。我们的观念、习惯和意见，都从外界而来，不需要自己钻研得出。"
+        },
+        {
+          "original": "Our table manners, and company manners, and street manners change from time to time, but the changes are not reasoned out; we merely notice and conform. We are creatures of outside influences; as a rule we do not think, we only imitate. We cannot invent standards that will stick; what we mistake for standards are only fashions, and perishable. We may continue to admire them, but we drop the use of them. We notice this in literature. Shakespeare is a standard, and fifty years ago we used to write tragedies which we couldn’t tell from--from somebody else’s; but we don’t do it any more, now. Our prose standard, three quarters of a century ago, was ornate and diffuse; some authority or other changed it in the direction of compactness and simplicity, and conformity followed, without argument. The historical novel starts up suddenly, and sweeps the land. Everybody writes one, and the nation is glad. We had historical novels before; but nobody read them, and the rest of us conformed--without reasoning it out. We are conforming in the other way, now, because it is another case of everybody.",
+          "zh": "餐桌礼节、社交礼节、街头礼节，隔些时候就会变，可这些变化不是推理出来的；我们只是看在眼里，跟着照做。我们受外界摆布；通常只模仿，不思考。我们定不出经久不变的标准；自以为是标准的，不过是迟早会过时的风尚。也许我们仍旧欣赏它，却不再照它做。在文学里也看得到。莎士比亚是标准；五十年前，我们也写悲剧，写得同——同某个别人的作品简直分不出来；今天却不这么写了。四分之三个世纪以前，散文的标准是华丽而铺张；某个权威一转，把它转向紧凑和质朴，大伙儿就不加争辩地跟了过去。历史小说骤然兴起，席卷全国；人人都写，举国欢喜。从前又不是没有历史小说，只不过那时没人读，我们这些人也随了大流，没去推究缘故。如今我们向相反的方向跟过去，因为这又是一回“人人如此”。"
+        },
+        {
+          "original": "The outside influences are always pouring in upon us, and we are always obeying their orders and accepting their verdicts. The Smiths like the new play; the Joneses go to see it, and they copy the Smith verdict. Morals, religions, politics, get their following from surrounding influences and atmospheres, almost entirely; not from study, not from thinking. A man must and will have his own approval first of all, in each and every moment and circumstance of his life--even if he must repent of a self-approved act the moment after its commission, in order to get his self-approval again: but, speaking in general terms, a man’s self-approval in the large concerns of life has its source in the approval of the peoples about him, and not in a searching personal examination of the matter. Mohammedans are Mohammedans because they are born and reared among that sect, not because they have thought it out and can furnish sound reasons for being Mohammedans; we know why Catholics are Catholics; why Presbyterians are Presbyterians; why Baptists are Baptists; why Mormons are Mormons; why thieves are thieves; why monarchists are monarchists; why Republicans are Republicans and Democrats, Democrats. We know it is a matter of association and sympathy, not reasoning and examination; that hardly a man in the world has an opinion upon morals, politics, or religion which he got otherwise than through his associations and sympathies. Broadly speaking, there are none but corn-pone opinions. And broadly speaking, corn-pone stands for self-approval. Self-approval is acquired mainly from the approval of other people. The result is conformity. Sometimes conformity has a sordid business interest--the bread-and-butter interest--but not in most cases, I think. I think that in the majority of cases it is unconscious and not calculated; that it is born of the human being’s natural yearning to stand well with his fellows and have their inspiring approval and praise--a yearning which is commonly so strong and so insistent that it cannot be effectually resisted, and must have its way.",
+          "zh": "外界的影响不断涌来，我们也不断听从它的指令，接受它的裁断。史密斯家喜欢一出新戏，琼斯家去看，就照搬史密斯家的评语。道德观、宗教和政治几乎全靠周围的影响和气氛招来信从者，不是靠钻研，也不是靠思考。一个人时时处处首先都得认可自己，也一定会设法如此；即便他刚做了件自己认可的事，下一刻就得懊悔，好把对自己的认可找回来。但总体说来，在人生的大事上，一个人对自己的认可来自身边人对他的认可，而不是他自己认真审查过事情。穆斯林之所以是穆斯林，是因为生长在那个教派里，而不是因为他们仔细想过，能提出信教的充分理由；我们也知道天主教徒为何信天主教，长老会信徒为何归长老会，浸礼会信徒为何归浸礼会，摩门教徒为何信摩门教，窃贼为何成为窃贼，保皇党为何拥护君主，共和党人为何归共和党，民主党人为何归民主党。我们知道，起作用的是交往和认同，而不是推理和审查；世上几乎没有谁，对道德、政治或宗教抱有一种不是经由他的交往和认同得来的意见。大体说来，意见无非是“玉米饼意见”。大体说来，玉米饼代表对自己的认可。而对自己的认可，主要来自别人的认可。结果就是趋同。趋同有时关乎卑微的经济利益，也就是饭碗，但我想多数时候并非如此。我想多数时候它无意识，也没经过算计；人天生想在同伴心中有好印象，想获得那些令人振奋的赞许和称赞，这种愿望通常既强烈又执拗，抵也抵不住，最后总得遂它的意。"
+        },
+        {
+          "original": "A political emergency brings out the corn-pone opinion in fine force in its two chief varieties--the pocketbook variety, which has its origin in self-interest, and the bigger variety, the sentimental variety--the one which can’t bear to be outside the pale; can’t bear to be in disfavor; can’t endure the averted face and the cold shoulder; wants to stand well with his friends, wants to be smiled upon, wants to be welcome, wants to hear the precious words, “He’s on the right track!” Uttered, perhaps by an ass, but still an ass of high degree, an ass whose approval is gold and diamonds to a smaller ass, and confers glory and honor and happiness, and membership in the herd. For these gauds many a man will dump his life-long principles into the street, and his conscience along with them. We have seen it happen. In some millions of instances.",
+          "zh": "政治一有风波，两种主要的玉米饼意见就格外显眼：一种出自钱包，来自切身利益；另一种更普遍，出自感情。后者受不了被排在圈外，受不了失宠，受不了别人转开脸、冷肩膀相待；想在朋友心目中有好印象、有人对自己微笑、有人欢迎自己，想听见那句宝贵的话：“他走对路了！”说这话的也许是头蠢驴，但到底是头地位高的蠢驴。对地位低一些的蠢驴来说，它的赞许就是金子和钻石，带来荣光、体面、快乐，还有入群的资格。为了这堆花哨的东西，不少人会把一辈子的原则扔到街上，连良心一同扔掉。我们见过这事，不知见过多少回。"
+        },
+        {
+          "original": "Men think they think upon great political questions, and they do; but they think with their party, not independently; they read its literature, but not that of the other side; they arrive at convictions, but they are drawn from a partial view of the matter in hand and are of no particular value. They swarm with their party, they feel with their party, they are happy in their party’s approval; and where the party leads they will follow, whether for right and honor, or through blood and dirt and a mush of mutilated morals.",
+          "zh": "人们以为自己在思考重大的政治问题；他们的确在思考，但跟着自己的党派想，而不是独立想。他们读本派的文字，却不读另一边的；他们得出坚信不疑的结论，但只能从事情的一面得出，所以没多少价值。他们同本派聚在一起，怀着本派的感情，为得到本派的认可而高兴；党派领他们去哪儿，他们便跟去哪儿，不论通向正义和荣誉，还是一路踏过血污、泥泞和被糟蹋得一塌糊涂的道德。"
+        },
+        {
+          "original": "In our late canvass half of the nation passionately believed that in silver lay salvation, the other half as passionately believed that that way lay destruction. Do you believe that a tenth part of the people, on either side, had any rational excuse for having an opinion about the matter at all? I studied that mighty question to the bottom--came out empty. Half of our people passionately believe in high tariff, the other half believe otherwise. Does this mean study and examination, or only feeling? The latter, I think. I have deeply studied that question, too--and didn’t arrive. We all do no end of feeling, and we mistake it for thinking. And out of it we get an aggregation which we consider a boon. Its name is Public Opinion. It is held in reverence. It settles everything. Some think it the Voice of God.",
+          "zh": "最近那场竞选，全国一半人热烈地相信白银能救大家，另一半也同样热烈地相信那条路通向毁灭。你相信随便哪一边，有十分之一的人真能说出一个站得住脚的理由，说明自己为何对此有意见吗？我把这个大问题研究到底，结果两手空空。我们这里有一半人热烈地拥护高关税，另一半不赞成。这意味着钻研和考察，还是只意味着感受？我想是后者。这道题我也深入研究过，也没有得出结论。我们的感受没完没了，还总把感受当作思考。我们把它们汇集起来，当成一件好东西，给它起名叫“舆论”。人们对它奉若神明。它什么都能裁决。有人还当它是上帝的声音。"
+        }
+      ]
+    }
+  }
+]
