@@ -1,0 +1,552 @@
+[
+  {
+    "slug": "assessing-the-impact-of-planned-social-change",
+    "title": "分数变好了，怎么知道事情真的变好了？",
+    "original": "Assessing the Impact of Planned Social Change",
+    "date": "2026-12-16T10:00:00+08:00",
+    "byline": "Donald T. Campbell · 西密歇根大学评估研究论文系列 · 1976 · 约 65–85 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.humanlearning.systems/uploads/08%20Assessing%20the%20Impact%20of%20Planned%20Social%20Change.pdf"
+      }
+    ],
+    "topics": [
+      "评估",
+      "决策",
+      "教育"
+    ],
+    "summary": "坎贝尔区分了归因与测量：行动后的变化可能是既有趋势、同期政策或受试者差异造成的；即使行动确实推高指标，指标也可能越来越偏离真实目标。文中一项以测验提分付费的补习项目被发现直接教授会考到的题目。分数提升不必是假的，仍可能无法证明学生学会了新技能。",
+    "caveat": "指标失真的材料主要来自个案，不能据此推断所有考核都会失效。多个指标如果共用同一测验，也未必比一个指标可靠。",
+    "quickread": "可先读印刷页码 49–54，再回看文章如何处理归因。",
+    "application": "用延迟几天的独立练习区分课堂完成量与真正掌握的能力。"
+  },
+  {
+    "slug": "switcher",
+    "title": "切换已经够快，为什么还要加动画？",
+    "original": "Switcher",
+    "date": "2026-12-16T12:00:00+08:00",
+    "byline": "Andy Hertzfeld · Folklore.org · 回顾 1984–1985 年 · 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.folklore.org/Switcher.html"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "软件开发"
+    ],
+    "summary": "赫茨菲尔德受 DOS 瞬时切换程序启发，在早期 Macintosh 上做出原型。试用时，巴德·特里布尔认为画面跳得太快，用户可能不知道刚才发生了什么。横向滑动为应用切换提供了去向提示；从原型走到发布，另一项大工程是适配并验证实际应用。",
+    "caveat": "这是一位开发者事后的回忆，不是实验。动画不是唯一可以交代状态的手段，更不是解决所有卡顿的办法。",
+    "application": "慢网下对比按钮无反馈和即时状态提示，分别观察重复点击和首屏实际耗时。"
+  },
+  {
+    "slug": "learning-styles-concepts-and-evidence",
+    "title": "喜欢看图，不等于看图学得更好",
+    "original": "Learning Styles: Concepts and Evidence",
+    "date": "2026-12-16T14:00:00+08:00",
+    "byline": "Harold Pashler、Mark McDaniel、Doug Rohrer、Robert Bjork · Psychological Science in the Public Interest · 2008 年卷期 · 约 45–60 分钟",
+    "links": [
+      {
+        "label": "读论文（期刊原始页面，全文可能需订阅）",
+        "url": "https://journals.sagepub.com/doi/10.1111/j.1539-6053.2009.01038.x"
+      },
+      {
+        "label": "读论文全文（作者实验室 PDF）",
+        "url": "https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Pashler_McDaniel_Rohrer_Bjork_2009_PSPI.pdf"
+      }
+    ],
+    "topics": [
+      "教育",
+      "认知",
+      "研究方法"
+    ],
+    "summary": "文章把对文字或图像的偏好与哪种教法更有效分开。要验证因材施教的匹配假说，应按偏好分组、随机分配不同教学方式，再让所有人参加同一测验。只有出现不同组在不同教法上各占优势的结果，才支持按偏好匹配。少数合格实验，包括一组用图解和文字提示教授电子学的试验，没有可靠地显示这种反转。",
+    "caveat": "论文并不否定无障碍适配、先备知识或内容特征对教学效果的影响。某个概念适合用图讲，不说明该生属于所谓的视觉型。",
+    "quickread": "看图 1，比较教学方式优势反转与两组总体受益。",
+    "application": "用同一种延迟测验比较两种教学材料，不只问学习者更喜欢哪一种。"
+  },
+  {
+    "slug": "william-baumol-and-the-cost-disease",
+    "title": "为什么新车相对便宜，修车却更贵？",
+    "original": "William Baumol and the Cost Disease",
+    "date": "2026-12-16T16:00:00+08:00",
+    "byline": "Alex Tabarrok · Research in the History of Economic Thought and Methodology · 2022 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://marginalrevolution.com/wp-content/uploads/2023/06/Baumol-and-Linder.pdf"
+      }
+    ],
+    "topics": [
+      "经济规律",
+      "商业思维"
+    ],
+    "summary": "演奏同一首四重奏所需的乐手人数和时间不会随着其他行业增产而缩短；这些行业的工资机会却会提高乐手劳动的相对成本。文章用美国经质量调整的新车价格与维修价格背离展示这一机制，也用现场艺术的扩张说明相对变贵与实际消费萎缩不是一回事。",
+    "caveat": "医疗服务的同质产出难以定义，不能把诊疗费用增长全部归给鲍莫尔效应。总消费量增长也不能说明不同家庭都更负担得起。",
+    "application": "评估一条生产流程提速时，同时测量其后仍由人处理的核验与返工。"
+  },
+  {
+    "slug": "ironies-of-automation",
+    "title": "自动化接走了日常，谁还能处理例外？",
+    "original": "Ironies of Automation",
+    "date": "2026-12-16T18:00:00+08:00",
+    "byline": "Lisanne Bainbridge · Automatica · 1983 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://tc.ifac-control.org/4/1/newsletter/ironies-of-automation/@@download/file/Bainbridge1983_Automatica_Ironies%20of%20automation.pdf"
+      }
+    ],
+    "topics": [
+      "自动化",
+      "产品设计",
+      "决策"
+    ],
+    "summary": "自动系统可以减少日常手动操作，同时让人失去练习和观察系统趋势的机会，留下的却是最难的异常接管。一些操作员提前到控制室是为了看变化过程，而非只记某个读数；自动补偿也可能暂时掩盖变量的偏移。作者据此讨论如何显示系统正在做什么、如何支持诊断和演习。",
+    "caveat": "文章不是反对一切自动化：控制任务的复杂度、接手时间和可见信息都会改变人工与自动辅助的利弊。工业案例也不是生成式 AI 的直接实验。",
+    "application": "演练异常接管时，对比只报失败与包含失败规则、日志及已完成动作的提示，观察接管人能否判断下一步。"
+  },
+  {
+    "slug": "makers-schedule-managers-schedule",
+    "title": "一场半小时的会，为什么会切碎整个下午？",
+    "original": "Maker's Schedule, Manager's Schedule",
+    "date": "2026-12-16T20:00:00+08:00",
+    "byline": "Paul Graham · 作者博客 · 2009 · 约 8–12 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://paulgraham.com/makersschedule.html"
+      }
+    ],
+    "topics": [
+      "职业",
+      "时间管理",
+      "软件开发"
+    ],
+    "summary": "同一次短会对需要频繁协调的人可能只占一个日历格，对需要长时间集中写作或编程的人却可能切断两段工作时间，甚至让人会前提前放弃启动困难任务。作者的做法是把预约放在连续工作时段的末尾、尽量挨在一起，同时承认这未必最方便对方。",
+    "caveat": "文中以半天为例是经验，不是生产力的固定阈值。及时的关键同步也可能避免大段返工。",
+    "application": "隔离一段完整工作时间，用可检查的产出来判断它是否有用，同时保留必须即时同步的例外。"
+  },
+  {
+    "slug": "walking-thoreau",
+    "title": "梭罗：给生活留一点不必开垦的地方",
+    "original": "Walking",
+    "date": "2026-12-16T22:00:00+08:00",
+    "byline": "Henry David Thoreau · 初刊于 The Atlantic Monthly · 1862 · 约 40–55 分钟",
+    "links": [
+      {
+        "label": "读原文（Project Gutenberg 版）",
+        "url": "https://www.gutenberg.org/files/1022/1022-h/1022-h.htm"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "生活方式",
+      "自然"
+    ],
+    "summary": "梭罗发现，人走进树林之后，心思仍可能停在上午的事务。散步的价值不只是运动，而是改用另一种注意力看待熟悉的地方。农场的沼泽在耕作者眼里等待整治，却是他眼中最可贵的部分；攀上白松看到的细小红花，则让人看到位置如何改变知识与经验。",
+    "caveat": "梭罗一面质疑围栏和无休止的开垦，一面把向西扩张写成活力与未来，几乎不追问所谓荒野如何成为有人被逐出的土地。这种张力不应被浪漫化。",
+    "application": "在熟悉的路上散步二十分钟，不计步也不听音频，只记下一个过去没注意到的细节。",
+    "body": {
+      "language": "en",
+      "rights": "美国公版：亨利·戴维·梭罗于 1862 年去世，同年文章在美国发表；Project Gutenberg 书目明确标注美国公版。中文为本次逐段翻译。",
+      "rights_url": "https://www.gutenberg.org/ebooks/1022",
+      "blocks": [
+        {
+          "original": "## Walking",
+          "zh": "## 散步"
+        },
+        {
+          "original": "I wish to speak a word for Nature, for absolute Freedom and Wildness, as contrasted with a freedom and culture merely civil,—to regard man as an inhabitant, or a part and parcel of Nature, rather than a member of society. I wish to make an extreme statement, if so I may make an emphatic one, for there are enough champions of civilization: the minister and the school committee and every one of you will take care of that.",
+          "zh": "我想为大自然说几句话，为绝对的自由和野性说几句话，与仅仅属于文明社会的自由和教养相对照。我愿把人看作自然的居民，或者自然不可分割的一部分，而不只是社会的一员。我愿把话说得极端些，只要这样能说得更有力。替文明辩护的人够多了，牧师、校务委员，还有在座的每一位，自然都会照应它。"
+        },
+        {
+          "original": "I have met with but one or two persons in the course of my life who understood the art of Walking, that is, of taking walks—who had a genius, so to speak, for *sauntering*, which word is beautifully derived “from idle people who roved about the country, in the Middle Ages, and asked charity, under pretense of going *à la Sainte Terre*,” to the Holy Land, till the children exclaimed, “There goes a *Sainte-Terrer*,” a Saunterer, a Holy-Lander. They who never go to the Holy Land in their walks, as they pretend, are indeed mere idlers and vagabonds; but they who do go there are saunterers in the good sense, such as I mean. Some, however, would derive the word from *sans terre* without land or a home, which, therefore, in the good sense, will mean, having no particular home, but equally at home everywhere. For this is the secret of successful sauntering. He who sits still in a house all the time may be the greatest vagrant of all; but the saunterer, in the good sense, is no more vagrant than the meandering river, which is all the while sedulously seeking the shortest course to the sea. But I prefer the first, which, indeed, is the most probable derivation. For every walk is a sort of crusade, preached by some Peter the Hermit in us, to go forth and reconquer this Holy Land from the hands of the Infidels.",
+          "zh": "我这一生只遇到过一两个人懂得散步的艺术，也就是说，懂得怎样出去走走。他们可说是天生善于*漫游*。这个词有个美妙的来历：中世纪有些闲人到乡间四处游荡，托称要去 *à la Sainte Terre*（圣地），沿途讨施舍，孩子们便叫道：「瞧，有个 *Sainte-Terrer* 走过去了！」那便是个漫游的人，一个往圣地去的人。那些走来走去，却不像自己声称的那样真的去往圣地的，不过是闲汉和游民。真正去往圣地的，才是我所说的好意义上的漫游者。也有人说这个词源自 *sans terre*，意为无土地、无家，往好处说，便是没有固定的家，却处处都能安然如在家中。这正是漫游得法的秘诀。整天坐在家里的人也许恰恰最无所归依；而我所说的漫游者，和一条蜿蜒的河一样，都不算游荡：河水看似迂回，却一直勤勤恳恳地寻找入海的最短路径。不过我还是喜欢第一种解释，它其实也更可信。因为每一次散步都像一场十字军远征，由我们心中某个隐士彼得发出号召，要我们动身，从异教徒手里夺回这片圣地。"
+        },
+        {
+          "original": "It is true, we are but faint-hearted crusaders, even the walkers, nowadays, who undertake no persevering, never-ending enterprises. Our expeditions are but tours, and come round again at evening to the old hearth-side from which we set out. Half the walk is but retracing our steps. We should go forth on the shortest walk, perchance, in the spirit of undying adventure, never to return,—prepared to send back our embalmed hearts only as relics to our desolate kingdoms. If you are ready to leave father and mother, and brother and sister, and wife and child and friends, and never see them again,—if you have paid your debts, and made your will, and settled all your affairs, and are a free man; then you are ready for a walk.",
+          "zh": "的确，如今连我们这些散步的人也只是胆怯的十字军，不肯从事持久而无尽的事业。我们的远征不过是游览，到了晚上又兜回出发时那个老炉边。一半的路只是在原路折返。也许哪怕出去走最短的一程，我们也该怀着冒险到底的心情出门，一去不返，只准备让人把我们经防腐处理的心作为圣物，送回我们荒凉的王国。如果你已经准备好告别父母、兄弟姐妹、妻儿和朋友，再也不与他们相见；如果你已还清债务、立妥遗嘱、料理好一切事务，是个自由人，那么，你就准备好出去散步了。"
+        },
+        {
+          "original": "To come down to my own experience, my companion and I, for I sometimes have a companion, take pleasure in fancying ourselves knights of a new, or rather an old, order—not Equestrians or Chevaliers, not Ritters or Riders, but Walkers, a still more ancient and honorable class, I trust. The chivalric and heroic spirit which once belonged to the Rider seems now to reside in, or perchance to have subsided into, the Walker—not the Knight, but Walker Errant. He is a sort of fourth estate, outside of Church and State and People.",
+          "zh": "说回我自己的经验吧。我的同伴和我，有时我是有同伴的，乐于把自己想象成一个新的，或者说古老的骑士团的成员：我们不是 Equestrians 或 Chevaliers，也不是 Ritters 或 Riders，不是各种名目的骑马人，而是步行者；我相信，这是更古老、也更光荣的一群人。昔日属于骑手的骑士风范与英雄气概，如今似乎住进了步行者身上，或者说，退隐到了他身上。他不是游侠骑士，而是游侠步行者。他算是一种第四等级，独立于教会、国家和民众之外。"
+        },
+        {
+          "original": "We have felt that we almost alone hereabouts practiced this noble art; though, to tell the truth, at least if their own assertions are to be received, most of my townsmen would fain walk sometimes, as I do, but they cannot. No wealth can buy the requisite leisure, freedom, and independence which are the capital in this profession. It comes only by the grace of God. It requires a direct dispensation from Heaven to become a walker. You must be born into the family of the Walkers. *Ambulator nascitur, non fit.* Some of my townsmen, it is true, can remember and have described to me some walks which they took ten years ago, in which they were so blessed as to lose themselves for half an hour in the woods; but I know very well that they have confined themselves to the highway ever since, whatever pretensions they may make to belong to this select class. No doubt they were elevated for a moment as by the reminiscence of a previous state of existence, when even they were foresters and outlaws.",
+          "zh": "我们曾觉得，这一带几乎只有我们在实践这门高贵的艺术。不过说实话，至少要是相信镇民自己的说法，他们大多也愿意偶尔像我这样走一走，只是办不到。闲暇、自由和独立是这一行所必需的本钱，再多财富也买不到。它们唯有凭上帝的恩典才能得到。要成为一个步行者，得有上天亲自特许。你必须生在步行者的家族里。*步行者是天生的，不是后天造就的。* 确实，有些镇民还记得，也给我讲过他们十年前散过的几次步；他们曾经有福气在树林里迷路半个钟头。但我清楚得很，不管他们怎样自称有资格跻身这少数人之列，从那以后他们就只走大路了。毫无疑问，他们有那么一瞬仿佛因唤起前生的记忆而精神振奋，那时就连他们也还是林中人，是不受法律拘束的人。"
+        },
+        {
+          "original": "“When he came to grene wode,  \nIn a mery mornynge,  \nThere he herde the notes small  \nOf byrdes mery syngynge.  \n“It is ferre gone, sayd Robyn,  \nThat I was last here;  \nMe lyste a lytell for to shote  \nAt the donne dere.”",
+          "zh": "「他走进青翠的林子，  \n在一个欢快的清晨，  \n那里他听见细细的歌声，  \n是鸟儿在欢快地唱。  \n『那是好久以前了，』罗宾说，  \n『上一次我来这里；  \n我倒有一点想开弓，  \n射那只褐色的鹿。』」"
+        },
+        {
+          "original": "I think that I cannot preserve my health and spirits, unless I spend four hours a day at least—and it is commonly more than that—sauntering through the woods and over the hills and fields, absolutely free from all worldly engagements. You may safely say, A penny for your thoughts, or a thousand pounds. When sometimes I am reminded that the mechanics and shopkeepers stay in their shops not only all the forenoon, but all the afternoon too, sitting with crossed legs, so many of them—as if the legs were made to sit upon, and not to stand or walk upon—I think that they deserve some credit for not having all committed suicide long ago.",
+          "zh": "我想，要是每天不能至少花上四个钟头，通常还不止这些，在树林、山丘和田野间漫游，全然摆脱世间诸般事务，我恐怕就保不住自己的健康和精神。你尽管出价吧，花一便士买我的心思也好，花一千镑也罢。有时有人提醒我，工匠和店主不但整个上午守在店里，整个下午也一样，那么多人跷着腿坐着，仿佛腿生来是供人坐的，而不是用来站立或行走的。我想，他们居然没有早就全都自杀，倒也值得表扬一番。"
+        },
+        {
+          "original": "I, who cannot stay in my chamber for a single day without acquiring some rust, and when sometimes I have stolen forth for a walk at the eleventh hour, or four o’clock in the afternoon, too late to redeem the day, when the shades of night were already beginning to be mingled with the daylight, have felt as if I had committed some sin to be atoned for,—I confess that I am astonished at the power of endurance, to say nothing of the moral insensibility, of my neighbors who confine themselves to shops and offices the whole day for weeks and months, aye, and years almost together. I know not what manner of stuff they are of—sitting there now at three o’clock in the afternoon, as if it were three o’clock in the morning. Bonaparte may talk of the three-o’clock-in-the-morning courage, but it is nothing to the courage which can sit down cheerfully at this hour in the afternoon over against one’s self whom you have known all the morning, to starve out a garrison to whom you are bound by such strong ties of sympathy. I wonder that about this time, or say between four and five o’clock in the afternoon, too late for the morning papers and too early for the evening ones, there is not a general explosion heard up and down the street, scattering a legion of antiquated and house-bred notions and whims to the four winds for an airing—and so the evil cure itself.",
+          "zh": "我只要在屋里待上一天就会生点锈。有时等到最后关头，也就是下午四点，我才偷偷出去走走，这一天已来不及挽回，夜色已经开始和日光交融，我便觉得自己好像犯了什么罪，非赎不可。我得承认，那些邻人整天把自己关在店铺和办公室里，一关就是几星期、几个月，甚至几乎是一年连着一年，他们的耐力已令我惊讶，更不用说他们在精神上竟如此麻木。我真不知道他们是什么材料做的：现在明明是下午三点，他们却坐在那里，仿佛是凌晨三点。波拿巴尽可以谈什么凌晨三点的勇气，但和这一种相比，那可算不了什么：下午这个时候，你还能欣然坐下来，和打了一上午交道的自己对峙，打算靠断粮制服一支与你有如此深厚感情联系的守军。大约到了这时，或者说下午四五点之间，晨报已嫌太晚，晚报又还太早，我惊讶的是整条街上居然没有响起一场大爆炸，把成群陈腐的、在屋里养出来的观念和念头吹散到四面八方去透透气，让这毛病自行好转。"
+        },
+        {
+          "original": "How womankind, who are confined to the house still more than men, stand it I do not know; but I have ground to suspect that most of them do not *stand* it at all. When, early in a summer afternoon, we have been shaking the dust of the village from the skirts of our garments, making haste past those houses with purely Doric or Gothic fronts, which have such an air of repose about them, my companion whispers that probably about these times their occupants are all gone to bed. Then it is that I appreciate the beauty and the glory of architecture, which itself never turns in, but forever stands out and erect, keeping watch over the slumberers.",
+          "zh": "女人比男人还更常被关在屋里，我不知道她们怎么受得了；不过我有理由怀疑，她们多半根本就*受不了*。夏日午后刚开始，我们抖落衣裾上村里的尘土，匆匆走过那些有着纯粹多立克式或哥特式门面的房子；它们看上去那么安静，同伴便悄声说，这个辰光，住在里面的人大概都上床睡觉去了。也就在这时，我才体会到建筑的美和荣耀：它自己从不上床，永远挺立在户外，为沉睡的人守望。"
+        },
+        {
+          "original": "No doubt temperament, and, above all, age, have a good deal to do with it. As a man grows older, his ability to sit still and follow indoor occupations increases. He grows vespertinal in his habits as the evening of life approaches, till at last he comes forth only just before sundown, and gets all the walk that he requires in half an hour.",
+          "zh": "性情无疑与此大有关系，年龄尤其如此。人越上年纪，就越能坐得住，越能做些室内的事。随着人生的黄昏渐近，他的习惯也越来越偏向傍晚，终于只在日落前才走出门，半个钟头便走足了自己所需的路。"
+        },
+        {
+          "original": "But the walking of which I speak has nothing in it akin to taking exercise, as it is called, as the sick take medicine at stated hours—as the swinging of dumb-bells or chairs; but is itself the enterprise and adventure of the day. If you would get exercise, go in search of the springs of life. Think of a man’s swinging dumb-bells for his health, when those springs are bubbling up in far-off pastures unsought by him!",
+          "zh": "不过，我所说的散步与所谓锻炼毫不相干，锻炼就像病人定时服药，或像挥动哑铃、举摆椅子；散步本身就是这一天的事业与探险。你若想锻炼，就去寻找生命的泉眼吧。想想看：有人为了健康在那里挥动哑铃，而那些泉眼就在远方的牧地汩汩涌出，他却不去寻访！"
+        },
+        {
+          "original": "Moreover, you must walk like a camel, which is said to be the only beast which ruminates when walking. When a traveler asked Wordsworth’s servant to show him her master’s study, she answered, “Here is his library, but his study is out of doors.”",
+          "zh": "此外，你得像骆驼那样走路；据说它是唯一边走边反刍的兽。有位旅行者请华兹华斯的女仆带他看看主人的书房，她回答：「这是他藏书的地方，可他的书房在户外。」"
+        },
+        {
+          "original": "Living much out of doors, in the sun and wind, will no doubt produce a certain roughness of character—will cause a thicker cuticle to grow over some of the finer qualities of our nature, as on the face and hands, or as severe manual labor robs the hands of some of their delicacy of touch. So staying in the house, on the other hand, may produce a softness and smoothness, not to say thinness of skin, accompanied by an increased sensibility to certain impressions. Perhaps we should be more susceptible to some influences important to our intellectual and moral growth, if the sun had shone and the wind blown on us a little less; and no doubt it is a nice matter to proportion rightly the thick and thin skin. But methinks that is a scurf that will fall off fast enough—that the natural remedy is to be found in the proportion which the night bears to the day, the winter to the summer, thought to experience. There will be so much the more air and sunshine in our thoughts. The callous palms of the laborer are conversant with finer tissues of self-respect and heroism, whose touch thrills the heart, than the languid fingers of idleness. That is mere sentimentality that lies abed by day and thinks itself white, far from the tan and callus of experience.",
+          "zh": "常在户外经受日晒风吹，无疑会让人的性情粗砺一些，仿佛脸上、手上会长出厚皮一样，也让我们天性中某些细腻的地方生出一层更厚的表皮；又像繁重的体力劳动，会夺去双手的一部分触觉。反过来，待在屋里或许能使人柔软、圆润，甚至可以说皮肤更薄，对某些感受也更加敏锐。日晒风吹少一点，我们或许更容易受某些有益于心智和品德成长的事物影响；厚皮与薄皮怎样搭配得恰到好处，无疑是件微妙的事。不过我看，那点皮屑很快就会脱落；天然的调理之道，在于把握黑夜与白昼、冬天与夏天、思索与经验之间的分寸。这样，我们的思想里便会多一些空气和阳光。劳动者长满茧的手掌，比游手好闲者无精打采的手指更熟悉自尊与英雄气概中细腻的纹理，那纹理触手便让人心头一振。大白天躺在床上，自以为肌肤白净，远远躲开经验所晒出的黝黑、所磨出的硬茧，那不过是多愁善感罢了。"
+        },
+        {
+          "original": "When we walk, we naturally go to the fields and woods: what would become of us, if we walked only in a garden or a mall? Even some sects of philosophers have felt the necessity of importing the woods to themselves, since they did not go to the woods. “They planted groves and walks of Platanes,” where they took *subdiales ambulationes* in porticos open to the air. Of course it is of no use to direct our steps to the woods, if they do not carry us thither. I am alarmed when it happens that I have walked a mile into the woods bodily, without getting there in spirit. In my afternoon walk I would fain forget all my morning occupations and my obligations to society. But it sometimes happens that I cannot easily shake off the village. The thought of some work will run in my head and I am not where my body is—I am out of my senses. In my walks I would fain return to my senses. What business have I in the woods, if I am thinking of something out of the woods? I suspect myself, and cannot help a shudder when I find myself so implicated even in what are called good works—for this may sometimes happen.",
+          "zh": "我们出去走，自然会走向田野和树林。要是只在花园或林荫大道上走，我们会变成什么样？甚至有些哲学流派也觉得，既然不肯到林中去，就非把树林搬到自己身边不可。他们「栽植了成片的悬铃木和悬铃木步道」，在向露天敞开的柱廊里作 *subdiales ambulationes*（露天漫步）。当然，若脚步并没有真正把我们带到林中，朝着树林走也无济于事。有时我人已经走进树林一英里，心神却还没到，这让我吃惊。午后散步时，我很想把上午做的事和对社会所负的义务全忘掉。可有时村子怎么也甩不脱，一件差事在脑子里转来转去，身在此处，心却不在，我的感官仿佛失了灵。散步时，我愿回到自己的感官里。要是想的尽是林外的事，我来树林做什么？我不由得怀疑自己，有时甚至是被所谓的善事这样牵绊，想到这里，我也禁不住打个寒战，因为这确实偶尔会发生。"
+        },
+        {
+          "original": "My vicinity affords many good walks; and though for so many years I have walked almost every day, and sometimes for several days together, I have not yet exhausted them. An absolutely new prospect is a great happiness, and I can still get this any afternoon. Two or three hours’ walking will carry me to as strange a country as I expect ever to see. A single farmhouse which I had not seen before is sometimes as good as the dominions of the king of Dahomey. There is in fact a sort of harmony discoverable between the capabilities of the landscape within a circle of ten miles’ radius, or the limits of an afternoon walk, and the threescore years and ten of human life. It will never become quite familiar to you.",
+          "zh": "我家附近有许多好走的路。许多年来，我几乎天天散步，有时一连走上好几天，却还没把这些路走尽。能看到一片全新的景致，实在是一大乐事，直到如今，随便一个下午我都还能有这样的收获。走上两三个钟头，就能到一个陌生得不逊于我此生所能见到的任何地方的国度。有时仅仅一座从未见过的农舍，就抵得过达荷美国王的全部领地。说来，在方圆十英里内，也就是一个下午能走到的地方，景物所能给人的东西，同人生七十年的光阴，倒有一种相称之处。那里永远不会让你熟悉到一切都了然于心。"
+        },
+        {
+          "original": "Nowadays almost all man’s improvements, so called, as the building of houses and the cutting down of the forest and of all large trees, simply deform the landscape, and make it more and more tame and cheap. A people who would begin by burning the fences and let the forest stand! I saw the fences half consumed, their ends lost in the middle of the prairie, and some worldly miser with a surveyor looking after his bounds, while heaven had taken place around him, and he did not see the angels going to and fro, but was looking for an old post-hole in the midst of paradise. I looked again, and saw him standing in the middle of a boggy Stygian fen, surrounded by devils, and he had found his bounds without a doubt, three little stones, where a stake had been driven, and looking nearer, I saw that the Prince of Darkness was his surveyor.",
+          "zh": "如今，人所谓的改良，诸如盖房、伐林、砍光大树，几乎都只是在损害风景，使它越来越驯顺，越来越廉价。要是有一群人肯先烧掉篱笆，让树林留着，那该多好！我看到篱笆已烧去一半，两头消失在草原深处。一个世俗的守财奴正同测量员找他的地界，天堂已在他身边铺展开，他却看不见往来的天使，只在乐园当中找一个旧桩洞。我再看时，他已站在冥河般泥泞的沼地中央，群魔环绕。地界自然是找到了：插过木桩的地方，有三块小石头。我凑近一看，替他测地的竟是黑暗之王。"
+        },
+        {
+          "original": "I can easily walk ten, fifteen, twenty, any number of miles, commencing at my own door, without going by any house, without crossing a road except where the fox and the mink do: first along by the river, and then the brook, and then the meadow and the wood-side. There are square miles in my vicinity which have no inhabitant. From many a hill I can see civilization and the abodes of man afar. The farmers and their works are scarcely more obvious than woodchucks and their burrows. Man and his affairs, church and state and school, trade and commerce, and manufactures and agriculture even politics, the most alarming of them all,—I am pleased to see how little space they occupy in the landscape. Politics is but a narrow field, and that still narrower highway yonder leads to it. I sometimes direct the traveler thither. If you would go to the political world, follow the great road,—follow that market-man, keep his dust in your eyes, and it will lead you straight to it; for it, too, has its place merely, and does not occupy all space. I pass from it as from a bean field into the forest, and it is forgotten. In one half hour I can walk off to some portion of the earth’s surface where a man does not stand from one year’s end to another, and there, consequently, politics are not, for they are but as the cigar smoke of a man.",
+          "zh": "从自家门口出发，我轻轻松松就能走十英里、十五英里、二十英里，想走多远便走多远，既不经过一座房屋，也不横穿道路，除非狐狸和水貂也在那个地方过路。先沿河走，再循小溪，继而穿过草地，来到林边。我家附近有好几平方英里杳无人迹。从许多山丘上，我能远远望见文明和人类的住宅。农夫和他们做下的事，比土拨鼠和它们的洞穴也醒目不了多少。人和人的事务，教会、国家、学校、交易、商业、制造、农业，甚至其中最令人生畏的政治，在风景中居然只占极小的一块，我见了很高兴。政治不过是一方狭小的田地，远处通往它的大路更窄。我有时也给过路人指这个方向。想去政治世界，就沿大路走下去，跟着那个赶集的人，让他扬起的灰尘一直蒙着你的眼睛，你就能径直走到那里。政治也不过各有其位，并不充满整个天地。从那里走进林中，就像离开一片豆田，我很快便把它忘了。半个钟头，我就能走到地球表面的一小块地方，从年头到年尾都无人立足；那里自然没有政治，因为政治不过像一个人吐出的雪茄烟。"
+        },
+        {
+          "original": "The village is the place to which the roads tend, a sort of expansion of the highway, as a lake of a river. It is the body of which roads are the arms and legs—a trivial or quadrivial place, the thoroughfare and ordinary of travelers. The word is from the Latin *villa* which together with *via*, a way, or more anciently *ved* and *vella*, Varro derives from *veho*, to carry, because the villa is the place to and from which things are carried. They who got their living by teaming were said *vellaturam facere*. Hence, too, the Latin word *vilis* and our *vile*; also *villain*. This suggests what kind of degeneracy villagers are liable to. They are wayworn by the travel that goes by and over them, without traveling themselves.",
+          "zh": "村庄是条条道路汇聚的地方，像河流展开成湖泊一样，是大路的一段扩展。它是躯体，道路是手足；它是三岔或四岔的地方，是旅客的通衢和寻常歇脚处。村庄一词来自拉丁语 *villa*。瓦罗说，*villa* 和意为道路的 *via*，更古老的词形 *ved* 和 *vella*，均源自意为运载的 *veho*，因为货物都运进运出这样的地方。靠车马运输为生的人，据说是在 *vellaturam facere*（干运输）。拉丁语的 *vilis* 和我们的 *vile*（卑劣）、*villain*（恶棍），也是从这里来的。这让人想到，村民可能怎样变得衰颓。他们自己并不旅行，倒给那些从身边经过、从身上碾过的来往磨损了。"
+        },
+        {
+          "original": "Some do not walk at all; others walk in the highways; a few walk across lots. Roads are made for horses and men of business. I do not travel in them much, comparatively, because I am not in a hurry to get to any tavern or grocery or livery-stable or depot to which they lead. I am a good horse to travel, but not from choice a roadster. The landscape-painter uses the figures of men to mark a road. He would not make that use of my figure. I walk out into a nature such as the old prophets and poets, Menu, Moses, Homer, Chaucer, walked in. You may name it America, but it is not America: neither Americus Vespucius, nor Columbus, nor the rest were the discoverers of it. There is a truer amount of it in mythology than in any history of America, so called, that I have seen.",
+          "zh": "有人根本不散步，有人沿大路走，只有少数人横穿一块块地。路是给马匹和办事的人修的。相对而言，我走大路不多，因为我并不急着去路尽头的酒馆、杂货铺、出租马匹的厩舍，或车站。我是一匹善于赶路的好马，却不情愿当一匹老走大路的马。风景画家常画个行人来标明路从哪里过，可拿我的身影就派不上这个用场了。我走进的自然，是古时的先知和诗人曾经走过的自然：摩奴、摩西、荷马、乔叟。你可以叫它美洲，可它并不是美洲；亚美利哥·韦斯普奇、哥伦布和其余那些人，都不是它的发现者。我看过的所谓美国史里，论到这一片天地，哪一本也没有神话里的真切。"
+        },
+        {
+          "original": "However, there are a few old roads that may be trodden with profit, as if they led somewhere now that they are nearly discontinued. There is the Old Marlborough Road, which does not go to Marlborough now, methinks, unless that is Marlborough where it carries me. I am the bolder to speak of it here, because I presume that there are one or two such roads in every town.",
+          "zh": "不过，有几条老路还是值得走一走的，如今它们几乎废弃，反倒仿佛能通向某处。比如老马尔伯勒路。我想，它如今是不通马尔伯勒了，除非它把我带到的那个地方就是马尔伯勒。我敢在这里多说几句，是因为料想每一个镇上都有那么一两条这样的路。"
+        },
+        {
+          "original": "THE OLD MARLBOROUGH ROAD.  \nWhere they once dug for money,  \nBut never found any;  \nWhere sometimes Martial Miles  \nSingly files,  \nAnd Elijah Wood,  \nI fear for no good:  \nNo other man,  \nSave Elisha Dugan—  \nO man of wild habits,  \nPartridges and rabbits,  \nWho hast no cares  \nOnly to set snares,  \nWho liv’st all alone,  \nClose to the bone;  \nAnd where life is sweetest  \nConstantly eatest.  \nWhen the spring stirs my blood  \nWith the instinct to travel,  \nI can get enough gravel  \nOn the Old Marlborough Road.  \nNobody repairs it,  \nFor nobody wears it;  \nIt is a living way,  \nAs the Christians say.  \nNot many there be  \nWho enter therein,  \nOnly the guests of the  \nIrishman Quin.  \nWhat is it, what is it  \nBut a direction out there,  \nAnd the bare possibility  \nOf going somewhere?  \nGreat guide boards of stone,  \nBut travelers none;  \nCenotaphs of the towns  \nNamed on their crowns.  \nIt is worth going to see  \nWhere you *might* be.  \nWhat king  \nDid the thing,  \nI am still wondering;  \nSet up how or when,  \nBy what selectmen,  \nGourgas or Lee,  \nClark or Darby?  \nThey’re a great endeavor  \nTo be something forever;  \nBlank tablets of stone,  \nWhere a traveler might groan,  \nAnd in one sentence  \nGrave all that is known  \nWhich another might read,  \nIn his extreme need.  \nI know one or two  \nLines that would do,  \nLiterature that might stand  \nAll over the land,  \nWhich a man could remember  \nTill next December,  \nAnd read again in the spring,  \nAfter the thawing.  \nIf with fancy unfurled  \nYou leave your abode,  \nYou may go round the world  \nBy the Old Marlborough Road.",
+          "zh": "老马尔伯勒路。  \n那里曾有人挖地寻财，  \n却始终一无所获；  \n有时马歇尔·迈尔斯  \n独自一路走过，  \n以利亚·伍德也来，  \n恐怕没打什么好主意；  \n再没有别人，  \n除了以利沙·杜根。  \n哦，你这举止野性的人，  \n终日同鹧鸪野兔相伴，  \n没有什么事要挂心，  \n只顾设下圈套，  \n孑然一身地过活，  \n日子紧巴巴，  \n却总找着生活最甜的地方，  \n在那儿吃个不休。  \n春天搅动我的血，  \n唤起出门远游的本能，  \n我便能在老马尔伯勒路上  \n踩个够那一路碎石。  \n没有人修它，  \n因为没有人走磨它；  \n这是条有生命的路，  \n照基督徒的说法。  \n进去的人不多，  \n来客寥寥，  \n只有那爱尔兰人  \n奎因的客人。  \n它到底是什么，是什么，  \n不过是向外的一个方向，  \n还有那一点点  \n可能去到某处的机会？  \n巨大的石头路标，  \n却没有旅人；  \n各镇的衣冠冢，  \n镇名刻在石顶。  \n值得去看看  \n你*原本可能*身在何处。  \n这是哪位国王  \n办成的事情，  \n我至今还在想；  \n何时、如何竖起，  \n是哪几位镇政委员，  \n是古尔加斯还是李，  \n是克拉克还是达比？  \n这些石碑煞费苦心，  \n一心想永垂不朽；  \n空白的一方方石面，  \n旅人尽可在旁长叹，  \n再用短短一句  \n刻尽自己所知，  \n让另一位旅人  \n在最需要时读到。  \n我倒知道一两行  \n正好用得上，  \n那是可以立在  \n这片土地任何地方的文字，  \n一个人能记住它们，  \n直到来年十二月，  \n又在春天冰雪消融之后  \n把它们再读一遍。  \n假如你张开想象的帆，  \n离开家门，  \n便能沿着老马尔伯勒路  \n绕行整个世界。"
+        },
+        {
+          "original": "At present, in this vicinity, the best part of the land is not private property; the landscape is not owned, and the walker enjoys comparative freedom. But possibly the day will come when it will be partitioned off into so-called pleasure grounds, in which a few will take a narrow and exclusive pleasure only,—when fences shall be multiplied, and man traps and other engines invented to confine men to the *public* road, and walking over the surface of God’s earth shall be construed to mean trespassing on some gentleman’s grounds. To enjoy a thing exclusively is commonly to exclude yourself from the true enjoyment of it. Let us improve our opportunities, then, before the evil days come.",
+          "zh": "眼下，在这一带，最好的土地还不是私产；风景没有主人，散步的人享有相当的自由。但也许有一天，土地会被割成一个个所谓的游乐园，只有少数人能在其中享受狭隘而排他的快乐。篱笆会越来越多，人们还会发明捕人陷阱和其他器械，把人拘在*公用的*道路上；在上帝造的大地上行走，也会被解释成擅闯某位先生的领地。独占一样东西来享用，通常恰恰是把自己排除在它真正的乐趣之外。趁着坏日子还没来，且好好利用我们眼下的机会吧。"
+        },
+        {
+          "original": "What is it that makes it so hard sometimes to determine whither we will walk? I believe that there is a subtle magnetism in Nature, which, if we unconsciously yield to it, will direct us aright. It is not indifferent to us which way we walk. There is a right way; but we are very liable from heedlessness and stupidity to take the wrong one. We would fain take that walk, never yet taken by us through this actual world, which is perfectly symbolical of the path which we love to travel in the interior and ideal world; and sometimes, no doubt, we find it difficult to choose our direction, because it does not yet exist distinctly in our idea.",
+          "zh": "有时为什么这么难决定往哪儿走呢？我相信，自然有一种微妙的吸引力，只要我们不知不觉地顺从它，它就会把我们引向正确的方向。往哪边走，并不是无关紧要的。总有一条对的路，可我们稍一疏忽、犯一点糊涂，就很容易走错。我们愿在这个现实世界中走上一条从未走过的路，让它恰好象征着我们在内在与理想的世界中钟爱走的那条路。有时之所以选不定方向，无疑是因为我们心里还没有清楚地意识到，那是一条怎样的路。"
+        },
+        {
+          "original": "When I go out of the house for a walk, uncertain as yet whither I will bend my steps, and submit myself to my instinct to decide for me, I find, strange and whimsical as it may seem, that I finally and inevitably settle southwest, toward some particular wood or meadow or deserted pasture or hill in that direction. My needle is slow to settle—varies a few degrees, and does not always point due southwest, it is true, and it has good authority for this variation, but it always settles between west and south-southwest. The future lies that way to me, and the earth seems more unexhausted and richer on that side. The outline which would bound my walks would be, not a circle, but a parabola, or rather like one of those cometary orbits which have been thought to be non-returning curves, in this case opening westward, in which my house occupies the place of the sun. I turn round and round irresolute sometimes for a quarter of an hour, until I decide, for a thousandth time, that I will walk into the southwest or west. Eastward I go only by force; but westward I go free. Thither no business leads me. It is hard for me to believe that I shall find fair landscapes or sufficient wildness and freedom behind the eastern horizon. I am not excited by the prospect of a walk thither; but I believe that the forest which I see in the western horizon stretches uninterruptedly toward the setting sun, and there are no towns nor cities in it of enough consequence to disturb me. Let me live where I will, on this side is the city, on that the wilderness, and ever I am leaving the city more and more, and withdrawing into the wilderness. I should not lay so much stress on this fact, if I did not believe that something like this is the prevailing tendency of my countrymen. I must walk toward Oregon, and not toward Europe. And that way the nation is moving, and I may say that mankind progress from east to west. Within a few years we have witnessed the phenomenon of a southeastward migration, in the settlement of Australia; but this affects us as a retrograde movement, and, judging from the moral and physical character of the first generation of Australians, has not yet proved a successful experiment. The eastern Tartars think that there is nothing west beyond Thibet. “The world ends there,” say they; “beyond there is nothing but a shoreless sea.” It is unmitigated East where they live.",
+          "zh": "我走出家门散步时，往往还拿不定主意该往哪儿去，便由着本能替我作主。说来也许古怪任性，可到最后，我总是不免选定西南方，往那个方向的某片树林、草甸、荒弃的牧场或山岗走去。我的指针迟迟才稳定下来，诚然会偏上几度，也并非总指向正西南，而且这番偏转自有充分的根据；然而它总会停在西与西南偏南之间。在我看来，未来就在那边，那边的土地似乎还未被耗尽，也更丰饶。若给我的漫步画一条边界，那不会是圆，而是抛物线，或者更像某些彗星的轨道，据说那是一去不返的曲线；此处它向西敞开，而我的房子占据太阳的位置。我有时转来转去，踌躇一刻钟，才第一千次拿定主意，向西南或正西走去。往东，我只是出于不得已；往西，我则是自由的。没有什么事务领我到那儿去。我很难相信东边地平线背后会有秀丽的景色，或有足够的野性与自由。想到往那边散步，我并不兴奋；但我相信，西边地平线上那片我望得见的森林，一直绵延到落日之处，中间并没有大到足以打扰我的城镇。无论我住在哪里，总是一边是城市，另一边是荒野；而我也总是渐渐离开城市，退入荒野。若不相信我的同胞大体也有类似的倾向，我便不会如此强调这件事。我得朝俄勒冈走，而不是朝欧洲走。这个国家也正往那个方向走，我甚至可以说，人类是从东向西前进的。近些年，我们亲见了向东南迁徙的现象，也就是澳大利亚的殖民定居；但在我们看来，那像一种倒退，而且以第一代澳大利亚居民的道德和体格来看，这场试验迄今还不能说成功。东方的鞑靼人认为，西藏以西再没有什么了。「世界到那里就完了，」他们说，「再往外只有无岸的大海。」他们住的地方是十足的东方。"
+        },
+        {
+          "original": "We go eastward to realize history and study the works of art and literature, retracing the steps of the race; we go westward as into the future, with a spirit of enterprise and adventure. The Atlantic is a Lethean stream, in our passage over which we have had an opportunity to forget the Old World and its institutions. If we do not succeed this time, there is perhaps one more chance for the race left before it arrives on the banks of the Styx; and that is in the Lethe of the Pacific, which is three times as wide.",
+          "zh": "我们向东去，是为了体会历史、研习艺术和文学作品，沿人类走过的足迹折回；我们向西去，如同走进未来，带着进取和冒险的精神。大西洋是一条忘川，渡过它时，我们有机会忘掉旧世界和它的制度。如果这一次未能成功，人类在抵达冥河斯堤克斯的岸边之前，也许还剩一次机会，就在那条宽阔三倍的太平洋忘川里。"
+        },
+        {
+          "original": "I know not how significant it is, or how far it is an evidence of singularity, that an individual should thus consent in his pettiest walk with the general movement of the race; but I know that something akin to the migratory instinct in birds and quadrupeds,—which, in some instances, is known to have affected the squirrel tribe, impelling them to a general and mysterious movement, in which they were seen, say some, crossing the broadest rivers, each on its particular chip, with its tail raised for a sail, and bridging narrower streams with their dead,—that something like the *furor* which affects the domestic cattle in the spring, and which is referred to a worm in their tails,—affects both nations and individuals, either perennially or from time to time. Not a flock of wild geese cackles over our town, but it to some extent unsettles the value of real estate here, and, if I were a broker, I should probably take that disturbance into account.",
+          "zh": "一个人在最微不足道的一次散步中，竟同全人类的总体走向合拍，这有多大意义，又在多大程度上表明他与众不同，我不知道。但我知道，有某种类似于飞禽走兽迁徙本能的东西，常年或不时地影响着各个民族和个人。据说这种本能有时会驱使整个松鼠族群神秘地迁徙；有人说，曾看到它们各乘一片木屑，竖尾作帆，横渡最宽阔的河流，在较窄的水道上则以同伴的尸体搭桥。它也有些像家牛春日的那股*狂劲*，据说是尾巴里一条虫引起的。每有一群雁鸣叫着飞过我们镇上，这里的地产价格便多少要动摇几分；我要是个经纪人，大概会把这一波动也算进去。"
+        },
+        {
+          "original": "“Than longen folk to gon on pilgrimages,  \nAnd palmeres for to seken strange strondes.”",
+          "zh": "「于是人们渴望踏上朝圣之路，  \n朝圣者渴望探访陌生的海岸。」"
+        },
+        {
+          "original": "Every sunset which I witness inspires me with the desire to go to a West as distant and as fair as that into which the sun goes down. He appears to migrate westward daily, and tempt us to follow him. He is the Great Western Pioneer whom the nations follow. We dream all night of those mountain ridges in the horizon, though they may be of vapor only, which were last gilded by his rays. The island of Atlantis, and the islands and gardens of the Hesperides, a sort of terrestrial paradise, appear to have been the Great West of the ancients, enveloped in mystery and poetry. Who has not seen in imagination, when looking into the sunset sky, the gardens of the Hesperides, and the foundation of all those fables?",
+          "zh": "每次望见落日，我都渴望去往一个西方，和太阳沉下去的那一处同样遥远、同样美丽。它仿佛日日向西迁徙，引诱我们跟随。它是各民族追随的伟大西部先驱。整整一夜，我们梦见地平线上那些最后被它的光芒镀金的山脊，尽管它们或许只是云气。亚特兰蒂斯岛与赫斯珀里得斯诸岛和花园，这些尘世乐园，似乎便是古人的大西部，笼罩在神秘和诗意之中。谁不曾仰望落日的天空，在想象中看见赫斯珀里得斯的花园，看见那些传说由何而起呢？"
+        },
+        {
+          "original": "Columbus felt the westward tendency more strongly than any before. He obeyed it, and found a New World for Castile and Leon. The herd of men in those days scented fresh pastures from afar.",
+          "zh": "哥伦布比前人更强烈地感到那股向西的趋向。他顺从它，为卡斯蒂利亚和莱昂找到一个新世界。那个时代的人群像畜群一样，远远嗅到了新牧场的气息。"
+        },
+        {
+          "original": "“And now the sun had stretched out all the hills,  \nAnd now was dropped into the western bay;  \nAt last *he* rose, and twitched his mantle blue;  \nTo-morrow to fresh woods and pastures new.”",
+          "zh": "「太阳此时已在群山间铺开光芒，  \n此时又沉入西面的海湾；  \n终于，*他*站起身，抖了抖蓝色披风；  \n明日再赴新的树林、新的牧场。」"
+        },
+        {
+          "original": "Where on the globe can there be found an area of equal extent with that occupied by the bulk of our States, so fertile and so rich and varied in its productions, and at the same time so habitable by the European, as this is? Michaux, who knew but part of them, says that “the species of large trees are much more numerous in North America than in Europe; in the United States there are more than one hundred and forty species that exceed thirty feet in height; in France there are but thirty that attain this size.” Later botanists more than confirm his observations. Humboldt came to America to realize his youthful dreams of a tropical vegetation, and he beheld it in its greatest perfection in the primitive forests of the Amazon, the most gigantic wilderness on the earth, which he has so eloquently described. The geographer Guyot, himself a European, goes further—further than I am ready to follow him; yet not when he says: “As the plant is made for the animal, as the vegetable world is made for the animal world, America is made for the man of the Old World.... The man of the Old World sets out upon his way. Leaving the highlands of Asia, he descends from station to station towards Europe. Each of his steps is marked by a new civilization superior to the preceding, by a greater power of development. Arrived at the Atlantic, he pauses on the shore of this unknown ocean, the bounds of which he knows not, and turns upon his footprints for an instant.” When he has exhausted the rich soil of Europe, and reinvigorated himself, “then recommences his adventurous career westward as in the earliest ages.” So far Guyot.",
+          "zh": "世上哪里还能找到一片和我们多数州所占土地一样辽阔的地方，既如此肥沃、物产如此丰饶而多样，又这么适合欧洲人居住？米肖只了解其中一部分地区，却说：「北美的大树种类比欧洲多得多。美国超过三十英尺高的树有一百四十多种；法国能长到这么高的只有三十种。」后来的植物学家不但证实了他的观察，所得结果还超过他的估计。洪堡来到美洲，要实现他年轻时对热带植被的梦想；他在亚马孙的原始森林里见到了它最完美的形态。这是地球上最广袤的荒野，他曾对此作过极其精彩的描述。地理学家居约自己就是欧洲人，说得却更远，远到我不愿跟从。不过，他这番话还不至于如此：「正如植物是为动物而生、植物世界是为动物世界而生，美洲也是为旧世界的人而生的……旧世界的人出发了。他离开亚洲高地，逐站而下，向欧洲进发。每走一步，都有一种胜过先前的新文明和更强的发展能力作为标记。抵达大西洋时，他停在这片未知海洋的岸边，不知它有多广，也曾沿来时的足迹暂且折返。」待他耗尽欧洲肥沃的土地，又恢复了精力，「便像在最初的时代那样，再度向西踏上冒险的征途。」居约的话说到这里。"
+        },
+        {
+          "original": "From this western impulse coming in contact with the barrier of the Atlantic sprang the commerce and enterprise of modern times. The younger Michaux, in his Travels West of the Alleghanies in 1802, says that the common inquiry in the newly settled West was, “‘From what part of the world have you come?’ As if these vast and fertile regions would naturally be the place of meeting and common country of all the inhabitants of the globe.”",
+          "zh": "这股西行的冲动与大西洋的阻隔相遇，于是有了现代的商业和创业活动。小米肖在《阿勒格尼山脉以西游记》中记载，他于1802年在新近有人定居的西部，常听人问：「你是从世界的哪个地方来的？」仿佛这片辽阔而肥沃的土地，自然会成为全球居民相聚之地，以及他们共同的家园。"
+        },
+        {
+          "original": "To use an obsolete Latin word, I might say, *Ex oriente lux; ex occidente* FRUX. From the East light; from the West fruit.",
+          "zh": "借用一个已经不用的拉丁词，我或许可以说，*Ex oriente lux; ex occidente* FRUX。光来自东方，果实来自西方。"
+        },
+        {
+          "original": "Sir Francis Head, an English traveler and a Governor-General of Canada, tells us that “in both the northern and southern hemispheres of the New World, Nature has not only outlined her works on a larger scale, but has painted the whole picture with brighter and more costly colors than she used in delineating and in beautifying the Old World.... The heavens of America appear infinitely higher, the sky is bluer, the air is fresher, the cold is intenser, the moon looks larger, the stars are brighter the thunder is louder, the lightning is vivider, the wind is stronger, the rain is heavier, the mountains are higher, the rivers longer, the forests bigger, the plains broader.” This statement will do at least to set against Buffon’s account of this part of the world and its productions.",
+          "zh": "英国旅行家、曾任加拿大总督的弗朗西斯·黑德爵士告诉我们：「在新世界的南北两半球，大自然不只把作品的轮廓勾勒得更恢宏，还用比描绘和装饰旧世界时更明艳、更名贵的色彩画成全幅……美洲的苍穹仿佛高得无边，天更蓝，空气更清新，寒气更凛冽，月亮显得更大，星光更亮，雷声更响，闪电更耀眼，风更猛，雨更急，山更高，河更长，森林更庞大，平原更辽阔。」这番说法至少可以拿来同布丰对这片地方及其物产的描述相对照。"
+        },
+        {
+          "original": "Linnæus said long ago, “Nescio quæ facies *læta, glabra* plantis Americanis” (I know not what there is of joyous and smooth in the aspect of American plants); and I think that in this country there are no, or at most very few, *Africanæ bestiæ*, African beasts, as the Romans called them, and that in this respect also it is peculiarly fitted for the habitation of man. We are told that within three miles of the center of the East Indian city of Singapore, some of the inhabitants are annually carried off by tigers; but the traveler can lie down in the woods at night almost anywhere in North America without fear of wild beasts.",
+          "zh": "林奈早就说过：「Nescio quæ facies *læta, glabra* plantis Americanis」（我也说不清，美洲植物的模样何以带着几分欢快与光润）；而我想，这片土地上没有，或者至多只有很少的 *Africanæ bestiæ*，即罗马人所谓的非洲猛兽。就这一点而言，它也格外适宜人类居住。据说在东印度的新加坡城中心三英里之内，每年都有居民被老虎叼走；但旅行者在北美几乎任何地方都能夜卧林中，不必害怕野兽。"
+        },
+        {
+          "original": "These are encouraging testimonies. If the moon looks larger here than in Europe, probably the sun looks larger also. If the heavens of America appear infinitely higher, and the stars brighter, I trust that these facts are symbolical of the height to which the philosophy and poetry and religion of her inhabitants may one day soar. At length, perchance, the immaterial heaven will appear as much higher to the American mind, and the intimations that star it as much brighter. For I believe that climate does thus react on man—as there is something in the mountain air that feeds the spirit and inspires. Will not man grow to greater perfection intellectually as well as physically under these influences? Or is it unimportant how many foggy days there are in his life? I trust that we shall be more imaginative, that our thoughts will be clearer, fresher, and more ethereal, as our sky—our understanding more comprehensive and broader, like our plains—our intellect generally on a grander scale, like our thunder and lightning, our rivers and mountains and forests,—and our hearts shall even correspond in breadth and depth and grandeur to our inland seas. Perchance there will appear to the traveler something, he knows not what, of *læta* and *glabra*, of joyous and serene, in our very faces. Else to what end does the world go on, and why was America discovered?",
+          "zh": "这些说法令人振奋。要是这里的月亮看起来比欧洲的大，太阳看起来大概也更大。既然美洲的苍穹似乎高得无边，星辰也更亮，我愿相信，这象征着当地居民的哲学、诗歌和宗教有朝一日能升到的高度。也许终有一天，在美国人的心灵中，那无形的天空也会显得同样高远，点缀其间的种种启示也会同样明亮。因为我相信，气候确会这样反过来影响人，正如山间的空气有某种东西滋养精神、激发灵感。在这些影响之下，人的智力和体魄难道不会臻于更完善的境地？难道一个人一辈子过了多少个雾天，真就无关紧要？我相信，我们会更富想象力，思想会像天空一样更明朗、清新而空灵；理解会像平原一样更包容、更开阔；才智总体上会像我们的雷电、河流、山峦和森林一样更恢宏；心胸的广度、深度与宏阔，也将与我们的内陆大湖相称。也许旅行者会在我们的面孔上看出某种说不清的东西，有几分 *læta* 和 *glabra*，有几分欢悦与宁静。不然，世界为什么继续向前，美洲又为什么被发现呢？"
+        },
+        {
+          "original": "To Americans I hardly need to say—",
+          "zh": "对美国人，我几乎用不着说——"
+        },
+        {
+          "original": "“Westward the star of empire takes its way.”",
+          "zh": "「帝国之星循着自己的路向西而行。」"
+        },
+        {
+          "original": "As a true patriot, I should be ashamed to think that Adam in paradise was more favorably situated on the whole than the backwoodsman in this country.",
+          "zh": "作为一个真正的爱国者，倘若我觉得亚当在伊甸园里的境遇总体上比我们国家的边地居民更好，我会为此羞愧。"
+        },
+        {
+          "original": "Our sympathies in Massachusetts are not confined to New England; though we may be estranged from the South, we sympathize with the West. There is the home of the younger sons, as among the Scandinavians they took to the sea for their inheritance. It is too late to be studying Hebrew; it is more important to understand even the slang of today.",
+          "zh": "我们马萨诸塞人的同情并不局限于新英格兰；我们虽可能与南方疏远，却和西部心意相通。西部是幼子们的家，正如斯堪的纳维亚人的幼子出海谋求自己的继承份额。如今再学希伯来语已经太晚；哪怕弄懂当今的俚语也更要紧。"
+        },
+        {
+          "original": "Some months ago I went to see a panorama of the Rhine. It was like a dream of the Middle Ages. I floated down its historic stream in something more than imagination, under bridges built by the Romans, and repaired by later heroes, past cities and castles whose very names were music to my ears, and each of which was the subject of a legend. There were Ehrenbreitstein and Rolandseck and Coblentz, which I knew only in history. They were ruins that interested me chiefly. There seemed to come up from its waters and its vine-clad hills and valleys a hushed music as of crusaders departing for the Holy Land. I floated along under the spell of enchantment, as if I had been transported to an heroic age, and breathed an atmosphere of chivalry.",
+          "zh": "几个月前，我去看了一幅莱茵河全景画，仿佛做了一个中世纪的梦。我沿那条古老的河流顺流而下，那体验不止于想象。我穿过罗马人修建、后世英雄修缮的桥梁，经过一座座城市和城堡；光听它们的名字就如闻乐声，每一处都有自己的传说。那里有埃伦布赖特施泰因、罗兰塞克和科布伦茨，我从前只在历史书中读过它们。最吸引我的正是那些遗迹。从河水、葡萄藤覆盖的丘陵和山谷里，仿佛传来一阵低沉的乐声，像是十字军启程前往圣地。我在魔法的迷醉中漂流，仿佛已被送回英雄时代，呼吸着充满骑士精神的空气。"
+        },
+        {
+          "original": "Soon after, I went to see a panorama of the Mississippi, and as I worked my way up the river in the light of to-day, and saw the steamboats wooding up, counted the rising cities, gazed on the fresh ruins of Nauvoo, beheld the Indians moving west across the stream, and, as before I had looked up the Moselle, now looked up the Ohio and the Missouri and heard the legends of Dubuque and of Wenona’s Cliff—still thinking more of the future than of the past or present—I saw that this was a Rhine stream of a different kind; that the foundations of castles were yet to be laid, and the famous bridges were yet to be thrown over the river; and I felt that *this was the heroic age itself*, though we know it not, for the hero is commonly the simplest and obscurest of men.",
+          "zh": "不久，我又去看了一幅密西西比河全景画。在当今的光景中，我溯流而上，看蒸汽船装添柴薪，数着兴起的城市，凝视纳府新近的废墟，看印第安人越过河流向西迁徙。上一次我沿莱茵河遥望莫泽尔河的上游，这一次则遥望俄亥俄河和密苏里河的上游，听到了迪比克和韦诺娜崖的传说。我的心思仍更多地放在未来，而不在过去或现在。我看出这是一条不同的莱茵河：城堡的地基还没有打下，名桥还没有架过河面。我感到，*这正是英雄时代本身*，只是我们并不知道，因为英雄往往是最平凡、最默默无闻的人。"
+        },
+        {
+          "original": "The West of which I speak is but another name for the Wild; and what I have been preparing to say is, that in Wildness is the preservation of the World. Every tree sends its fibers forth in search of the Wild. The cities import it at any price. Men plow and sail for it. From the forest and wilderness come the tonics and barks which brace mankind. Our ancestors were savages. The story of Romulus and Remus being suckled by a wolf is not a meaningless fable. The founders of every state which has risen to eminence have drawn their nourishment and vigor from a similar wild source. It was because the children of the Empire were not suckled by the wolf that they were conquered and displaced by the children of the northern forests who were.",
+          "zh": "我说的西部不过是荒野的另一个名字；我一路铺陈所要说的，便是：世界赖野性而得以保存。每棵树都伸出纤根寻求荒野。城市不惜代价地引进它。人们为它耕作、航海。使人类振作起来的补药和树皮都来自森林和荒野。我们的祖先是野蛮人。罗慕路斯和瑞摩斯由母狼哺育的故事，并不是一则毫无意义的寓言。凡兴盛过的国家，其缔造者都曾从类似的野性源头汲取养分和力量。帝国的子民没有吃过母狼的奶，才会被吃过狼奶的北方森林子民征服、取代。"
+        },
+        {
+          "original": "I believe in the forest, and in the meadow, and in the night in which the corn grows. We require an infusion of hemlock spruce or arbor vitæ in our tea. There is a difference between eating and drinking for strength and from mere gluttony. The Hottentots eagerly devour the marrow of the koodoo and other antelopes raw, as a matter of course. Some of our northern Indians eat raw the marrow of the Arctic reindeer, as well as various other parts, including the summits of the antlers, as long as they are soft. And herein, perchance, they have stolen a march on the cooks of Paris. They get what usually goes to feed the fire. This is probably better than stall-fed beef and slaughterhouse pork to make a man of. Give me a wildness whose glance no civilization can endure,—as if we lived on the marrow of koodoos devoured raw.",
+          "zh": "我相信森林，相信草地，也相信谷物生长的夜晚。我们的茶里需要泡一些铁杉或侧柏。为长力气而吃喝，和纯粹出于贪嘴而吃喝，是两回事。霍屯督人急切地生吞捻角羚及其他羚羊的骨髓，视为理所当然。我们北方的一些印第安人也生吃北极驯鹿的骨髓和其他不少部位，连还很柔软的鹿角尖也吃。这一手，他们或许抢在了巴黎厨子前头。他们取来吃的，通常都被丢进火里。这大概比圈里养肥的牛肉和屠宰场的猪肉更能造就一个真正的人。给我一种野性吧，它一眼望去，任何文明都招架不住，仿佛我们靠生吞捻角羚的骨髓过活。"
+        },
+        {
+          "original": "There are some intervals which border the strain of the wood-thrush, to which I would migrate—wild lands where no settler has squatted; to which, methinks, I am already acclimated.",
+          "zh": "林鸫歌声的边缘有些空隙，我愿迁居到那里，那是还没有定居者占据的荒野；我想自己已经适应了那里的水土。"
+        },
+        {
+          "original": "The African hunter Cumming tells us that the skin of the eland, as well as that of most other antelopes just killed, emits the most delicious perfume of trees and grass. I would have every man so much like a wild antelope, so much a part and parcel of Nature, that his very person should thus sweetly advertise our senses of his presence, and remind us of those parts of nature which he most haunts. I feel no disposition to be satirical, when the trapper’s coat emits the odor of musquash even; it is a sweeter scent to me than that which commonly exhales from the merchant’s or the scholar’s garments. When I go into their wardrobes and handle their vestments, I am reminded of no grassy plains and flowery meads which they have frequented, but of dusty merchants’ exchanges and libraries rather.",
+          "zh": "在非洲狩猎的卡明告诉我们，大羚羊和大多数其他羚羊刚被杀死时，皮毛会散发出最怡人的草木香。我愿人人都像野羚羊那样，是自然不可分割的一部分，光是本人出现，便有香气通知我们的感官，叫我们想起他最常出没的自然所在。即便捕兽人的外套散发着麝鼠气味，我也无心揶揄；在我闻来，那比商人或学者衣服上惯有的气息更香。我打开他们的衣柜，抚摸他们的衣服，想起的不是他们常去的芳草平原或开满野花的草地，而是积尘的交易所和图书馆。"
+        },
+        {
+          "original": "A tanned skin is something more than respectable, and perhaps olive is a fitter color than white for a man—a denizen of the woods. “The pale white man!” I do not wonder that the African pitied him. Darwin the naturalist says, “A white man bathing by the side of a Tahitian was like a plant bleached by the gardener’s art, compared with a fine, dark green one, growing vigorously in the open fields.”",
+          "zh": "晒黑的肤色何止体面；对于一个林中居民来说，橄榄色或许比白色更相称。‘苍白的白人！’非洲人怜悯他，我并不奇怪。博物学家达尔文说：‘一个白人和塔希提人并排沐浴，就像一株被园丁用技艺漂白的植物，旁边是一株在旷野里茁壮生长、健美深绿的植物。’"
+        },
+        {
+          "original": "Ben Jonson exclaims,—",
+          "zh": "本·琼森叹道："
+        },
+        {
+          "original": "“How near to good is what is fair!”",
+          "zh": "“美的事物，离善何其近！”"
+        },
+        {
+          "original": "So I would say,—",
+          "zh": "那么我要说："
+        },
+        {
+          "original": "“How near to good is what is *wild!*”",
+          "zh": "“*野的*事物，离善何其近！”"
+        },
+        {
+          "original": "Life consists with wildness. The most alive is the wildest. Not yet subdued to man, its presence refreshes him. One who pressed forward incessantly and never rested from his labors, who grew fast and made infinite demands on life, would always find himself in a new country or wilderness, and surrounded by the raw material of life. He would be climbing over the prostrate stems of primitive forest trees.",
+          "zh": "生命与野性相伴。最有生气的，便是最野的。它尚未被人驯服，光是在那里，就能使人振奋。一个不断前进、劳作不歇、成长迅速、向生活提出无尽要求的人，会发现自己总身处一片新地或荒野，被生命的原材料环绕。他会从原始森林横倒的树干上一棵棵攀越过去。"
+        },
+        {
+          "original": "Hope and the future for me are not in lawns and cultivated fields, not in towns and cities, but in the impervious and quaking swamps. When, formerly, I have analyzed my partiality for some farm which I had contemplated purchasing, I have frequently found that I was attracted solely by a few square rods of impermeable and unfathomable bog—a natural sink in one corner of it. That was the jewel which dazzled me. I derive more of my subsistence from the swamps which surround my native town than from the cultivated gardens in the village. There are no richer parterres to my eyes than the dense beds of dwarf andromeda (*Cassandra calyculata*) which cover these tender places on the earth’s surface. Botany cannot go farther than tell me the names of the shrubs which grow there—the high-blueberry, panicled andromeda, lamb-kill, azalea, and rhodora—all standing in the quaking sphagnum. I often think that I should like to have my house front on this mass of dull red bushes, omitting other flower plots and borders, transplanted spruce and trim box, even graveled walks—to have this fertile spot under my windows, not a few imported barrow-fuls of soil only to cover the sand which was thrown out in digging the cellar. Why not put my house, my parlor, behind this plot, instead of behind that meager assemblage of curiosities, that poor apology for a Nature and art, which I call my front yard? It is an effort to clear up and make a decent appearance when the carpenter and mason have departed, though done as much for the passer-by as the dweller within. The most tasteful front-yard fence was never an agreeable object of study to me; the most elaborate ornaments, acorn tops, or what not, soon wearied and disgusted me. Bring your sills up to the very edge of the swamp, then (though it may not be the best place for a dry cellar,) so that there be no access on that side to citizens. Front yards are not made to walk in, but, at most, through, and you could go in the back way.",
+          "zh": "在我看来，希望和未来不在草坪和耕地，不在乡镇和城市，而在难以穿行、脚下颤动的沼泽里。以前我想买某座农场，分析自己何以偏爱它时，常发现吸引我的只是几平方杆无法穿行、深不可测的泥沼，是地块一角的天然洼地。令我目眩的正是这颗珠宝。我从故乡镇子四周的沼泽汲取的滋养，比从村里人工栽培的花园得到的更多。地表这些柔软的所在长满稠密的矮生革叶杜鹃（*Cassandra calyculata*），在我眼里再没有比它们丰美的花坛。植物学至多能告诉我那里各种灌木的名字：高丛蓝莓、圆锥花序的马醉木、狭叶山月桂、杜鹃和加拿大杜鹃，全立在颤动的泥炭藓里。我常想让房子的正面朝着这丛暗红的灌木，省去别的花畦花边、省去移栽的云杉和修剪齐整的黄杨，连碎石小径也不要，让窗下就是这片丰饶的地，而不是从外头推几车泥土来，盖住挖地窖堆出的沙子。为什么不将我的房子、我的客厅，安在这块地后面，倒要安在那堆寒酸的奇巧杂物后头，安在那个既不像自然也不像艺术、我却称作前院的地方？那不过是木匠和泥瓦匠离开后费力收拾、弄出个体面样子，既是给屋里的人看，也是给路过的人看。哪怕最雅致的前院栅栏，也从来不值得我赏玩；再精巧的装饰，无论是橡果形的柱顶还是别的什么，也很快令我厌烦、反感。那就把门槛放到沼泽的边上吧（那里也许不适宜挖个干燥地窖），让镇上的人从这一边进不来。前院不是给人散步的，至多让人穿过去；你也可以从后门进去。"
+        },
+        {
+          "original": "Yes, though you may think me perverse, if it were proposed to me to dwell in the neighborhood of the most beautiful garden that ever human art contrived, or else of a dismal swamp, I should certainly decide for the swamp. How vain, then, have been all your labors, citizens, for me!",
+          "zh": "是的，也许你觉得我乖僻；可是如果让我挑，住在人类技艺所能造出的最美花园旁边，还是住在一片阴郁的沼泽边上，我一定选沼泽。那么，各位镇民，你们的一切劳作对我而言岂不都白费了！"
+        },
+        {
+          "original": "My spirits infallibly rise in proportion to the outward dreariness. Give me the ocean, the desert, or the wilderness! In the desert, pure air and solitude compensate for want of moisture and fertility. The traveler Burton says of it—“Your *morale* improves; you become frank and cordial, hospitable and single-minded.... In the desert, spirituous liquors excite only disgust. There is a keen enjoyment in a mere animal existence.” They who have been traveling long on the steppes of Tartary say, “On reentering cultivated lands, the agitation, perplexity, and turmoil of civilization oppressed and suffocated us; the air seemed to fail us, and we felt every moment as if about to die of asphyxia.” When I would recreate myself, I seek the darkest wood, the thickest and most interminable and, to the citizen, most dismal, swamp. I enter a swamp as a sacred place,—a *sanctum sanctorum*. There is the strength, the marrow, of Nature. The wild wood covers the virgin mould,—and the same soil is good for men and for trees. A man’s health requires as many acres of meadow to his prospect as his farm does loads of muck. There are the strong meats on which he feeds. A town is saved, not more by the righteous men in it than by the woods and swamps that surround it. A township where one primitive forest waves above while another primitive forest rots below—such a town is fitted to raise not only corn and potatoes, but poets and philosophers for the coming ages. In such a soil grew Homer and Confucius and the rest, and out of such a wilderness comes the reformer eating locusts and wild honey.",
+          "zh": "外面越是荒凉，我的精神准会越振奋。把海洋、沙漠或旷野给我吧！在沙漠里，清洁的空气和独处弥补了水分与肥力的不足。旅行家伯顿谈到沙漠说：‘你的*精神状态*会变好；你会变得坦率亲切、好客而心无旁骛……在沙漠里，烈酒只叫人反感。单是如动物那样活着，就能带来强烈的乐趣。’那些在鞑靼草原上旅行了许久的人说：‘回到耕种过的土地上，文明的躁动、纷扰和喧嚣使我们倍感压抑、喘不过气；仿佛没了空气，随时都会窒息而死。’我若想恢复精神，就去找最暗的森林，最浓密、最无边无际且在城里人看来最阴郁的沼泽。我走进沼泽，犹如踏入圣地，乃至*至圣之所*。那里是自然的力量所在，是它的骨髓。野树林覆着未开垦的腐殖土，那土既养树，也养人。一个人要健康，眼前就得有成片的草地，正如他的农场需要成车的烂泥。那里才有滋养他的丰厚食粮。保全一个镇子的，不仅是镇上的正直之人，更有环绕它的森林和沼泽。一座镇子，地上一片原始森林迎风摇曳，地底又有一片原始森林腐烂，这样的地方不但宜于种玉米和土豆，也能为后世孕育诗人和哲学家。荷马、孔子等人便是在这样的土壤里长起来的，吃蝗虫和野蜜的改革者也从这样的荒野里走来。"
+        },
+        {
+          "original": "To preserve wild animals implies generally the creation of a forest for them to dwell in or resort to. So it is with man. A hundred years ago they sold bark in our streets peeled from our own woods. In the very aspect of those primitive and rugged trees there was, methinks, a tanning principle which hardened and consolidated the fibers of men’s thoughts. Ah! already I shudder for these comparatively degenerate days of my native village, when you cannot collect a load of bark of good thickness, and we no longer produce tar and turpentine.",
+          "zh": "保护野生动物，通常意味着为它们辟出一片森林，好让它们栖居或前来歇息。人也是如此。一百年前，街上有人卖从我们自己的树林里剥下来的树皮。我想，那些原始而粗犷的树木，单凭它们的模样就仿佛含着一种鞣剂，能使人思想的纤维坚韧而紧实。唉，一想到故乡眼下这相形衰败的日子，我就不寒而栗：连一车够厚的树皮也凑不齐了，焦油和松节油也不再出产了。"
+        },
+        {
+          "original": "The civilized nations—Greece, Rome, England—have been sustained by the primitive forests which anciently rotted where they stand. They survive as long as the soil is not exhausted. Alas for human culture! little is to be expected of a nation, when the vegetable mould is exhausted, and it is compelled to make manure of the bones of its fathers. There the poet sustains himself merely by his own superfluous fat, and the philosopher comes down on his marrow bones.",
+          "zh": "希腊、罗马、英格兰这些文明国度，靠的是原始森林自古就在原地腐朽所留下的养分。只要土壤还未耗尽，它们就能存续。可叹人类的文化！一个国家若耗尽了腐殖土，只好拿祖先的骨头做肥料，也就没有什么可指望的了。在那里，诗人只能靠自己多余的脂肪维生，哲学家也只剩下自己的骨髓可啃。"
+        },
+        {
+          "original": "It is said to be the task of the American “to work the virgin soil,” and that “agriculture here already assumes proportions unknown everywhere else.” I think that the farmer displaces the Indian even because he redeems the meadow, and so makes himself stronger and in some respects more natural. I was surveying for a man the other day a single straight line one hundred and thirty-two rods long, through a swamp at whose entrance might have been written the words which Dante read over the entrance to the infernal regions,—“Leave all hope, ye that enter”—that is, of ever getting out again; where at one time I saw my employer actually up to his neck and swimming for his life in his property, though it was still winter. He had another similar swamp which I could not survey at all, because it was completely under water, and nevertheless, with regard to a third swamp, which I did *survey* from a distance, he remarked to me, true to his instincts, that he would not part with it for any consideration, on account of the mud which it contained. And that man intends to put a girdling ditch round the whole in the course of forty months, and so redeem it by the magic of his spade. I refer to him only as the type of a class.",
+          "zh": "据说美国人的使命是「开垦处女地」，而「这里的农业规模已经是别处从未见过的」。我想，农夫之所以能取代印第安人，正是因为他把草甸开垦出来，使自己更强壮，在某些方面也更接近自然。前些天，我替一个人测量一条长一百三十二杆的直线，穿过一片沼泽。沼泽入口尽可写上但丁在地狱门前读到的话：「进来的人啊，放弃一切希望吧」——也就是别再指望能出去。有一回，还是冬天，我亲眼看见雇我的人陷得只剩脑袋露在外面，在自家的地里拼命游水保命。他还有一片相仿的沼泽，全淹在水下，我根本没法测量；至于第三片，我倒是隔着一段距离*测量*了。他不改本性地告诉我，为了那里面的泥，再好的条件也不肯割爱。那人打算用四十个月绕着整片地挖一道沟，凭铁锹施展魔法，把它开垦出来。我提到他，只是把他当作一类人的代表。"
+        },
+        {
+          "original": "The weapons with which we have gained our most important victories, which should be handed down as heirlooms from father to son, are not the sword and the lance, but the bushwhack, the turf-cutter, the spade, and the bog hoe, rusted with the blood of many a meadow, and begrimed with the dust of many a hard-fought field. The very winds blew the Indian’s cornfield into the meadow, and pointed out the way which he had not the skill to follow. He had no better implement with which to intrench himself in the land than a clam-shell. But the farmer is armed with plow and spade.",
+          "zh": "替我们赢得最重要胜利、理应由父传子代代相承的武器，并非刀剑和长矛，而是砍灌木的刀、切草皮的铲、铁锹和湿地锄。它们带着无数草甸的血锈，蒙着一块块苦战之地的尘土。连风都把印第安人的玉米地吹向了草甸，给他指出一条路，只是他没有本领走下去。他手头没有比蛤壳更好的工具，没法在这片土地上挖壕扎根；而农夫手里有犁，也有锹。"
+        },
+        {
+          "original": "In literature it is only the wild that attracts us. Dullness is but another name for tameness. It is the uncivilized free and wild thinking in Hamlet and the Iliad, in all the scriptures and mythologies, not learned in the schools, that delights us. As the wild duck is more swift and beautiful than the tame, so is the wild—the mallard—thought, which ’mid falling dews wings its way above the fens. A truly good book is something as natural, and as unexpectedly and unaccountably fair and perfect, as a wild flower discovered on the prairies of the west or in the jungles of the east. Genius is a light which makes the darkness visible, like the lightning’s flash, which perchance shatters the temple of knowledge itself—and not a taper lighted at the hearthstone of the race, which pales before the light of common day.",
+          "zh": "在文学中，唯有野性吸引我们。乏味，不过是驯顺的另一个名字。《哈姆雷特》《伊利亚特》以及种种经书和神话，令我们欣喜的，正是其中不曾在学校学过、未受文明驯化的自由而野性的思想。野鸭比家鸭更敏捷、更美，那野性的、像绿头鸭一样的思想也是如此，迎着落下的露水掠过泥沼。一本真正的好书，就像在西部草原或东方密林里撞见的一朵野花：自然，出人意料，美得无从解释，完美无缺。天才是一道照见黑暗的光，犹如闪电，说不定连知识的殿堂也一并劈碎；它不是在人类炉边点起的一支细蜡烛，一到寻常的白昼就黯然失色。"
+        },
+        {
+          "original": "English literature, from the days of the minstrels to the Lake Poets—Chaucer and Spenser and Milton, and even Shakespeare included—breathes no quite fresh and in this sense wild strain. It is an essentially tame and civilized literature, reflecting Greece and Rome. Her wilderness is a green wood, her wild man a Robin Hood. There is plenty of genial love of Nature, but not so much of Nature herself. Her chronicles inform us when her wild animals, but not when the wild man in her, became extinct.",
+          "zh": "从吟游诗人到湖畔诗人，连乔叟、斯宾塞、弥尔顿，乃至莎士比亚在内，英国文学也不曾吐露多么新鲜、多么具有这种野性的声息。它骨子里是驯顺而文明的文学，映照着希腊和罗马。它的荒野是一片绿林，它的野人是一个罗宾汉。那里不乏亲切的爱自然之情，却没有多少自然本身。它的编年史告诉我们，野生动物何时绝迹，却没告诉我们，这片土地上的野性之人何时消失。"
+        },
+        {
+          "original": "The science of Humboldt is one thing, poetry is another thing. The poet today, notwithstanding all the discoveries of science, and the accumulated learning of mankind, enjoys no advantage over Homer.",
+          "zh": "洪堡的科学是一回事，诗则是另一回事。尽管科学有了这么多发现、人类积累了这么多学问，今天的诗人并不比荷马占什么便宜。"
+        },
+        {
+          "original": "Where is the literature which gives expression to Nature? He would be a poet who could impress the winds and streams into his service, to speak for him; who nailed words to their primitive senses, as farmers drive down stakes in the spring, which the frost has heaved; who derived his words as often as he used them—transplanted them to his page with earth adhering to their roots; whose words were so true and fresh and natural that they would appear to expand like the buds at the approach of spring, though they lay half smothered between two musty leaves in a library,—aye, to bloom and bear fruit there, after their kind, annually, for the faithful reader, in sympathy with surrounding Nature.",
+          "zh": "能让自然开口的文学在哪里？谁若能征用风和溪流，叫它们替自己说话，谁就是诗人；谁能把词钉回原初的意义上，就像农夫在春天把冻土拱起的木桩再打下去；谁每用一个词，就重新从源头取得它，把它连根带土移栽到纸上；谁的词真实、新鲜、自然，即使夹在图书馆两页发霉的纸间，几乎窒息，春天来时也像嫩芽一样舒展——是的，还会应和四周的自然，为忠实的读者年年依其本性开花结果，谁就是诗人。"
+        },
+        {
+          "original": "I do not know of any poetry to quote which adequately expresses this yearning for the Wild. Approached from this side, the best poetry is tame. I do not know where to find in any literature, ancient or modern, any account which contents me of that Nature with which even I am acquainted. You will perceive that I demand something which no Augustan nor Elizabethan age, which no *culture*, in short, can give. Mythology comes nearer to it than anything. How much more fertile a Nature, at least, has Grecian mythology its root in than English literature! Mythology is the crop which the Old World bore before its soil was exhausted, before the fancy and imagination were affected with blight; and which it still bears, wherever its pristine vigor is unabated. All other literatures endure only as the elms which overshadow our houses; but this is like the great dragon-tree of the Western Isles, as old as mankind, and, whether that does or not, will endure as long; for the decay of other literatures makes the soil in which it thrives.",
+          "zh": "我想不出哪一首诗可以拿来引用，足以表达我对荒野的渴望。从这一面来看，最好的诗也显得驯顺。古今文学里，我不知从哪里找得到让我满意的描写，哪怕只写我自己认识的那一点自然。你会看出，我索求的东西，奥古斯都时代也罢，伊丽莎白时代也罢，简而言之，任何一种*文化*都给不了。最接近的是神话。至少，与英国文学相比，希腊神话扎根的自然要丰饶多少啊！神话是旧世界在土壤尚未耗尽、奇思和想象尚未枯萎之前结出的庄稼；凡原初活力未衰之处，它至今仍结这样的果实。别的文学只能活得像荫蔽房屋的榆树那么久；神话却像西方群岛那棵巨大的龙血树，与人类一样古老，不管那树究竟能活多久，神话都会与人类同寿，因为其他文学腐烂后，正化为供它生长的土壤。"
+        },
+        {
+          "original": "The West is preparing to add its fables to those of the East. The valleys of the Ganges, the Nile, and the Rhine, having yielded their crop, it remains to be seen what the valleys of the Amazon, the Plate, the Orinoco, the St. Lawrence, and the Mississippi will produce. Perchance, when, in the course of ages, American liberty has become a fiction of the past,—as it is to some extent a fiction of the present,—the poets of the world will be inspired by American mythology.",
+          "zh": "西方正准备把自己的传说添到东方的传说里。恒河、尼罗河和莱茵河的流域已经有过收成，接下来要看亚马孙河、拉普拉塔河、奥里诺科河、圣劳伦斯河和密西西比河的流域会长出些什么。或许，岁月流转，当美国的自由已经变成往昔的虚构——正如它如今在某种程度上已是虚构——世界各地的诗人会从美国的神话里获得灵感。"
+        },
+        {
+          "original": "The wildest dreams of wild men, even, are not the less true, though they may not recommend themselves to the sense which is most common among Englishmen and Americans to-day. It is not every truth that recommends itself to the common sense. Nature has a place for the wild clematis as well as for the cabbage. Some expressions of truth are reminiscent,—others merely *sensible*, as the phrase is,—others prophetic. Some forms of disease, even, may prophesy forms of health. The geologist has discovered that the figures of serpents, griffins, flying dragons, and other fanciful embellishments of heraldry, have their prototypes in the forms of fossil species which were extinct before man was created, and hence “indicate a faint and shadowy knowledge of a previous state of organic existence.” The Hindoos dreamed that the earth rested on an elephant, and the elephant on a tortoise, and the tortoise on a serpent; and though it may be an unimportant coincidence, it will not be out of place here to state, that a fossil tortoise has lately been discovered in Asia large enough to support an elephant. I confess that I am partial to these wild fancies, which transcend the order of time and development. They are the sublimest recreation of the intellect. The partridge loves peas, but not those that go with her into the pot.",
+          "zh": "就连野性之人最狂野的梦，也并不因它不入当今英国人和美国人最寻常的见识而少一分真。不是每一种真理都能博得常识的青睐。自然既容得下卷心菜，也容得下野生铁线莲。真理有时借追忆表达，有时只是如人们所说的*合乎常理*，有时则是预言。甚至某些病态也可能预示某种健康。地质学家发现，纹章上那些蛇、狮鹫、飞龙以及其他奇想出来的饰物，都能在人类诞生前便已灭绝的物种化石上找到原型，因而「表明人们对早先某个生命时代有一点朦胧而模糊的认识」。印度人幻想大地由象驮着，象站在龟背上，龟又伏在蛇身上。也许这不过是个无足轻重的巧合，但不妨提一句：近来亚洲发现了一只龟的化石，大得足以驮一头象。我承认，我偏爱这些超越时间和演变次序的狂想。它们是心智最高妙的消遣。鹧鸪爱吃豌豆，却不爱那些要和它一起下锅的豌豆。"
+        },
+        {
+          "original": "In short, all good things are wild and free. There is something in a strain of music, whether produced by an instrument or by the human voice—take the sound of a bugle in a summer night, for instance,—which by its wildness, to speak without satire, reminds me of the cries emitted by wild beasts in their native forests. It is so much of their wildness as I can understand. Give me for my friends and neighbors wild men, not tame ones. The wildness of the savage is but a faint symbol of the awful ferity with which good men and lovers meet.",
+          "zh": "总之，一切美好的事物都是野性而自由的。不论出自乐器还是人声，一段乐音里总有那么一点东西——例如夏夜里响起的一声号角——它的野性让我想起野兽在故乡的森林里发出的叫声，我这话没有讥讽的意思。那正是我所能领会的那一点野性。给我野性之人作朋友、作邻居，不要驯顺的人。所谓野蛮人的野性，不过是正直之人、有情之人相逢时那股令人敬畏的猛烈劲头的一点淡淡的影子。"
+        },
+        {
+          "original": "I love even to see the domestic animals reassert their native rights—any evidence that they have not wholly lost their original wild habits and vigor; as when my neighbor’s cow breaks out of her pasture early in the spring and boldly swims the river, a cold, gray tide, twenty-five or thirty rods wide, swollen by the melted snow. It is the buffalo crossing the Mississippi. This exploit confers some dignity on the herd in my eyes—already dignified. The seeds of instinct are preserved under the thick hides of cattle and horses, like seeds in the bowels of the earth, an indefinite period.",
+          "zh": "就连家畜重新主张它们天生的权利，我也乐意看到：只要有什么能证明它们还没有完全丧失原有的野性习惯和活力就好。比如初春时，邻居的母牛挣出牧场，大胆地游过河去；融雪涨起河水，冷冷灰灰的，有二十五或三十杆宽。那简直是野牛横渡密西西比河。牛群在我眼中本已有尊严，这一壮举又给它们添了几分。牛马厚厚的皮下，保存着本能的种子，如同地底深处的种子，不知能存留多久。"
+        },
+        {
+          "original": "Any sportiveness in cattle is unexpected. I saw one day a herd of a dozen bullocks and cows running about and frisking in unwieldy sport, like huge rats, even like kittens. They shook their heads, raised their tails, and rushed up and down a hill, and I perceived by their horns, as well as by their activity, their relation to the deer tribe. But, alas! a sudden loud *Whoa!* would have damped their ardor at once, reduced them from venison to beef, and stiffened their sides and sinews like the locomotive. Who but the Evil One has cried “Whoa!” to mankind? Indeed, the life of cattle, like that of many men, is but a sort of locomotiveness; they move a side at a time, and man, by his machinery, is meeting the horse and the ox half way. Whatever part the whip has touched is thenceforth palsied. Who would ever think of a *side* of any of the supple cat tribe, as we speak of a *side* of beef?",
+          "zh": "牛居然也会嬉戏，总让人觉得意外。一天，我见十来头公牛母牛跑来跑去，笨拙地蹦跳嬉闹，像大老鼠，甚至像小猫。它们摇着头，翘着尾巴，冲上山坡又冲下来。我从它们的角和这些动作里，看出了它们与鹿族的亲缘。可是唉，只消突然大喊一声*吁！*，它们的兴头便会立刻消散，从鹿肉变回牛肉，身躯和筋骨也就僵得像火车头。不正是魔鬼朝人类喝过一声「吁！」吗？说真的，牛的一生，就像许多人的一生，不过是过着一种火车头似的日子：每次只动一侧，而人借着机器，倒和牛马走到半路相会了。鞭子碰到哪里，哪里从此就麻痹。谁会把柔韧的猫科动物也说成一*扇*，就像我们说半*扇*牛肉那样呢？"
+        },
+        {
+          "original": "I rejoice that horses and steers have to be broken before they can be made the slaves of men, and that men themselves have some wild oats still left to sow before they become submissive members of society. Undoubtedly, all men are not equally fit subjects for civilization; and because the majority, like dogs and sheep, are tame by inherited disposition, this is no reason why the others should have their natures broken that they may be reduced to the same level. Men are in the main alike, but they were made several in order that they might be various. If a low use is to be served, one man will do nearly or quite as well as another; if a high one, individual excellence is to be regarded. Any man can stop a hole to keep the wind away, but no other man could serve so rare a use as the author of this illustration did. Confucius says,—“The skins of the tiger and the leopard, when they are tanned, are as the skins of the dog and the sheep tanned.” But it is not the part of a true culture to tame tigers, any more than it is to make sheep ferocious; and tanning their skins for shoes is not the best use to which they can be put.",
+          "zh": "我欣喜的是，马和阉牛非得先经驯服，才会沦为人的奴隶；人自己在成为社会的顺民之前，也还有些野燕麦可播，还有些年少的放纵可试。无疑，并非人人都同样适于受文明教化；纵然多数人像狗和绵羊一样，生来性情温顺，也不能因此便折损其余人的天性，把他们拉到同一水平。人大体相似，但人之所以各自独立，正是为了有所不同。若只求派上寻常用场，一个人干起来并不比另一个差多少，甚至毫无差别；若所求更高，就得看个人的卓异。谁都能堵住一个窟窿来挡风，可这个譬喻出自一人之手，那样罕有的用处，换了谁也担当不了。孔子说：「虎豹之鞟，犹犬羊之鞟。」但真正的教养既不在于驯服老虎，也不在于让绵羊变得凶猛；至于把它们的皮鞣了做鞋，也并不是最好的用法。"
+        },
+        {
+          "original": "When looking over a list of men’s names in a foreign language, as of military officers, or of authors who have written on a particular subject, I am reminded once more that there is nothing in a name. The name Menschikoff, for instance, has nothing in it to my ears more human than a whisker, and it may belong to a rat. As the names of the Poles and Russians are to us, so are ours to them. It is as if they had been named by the child’s rigmarole—*Iery-wiery ichery van, tittle-tol-tan*. I see in my mind a herd of wild creatures swarming over the earth, and to each the herdsman has affixed some barbarous sound in his own dialect. The names of men are, of course, as cheap and meaningless as *Bose* and *Tray*, the names of dogs.",
+          "zh": "每当我翻看一列用外语写成的人名，比如军官的名册，或某一题目的著者名单，我便又想起，名字里本来没有什么。譬如「缅希科夫」，在我听来，这名字并不比一根须子更像人，给一只老鼠也未尝不可。波兰人和俄国人的名字之于我们，就像我们的名字之于他们。仿佛它们都是用孩子的顺口溜起出来的：*Iery-wiery ichery van, tittle-tol-tan*。我脑中看见一群野物遍布大地，牧人给每一只都贴上了一个自己方言里的粗蛮音节。人的名字当然也像狗名 *Bose* 和 *Tray* 一样，不值钱，也没有什么意义。"
+        },
+        {
+          "original": "Methinks it would be some advantage to philosophy if men were named merely in the gross, as they are known. It would be necessary only to know the genus and perhaps the race or variety, to know the individual. We are not prepared to believe that every private soldier in a Roman army had a name of his own—because we have not supposed that he had a character of his own. At present our only true names are nicknames. I knew a boy who, from his peculiar energy, was called “Buster” by his playmates, and this rightly supplanted his Christian name. Some travellers tell us that an Indian had no name given him at first, but earned it, and his name was his fame; and among some tribes he acquired a new name with every new exploit. It is pitiful when a man bears a name for convenience merely, who has earned neither name nor fame.",
+          "zh": "依我看，要是人名也像人被认识的方式那样，只按一群一群来起，哲学倒会得些好处。只须知道属，或许再知道种族或变种，便足以认识个体。我们不大肯相信罗马军队的每个普通士兵都有自己的名字，因为我们没想过他们也各有自己的性情。如今我们唯一真正的名字是绰号。我认识一个男孩，精力出奇旺盛，伙伴们都叫他「巴斯特」，这名字理所当然地取代了他的教名。有些旅行者说，美洲原住民起初不受赐名，而要自己赢得名字，他的名字就是他的声名；有些部族里，每创下一桩功绩，就能再得一个新名。一个人既没有挣得名字，也没有挣得名声，却只为方便而顶着一个名字，未免可怜。"
+        },
+        {
+          "original": "I will not allow mere names to make distinctions for me, but still see men in herds for all them. A familiar name cannot make a man less strange to me. It may be given to a savage who retains in secret his own wild title earned in the woods. We have a wild savage in us, and a savage name is perchance somewhere recorded as ours. I see that my neighbor, who bears the familiar epithet William or Edwin, takes it off with his jacket. It does not adhere to him when asleep or in anger, or aroused by any passion or inspiration. I seem to hear pronounced by some of his kin at such a time his original wild name in some jaw-breaking or else melodious tongue.",
+          "zh": "我不让名字代我分辨人；纵然人人有名，在我眼里他们仍是一群一群的。一个耳熟的名字，并不能使一个人在我看来少几分陌生。这样的名字也许给了一个野人，而他还暗中保有自己在树林里赢得的野性称号。我们内里也藏着一个野人，或许在什么地方，也记着一个属于我们的野人的名字。我的邻人顶着威廉或埃德温这类常听见的称呼，可我看他脱下外衣时，也把这称呼一道脱了下来。他睡着、发怒或受激情和灵感激发时，那名字就不再贴着他。就在这种时候，我仿佛听见他的某个亲族用一种拗口或悦耳的语言，叫出他那原初的野性名字。"
+        },
+        {
+          "original": "Here is this vast, savage, hovering mother of ours, Nature, lying all around, with such beauty, and such affection for her children, as the leopard; and yet we are so early weaned from her breast to society, to that culture which is exclusively an interaction of man on man,—a sort of breeding in and in, which produces at most a merely English nobility, a civilization destined to have a speedy limit.",
+          "zh": "我们这位辽阔、粗野、盘桓不去的母亲，大自然，就在四周。她像母豹一样美，也像母豹一样疼爱自己的孩子。然而我们那么早便离开她的乳房，转投社会，转投一种只有人影响人的文化，犹如一再近亲繁殖，至多繁衍出英国式的贵族而已；这样的文明注定很快就会抵达它的限度。"
+        },
+        {
+          "original": "In society, in the best institutions of men, it is easy to detect a certain precocity. When we should still be growing children, we are already little men. Give me a culture which imports much muck from the meadows, and deepens the soil—not that which trusts to heating manures, and improved implements and modes of culture only!",
+          "zh": "在社会里，甚至在最好的制度里，也不难察觉某种早熟。我们本来还该是长身体的孩子，却已经成了小大人。给我一种肯从草甸运来大量腐泥、肯把土层加深的教养吧，不要那种只仗着发热的肥料、改良的农具和耕作方法的教养！"
+        },
+        {
+          "original": "Many a poor sore-eyed student that I have heard of would grow faster, both intellectually and physically, if, instead of sitting up so very late, he honestly slumbered a fool’s allowance.",
+          "zh": "我听说过许多熬得双眼发痛的可怜学生；要是他们不再坐到夜深，而肯老老实实睡足一个傻瓜的份儿，心智和身体都会长得更快。"
+        },
+        {
+          "original": "There may be an excess even of informing light. Niepce, a Frenchman, discovered “actinism,” that power in the sun’s rays which produces a chemical effect; that granite rocks, and stone structures, and statues of metal “are all alike destructively acted upon during the hours of sunshine, and, but for provisions of Nature no less wonderful, would soon perish under the delicate touch of the most subtle of the agencies of the universe.” But he observed that “those bodies which underwent this change during the daylight possessed the power of restoring themselves to their original conditions during the hours of night, when this excitement was no longer influencing them.” Hence it has been inferred that “the hours of darkness are as necessary to the inorganic creation as we know night and sleep are to the organic kingdom.” Not even does the moon shine every night, but gives place to darkness.",
+          "zh": "连启发人的光也可能过量。法国人涅普斯发现了「光化作用」，即阳光能引起化学反应的力量，也发现花岗岩、石造建筑和金属雕像「在日照时段同样会受到破坏；要不是自然另有同样奇妙的安排，它们很快便会在宇宙中最微妙的力量轻轻一触之下毁去」。但他观察到，「这些物体白天受了这样的变化，待夜间这种刺激不再作用，又有能力恢复原状」。由此有人推论：「黑暗的时段之于无机世界不可或缺，正如我们知道夜晚和睡眠之于有机世界不可或缺。」连月亮也不会夜夜发光，而会让位给黑暗。"
+        },
+        {
+          "original": "I would not have every man nor every part of a man cultivated, any more than I would have every acre of earth cultivated: part will be tillage, but the greater part will be meadow and forest, not only serving an immediate use, but preparing a mould against a distant future, by the annual decay of the vegetation which it supports.",
+          "zh": "我不愿每个人、也不愿一个人的每个方面都受耕作，正如我不愿大地的每一英亩都被开垦。一部分可以作耕地，更大的一部分则留作草甸和森林。它们不只当下有用；每一年，它们养育的草木腐烂，还为遥远的将来蓄成腐殖土。"
+        },
+        {
+          "original": "There are other letters for the child to learn than those which Cadmus invented. The Spaniards have a good term to express this wild and dusky knowledge—*Gramatica parda*—tawny grammar, a kind of mother-wit derived from that same leopard to which I have referred.",
+          "zh": "孩子要学的字母，并不只有卡德摩斯发明的那一套。西班牙人有个好词来形容这野性而幽暗的知识：*Gramatica parda*，茶褐色的语法，也就是一种天生的机智，来自我前面说的那头豹子。"
+        },
+        {
+          "original": "We have heard of a Society for the Diffusion of Useful Knowledge. It is said that knowledge is power, and the like. Methinks there is equal need of a Society for the Diffusion of Useful Ignorance, what we will call Beautiful Knowledge, a knowledge useful in a higher sense: for what is most of our boasted so-called knowledge but a conceit that we know something, which robs us of the advantage of our actual ignorance? What we call knowledge is often our positive ignorance; ignorance our negative knowledge. By long years of patient industry and reading of the newspapers—for what are the libraries of science but files of newspapers—a man accumulates a myriad facts, lays them up in his memory, and then when in some spring of his life he saunters abroad into the Great Fields of thought, he, as it were, goes to grass like a horse and leaves all his harness behind in the stable. I would say to the Society for the Diffusion of Useful Knowledge, sometimes,—Go to grass. You have eaten hay long enough. The spring has come with its green crop. The very cows are driven to their country pastures before the end of May; though I have heard of one unnatural farmer who kept his cow in the barn and fed her on hay all the year round. So, frequently, the Society for the Diffusion of Useful Knowledge treats its cattle.",
+          "zh": "我们听说过一个「有用知识传播协会」。据说知识就是力量，诸如此类。依我看，也同样需要一个「有用无知传播协会」；姑且把这种无知叫作「美的知识」，一种在更高意义上有用的知识。毕竟，我们夸耀的那些所谓知识，大半不过是自以为懂了些什么，反倒剥夺了实际无知能给我们的好处。我们所谓的知识，常是自以为有所知的无知；所谓无知，则是知道自己不知的知识。一个人多年耐心用功、阅读报纸——科学图书馆又何尝不是一摞摞报纸的存档？——积攒起无数事实，把它们贮存在记忆里。到了一生中的某个春天，他漫步进入思想的广阔原野，就好比马儿出门吃青草，把整副挽具都留在了马厩。我倒想偶尔对「有用知识传播协会」说：到草地上去吧。你已经吃了够久的干草。春天来了，青草也长起来了。连母牛都在五月结束之前被赶到乡间牧场；不过我听说有个违背自然的农夫，一整年都把母牛关在棚里喂干草。「有用知识传播协会」也常这样对待它的牛。"
+        },
+        {
+          "original": "A man’s ignorance sometimes is not only useful, but beautiful—while his knowledge, so called, is oftentimes worse than useless, besides being ugly. Which is the best man to deal with—he who knows nothing about a subject, and, what is extremely rare, knows that he knows nothing, or he who really knows something about it, but thinks that he knows all?",
+          "zh": "人的无知有时不但有用，而且美；反倒是他所谓的知识，往往不仅丑陋，还比没用更糟。哪一种人更好相处：对一个题目一无所知，而且难得地知道自己一无所知的人，还是确实知道一点，却自以为什么都懂的人？"
+        },
+        {
+          "original": "My desire for knowledge is intermittent, but my desire to bathe my head in atmospheres unknown to my feet is perennial and constant. The highest that we can attain to is not Knowledge, but Sympathy with Intelligence. I do not know that this higher knowledge amounts to anything more definite than a novel and grand surprise on a sudden revelation of the insufficiency of all that we called Knowledge before—a discovery that there are more things in heaven and earth than are dreamed of in our philosophy. It is the lighting up of the mist by the sun. Man cannot *know* in any higher sense than this, any more than he can look serenely and with impunity in the face of the sun: Ὁς τὶ νοῶν, οὐ κεῖνον νοήσεις,—“You will not perceive that, as perceiving a particular thing,” say the Chaldean Oracles.",
+          "zh": "我求知的欲望时隐时现，但我始终渴望让头脑浸润在双脚未曾踏足的空气里。我们所能达到的最高境界并不是知识，而是与智慧共鸣。我不知道这更高的知识能否比一种新奇而巨大的惊异更为确切：忽然看出从前一切所谓知识的不足，发现天地间还有比我们的哲学所梦想的更多的事物。这是阳光照亮了雾。人不能在比这更高的意义上*认识*，正如人不能平静地直视太阳而不受伤害：Ὁς τὶ νοῶν, οὐ κεῖνον νοήσεις，迦勒底神谕说：「你若像感知某件特定事物那样去感知，便不能感知那一者。」"
+        },
+        {
+          "original": "There is something servile in the habit of seeking after a law which we may obey. We may study the laws of matter at and for our convenience, but a successful life knows no law. It is an unfortunate discovery certainly, that of a law which binds us where we did not know before that we were bound. Live free, child of the mist—and with respect to knowledge we are all children of the mist. The man who takes the liberty to live is superior to all the laws, by virtue of his relation to the law-maker. “That is active duty,” says the Vishnu Purana, “which is not for our bondage; that is knowledge which is for our liberation: all other duty is good only unto weariness; all other knowledge is only the cleverness of an artist.”",
+          "zh": "习惯寻找一条可以遵守的法则，多少有些奴性。我们可以按自己的方便、也为自己的方便去研究物质的法则，但活得好的人生不受法则拘束。发现一条法则竟在一个我们从前不知受束缚之处约束着我们，确实不是件幸事。自由地活吧，雾之子；就知识而言，我们全都是雾之子。敢于自由生活的人，由于他同立法者的关系，超乎一切法则之上。《毗湿奴往世书》说：「不使我们受缚的，才是应行的职责；使我们解脱的，才是知识。其余的职责只使人疲惫；其余的知识，不过是匠人的机巧。」"
+        },
+        {
+          "original": "It is remarkable how few events or crises there are in our histories, how little exercised we have been in our minds, how few experiences we have had. I would fain be assured that I am growing apace and rankly, though my very growth disturb this dull equanimity—though it be with struggle through long, dark, muggy nights or seasons of gloom. It would be well if all our lives were a divine tragedy even, instead of this trivial comedy or farce. Dante, Bunyan, and others appear to have been exercised in their minds more than we: they were subjected to a kind of culture such as our district schools and colleges do not contemplate. Even Mahomet, though many may scream at his name, had a good deal more to live for, aye, and to die for, than they have commonly.",
+          "zh": "说来奇怪，我们一生的历史里，事件和危机竟那么少，心智受到的锻炼那么少，亲历的事情也那么少。但愿我能确信自己正在迅猛而蓬勃地生长，哪怕生长本身打破眼下这种沉闷的平静，哪怕得在漫长、漆黑、闷热的夜晚或阴郁的季节里挣扎。即使我们的一生是一出神圣的悲剧，也比眼下这无聊的喜剧或闹剧好。但丁、班扬等人的心智似乎比我们磨炼得多：他们经历过一种连我们的地方学校和学院都没有设想过的教养。连穆罕默德，尽管许多人听到名字就会叫喊不休，他值得为之而生、也值得为之而死的东西，确实比那些人通常拥有的多得多。"
+        },
+        {
+          "original": "When, at rare intervals, some thought visits one, as perchance he is walking on a railroad, then, indeed, the cars go by without his hearing them. But soon, by some inexorable law, our life goes by and the cars return.",
+          "zh": "偶尔有个念头造访一个人，譬如他正沿着铁路走，那时车厢驶过，他竟听不见。然而很快，仿佛有一条无情的法则，驶过去的变成了我们的一生，而车厢又回来了。"
+        },
+        {
+          "original": "“Gentle breeze, that wanderest unseen,  \nAnd bendest the thistles round Loira of storms,  \nTraveler of the windy glens,  \nWhy hast thou left my ear so soon?”",
+          "zh": "“柔风啊，你不见形影地游荡，  \n吹弯风暴之洛伊拉四周的蓟草，  \n穿越多风山谷的旅人，  \n为何这样快就从我耳畔离去？”"
+        },
+        {
+          "original": "While almost all men feel an attraction drawing them to society, few are attracted strongly to Nature. In their relation to Nature men appear to me for the most part, notwithstanding their arts, lower than the animals. It is not often a beautiful relation, as in the case of the animals. How little appreciation of the beauty of the landscape there is among us! We have to be told that the Greeks called the world Κόσμος Beauty, or Order, but we do not see clearly why they did so, and we esteem it at best only a curious philological fact.",
+          "zh": "几乎人人都感到有一股力量把自己拉向社会，但受到大自然强烈吸引的却很少。在我看来，论与自然相处，尽管人有种种技艺，大抵还不及动物。动物与自然的关系往往很美，人却很少如此。我们对风景之美何其少有体会！非要别人告诉我们，希腊人把世界称为 Κόσμος，意为美或秩序；但我们并不真明白他们为什么这样说，至多觉得这是一桩有趣的语文学知识。"
+        },
+        {
+          "original": "For my part, I feel that with regard to Nature I live a sort of border life, on the confines of a world into which I make occasional and transient forays only, and my patriotism and allegiance to the state into whose territories I seem to retreat are those of a moss-trooper. Unto a life which I call natural I would gladly follow even a will-o’-the-wisp through bogs and sloughs unimaginable, but no moon nor firefly has shown me the causeway to it. Nature is a personality so vast and universal that we have never seen one of her features. The walker in the familiar fields which stretch around my native town sometimes finds himself in another land than is described in their owners’ deeds, as it were in some faraway field on the confines of the actual Concord, where her jurisdiction ceases, and the idea which the word Concord suggests ceases to be suggested. These farms which I have myself surveyed, these bounds which I have set up, appear dimly still as through a mist; but they have no chemistry to fix them; they fade from the surface of the glass, and the picture which the painter painted stands out dimly from beneath. The world with which we are commonly acquainted leaves no trace, and it will have no anniversary.",
+          "zh": "至于我，我觉得自己在大自然的边界上过着某种边地生活：对那个世界，我不过偶尔短暂地闯入一下；对于那片领地仿佛接纳了我退隐的国土，我的爱国心和忠诚，不过是边地游骑的那一种。为了抵达我所谓的自然生活，哪怕是一点鬼火引我穿过不可想象的沼泽和泥淖，我也甘心跟去，可到如今，月亮也好，萤火虫也好，都没给我照见通往那里的堤道。大自然的面貌如此广大而无所不包，我们其实连她的一个五官都没见过。在我家乡四周熟悉的田野上，散步的人有时发现自己来到了一片并非地契所描述的土地，仿佛到了现实的康科德边境一块遥远的田间：康科德的辖权到此为止，连「康科德」一词惯常唤起的观念也在此消失。这些我亲手测量过的农场，这些我亲手立下的界线，依稀还隔着薄雾浮现；没有什么药剂能把它们定影。它们从玻璃表面褪去，画家原来画下的图景便在底下隐隐显露。我们平日熟悉的世界不留下任何痕迹，也不会有什么周年纪念。"
+        },
+        {
+          "original": "I took a walk on Spaulding’s Farm the other afternoon. I saw the setting sun lighting up the opposite side of a stately pine wood. Its golden rays straggled into the aisles of the wood as into some noble hall. I was impressed as if some ancient and altogether admirable and shining family had settled there in that part of the land called Concord, unknown to me—to whom the sun was servant—who had not gone into society in the village—who had not been called on. I saw their park, their pleasure-ground, beyond through the wood, in Spaulding’s cranberry-meadow. The pines furnished them with gables as they grew. Their house was not obvious to vision; the trees grew through it. I do not know whether I heard the sounds of a suppressed hilarity or not. They seemed to recline on the sunbeams. They have sons and daughters. They are quite well. The farmer’s cart-path, which leads directly through their hall, does not in the least put them out, as the muddy bottom of a pool is sometimes seen through the reflected skies. They never heard of Spaulding, and do not know that he is their neighbor,—notwithstanding I heard him whistle as he drove his team through the house. Nothing can equal the serenity of their lives. Their coat-of-arms is simply a lichen. I saw it painted on the pines and oaks. Their attics were in the tops of the trees. They are of no politics. There was no noise of labor. I did not perceive that they were weaving or spinning. Yet I did detect, when the wind lulled and hearing was done away, the finest imaginable sweet musical hum,—as of a distant hive in May, which perchance was the sound of their thinking. They had no idle thoughts, and no one without could see their work, for their industry was not as in knots and excrescences embayed.",
+          "zh": "前几天下午，我去斯波尔丁农场散步，看见落日照亮了对面一片庄严的松林。金色光线散入林间的过道，仿佛进入一座宏伟的厅堂。我恍惚觉得，在那片叫作康科德的地方，住下了一个古老、可敬而光彩照人的家族，我从不知道他们的存在，太阳却是他们的仆役。他们没加入村里的交际圈，也没人上门拜访。我透过树林望见他们的园林和游乐场，就在斯波尔丁的蔓越莓草地上。松树长着长着，替他们撑出了山墙。那房子肉眼不容易看见，树就从房子里穿过去。我不知道自己是否听见了压低的笑声。他们仿佛斜倚在阳光上。他们有儿有女，一家都安好。农人的车道正从他们的大厅穿过，他们一点也不介意，就像有时透过水中倒映的天空，还看得见池底的泥。他们从来没听说过斯波尔丁，也不知道他是邻居，尽管我明明听到他驾车经过房子时吹着口哨。没有什么及得上他们生活的宁静。他们的家徽不过是一块地衣，我看见它绘在松树和橡树上。他们的阁楼在树梢。他们不问政治，听不到劳作的声响；我没瞧见他们织布，也没瞧见他们纺纱。然而风停了，耳中别的声响都消失时，我确乎听到了一缕极细、极悦耳的嗡鸣，仿佛五月远处的蜂巢。那也许是他们思考的声音。他们没有无聊的念头，外人也看不出他们的劳作，因为他们用功的痕迹并不像枝瘤和赘生物那样凝结可见。"
+        },
+        {
+          "original": "But I find it difficult to remember them. They fade irrevocably out of my mind even now while I speak and endeavor to recall them, and recollect myself. It is only after a long and serious effort to recollect my best thoughts that I become again aware of their cohabitancy. If it were not for such families as this, I think I should move out of Concord.",
+          "zh": "不过我发现，要记住他们并不容易。就在我开口述说，努力回想他们、也收拢自己心神的时候，他们仍不可挽回地从我记忆中淡去。只有经过长而认真的努力，找回自己最好的那些思想，我才又觉察到他们和我们住在一处。要是没有这等人家，我想我会搬出康科德。"
+        },
+        {
+          "original": "We are accustomed to say in New England that few and fewer pigeons visit us every year. Our forests furnish no mast for them. So, it would seem, few and fewer thoughts visit each growing man from year to year, for the grove in our minds is laid waste,—sold to feed unnecessary fires of ambition, or sent to mill, and there is scarcely a twig left for them to perch on. They no longer build nor breed with us. In some more genial season, perchance, a faint shadow flits across the landscape of the mind, cast by the *wings* of some thought in its vernal or autumnal migration, but, looking up, we are unable to detect the substance of the thought itself. Our winged thoughts are turned to poultry. They no longer soar, and they attain only to a Shanghai and Cochin China grandeur. Those *gra-a-ate thoughts*, those *gra-a-ate men* you hear of!",
+          "zh": "我们新英格兰人惯说，来访的鸽子一年少似一年；林子里已没有山毛榉果、橡实一类的食物给它们。看来随着人长大，来访的思想也是一年少似一年：心里的那片树林被砍光了，或被卖去助燃无谓的野心之火，或被送进锯木厂，几乎连供它们停歇的一根细枝都没留下。它们不再在这里筑巢，也不再繁衍。也许赶上某个较宜人的时节，会有一道淡影掠过心灵的风景，是某个思想在春天或秋天迁徙时，*翅膀*投下的影子；可我们抬起头，已辨不出它的本身。我们长翅膀的思想成了家禽，不再翱翔，长得再堂皇，也无非像上海鸡和交趾鸡。你听人夸过的那些*伟——大的思想*，那些*伟——大的人物*，可不正是如此！"
+        },
+        {
+          "original": "We hug the earth—how rarely we mount! Methinks we might elevate ourselves a little more. We might climb a tree, at least. I found my account in climbing a tree once. It was a tall white pine, on the top of a hill; and though I got well pitched, I was well paid for it, for I discovered new mountains in the horizon which I had never seen before,—so much more of the earth and the heavens. I might have walked about the foot of the tree for threescore years and ten, and yet I certainly should never have seen them. But, above all, I discovered around me,—it was near the end of June,—on the ends of the topmost branches only, a few minute and delicate red conelike blossoms, the fertile flower of the white pine looking heavenward. I carried straightway to the village the topmost spire, and showed it to stranger jurymen who walked the streets,—for it was court week—and to farmers and lumber-dealers and wood-choppers and hunters, and not one had ever seen the like before, but they wondered as at a star dropped down. Tell of ancient architects finishing their works on the tops of columns as perfectly as on the lower and more visible parts! Nature has from the first expanded the minute blossoms of the forest only toward the heavens, above men’s heads and unobserved by them. We see only the flowers that are under our feet in the meadows. The pines have developed their delicate blossoms on the highest twigs of the wood every summer for ages, as well over the heads of Nature’s red children as of her white ones; yet scarcely a farmer or hunter in the land has ever seen them.",
+          "zh": "我们紧贴地面，何曾往高处去！我想，我们不妨再抬高一点自己。至少还可以爬一棵树。有一回我就从爬树得了好处。那是一座山顶上的高大白松；虽沾了一身松脂，所得却很丰厚，因为我看见了地平线上从未见过的群山，天地一下子宽阔了许多。即便我在那棵树下绕着走上七十年，也一定看不见它们。但最让我惊喜的是，那已经接近六月底，我在身旁发现，仅仅在最顶端的枝尖上，长着几朵极细小、娇嫩的红色球果状花，那是白松朝天而生的能结实的花。我径直把顶梢带到村里，给碰巧走在街上的外乡陪审员看，那周正在开庭；也给农夫、木材商、伐木人和猎手看。没一个人见过这般东西，大家惊叹，仿佛看见从天上坠落的星星。人们爱说古代建筑师修整柱顶，做得和低处显眼的部分一样完美！可大自然从一开始就让森林极小的花朵只朝天开放，越过众人的头顶，无人看见；我们看见的只是草地上脚边的花。千百年来，每到夏季，松树就在林中最高的枝梢上开出娇嫩的花，在大自然的红肤孩子头顶如此，在白肤孩子头顶也如此；可是这片土地上几乎没有农夫或猎人见过它们。"
+        },
+        {
+          "original": "Above all, we cannot afford not to live in the present. He is blessed over all mortals who loses no moment of the passing life in remembering the past. Unless our philosophy hears the cock crow in every barn-yard within our horizon, it is belated. That sound commonly reminds us that we are growing rusty and antique in our employments and habits of thoughts. His philosophy comes down to a more recent time than ours. There is something suggested by it that is a newer testament,—the gospel according to this moment. He has not fallen astern; he has got up early and kept up early, and to be where he is, is to be in season, in the foremost rank of time. It is an expression of the health and soundness of Nature, a brag for all the world,—healthiness as of a spring burst forth, a new fountain of the Muses, to celebrate this last instant of time. Where he lives no fugitive slave laws are passed. Who has not betrayed his master many times since last he heard that note?",
+          "zh": "最要紧的是，我们不能不活在此刻。凡人中最有福的，是不会因回想往事而错过流逝生命中任何一刻的人。如果我们的哲学没能听见视野以内每个农家院落的鸡鸣，它就落后了。那声音常提醒我们，自己的工作和思考习惯正在生锈老去。公鸡的哲学比我们的更接近当下。它暗示着一份更新的《新约》，一部此刻的福音。公鸡并没有掉队；它早早起来，一直跟在最前头。处在它所处之地，就是赶上时节、站在时间的前列。它的声音是大自然健康健全的表述，是向全世界的一声夸耀：那健康像泉水涌出，是一眼新的缪斯之泉，为刚刚来到的这一个瞬间庆贺。它居住的地方不通过逃奴法。自从上次听见这一声，又有谁不曾多次背叛自己的主人呢？"
+        },
+        {
+          "original": "The merit of this bird’s strain is in its freedom from all plaintiveness. The singer can easily move us to tears or to laughter, but where is he who can excite in us a pure morning joy? When, in doleful dumps, breaking the awful stillness of our wooden sidewalk on a Sunday, or, perchance, a watcher in the house of mourning, I hear a cockerel crow far or near, I think to myself, “There is one of us well, at any rate,”—and with a sudden gush return to my senses.",
+          "zh": "这种鸟的歌声好就好在没有丝毫哀怨。歌者要让我们落泪或发笑并不难，但谁能唤起一种全然清澈的晨间欢喜？当我闷闷不乐，走过星期天寂静得可怕的木板人行道，打破了那份沉寂，或许正是守在丧家的人，这时听见远处或近处一只小公鸡打鸣，我心想：「反正我们当中总还有一个好好的。」顿时一股生气涌上来，我又回到了自己的感官里。"
+        },
+        {
+          "original": "We had a remarkable sunset one day last November. I was walking in a meadow, the source of a small brook, when the sun at last, just before setting, after a cold grey day, reached a clear stratum in the horizon, and the softest, brightest morning sunlight fell on the dry grass and on the stems of the trees in the opposite horizon and on the leaves of the shrub-oaks on the hillside, while our shadows stretched long over the meadow eastward, as if we were the only motes in its beams. It was such a light as we could not have imagined a moment before, and the air also was so warm and serene that nothing was wanting to make a paradise of that meadow. When we reflected that this was not a solitary phenomenon, never to happen again, but that it would happen forever and ever, an infinite number of evenings, and cheer and reassure the latest child that walked there, it was more glorious still.",
+          "zh": "去年十一月有一天，我们遇见一场非同寻常的日落。我正走在一片草地上，那里是一条小溪的源头。经过冷灰色的一整天，太阳终于在落山前抵达地平线上一层澄明的空气，最柔和、最明亮的晨光竟洒在枯草上，洒在对面天际树木的枝干上，也洒在山坡矮橡树的叶上。我们的影子向东长长地铺过草地，仿佛这光束中只有我们这几粒尘埃。那种光，片刻以前我们还无法想象；空气也温暖安静，这片草地已无须添上什么，便是乐园。一想到这不是孤零零的一次奇景，不是从此不再发生，而是将长久发生，在无穷无尽的黄昏照亮又安慰日后走到这里的孩子，我们便更觉壮美。"
+        },
+        {
+          "original": "The sun sets on some retired meadow, where no house is visible, with all the glory and splendor that it lavishes on cities, and perchance as it has never set before,—where there is but a solitary marsh hawk to have his wings gilded by it, or only a musquash looks out from his cabin, and there is some little black-veined brook in the midst of the marsh, just beginning to meander, winding slowly round a decaying stump. We walked in so pure and bright a light, gilding the withered grass and leaves, so softly and serenely bright, I thought I had never bathed in such a golden flood, without a ripple or a murmur to it. The west side of every wood and rising ground gleamed like the boundary of Elysium, and the sun on our backs seemed like a gentle herdsman driving us home at evening.",
+          "zh": "太阳在某片幽僻的草地上落下，一幢房子也看不见，却把向城市慷慨施予的一切光彩也洒在这里，或许落得比往昔任何一次都不一样。此地也许只有一只孤独的沼泽鹰，被镀亮了双翅；只有一头麝鼠从小窝往外看；沼泽中央只有一道小小的黑色溪脉，才开始蜿蜒，缓缓绕过一截腐朽的树桩。我们走在如此纯净明亮的一片光里，枯草和落叶都镀上了金色，那光又如此柔和沉静，我想自己从未沐浴在这样的金色洪流中，安静得连一圈涟漪、一声低语也没有。每一片树林、每一处高地的西侧，都像极乐之境的边界一样发亮；照在我们背上的太阳，像一位温和的牧人，在傍晚把我们赶回家。"
+        },
+        {
+          "original": "So we saunter toward the Holy Land, till one day the sun shall shine more brightly than ever he has done, shall perchance shine into our minds and hearts, and light up our whole lives with a great awakening light, as warm and serene and golden as on a bank-side in Autumn.",
+          "zh": "就这样，我们漫步向圣地，直到有一天，太阳将比往日任何时候更明亮。也许它会照进我们的头脑和心里，让一道唤醒万物的强光照亮我们整个生命，温暖、沉静、金黄，如同秋日的河岸。"
+        }
+      ]
+    }
+  }
+]
