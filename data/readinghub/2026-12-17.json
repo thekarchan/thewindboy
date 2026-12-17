@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "documenting-architecture-decisions",
+    "title": "别只记下做了什么，也记下当时为什么这样做",
+    "original": "Documenting Architecture Decisions",
+    "date": "2026-12-17T10:00:00+08:00",
+    "byline": "Michael Nygard · Cognitect · 2011 · 约 7–10 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+      }
+    ],
+    "topics": [
+      "软件工程",
+      "决策"
+    ],
+    "summary": "架构决策记录（ADR）让维护者看懂当时有哪些冲突的约束、为何这样选，以及决定带来了哪些后果。一份记录只处理一个重要决定；被替代时仍保留旧版，让更改者能判断哪些背景已经消失、哪些风险依然存在。",
+    "caveat": "这是一篇早期实践报告，而非受控研究。记录范围应限于改变架构或约束的决定，不必为每个小实现写文档。",
+    "body": {
+      "language": "en",
+      "rights": "CC0 1.0。出版方 Cognitect 在原文末尾明确放弃本作品的版权及相关权利（在法律允许的范围内）。原作：Michael Nygard；中文为译文。",
+      "rights_url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
+      "blocks": [
+        {
+          "original": "## Context",
+          "zh": "## 背景"
+        },
+        {
+          "original": "Architecture for agile projects has to be described and defined differently. Not all decisions will be made at once, nor will all of them be done when the project begins.",
+          "zh": "敏捷项目的架构需要用不同的方式描述和定义。并非所有决定都会一次作出，也并非都会在项目开始时作出。"
+        },
+        {
+          "original": "Agile methods are not opposed to documentation, only to valueless documentation. Documents that assist the team itself can have value, but only if they are kept up to date. Large documents are never kept up to date. Small, modular documents have at least a chance at being updated.",
+          "zh": "敏捷方法并不反对文档，只反对没有价值的文档。能帮助团队自身的文档可以有价值，但前提是持续更新。大型文档从来得不到及时更新；小而模块化的文档至少还有机会得到更新。"
+        },
+        {
+          "original": "Nobody ever reads large documents, either. Most developers have been on at least one project where the specification document was larger (in bytes) than the total source code size. Those documents are too large to open, read, or update. Bite sized pieces are easier for for all stakeholders to consume.",
+          "zh": "大型文档也根本没人读。多数开发者至少经历过一个项目，其中规格文档的字节数比整个源代码库还多。这些文档大到让人不想打开、阅读或更新。分成小块，各方就更容易读懂和使用。"
+        },
+        {
+          "original": "One of the hardest things to track during the life of a project is the motivation behind certain decisions. A new person coming on to a project may be perplexed, baffled, delighted, or infuriated by some past decision. Without understanding the rationale or consequences, this person has only two choices:",
+          "zh": "项目进行期间，最难追溯的事情之一是某些决定背后的动机。新成员看到过去的某项决定，可能困惑、摸不着头脑、欣喜，或气得不行。如果不理解理由或后果，他只有两个选择："
+        },
+        {
+          "original": "1. **Blindly accept the decision.**\n\n   This response may be OK, if the decision is still valid. It may not be good, however, if the context has changed and the decision should really be revisited. If the project accumulates too many decisions accepted without understanding, then the development team becomes afraid to change anything and the project collapses under its own weight.\n\n2. **Blindly change it.**\n\n   Again, this may be OK if the decision needs to be reversed. On the other hand, changing the decision without understanding its motivation or consequences could mean damaging the project's overall value without realizing it. (E.g., the decision supported a non-functional requirement that hasn't been tested yet.)",
+          "zh": "1. **盲目接受这个决定。**\n\n   如果决定仍然有效，这么做也许没问题。但如果背景已经变了、本该重新审视决定，就未必妥当。如果项目里积累了太多未经理解就接受的决定，开发团队便会害怕任何改动，项目最终被自身的重量压垮。\n\n2. **盲目改变这个决定。**\n\n   如果确实应该推翻它，这也许没问题。但不了解决定的动机或后果就改，可能在不知不觉中损害项目的整体价值。（例如，这项决定所支持的一项非功能性需求还没有经过测试。）"
+        },
+        {
+          "original": "It's better to avoid either blind acceptance or blind reversal.",
+          "zh": "最好既不盲从，也不盲目推翻。"
+        },
+        {
+          "original": "## Decision",
+          "zh": "## 决定"
+        },
+        {
+          "original": "We will keep a collection of records for \"architecturally significant\" decisions: those that affect the structure, non-functional characteristics, dependencies, interfaces, or construction techniques.",
+          "zh": "我们将保存一组具有架构意义的决策记录，也就是那些影响系统结构、非功能特性、依赖关系、接口或构建方式的决定。"
+        },
+        {
+          "original": "An architecture decision record is a short text file in a format similar to an Alexandrian pattern. (Though the decisions themselves are not necessarily patterns, they share the characteristic balancing of forces.) Each record describes a set of forces and a single decision in response to those forces. Note that the decision is the central piece here, so specific forces may appear in multiple ADRs.",
+          "zh": "架构决策记录（ADR）是一份简短的文本文件，格式类似亚历山大的模式。（决定本身未必是模式，但两者都有权衡多种作用力的特点。）每份记录描述一组作用力，以及为了应对它们而作出的一个决定。这里的核心是决定本身，所以同一种作用力可以出现在多份 ADR 中。"
+        },
+        {
+          "original": "We will keep ADRs in the project repository under doc/arch/adr-NNN.md",
+          "zh": "我们将把 ADR 存放在项目仓库的 doc/arch/adr-NNN.md 路径下。"
+        },
+        {
+          "original": "We should use a lightweight text formatting language like Markdown or Textile.",
+          "zh": "我们应使用 Markdown 或 Textile 之类的轻量文本标记语言。"
+        },
+        {
+          "original": "ADRs will be numbered sequentially and monotonically. Numbers will not be reused.",
+          "zh": "ADR 的编号依次递增，已用过的编号不再复用。"
+        },
+        {
+          "original": "If a decision is reversed, we will keep the old one around, but mark it as superseded. (It's still relevant to know that it *was* the decision, but is *no longer* the decision.)",
+          "zh": "如果一项决定被推翻，我们会保留原记录，但标为「已被取代」。（有必要知道它曾经是有效的决定，但如今已不再有效。）"
+        },
+        {
+          "original": "We will use a format with just a few parts, so each document is easy to digest. The format has just a few parts.",
+          "zh": "我们会用只有几个部分的格式，让每份文档容易消化。格式只由少数几个部分组成。"
+        },
+        {
+          "original": "**Title** These documents have names that are short noun phrases. For example, \"ADR 1: Deployment on Ruby on Rails 3.0.10\" or \"ADR 9: LDAP for Multitenant Integration\"",
+          "zh": "**标题** 用简短的名词短语为文档命名。例如「ADR 1：部署于 Ruby on Rails 3.0.10」或「ADR 9：用 LDAP 进行多租户集成」。"
+        },
+        {
+          "original": "**Context** This section describes the forces at play, including technological, political, social, and project local. These forces are probably in tension, and should be called out as such. The language in this section is value-neutral. It is simply describing facts.",
+          "zh": "**背景** 描述此时发挥作用的各种因素，包括技术、政治、社会和项目自身的因素。这些因素很可能彼此牵制，应当明确指出。本节措辞不作价值评判，只陈述事实。"
+        },
+        {
+          "original": "**Decision** This section describes our response to these forces. It is stated in full sentences, with active voice. \"We will …\"",
+          "zh": "**决定** 描述我们如何回应上述因素。用主动语态和完整句子来写，例如「我们将……」。"
+        },
+        {
+          "original": "**Status** A decision may be \"proposed\" if the project stakeholders haven't agreed with it yet, or \"accepted\" once it is agreed. If a later ADR changes or reverses a decision, it may be marked as \"deprecated\" or \"superseded\" with a reference to its replacement.",
+          "zh": "**状态** 项目相关方尚未达成一致时，决定可以标为「已提议」；达成一致后标为「已接受」。若后续 ADR 更改或推翻某项决定，可以把它标为「已弃用」或「已被取代」，并注明替代它的记录。"
+        },
+        {
+          "original": "**Consequences** This section describes the resulting context, after applying the decision. All consequences should be listed here, not just the \"positive\" ones. A particular decision may have positive, negative, and neutral consequences, but all of them affect the team and project in the future.",
+          "zh": "**后果** 描述落实决定后形成的新背景。应列出全部后果，不只是「正面」的。一项决定可能有正面、负面和中性后果，但都会影响未来的团队和项目。"
+        },
+        {
+          "original": "The whole document should be one or two pages long. We will write each ADR as if it is a conversation with a future developer. This requires good writing style, with full sentences organized into paragraphs. Bullets are acceptable only for visual style, not as an excuse for writing sentence fragments. (Bullets kill people, even PowerPoint bullets.)",
+          "zh": "整份文档应为一到两页。我们写每份 ADR 时，要像在和未来的一位开发者交谈。这需要好的写作：用完整的句子组成段落。项目符号只是排版手段，不能成为只写零碎词句的借口。（项目符号也能杀人，连 PowerPoint 里的也不例外。）"
+        },
+        {
+          "original": "## Status",
+          "zh": "## 状态"
+        },
+        {
+          "original": "Accepted.",
+          "zh": "已接受。"
+        },
+        {
+          "original": "## Consequences",
+          "zh": "## 后果"
+        },
+        {
+          "original": "One ADR describes one significant decision for a specific project. It should be something that has an effect on how the rest of the project will run.",
+          "zh": "一份 ADR 描述某个具体项目中的一个重要决定。它应能影响项目接下来如何开展。"
+        },
+        {
+          "original": "The consequences of one ADR are very likely to become the context for subsequent ADRs. This is also similar to Alexander's idea of a pattern language: the large-scale responses create spaces for the smaller scale to fit into.",
+          "zh": "一份 ADR 的后果很可能成为后续 ADR 的背景。这也类似亚历山大的模式语言：大尺度上的解决方案为较小尺度上的安排留出了空间。"
+        },
+        {
+          "original": "Developers and project stakeholders can see the ADRs, even as the team composition changes over time.",
+          "zh": "即使团队的人员构成随时间变化，开发者和项目相关方也能查看 ADR。"
+        },
+        {
+          "original": "The motivation behind previous decisions is visible for everyone, present and future. Nobody is left scratching their heads to understand, \"What were they thinking?\" and the time to change old decisions will be clear from changes in the project's context.",
+          "zh": "过去作出决定的动机对现在和未来的每个人都一目了然。没人需要挠着头问「他们当时在想什么？」而何时该更改旧决定，也能从项目背景的变化中看出来。"
+        },
+        {
+          "original": "---",
+          "zh": "---"
+        },
+        {
+          "original": "## Experience Report",
+          "zh": "## 实践报告"
+        },
+        {
+          "original": "You may have noticed that this post is formatted like an ADR itself. We've been using this format on a few of our projects since early August. That's not a very long time in the global sense, but early feedback from both clients and developers has been quite positive. In that time, we've had six to ten developers rotate through projects using ADRs. All of them have stated that they appreciate the degree of context they received by reading them.",
+          "zh": "你可能已经注意到，这篇文章本身就是按 ADR 的格式写的。自八月初以来，我们已在几个项目中使用这个格式。放在更长的时间尺度上，这不算久，但客户和开发者的早期反馈都很积极。期间，有六到十名开发者轮换加入使用 ADR 的项目。他们都说，这些记录让他们得到了充足的背景信息。"
+        },
+        {
+          "original": "ADRs have been especially useful for capturing longer-term intentions. We have several clients who are stabilizing their current systems, but looking toward a larger rearchitecture in the not-too-distant future. By writing these intentions down, we don't inadvertently make those future changes harder.",
+          "zh": "ADR 在记录长期意图方面尤其有用。我们有几位客户正在稳定现有系统，同时考虑在不太遥远的将来进行更大规模的架构重构。把这些意图写下来，我们就不至于无意中给未来的改动增加难度。"
+        },
+        {
+          "original": "One potential objection is that keeping these in version control with the code makes them less accessible for project managers, client stakeholders, and others who don't live in version control like the development team does. In practice, our projects almost all live in GitHub private repositories, so we can exchange links to the latest version in master. Since GitHub does markdown processing automatically, it looks just as friendly as any wiki page would.",
+          "zh": "一个可能的反对意见是，将文档和代码一起纳入版本控制，会让项目经理、客户相关方，以及不像开发团队那样经常用版本控制的人更难查看。实际工作中，我们的项目几乎都放在 GitHub 私有仓库，因此可以互相发送 master 分支最新版本的链接。GitHub 会自动渲染 Markdown，看起来和任何 Wiki 一样易读。"
+        },
+        {
+          "original": "So far, ADRs are proving to be a useful tool, so we'll keep using them.",
+          "zh": "到目前为止，ADR 已证明是有用的工具，我们会继续使用。"
+        },
+        {
+          "original": "## More Reading",
+          "zh": "## 延伸阅读"
+        },
+        {
+          "original": "Thanks to Philipe Kruchten for discussing the [importance of architecture decisions](https://www.computer.org/portal/web/csdl/doi/10.1109/MS.2009.52). I'm told there is more about them in [Documenting Software Architectures](https://www.sei.cmu.edu/library/abstracts/books/0321552687.cfm) which is near the top of my reading queue.",
+          "zh": "感谢 Philipe Kruchten 讨论[架构决策的重要性](https://www.computer.org/portal/web/csdl/doi/10.1109/MS.2009.52)。听说[《记录软件架构》](https://www.sei.cmu.edu/library/abstracts/books/0321552687.cfm)一书还有更多相关内容，它在我的待读清单上排得很靠前。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-group-is-its-own-worst-enemy",
+    "title": "一个社区，为什么会被自己的成员拖垮？",
+    "original": "A Group Is Its Own Worst Enemy",
+    "date": "2026-12-17T12:00:00+08:00",
+    "byline": "Clay Shirky · ETech 演讲整理稿 · 2003 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://shirky.com/essays/a-group-is-its-own-worst-enemy/"
+      }
+    ],
+    "topics": [
+      "社区",
+      "产品设计"
+    ],
+    "summary": "早期论坛 Communitree 的参与者没有侵入服务器；普通发帖功能就足以淹没有意义的对话。Shirky 从案例出发，区分了参与门槛和影响力门槛，并讨论如何让稳定身份、成员职责和小组空间支持持续交流。",
+    "caveat": "作者用社区历史说明可能的机制，并非对治理工具做因果检验。赋予核心成员更多权力也可能排挤有证据的异议。"
+  },
+  {
+    "slug": "theres-more-to-mathematics-than-rigour-and-proofs",
+    "title": "数学不只有证明：严谨是用来磨练直觉的",
+    "original": "There’s more to mathematics than rigour and proofs",
+    "date": "2026-12-17T14:00:00+08:00",
+    "byline": "陶哲轩（Terence Tao）· What’s New · 约 8–12 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://terrytao.wordpress.com/career-advice/theres-more-to-mathematics-than-rigour-and-proofs/"
+      }
+    ],
+    "topics": [
+      "教育",
+      "认知"
+    ],
+    "summary": "陶哲轩描述了三种学习状态：用具体例子形成直觉，用严格定义和证明检验直觉，再用成熟的直觉寻找方向。第三步不是放弃证明，而是知道何时可以用熟悉的例子探索，以及何时必须把类比变成可核验的论证。",
+    "caveat": "这是作者的学习观察，而非分级测验；同一个人可以在熟悉的领域熟练运用直觉，却必须在新领域重新借助具体例子。"
+  },
+  {
+    "slug": "the-financial-instability-hypothesis",
+    "title": "金融不稳定假说：好日子过得越久，为什么反而越脆弱？",
+    "original": "The Financial Instability Hypothesis",
+    "date": "2026-12-17T16:00:00+08:00",
+    "byline": "海曼·明斯基（Hyman P. Minsky）· 利维经济研究所第 74 号工作论文 · 1992 · 约 15–20 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.levyinstitute.org/pubs/wp74.pdf"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "决策"
+    ],
+    "summary": "明斯基按经营现金流能付本息、只够付息或连利息也要再融资，区分三种融资结构。稳定时期可能让更多借款者依赖续借；融资收紧后，被迫卖资产会压低价格并进一步削弱融资能力，原本可承受的风险因此互相放大。",
+    "caveat": "融资类型描述现金流结构；「庞氏」不等于欺诈。这个机制用于识别脆弱性，不能据此预测转折时点。"
+  },
+  {
+    "slug": "blameless-postmortems-and-a-just-culture",
+    "title": "无责复盘：还原当时为什么会那样做",
+    "original": "Blameless PostMortems and a Just Culture",
+    "date": "2026-12-17T18:00:00+08:00",
+    "byline": "John Allspaw · Etsy Code as Craft · 2012 · 约 8–12 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.etsy.com/codeascraft/blameless-postmortems"
+      }
+    ],
+    "topics": [
+      "软件工程",
+      "组织"
+    ],
+    "summary": "Allspaw 描述 Etsy 如何复盘事故：请当事人说明采取行动前看到了什么、预期什么，以及基于哪些假设。处罚会让知情者少说细节，复盘也就找不到让错误反复发生的条件。鼓励诚实披露，不意味着参与者没有补救责任。",
+    "caveat": "这是团队实践经验而不是对照研究。还原现场时要区分同时留下的记录与事后回忆，不把看似合理的叙述误当成实证。"
+  },
+  {
+    "slug": "how-to-say-nothing-in-five-hundred-words",
+    "title": "如何用五百字什么也没说",
+    "original": "How to Say Nothing in Five Hundred Words",
+    "date": "2026-12-17T20:00:00+08:00",
+    "byline": "Paul McHenry Roberts · 1950 年代 · 约 22–28 分钟",
+    "links": [
+      {
+        "label": "读原文（大学公开存档 PDF）",
+        "url": "https://www.wpunj.edu/cohss/departments/language-literature-culture-and-writing/programs-and-events/rhetoric/assets/Roberts-P.M.How-to-Say-Nothing-in-500-Words.pdf"
+      }
+    ],
+    "topics": [
+      "写作",
+      "教育"
+    ],
+    "summary": "一篇反对大学橄榄球的学生作文凑到了字数，却没写出读者尚未想到的东西。Roberts 示范如何用具体场景取代泛泛陈述，再处理限定词、套话和词语携带的褒贬色彩。写得有内容，比单纯写得短更难。",
+    "caveat": "作者虚构的替补球员场景只用于演示怎样把理由写具体，不足以证明体育训练造成学业失败。挑战常见说法也不等于故意唱反调。"
+  },
+  {
+    "slug": "the-strength-of-weak-ties",
+    "title": "弱关系的力量：谁能带你走出熟人圈？",
+    "original": "The Strength of Weak Ties",
+    "date": "2026-12-17T22:00:00+08:00",
+    "byline": "Mark S. Granovetter · American Journal of Sociology · 1973 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "原文期刊页（全文可能需要订阅）",
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/225469"
+      },
+      {
+        "label": "公开阅读全文（斯坦福大学存档 PDF）",
+        "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Granovetter_1973_Social%20Networks.pdf"
+      }
+    ],
+    "topics": [
+      "社会学",
+      "职业发展"
+    ],
+    "summary": "关系越近，朋友圈通常越重叠；部分弱关系则能接通原本少有往来的群体。作者在波士顿郊区的调查中发现，经人介绍找到工作且回答联系频率的 54 人里，约 83% 说自己当时只偶尔或很少见到提供消息的人。",
+    "caveat": "样本只包含已经通过联系人找到工作的受访者，没有计算每类联系尝试的成功率。作者用网络结构解释社区动员的个案也缺少直接网络数据。"
+  }
+]
