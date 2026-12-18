@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "the-bus-ticket-theory-of-genius",
+    "title": "天才的车票理论：那些看起来没用的兴趣，什么时候值得深挖？",
+    "original": "The Bus Ticket Theory of Genius",
+    "date": "2026-12-18T10:00:00+08:00",
+    "byline": "Paul Graham · 作者博客 · 2019 · 约 10–13 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.paulgraham.com/genius.html"
+      }
+    ],
+    "topics": [
+      "认知",
+      "个人成长"
+    ],
+    "summary": "格雷厄姆用老车票收藏者说明，兴趣本身就能让人看见旁人忽略的细节。他以达尔文、拉马努金等人为例，认为这种兴趣让人愿意探索暂时看不见回报的问题。但投入再深也不保证方向有成果：牛顿的多种兴趣有不同的结果，值得逐步用做出来的东西调整取舍。",
+    "caveat": "事后挑选知名人物容易产生幸存者偏差。长期探索也依赖时间、资源和支持，不能只看热情。",
+    "application": "选一个想弄明白的问题，用半小时做一次小验证，记下原判断、结果和看法的变化。"
+  },
+  {
+    "slug": "cargo-cult-science",
+    "title": "货物崇拜科学：实验看起来很严谨，为什么还是会骗到自己？",
+    "original": "Cargo Cult Science",
+    "date": "2026-12-18T12:00:00+08:00",
+    "byline": "Richard P. Feynman · 加州理工学院毕业演讲，Engineering and Science · 1974 · 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
+      }
+    ],
+    "topics": [
+      "独立思考",
+      "研究方法"
+    ],
+    "summary": "费曼讲述一项迷宫研究：实验者原想让老鼠数门，老鼠却可能靠脚下地板的声音认路。排查不同线索后，研究者用沙子托住走廊，才消除这项干扰。费曼据此强调，研究者应主动报告可能使结论不成立的细节，不把促成假设的观察当作独立验证。",
+    "caveat": "一项迷宫研究能说明排查隐藏线索的价值，却不能证明整个学科普遍不严谨。文中的宽泛评价也应接受同样的证据检验。",
+    "application": "比较两个版本的加载速度前，先规定什么叫可用，在相同条件下重复测量并保留慢结果。"
+  },
+  {
+    "slug": "mauboussin-success-equation",
+    "title": "技能悖论：为什么大家都变强了，排名反而更看运气？",
+    "original": "Michael Mauboussin on the ‘Success Equation’",
+    "date": "2026-12-18T14:00:00+08:00",
+    "byline": "Adam Grant 访谈 Michael J. Mauboussin · Knowledge at Wharton · 2013 · 约 20 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://knowledge.wharton.upenn.edu/article/michael-mauboussin-on-the-success-equation/"
+      }
+    ],
+    "topics": [
+      "决策",
+      "价值投资"
+    ],
+    "summary": "莫布森通过棒球说明：当顶尖参与者的能力差距缩小，而运气引起的波动没有同步减小，单次排名就更难区分能力。他建议从指标的跨期稳定性和对目标的预测力两方面判断指标是否合用，并以棒球上垒率作例。",
+    "caveat": "稳定表现可能来自队友配合或长期暴露于某一环境，不一定是个人的独立贡献。高排名也不能单独证明过程优良。",
+    "application": "选一个风格相近的比较对象，在两段条件明显不同的时期检验同一套决策解释，不把少量结果当定论。"
+  },
+  {
+    "slug": "five-reasons-to-stop-saying-good-job",
+    "title": "少说一句「真棒」：鼓励孩子，不一定要给孩子打分",
+    "original": "Five Reasons to Stop Saying “Good Job!”",
+    "date": "2026-12-18T16:00:00+08:00",
+    "byline": "Alfie Kohn · 初刊于 Young Children，作者网站 · 2001 · 约 10–12 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.alfiekohn.org/article/five-reasons-stop-saying-good-job/"
+      }
+    ],
+    "topics": [
+      "亲子关系",
+      "教育"
+    ],
+    "summary": "科恩区分自然表达喜悦与把赞美当作口头奖励。后者可能让孩子依据成人的认可判断好坏，并偏向重复容易得到称赞的做法。他建议描述观察到的变化、指出行为对他人的影响，或先问孩子自己怎么看。",
+    "caveat": "这是一篇教育评论，不是系统综述。偶尔自然流露的赞叹与长期用表扬换服从，不能视为同一种反馈。",
+    "application": "用具体观察代替笼统评分，再让学习者自己选一个下一步要改进的地方。"
+  },
+  {
+    "slug": "seven-deadly-sins-of-user-research",
+    "title": "用户研究的七个陷阱：别把「我喜欢」当成「我会用」",
+    "original": "The 7 Deadly Sins of User Research",
+    "date": "2026-12-18T18:00:00+08:00",
+    "byline": "David Travis · 作者 Medium 文章，Marvel Blog 有公开重刊 · 2016 · 约 13–16 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://medium.com/@userfocus/the-7-deadly-sins-of-user-research-22857c5a971b"
+      },
+      {
+        "label": "读公开重刊",
+        "url": "https://marvelapp.com/blog/7-deadly-sins-user-research/"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "研究方法"
+    ],
+    "summary": "特拉维斯以人们给一模一样的丝袜编出不同选择理由的实验说明，事后解释不一定揭示行为成因。他倡议从待做的设计决定倒推研究问题，用真实任务观察行为、用不同方法相互核对，并让设计者直接看到使用过程。",
+    "caveat": "这个例子不等于访谈不可信。让人回顾并演示真实经历，与让人预言自己会不会用某个功能，证据性质不同。",
+    "application": "给初次使用者一个明确任务，不讲操作步骤，记录第一步、卡点及最终产出，再询问其原因。"
+  },
+  {
+    "slug": "an-app-can-be-a-home-cooked-meal",
+    "title": "软件也可以像一顿家常饭",
+    "original": "An app can be a home-cooked meal",
+    "date": "2026-12-18T20:00:00+08:00",
+    "byline": "Robin Sloan · 作者博客 · 2020 年初刊，更新至 2026 · 约 8–10 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.robinsloan.com/notes/home-cooked-app/"
+      }
+    ],
+    "topics": [
+      "独立开发",
+      "生活方式"
+    ],
+    "summary": "家庭依赖的图片分享服务停止后，斯隆做了一款只供四人使用的应用。家人可以随手传照片和视频，看过即消失，没有复杂的联系人或评论系统。几年后它仍在使用。作者将软件和家常饭相比：使用者和需求足够明确，软件无须以规模为目标，改变的决定也留给使用者。",
+    "caveat": "自用不等于无维护；签名、分发和托管仍消耗时间，并依赖第三方设施。小软件只缩小了部分负担。",
+    "application": "给自用工具定义一个最小的可用流程，用它完成三次真实任务，再根据遇到的阻碍决定是否加功能。"
+  },
+  {
+    "slug": "frederick-douglass-narrative-chapter-vii",
+    "title": "学会读写之后，自由才有了名字",
+    "original": "Narrative of the Life of Frederick Douglass, an American Slave, Written by Himself — Chapter VII",
+    "date": "2026-12-18T22:00:00+08:00",
+    "byline": "Frederick Douglass · 反奴隶制协会出版处，波士顿 · 1845 · 约 13–16 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.gutenberg.org/files/23/23-h/23-h.htm#link2HCH0007"
+      }
+    ],
+    "topics": [
+      "教育",
+      "历史",
+      "独立思考"
+    ],
+    "summary": "在巴尔的摩被奴役时，道格拉斯曾被教认字母，随后遭严密阻挠。他利用跑腿时间向街上的孩子学习，并从船厂的木料标记临摹字母。阅读给了他反驳奴隶制的语言；报纸上关于请愿的报道让抽象的废奴一词变得具体。然而，识字揭开了他的处境，并不立刻带来逃脱之路。",
+    "caveat": "这不是一则靠毅力就能改变命运的故事。自传同时呈现了知识的解放力量和理解处境却暂时不能改变它的痛苦。",
+    "application": "读到一个抽象公共概念时，找一份相关的第一手文献，试着说明谁在要求改变什么、原来又是谁在承担代价。",
+    "body": {
+      "language": "en",
+      "rights": "英文原作已进入公版。道格拉斯于 1895 年逝世，本书于 1845 年在波士顿出版；古登堡计划标明此版本原作在美国为公版。中文为本站译文，仅收录第七章。",
+      "rights_url": "https://www.gutenberg.org/ebooks/23",
+      "blocks": [
+        {
+          "original": "## Chapter VII",
+          "zh": "## 第七章"
+        },
+        {
+          "original": "I lived in Master Hugh’s family about seven years. During this time, I succeeded in learning to read and write. In accomplishing this, I was compelled to resort to various stratagems. I had no regular teacher. My mistress, who had kindly commenced to instruct me, had, in compliance with the advice and direction of her husband, not only ceased to instruct, but had set her face against my being instructed by any one else. It is due, however, to my mistress to say of her, that she did not adopt this course of treatment immediately. She at first lacked the depravity indispensable to shutting me up in mental darkness. It was at least necessary for her to have some training in the exercise of irresponsible power, to make her equal to the task of treating me as though I were a brute.",
+          "zh": "我在休老爷家住了大约七年。在这段时间里，我终于学会了读和写。为了做到这一点，我不得不想出种种办法。我没有固定的老师。女主人原先好心开始教我，后来听从丈夫的劝告和指示，不但不再教我，也坚决不许别人教我。不过，公道地说，她并不是一下子就变成这样的。起初，她还没有那种非把我关在蒙昧之中不可的狠心。她至少得先学会怎样行使不必向任何人负责的权力，才做得出把我当牲畜看待的事。"
+        },
+        {
+          "original": "My mistress was, as I have said, a kind and tender-hearted woman; and in the simplicity of her soul she commenced, when I first went to live with her, to treat me as she supposed one human being ought to treat another. In entering upon the duties of a slaveholder, she did not seem to perceive that I sustained to her the relation of a mere chattel, and that for her to treat me as a human being was not only wrong, but dangerously so. Slavery proved as injurious to her as it did to me. When I went there, she was a pious, warm, and tender-hearted woman. There was no sorrow or suffering for which she had not a tear. She had bread for the hungry, clothes for the naked, and comfort for every mourner that came within her reach. Slavery soon proved its ability to divest her of these heavenly qualities. Under its influence, the tender heart became stone, and the lamblike disposition gave way to one of tiger-like fierceness. The first step in her downward course was in her ceasing to instruct me. She now commenced to practise her husband’s precepts. She finally became even more violent in her opposition than her husband himself. She was not satisfied with simply doing as well as he had commanded; she seemed anxious to do better. Nothing seemed to make her more angry than to see me with a newspaper. She seemed to think that here lay the danger. I have had her rush at me with a face made all up of fury, and snatch from me a newspaper, in a manner that fully revealed her apprehension. She was an apt woman; and a little experience soon demonstrated, to her satisfaction, that education and slavery were incompatible with each other.",
+          "zh": "正如我说过的，女主人原是一位善良而心软的妇人。我刚去她家时，她心思单纯，觉得人该怎样待人，就怎样待我。开始做奴隶主时，她似乎还没意识到，在她眼里我本该只是一件财产；把我当人看，不仅错，而且危险。奴隶制害了我，也同样害了她。我到那里时，她虔诚、热心而温柔。无论哪一种悲苦，她见了都要落泪。遇见饥饿的人她给面包，遇见衣不蔽体的人她给衣服，遇见伤心的人，只要她能接触到，她就会安慰。奴隶制很快就显出了夺走她这些美德的本领。在它的影响下，柔软的心变成了石头，羊羔般温顺的性情变得像老虎一样凶猛。她堕落的第一步，就是不再教我。随后，她开始照丈夫说的去做。到后来，反对我识字时，她竟比丈夫本人还激烈。她不满足于做到丈夫命令的程度，似乎还急着胜过他。没什么比看见我手里拿着报纸更叫她生气。她似乎认定危险就在这里。有一次，她满脸怒气冲过来把报纸从我手里夺走，完全暴露了她的惶恐。她是个学得很快的人，没多久，亲身经历就使她深信：教育和奴隶制是不能并存的。"
+        },
+        {
+          "original": "From this time I was most narrowly watched. If I was in a separate room any considerable length of time, I was sure to be suspected of having a book, and was at once called to give an account of myself. All this, however, was too late. The first step had been taken. Mistress, in teaching me the alphabet, had given me the inch, and no precaution could prevent me from taking the ell.",
+          "zh": "从此，我被看管得极严。只要我独自在另一间屋里待久了些，他们准要怀疑我藏了本书，立刻把我叫去说明自己在干什么。不过这一切已经太晚。第一步已经迈出去了。女主人教了我字母表，给了我一寸；再怎么防，也拦不住我往前走上一大截。"
+        },
+        {
+          "original": "The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. As many of these as I could, I converted into teachers. With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read. When I was sent of errands, I always took my book with me, and by going one part of my errand quickly, I found time to get a lesson before my return. I used also to carry bread with me, enough of which was always in the house, and to which I was always welcome; for I was much better off in this regard than many of the poor white children in our neighborhood. This bread I used to bestow upon the hungry little urchins, who, in return, would give me that more valuable bread of knowledge. I am strongly tempted to give the names of two or three of those little boys, as a testimonial of the gratitude and affection I bear them; but prudence forbids;—not that it would injure me, but it might embarrass them; for it is almost an unpardonable offence to teach slaves to read in this Christian country. It is enough to say of the dear little fellows, that they lived on Philpot Street, very near Durgin and Bailey’s ship-yard. I used to talk this matter of slavery over with them. I would sometimes say to them, I wished I could be as free as they would be when they got to be men. “You will be free as soon as you are twenty-one, but I am a slave for life! Have not I as good a right to be free as you have?” These words used to trouble them; they would express for me the liveliest sympathy, and console me with the hope that something would occur by which I might be free.",
+          "zh": "我采用过许多办法，最奏效的是和在街上遇见的白人小男孩交朋友。只要有可能，我就把他们变成我的老师。靠他们在不同时间、不同地方的热心帮忙，我终于学会了阅读。每逢被派出去跑腿，我总随身带着书；把一部分差事赶快办完，回去前便能挤出一点时间上课。我也常带些面包。家里总有足够的面包，我也可以拿，这一点，我比附近许多家境贫穷的白人孩子好得多。我把面包分给那些挨饿的小家伙，他们则回赠我更宝贵的知识面包。我很想写下其中两三个孩子的名字，好表达我对他们的感激与喜爱；但谨慎起见，我不能这么做。这倒不是怕伤到我，而是怕给他们惹麻烦：在这个基督教国家，教奴隶识字几乎是不可饶恕的罪过。我只说，这些可爱的孩子住在菲尔波特街，离德金和贝利的造船厂很近。我常同他们谈奴隶制。有时我对他们说，我真想等长大后也能像他们一样自由。「你们一满二十一岁就自由了，我却要做一辈子奴隶！我难道没有和你们一样的权利获得自由吗？」这番话让他们不好受；他们对我满怀同情，安慰我说，也许会发生什么事，让我获得自由。"
+        },
+        {
+          "original": "I was now about twelve years old, and the thought of being a slave for life began to bear heavily upon my heart. Just about this time, I got hold of a book entitled “The Columbian Orator.” Every opportunity I got, I used to read this book. Among much of other interesting matter, I found in it a dialogue between a master and his slave. The slave was represented as having run away from his master three times. The dialogue represented the conversation which took place between them, when the slave was retaken the third time. In this dialogue, the whole argument in behalf of slavery was brought forward by the master, all of which was disposed of by the slave. The slave was made to say some very smart as well as impressive things in reply to his master—things which had the desired though unexpected effect; for the conversation resulted in the voluntary emancipation of the slave on the part of the master.",
+          "zh": "这时我大约十二岁，一想到要做一辈子奴隶，心中便越来越沉重。就在这时候，我弄到了一本叫《哥伦比亚演说家》的书。只要一有机会，我就读它。在许多有意思的材料里，我看到一段主人和奴隶的对话。书中的奴隶曾从主人那里逃走三次；对话写的是他第三次被抓回后，两人说了什么。主人搬出了为奴隶制辩护的全部理由，奴隶一一把它们驳倒。书里写他回答主人的话既机敏又有说服力，产生了他所希望却未曾料到的效果：谈话结束时，主人自愿释放了他。"
+        },
+        {
+          "original": "In the same book, I met with one of Sheridan’s mighty speeches on and in behalf of Catholic emancipation. These were choice documents to me. I read them over and over again with unabated interest. They gave tongue to interesting thoughts of my own soul, which had frequently flashed through my mind, and died away for want of utterance. The moral which I gained from the dialogue was the power of truth over the conscience of even a slaveholder. What I got from Sheridan was a bold denunciation of slavery, and a powerful vindication of human rights. The reading of these documents enabled me to utter my thoughts, and to meet the arguments brought forward to sustain slavery; but while they relieved me of one difficulty, they brought on another even more painful than the one of which I was relieved. The more I read, the more I was led to abhor and detest my enslavers. I could regard them in no other light than a band of successful robbers, who had left their homes, and gone to Africa, and stolen us from our homes, and in a strange land reduced us to slavery. I loathed them as being the meanest as well as the most wicked of men. As I read and contemplated the subject, behold! that very discontentment which Master Hugh had predicted would follow my learning to read had already come, to torment and sting my soul to unutterable anguish. As I writhed under it, I would at times feel that learning to read had been a curse rather than a blessing. It had given me a view of my wretched condition, without the remedy. It opened my eyes to the horrible pit, but to no ladder upon which to get out. In moments of agony, I envied my fellow-slaves for their stupidity. I have often wished myself a beast. I preferred the condition of the meanest reptile to my own. Any thing, no matter what, to get rid of thinking! It was this everlasting thinking of my condition that tormented me. There was no getting rid of it. It was pressed upon me by every object within sight or hearing, animate or inanimate. The silver trump of freedom had roused my soul to eternal wakefulness. Freedom now appeared, to disappear no more forever. It was heard in every sound, and seen in every thing. It was ever present to torment me with a sense of my wretched condition. I saw nothing without seeing it, I heard nothing without hearing it, and felt nothing without feeling it. It looked from every star, it smiled in every calm, breathed in every wind, and moved in every storm.",
+          "zh": "同一本书里，我还读到谢里登一篇气势磅礴的演说，为天主教徒争取平等权利。这些文字在我心里十分珍贵。我一遍又一遍地读，兴味丝毫不减。它们替我说出了心中的想法：以往这些想法常在我脑海里一闪，就因说不出口而消失了。那段对话使我懂得，即使是奴隶主，真理也可能触动他的良心。我从谢里登那里得到的，是对奴隶制的大胆谴责，是对人权的有力捍卫。读了这些文字，我不仅能说出自己的看法，也能反驳为奴隶制辩护的人。但它们替我解开一个难题的同时，又带来了一个更痛苦的难题。我读得越多，就越憎恶奴役我的人。在我眼里，他们只能是一群得手的强盗：他们从自己的家乡出发，到了非洲，把我们从家乡偷走，又在异国把我们变成奴隶。我厌恶他们，认为他们是最卑鄙、最邪恶的人。读得越多，想得越深，休老爷所预言的那种不满居然真的随着识字到来，折磨着我，刺得我痛苦难言。挣扎中，我有时甚至觉得，会读书是诅咒而不是福气。它让我看见自己凄惨的处境，却没给我解救的办法；让我睁眼看见自己落在可怕的深坑里，却没看见爬出去的梯子。痛到极处，我甚至羡慕和我一样被奴役的人尚且浑然不觉。我常恨不得自己是只野兽，哪怕做最卑微的爬虫，也好过我的处境。怎么样都好，只要不用再想！正是对自己处境没完没了的思虑在折磨我。我根本甩不掉它。耳目所及，有生命的也好，没有生命的也好，样样都把它逼回我心里。自由嘹亮的号角叫醒了我的灵魂，使它再也无法沉睡。自由如今出现了，从此永不消失。我从每一道声响里听见它，在每一件东西上看见它。它时时在场，令我时时感到自己的处境有多悲惨。我眼中所见无不有它，耳中所闻无不有它，心里所感无不有它。它从每颗星星上凝望，在每一片平静里微笑，在每一缕风中呼吸，在每一场风暴里起伏。"
+        },
+        {
+          "original": "I often found myself regretting my own existence, and wishing myself dead; and but for the hope of being free, I have no doubt but that I should have killed myself, or done something for which I should have been killed. While in this state of mind, I was eager to hear any one speak of slavery. I was a ready listener. Every little while, I could hear something about the abolitionists. It was some time before I found what the word meant. It was always used in such connections as to make it an interesting word to me. If a slave ran away and succeeded in getting clear, or if a slave killed his master, set fire to a barn, or did any thing very wrong in the mind of a slaveholder, it was spoken of as the fruit of abolition. Hearing the word in this connection very often, I set about learning what it meant. The dictionary afforded me little or no help. I found it was “the act of abolishing;” but then I did not know what was to be abolished. Here I was perplexed. I did not dare to ask any one about its meaning, for I was satisfied that it was something they wanted me to know very little about. After a patient waiting, I got one of our city papers, containing an account of the number of petitions from the north, praying for the abolition of slavery in the District of Columbia, and of the slave trade between the States. From this time I understood the words abolition and abolitionist, and always drew near when that word was spoken, expecting to hear something of importance to myself and fellow-slaves. The light broke in upon me by degrees. I went one day down on the wharf of Mr. Waters; and seeing two Irishmen unloading a scow of stone, I went, unasked, and helped them. When we had finished, one of them came to me and asked me if I were a slave. I told him I was. He asked, “Are ye a slave for life?” I told him that I was. The good Irishman seemed to be deeply affected by the statement. He said to the other that it was a pity so fine a little fellow as myself should be a slave for life. He said it was a shame to hold me. They both advised me to run away to the north; that I should find friends there, and that I should be free. I pretended not to be interested in what they said, and treated them as if I did not understand them; for I feared they might be treacherous. White men have been known to encourage slaves to escape, and then, to get the reward, catch them and return them to their masters. I was afraid that these seemingly good men might use me so; but I nevertheless remembered their advice, and from that time I resolved to run away. I looked forward to a time at which it would be safe for me to escape. I was too young to think of doing so immediately; besides, I wished to learn how to write, as I might have occasion to write my own pass. I consoled myself with the hope that I should one day find a good chance. Meanwhile, I would learn to write.",
+          "zh": "我常为自己的存在感到后悔，巴不得自己死去；若不是还抱着获得自由的希望，我相信自己不是会自尽，就是会做出什么招致杀身之祸的事。那时，只要有人谈起奴隶制，我就迫不及待想听，随时竖着耳朵。隔不了多久，就会听见有人谈起废奴主义者。过了一段时间，我才弄明白这个词的意思。它每次出现的场合，总会叫我对它格外留心。要是有奴隶逃走并成功脱身，或是杀了主人、放火烧谷仓，或做了什么在奴隶主看来大逆不道的事，人们就把这一切说成是废奴的结果。屡屡听见这个词被这样用，我就设法弄清它到底是什么意思。词典几乎帮不上忙。词典说那是「废除的行为」，可究竟要废除什么，我还是不知道。这让我很困惑。我不敢问任何人，因为我深信，他们根本不想让我知道这件事。耐心等了一阵，我终于拿到本市的一份报纸，上面提到北方递来的许多请愿书，要求废除哥伦比亚特区的奴隶制，也要求废除各州之间的奴隶贸易。从那时起，我明白了「废奴」和「废奴主义者」这两个词；只要听见有人说起，我就凑过去，盼着听到对我和同样受奴役的人要紧的消息。事情在我眼前一点一点明朗起来。一天，我到沃特斯先生的码头，看见两个爱尔兰人正从一艘平底驳船上卸石头。我不等他们开口，就上去帮忙。干完活，其中一个走过来问我是不是奴隶。我说是。他又问：「你这一辈子都是奴隶吗？」我说是。这位善良的爱尔兰人听了，似乎很受触动。他对同伴说，我这么好的小伙子却要做一辈子奴隶，太可惜了。他说，把我抓在手里不放，是一件可耻的事。两人都劝我逃到北方，说在那里能找到朋友，能获得自由。我装作毫不在意，表现得仿佛听不懂他们的话，因为我怕他们不怀好意。过去有白人怂恿奴隶逃跑，随后又把他们抓住送回主人那里，好领赏金。我怕这两个看上去好心的人也会这样对我，不过，我还是把他们的劝告记在心里；从那时候起，我决心逃走。我盼着有一天可以安全脱身。那时我还太小，不敢设想立刻就跑；再说，我想先学会写字，说不定有一天我得给自己写张通行证。我安慰自己，总有一天能等到好机会；在那之前，我要学会写字。"
+        },
+        {
+          "original": "The idea as to how I might learn to write was suggested to me by being in Durgin and Bailey’s ship-yard, and frequently seeing the ship carpenters, after hewing, and getting a piece of timber ready for use, write on the timber the name of that part of the ship for which it was intended. When a piece of timber was intended for the larboard side, it would be marked thus—“L.” When a piece was for the starboard side, it would be marked thus—“S.” A piece for the larboard side forward, would be marked thus—“L. F.” When a piece was for starboard side forward, it would be marked thus—“S. F.” For larboard aft, it would be marked thus—“L. A.” For starboard aft, it would be marked thus—“S. A.” I soon learned the names of these letters, and for what they were intended when placed upon a piece of timber in the ship-yard. I immediately commenced copying them, and in a short time was able to make the four letters named. After that, when I met with any boy who I knew could write, I would tell him I could write as well as he. The next word would be, “I don’t believe you. Let me see you try it.” I would then make the letters which I had been so fortunate as to learn, and ask him to beat that. In this way I got a good many lessons in writing, which it is quite possible I should never have gotten in any other way. During this time, my copy-book was the board fence, brick wall, and pavement; my pen and ink was a lump of chalk. With these, I learned mainly how to write. I then commenced and continued copying the Italics in Webster’s Spelling Book, until I could make them all without looking on the book. By this time, my little Master Thomas had gone to school, and learned how to write, and had written over a number of copy-books. These had been brought home, and shown to some of our near neighbors, and then laid aside. My mistress used to go to class meeting at the Wilk Street meetinghouse every Monday afternoon, and leave me to take care of the house. When left thus, I used to spend the time in writing in the spaces left in Master Thomas’s copy-book, copying what he had written. I continued to do this until I could write a hand very similar to that of Master Thomas. Thus, after a long, tedious effort for years, I finally succeeded in learning how to write.",
+          "zh": "我想到怎样学写字，是因为我常在德金和贝利的造船厂看到船木匠把木头砍制妥当后，在上面写下这块木料要用在船的哪个部位。要放在左舷的，标作「L」；要放在右舷的，标作「S」；左舷靠船头的是「L. F.」；右舷靠船头的是「S. F.」；左舷靠船尾的是「L. A.」；右舷靠船尾的是「S. A.」。我很快认得这些字母，也知道了船厂的木料上写这些字母是什么意思。我马上照着写，不久就会写那四个字母。后来，只要碰到我知道会写字的男孩，我就对他说，我写得和他一样好。他接下来就会说：「我不信。你写给我看看。」我便写出那几个有幸学会的字母，叫他写得比我好看看。这样一来，我就上了不少写字课；这些课，换个办法很可能根本上不到。那时候，木板栅栏、砖墙和路面就是我的练字本，一块粉笔就是我的笔和墨水。我主要就靠这些学会了写字。接下来，我开始临摹《韦氏拼字书》里的斜体字母，一直练到不看书也能把它们全写出来。这时，小主人托马斯已经上学，也学会了写字，写完了好几本练字簿。那些簿子带回家给附近几个邻居看过，就搁到了一边。每逢星期一下午，女主人都要去威尔克街的礼拜所参加小组聚会，留下我看屋。她一走，我就趁这个时间，在托马斯少爷练字簿留下的空白处照着他的字写。我就这么练下去，直到写得跟托马斯少爷的笔迹很像。经过多年漫长而艰辛的努力，我终于学会了写字。"
+        }
+      ]
+    }
+  }
+]
