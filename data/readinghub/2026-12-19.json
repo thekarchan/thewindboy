@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "of-the-shortness-of-life",
+    "title": "论生命之短：多少时间真正属于自己？",
+    "original": "Of the Shortness of Life (De brevitate vitae)",
+    "date": "2026-12-19T10:00:00+08:00",
+    "byline": "塞涅卡著、Aubrey Stewart 英译 · 《Minor Dialogues》第十篇／Project Gutenberg · 约 45–55 分钟",
+    "links": [
+      {
+        "label": "读原作（完整英译）",
+        "url": "https://www.gutenberg.org/files/64576/64576-h/64576-h.htm#p288"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "时间管理"
+    ],
+    "summary": "塞涅卡用守护财产与轻易让渡时间的反差，区分活过的年岁与真正能够支配的时间。奥古斯都只能寄望于未来退休，隐居的收藏家也会被琐事占满。对他而言，闲暇的关键不在于退出工作，而在于能回看自己的选择；阅读让人借不同年代的思想反思当下。",
+    "caveat": "可以支配多少时间受经济条件与照护责任影响。自愿陪伴他人或单纯休息，并不比哲学阅读更浪费。",
+    "quickread": "先读开篇对财产与时间的比较，再看作者怎样区分退出公务和真正的闲暇。",
+    "application": "从日程里拿掉一项非紧急事务，留半小时给一直被推迟的休息或相聚。"
+  },
+  {
+    "slug": "designing-calm-technology",
+    "title": "设计不打扰人的技术：让提示在需要时才进入注意中心",
+    "original": "Designing Calm Technology",
+    "date": "2026-12-19T12:00:00+08:00",
+    "byline": "Mark Weiser、John Seely Brown · Xerox PARC，1995 · 约 10–12 分钟",
+    "links": [
+      {
+        "label": "读 Xerox PARC 原稿（MIT 存档 PDF）",
+        "url": "https://people.csail.mit.edu/rudolph/Teaching/weiser.pdf"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "人机交互"
+    ],
+    "summary": "两位作者认为，不打扰人的技术不是一味少展示信息，而是让信息可以在注意力的边缘与中心间移动。Natalie Jeremijenko 的装置用绳子的转动和声音表现网络活动，让路过的人无需盯屏也能察觉变化。办公室内窗也是类似例子：看见有人来访，不代表一定要立刻回应。",
+    "caveat": "文章给出的是设计案例，不是普遍有效的实验结论。同一种信息对某些人只是提示，对另一些人却是获取内容的主要渠道。",
+    "quickread": "对比走廊中的绳子和办公室内窗，找出用户在哪一步仍能自行决定是否转移注意。",
+    "application": "把通知分成可略过与必须处理两类，分别测试用户察觉信号和切换回来所需的时间。"
+  },
+  {
+    "slug": "reconstruction-of-automobile-destruction",
+    "title": "重构车祸：提问里的一个词如何影响记忆报告",
+    "original": "Reconstruction of Automobile Destruction: An Example of the Interaction Between Language and Memory",
+    "date": "2026-12-19T14:00:00+08:00",
+    "byline": "Elizabeth F. Loftus、John C. Palmer · Journal of Verbal Learning and Verbal Behavior，1974 · 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读出版社原文（全文可能需订阅）",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022537174800113"
+      },
+      {
+        "label": "读斯坦福大学存档全文 PDF",
+        "url": "https://web.stanford.edu/class/psych205/papers/Loftus-Palmer-1974.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "认知"
+    ],
+    "summary": "第一项实验让学生看车祸短片，只改变车速问题的动词。使用表示猛烈相撞的 smashed 时，平均估计为 40.5 英里/小时；用 hit 时为 34.0。第二项实验在一周后问及影片中实际没有的碎玻璃，smashed 组 16/50 人说见过，hit 组 7/50，没答过车速问题的对照组为 6/50。措辞的影响不只体现在即时数字估计，也可能体现在后来的细节报告。",
+    "caveat": "实验记录的是回答，不能直接看到记忆本身是否被改写，也不能用这组学生的结果估算真实事故中的误报比例。",
+    "quickread": "对照两项实验各自测了什么：即时估计与一周后的细节判断。",
+    "application": "访谈先问「接下来你看见什么」，不要把预想的问题或故障写进问题里。"
+  },
+  {
+    "slug": "the-economic-organisation-of-a-pow-camp",
+    "title": "战俘营里的经济组织：物资更稀缺，为什么价格反而下跌？",
+    "original": "The Economic Organisation of a P.O.W. Camp",
+    "date": "2026-12-19T16:00:00+08:00",
+    "byline": "R. A. Radford · Economica，1945 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "读期刊原文（JSTOR，访问可能受限）",
+        "url": "https://www.jstor.org/stable/2550133"
+      },
+      {
+        "label": "读范德堡大学存档全文 PDF",
+        "url": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/138/2011/08/POWCampRadford.pdf"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "货币"
+    ],
+    "summary": "香烟在营地既可消费，也充当计价和支付手段；公布买卖报价后，同种物资的价格差缩小。当香烟供应受阻，一些同样稀缺的物资以香烟计价反而更便宜，交易也变少；面包则在短缺中保持了相对价值。以食品支撑的代用券并非有储备就有人愿收，实际能否及时换到想要的物资才决定其流通。",
+    "caveat": "这是特殊环境的观察，不是控制实验。某件商品的香烟报价下跌，不等于它更容易获得，也不直接推出适用于现代经济的政策结论。",
+    "quickread": "对照香烟短缺与代用券两节，区分价格、相对购买力和成交量。",
+    "application": "评估一项资产时，把账面报价、实际成交价以及资金到账时间分别列出。"
+  },
+  {
+    "slug": "the-law-of-leaky-abstractions",
+    "title": "抽象泄漏定律：为什么底层故障仍会影响上层",
+    "original": "The Law of Leaky Abstractions",
+    "date": "2026-12-19T18:00:00+08:00",
+    "byline": "Joel Spolsky · Joel on Software，2002 · 约 10–12 分钟",
+    "links": [
+      {
+        "label": "读作者原文",
+        "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "产品设计"
+    ],
+    "summary": "TCP 可以向应用提供可靠传输，却无法隐藏严重丢包带来的延迟；等价 SQL 可能采用不同执行计划而出现速度差；远程文件系统平常像本地目录，失联时却可能使依赖配置文件的程序失效。抽象隐藏的是部分实现，并不承诺屏蔽实现对性能与行为的一切影响。",
+    "caveat": "这是工程经验，不是形式定理。并非每位使用者都要懂底层细节；接口也可以通过准确的状态和恢复提示减少排障负担。",
+    "quickread": "把 SQL 和远程文件系统两个例子分开看，一个改变耗时，一个改变可见行为。",
+    "application": "给网络应用做一次断线验收：核对已有内容是否保留，状态是否从进行中切到中断，以及能否主动恢复。"
+  },
+  {
+    "slug": "willingness-to-look-stupid",
+    "title": "愿意显得笨：为什么好问题有时听起来很蠢？",
+    "original": "Willingness to look stupid",
+    "date": "2026-12-19T20:00:00+08:00",
+    "byline": "Dan Luu · 作者博客 · 约 24–28 分钟",
+    "links": [
+      {
+        "label": "读作者原文",
+        "url": "https://danluu.com/look-stupid/"
+      }
+    ],
+    "topics": [
+      "学习方法",
+      "独立思考"
+    ],
+    "summary": "一个结论可能正确，流行的解释却可能是错的；拆掉那个解释不是推翻结论，而是机会去找真正起作用的原因。作者举了竞技游戏复盘和带新人的经历：主动寻找自己能改变的失误，或持续创造开口提问的机会，都能比维持懂行的表象更早暴露误解。",
+    "caveat": "这些例子属于个人经验，不证明提问越多越好。面试等场合有真实的表达成本，反常识也不是准确的替代品。",
+    "quickread": "先读关于错误解释的例子，再看导师靠持续行动而非一句欢迎提问改变了什么。",
+    "application": "选一个人人默认成立的判断，写出一个反例和一项能区分两种解释的证据。"
+  },
+  {
+    "slug": "the-art-of-fiction-henry-james",
+    "title": "小说的艺术：一个眼神为什么也算情节？",
+    "original": "The Art of Fiction",
+    "date": "2026-12-19T22:00:00+08:00",
+    "byline": "Henry James · Longman’s Magazine，1884；收入 Partial Portraits，1888 · 约 40–45 分钟",
+    "links": [
+      {
+        "label": "读 Macmillan 版原文（Project Gutenberg）",
+        "url": "https://www.gutenberg.org/cache/epub/58471/pg58471-images.html#XI"
+      },
+      {
+        "label": "读华盛顿州立大学存档",
+        "url": "https://public.archive.wsu.edu/campbelld/public_html/amlit/artfiction.html"
+      }
+    ],
+    "topics": [
+      "写作",
+      "文学"
+    ],
+    "summary": "詹姆斯反对从人物描写与情节之间选边。人物决定事件为什么重要，事件又使人物可见。他用一位小说家路过时往屋里看见用餐场面的例子说明，经验并不只来自亲历，观察与想象也能展开那个瞬间。作者比较两部题材迥异的小说：判断起点不是题材尊卑，而是作品实现其目标的方式。",
+    "caveat": "詹姆斯本人不喜欢叙述者打断故事并提醒读者正在看虚构作品，但某种手法仍可能在另一部作品中有意打破沉浸并奏效。",
+    "quickread": "留意巴黎晚餐的例子与后文关于人物、事件的讨论，它们是同一个写作问题的两面。",
+    "application": "写作时拿一个抽象评价换成一个可观察的小动作，让读者自行推断它说明了什么。"
+  }
+]
