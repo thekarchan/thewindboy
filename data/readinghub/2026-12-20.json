@@ -1,0 +1,675 @@
+[
+  {
+    "slug": "on-a-certain-blindness-in-human-beings",
+    "title": "《论人类的某种盲目》：你看不见的价值，不等于不存在",
+    "original": "On a Certain Blindness in Human Beings",
+    "date": "2026-12-20T10:00:00+08:00",
+    "byline": "威廉·詹姆斯（William James）｜《Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals》，1899｜约 35–40 分钟",
+    "links": [
+      {
+        "label": "读原文（Project Gutenberg 版）",
+        "url": "https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#II__ON_A_CERTAIN_BLINDNESS_IN_HUMAN_BEINGS"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "认知",
+      "生活方式"
+    ],
+    "summary": "詹姆斯看见北卡罗来纳山间的林地被砍成光秃的坡地，只觉得荒凉；对耕作者来说，清理出来的是靠双手建起的家园。文章以此说明，旁观者看得见外在景象，却未必理解当事人投入心力后体验到的意义。詹姆斯也借惠特曼写渡轮的诗反过来提醒：习以为常的环境里，有人能看到别人已不再留意的丰富性。",
+    "caveat": "尊重他人的切身体验，不等于承认个人感受可以免除对他人和环境造成的代价。文中的定居者视角也有时代局限。",
+    "application": "评价别人熟悉的流程前，先问其中哪一步最不愿失去，再判断它满足的需要。",
+    "body": {
+      "language": "en",
+      "rights": "英文原作：威廉·詹姆斯。底本为 Henry Holt 1925 年印本（作品初版 1899 年），Project Gutenberg #16287 标明美国公版；作者逝于 1910 年。中文为本站逐段译文；保留原作及引文所处时代的措辞。",
+      "rights_url": "https://www.gutenberg.org/ebooks/16287",
+      "blocks": [
+        {
+          "original": "## On a Certain Blindness in Human Beings",
+          "zh": "## 论人类的某种盲目"
+        },
+        {
+          "original": "Our judgments concerning the worth of things, big or little, depend on the *feelings* the things arouse in us. Where we judge a thing to be precious in consequence of the *idea* we frame of it, this is only because the idea is itself associated already with a feeling. If we were radically feelingless, and if ideas were the only things our mind could entertain, we should lose all our likes and dislikes at a stroke, and be unable to point to any one situation or experience in life more valuable or significant than any other.",
+          "zh": "我们判断事物的价值，无论事情大小，总要看它在心里唤起什么*感受*。如果我们因为对一件事形成的*观念*而认定它可贵，那也只是因为这个观念本身已经和某种感受相连。倘若我们彻底没有感受，心灵所能容纳的只有观念，我们的一切好恶就会一扫而空；生活中的任何一种处境或经历，我们都无法说它比别的更有价值或意义。"
+        },
+        {
+          "original": "Now the blindness in human beings, of which this discourse will treat, is the blindness with which we all are afflicted in regard to the feelings of creatures and people different from ourselves.",
+          "zh": "这篇讲演要谈的人类盲目，正是一种人人都有的盲目：我们看不见那些和自己不同的人与生灵的感受。"
+        },
+        {
+          "original": "We are practical beings, each of us with limited functions and duties to perform. Each is bound to feel intensely the importance of his own duties and the significance of the situations that call these forth. But this feeling is in each of us a vital secret, for sympathy with which we vainly look to others. The others are too much absorbed in their own vital secrets to take an interest in ours. Hence the stupidity and injustice of our opinions, so far as they deal with the significance of alien lives. Hence the falsity of our judgments, so far as they presume to decide in an absolute way on the value of other persons' conditions or ideals.",
+          "zh": "我们是做实事的生灵，每个人都有一定的职分和义务要尽。每个人必然强烈感到自己义务的重要，也明白何种处境会唤起这些义务，以及这样的处境对自己意味着什么。但这种感受是各人生命中的秘密；我们希望别人能有同感，却总是徒劳。别人太专注于各自生命中的秘密，无暇关心我们的。于是，凡是论及陌生人生有何意义，我们的见解便往往愚昧而不公；凡是擅自就他人的处境或理想作出绝对的价值裁定，我们的判断便失了真。"
+        },
+        {
+          "original": "Take our dogs and ourselves, connected as we are by a tie more intimate than most ties in this world; and yet, outside of that tie of friendly fondness, how insensible, each of us, to all that makes life significant for the other!—we to the rapture of bones under hedges, or smells of trees and lamp-posts, they to the delights of literature and art. As you sit reading the most moving romance you ever fell upon, what sort of a judge is your fox-terrier of your behavior? With all his good will toward you, the nature of your conduct is absolutely excluded from his comprehension. To sit there like a senseless statue, when you might be taking him to walk and throwing sticks for him to catch! What queer disease is this that comes over you every day, of holding things and staring at them like that for hours together, paralyzed of motion and vacant of all conscious life? The African savages came nearer the truth; but they, too, missed it, when they gathered wonderingly round one of our American travellers who, in the interior, had just come into possession of a stray copy of the New York *Commercial Advertiser*, and was devouring it column by column. When he got through, they offered him a high price for the mysterious object; and, being asked for what they wanted it, they said: \"For an eye medicine,\"—that being the only reason they could conceive of for the protracted bath which he had given his eyes upon its surface.",
+          "zh": "拿我们和自己的狗来说吧。彼此间的纽带比世上多数纽带都更亲密；然而，除了这份友好的亲昵，双方对使彼此的生活有意义的一切，是何等无动于衷！我们体会不到篱下骨头、树木或路灯柱气味带来的狂喜；它们也体会不到文学与艺术的愉悦。你读到生平最感人的小说，你的猎狐梗会怎样评判你？它对你再友善，也全然不懂你在干什么。明明可以领它出门散步，扔树枝给它接，你却像一尊没有知觉的雕像一样坐在那里！每天发作的这种怪病是什么，叫你一连几个钟头手捧着东西盯住不放，动也不动，仿佛全无知觉？那些非洲原住民（原文称「野蛮人」）猜得近一些，却仍然没猜对。在内陆，我们一位美国旅行者刚得了一份偶然流落到那里的纽约《*商业广告报*》，正逐栏贪读，他们好奇地围了过去。等他读完，他们出高价想买这件神秘的东西；当人问买来何用，他们说：「拿来当眼药。」他们能想出的唯一解释，是他把双眼久久浸润在那东西的表面，必是为了治眼。"
+        },
+        {
+          "original": "The spectator's judgment is sure to miss the root of the matter, and to possess no truth. The subject judged knows a part of the world of reality which the judging spectator fails to see, knows more while the spectator knows less; and, wherever there is conflict of opinion and difference of vision, we are bound to believe that the truer side is the side that feels the more, and not the side that feels the less.",
+          "zh": "旁观者的判断必然看不到事情的根本，并无真知。受评判的人知道现实的一部分，那是作判断的旁观者所看不见的。前者知道得多，旁观者知道得少。只要意见有冲突、所见有差异，我们就得相信，感受较深的一方更接近真相，而非感受较浅的一方。"
+        },
+        {
+          "original": "Let me take a personal example of the kind that befalls each one of us daily:—",
+          "zh": "且让我举个亲身经历；这一类事，每个人每天都会遇见："
+        },
+        {
+          "original": "Some years ago, while journeying in the mountains of North Carolina, I passed by a large number of 'coves,' as they call them there, or heads of small valleys between the hills, which had been newly cleared and planted. The impression on my mind was one of unmitigated squalor. The settler had in every case cut down the more manageable trees, and left their charred stumps standing. The larger trees he had girdled and killed, in order that their foliage should not cast a shade. He had then built a log cabin, plastering its chinks with clay, and had set up a tall zigzag rail fence around the scene of his havoc, to keep the pigs and cattle out. Finally, he had irregularly planted the intervals between the stumps and trees with Indian corn, which grew among the chips; and there he dwelt with his wife and babes—an axe, a gun, a few utensils, and some pigs and chickens feeding in the woods, being the sum total of his possessions.",
+          "zh": "几年前，我在北卡罗来纳州山区旅行，途经许多当地所谓的「小谷地」，就是山丘间的小山谷尽头，新近清理过，也种上了庄稼。留给我的印象完全是丑陋破败。开垦者无一例外把容易处理的树砍倒，留下烧焦的树桩再立在那里。较大的树则被环剥树皮，任其枯死，免得枝叶遮荫。然后，他们用圆木搭起小屋，拿黏土塞住缝隙，又在自己折腾过的地方周围竖起高高的折线木栏，把猪牛挡在外面。最后，树桩和树木之间的空地参差种着玉米，玉米就在碎木片之间长起来。开垦者跟妻子和小孩子住在那里，一把斧子、一杆枪、几件用具，再加几头在树林里觅食的猪和几只鸡，便是他的全部家当。"
+        },
+        {
+          "original": "The forest had been destroyed; and what had 'improved' it out of existence was hideous, a sort of ulcer, without a single element of artificial grace to make up for the loss of Nature's beauty. Ugly, indeed, seemed the life of the squatter, scudding, as the sailors say, under bare poles, beginning again away back where our first ancestors started, and by hardly a single item the better off for all the achievements of the intervening generations.",
+          "zh": "森林毁了；把森林「改良」到消失的东西丑得吓人，仿佛一处溃疡，人手造出的景物里看不见一丝可补偿自然之美损失的雅致。开垦者的生活实在显得丑陋，照水手的说法，像只挂着光秃桅杆顺风漂去的船。他们回到最早的祖先起步的地方，从头来过，对中间许多代人的成就，几乎一件也没有享用到。"
+        },
+        {
+          "original": "Talk about going back to nature! I said to myself, oppressed by the dreariness, as I drove by. Talk of a country life for one's old age and for one's children! Never thus, with nothing but the bare ground and one's bare hands to fight the battle! Never, without the best spoils of culture woven in! The beauties and commodities gained by the centuries are sacred. They are our heritage and birthright. No modern person ought to be willing to live a day in such a state of rudimentariness and denudation.",
+          "zh": "还说什么回归自然！驶过时，我被那片荒凉压得难受，暗自想。还说什么自己老了住乡下，让孩子在乡下长大！决不能是这样，只有光秃秃的地和一双空手去应付一切！万万不能把文明最好的成果都排除在这种生活之外！历代得来的美与便利是神圣的，是我们承袭的遗产，也是与生俱来的权利。现代人不该愿意在如此原始、如此一无所有的状态下过上一天。"
+        },
+        {
+          "original": "Then I said to the mountaineer who was driving me, \"What sort of people are they who have to make these new clearings?\" \"All of us,\" he replied. \"Why, we ain't happy here, unless we are getting one of these coves under cultivation.\" I instantly felt that I had been losing the whole inward significance of the situation. Because to me the clearings spoke of naught but denudation, I thought that to those whose sturdy arms and obedient axes had made them they could tell no other story. But, when *they* looked on the hideous stumps, what they thought of was personal victory. The chips, the girdled trees, and the vile split rails spoke of honest sweat, persistent toil and final reward. The cabin was a warrant of safety for self and wife and babes. In short, the clearing, which to me was a mere ugly picture on the retina, was to them a symbol redolent with moral memories and sang a very pæan of duty, struggle, and success.",
+          "zh": "随后，我问给我赶车的山民：「非得开这些新地的，都是些什么人？」「我们全是啊，」他答道，「嘿，在这儿，不把一片这样的谷地开出来种上东西，我们就不快活。」我立刻意识到，事态的内在意义已全被我漏掉了。开垦地在我看来只意味着剥去一切，我便以为，对那些用健壮臂膀和称手斧子开出它们的人，也只能意味着这个。但*他们*看着丑陋的树桩时，想到的是自己的胜利。碎木片、环剥的树和难看的劈木栏杆，说的是实实在在流过的汗、持续不断的辛劳和终于到手的报偿。木屋是自己、妻子和孩子的安全凭据。简言之，在我眼里，开垦地不过是视网膜上一幅丑陋的景象；在他们心里，那是浸透着道德记忆的象征，唱出了一曲有关责任、奋斗和成功的颂歌。"
+        },
+        {
+          "original": "I had been as blind to the peculiar ideality of their conditions as they certainly would also have been to the ideality of mine, had they had a peep at my strange indoor academic ways of life at Cambridge.",
+          "zh": "我全然看不见他们生活中那种独有的理想；假如他们曾窥见我在剑桥终日待在屋里、稀奇古怪的学术生活，肯定也同样看不见我的生活里有什么理想。"
+        },
+        {
+          "original": "Wherever a process of life communicates an eagerness to him who lives it, there the life becomes genuinely significant. Sometimes the eagerness is more knit up with the motor activities, sometimes with the perceptions, sometimes with the imagination, sometimes with reflective thought. But, wherever it is found, there is the zest, the tingle, the excitement of reality; and there *is* 'importance' in the only real and positive sense in which importance ever anywhere can be.",
+          "zh": "无论何种生活，只要它的过程能把热切传给身在其中的人，生活就在当下有了真正的意义。那份热切，有时更多地系于身体活动，有时系于感知，有时系于想象，有时系于反思。但无论哪里有它，哪里就有现实带来的兴味、颤动和激荡，就*确有*「重要性」，也就是在任何地方都唯一称得上真实而肯定的重要性。"
+        },
+        {
+          "original": "Robert Louis Stevenson has illustrated this by a case, drawn from the sphere of the imagination, in an essay which I really think deserves to become immortal, both for the truth of its matter and the excellence of its form.",
+          "zh": "罗伯特·路易斯·史蒂文森曾用一个取自想象领域的例子说明这一点。他把例子写在一篇随笔里，我实在觉得，无论因为内容的真切还是形式的精妙，这篇文章都值得不朽。"
+        },
+        {
+          "original": "\"Toward the end of September,\" Stevenson writes, \"when school-time was drawing near, and the nights were already black, we would begin to sally from our respective villas, each equipped with a tin bull's-eye lantern. The thing was so well known that it had worn a rut in the commerce of Great Britain; and the grocers, about the due time, began to garnish their windows with our particular brand of luminary. We wore them buckled to the waist upon a cricket belt, and over them, such was the rigor of the game, a buttoned top-coat. They smelled noisomely of blistered tin. They never burned aright, though they would always burn our fingers. Their use was naught, the pleasure of them merely fanciful, and yet a boy with a bull's-eye under his top-coat asked for nothing more. The fishermen used lanterns about their boats, and it was from them, I suppose, that we had got the hint; but theirs were not bull's-eyes, nor did we ever play at being fishermen. The police carried them at their belts, and we had plainly copied them in that; yet we did not pretend to be policemen. Burglars, indeed, we may have had some haunting thought of; and we had certainly an eye to past ages when lanterns were more common, and to certain story-books in which we had found them to figure very largely. But take it for all in all, the pleasure of the thing was substantive; and to be a boy with a bull's-eye under his top-coat was good enough for us.",
+          "zh": "史蒂文森写道：“九月底，开学的日子近了，夜也黑了，我们便各自从自家的别墅里溜出去，每人带着一盏锡皮凸镜灯。这事早已传得家喻户晓，连英国的买卖都被它带出了一套老规矩：杂货商到时候就会拿我们专用的那一款灯装饰橱窗。我们用板球皮带把灯扣在腰间，外面再罩一件扣严的大衣，游戏的规矩可严了。锡皮烤起泡的气味又臭又呛。灯怎么也点不利索，倒是总能烫到手指。灯一点用也没有，乐趣全凭想象；可一个男孩，只要大衣下藏着一盏这样的灯，就别无所求。渔民在船上船边用灯，我想我们是从他们那儿得到启发；不过他们用的不是凸镜灯，我们从未扮过渔夫。警察把灯挂在腰带上，我们明明学了他们，却也不扮警察。我们脑海里也许真有些不散的窃贼影子；当然也想到提灯比较常见的旧时代，以及某几本故事书，灯在书里大有用场。不过总而言之，这件事的乐趣是真真切切的；能做个大衣下藏一盏凸镜灯的男孩，我们便心满意足。"
+        },
+        {
+          "original": "\"When two of these asses met, there would be an anxious 'Have you got your lantern?' and a gratified 'Yes!' That was the shibboleth, and very needful, too; for, as it was the rule to keep our glory contained, none could recognize a lantern-bearer unless (like the polecat) by the smell. Four or five would sometimes climb into the belly of a ten-man lugger, with nothing but the thwarts above them,—for the cabin was usually locked,—or chose out some hollow of the links where the wind might whistle overhead. Then the coats would be unbuttoned, and the bull's-eyes discovered; and in the chequering glimmer, under the huge, windy hall of the night, and cheered by a rich steam of toasting tinware, these fortunate young gentlemen would crouch together in the cold sand of the links, or on the scaly bilges of the fishing-boat, and delight them with inappropriate talk. Woe is me that I cannot give some specimens!... But the talk was but a condiment, and these gatherings themselves only accidents in the career of the lantern-bearer. The essence of this bliss was to walk by yourself in the black night, the slide shut, the top-coat buttoned, not a ray escaping, whether to conduct your footsteps or to make your glory public,—a mere pillar of darkness in the dark; and all the while, deep down in the privacy of your fool's heart, to know you had a bull's-eye at your belt, and to exult and sing over the knowledge.",
+          "zh": "“两个这样的傻瓜相遇，就有一声急切的‘你带灯了吗？’，接着是一声得意的‘带了！’这是暗号，也确实非有不可，因为按规矩得把那份光荣藏好，除非和臭鼬一样靠气味辨认，谁也认不出谁带着灯。四五个人有时爬进一条能坐十个人的斜桁渔船的船肚里；船舱通常锁着，头上只剩一道道横座板。有时则选一处海滨沙地的凹处，任风在头顶尖啸。这时便解开大衣，亮出凸镜灯。在夜那浩荡多风的大厅下，微光明灭，暖烘烘的锡皮蒸出一股浓烈气味，给他们助兴。这些幸运的小先生便挤在寒冷的海沙里，或蹲在渔船沾着鱼鳞的舱底，兴致勃勃地说些不合宜的话。可惜我没法举几个例子！……不过谈话只是作料，这样的聚会也只是提灯生涯的偶遇。这种快乐的精髓，是独自走入漆黑的夜，拉上灯的遮片，扣严大衣，一线光也不外泄，既不照自己的脚步，也不把自己的光荣公之于众，整个人不过是黑暗中一根黑柱；可同时在那颗傻瓜心最隐秘的深处，你知道腰间就有一盏凸镜灯，并为自己知道这一点欢呼歌唱。"
+        },
+        {
+          "original": "\"It is said that a poet has died young in the breast of the most stolid. It may be contended rather that a (somewhat minor) bard in almost every case survives, and is the spice of life to his possessor. Justice is not done to the versatility and the unplumbed childishness of man's imagination. His life from without may seem but a rude mound of mud: there will be some golden chamber at the heart of it, in which he dwells delighted; and for as dark as his pathway seems to the observer, he will have some kind of bull's-eye at his belt.",
+          "zh": "“据说，就是最木讷的人，心里也曾有一个诗人夭折。倒不如说，几乎每个人心里都活着一位（不大出名的）歌者，是他生活的调味料。人的想象力如此多变，又有探不到底的童心，人们却未予以公允的看待。从外面看来，他的生活也许只是一堆粗糙的泥土；中心却有一间金屋，他在其中欢然栖居。旁观者看他的路再黑，他腰间也总带着某一类凸镜灯。"
+        },
+        {
+          "original": "...\"There is one fable that touches very near the quick of life,—the fable of the monk who passed into the woods, heard a bird break into song, hearkened for a trill or two, and found himself at his return a stranger at his convent gates; for he had been absent fifty years, and of all his comrades there survived but one to recognize him. It is not only in the woods that this enchanter carols, though perhaps he is native there. He sings in the most doleful places. The miser hears him and chuckles, and his days are moments. With no more apparatus than an evil-smelling lantern, I have evoked him on the naked links. All life that is not merely mechanical is spun out of two strands,—seeking for that bird and hearing him. And it is just this that makes life so hard to value, and the delight of each so incommunicable. And it is just a knowledge of this, and a remembrance of those fortunate hours in which the bird *has* sung to *us*, that fills us with such wonder when we turn to the pages of the realist. There, to be sure, we find a picture of life in so far as it consists of mud and of old iron, cheap desires and cheap fears, that which we are ashamed to remember and that which we are careless whether we forget; but of the note of that time-devouring nightingale we hear no news.",
+          "zh": "……“有一则寓言，离人生最鲜活的秘密很近：一个修士走进树林，听见鸟忽然唱起来，便停下听了一两声颤音，回来时却在修道院门前成了陌生人。原来他已经离开五十年，昔日同伴只剩一人还能认出他。原来这个会施法的歌者并非只在树林里歌唱，虽然那里或许是它的故乡。它会在最愁惨的地方歌唱。守财奴听它唱，窃窃发笑，日子倏忽而过。我在光秃秃的海滨沙地，只靠一盏臭烘烘的灯，就把它唤来了。不只是机械运转的一切人生，都由两股线纺成：寻找那只鸟，听那只鸟歌唱。恰恰因为这样，生活的价值才如此难衡量，各人的欢喜才如此难以传给别人。也正是知道了这件事，并记得那只鸟确实*曾*为*我们*歌唱的那些幸运时光，我们翻开写实主义者的书页才会如此惊异。诚然，那里有一幅生活图景，其中有泥巴、旧铁、廉价的欲望、廉价的恐惧，也有那些我们羞于记起的事，以及忘不忘都无所谓的事；却哪里都没有那只吞食时间的夜莺如何鸣唱的半点音讯。"
+        },
+        {
+          "original": "...\"Say that we came [in such a realistic romance] on some such business as that of my lantern-bearers on the links, and described the boys as very cold, spat upon by flurries of rain, and drearily surrounded, all of which they were; and their talk as silly and indecent, which it certainly was. To the eye of the observer they *are* wet and cold and drearily surrounded; but ask themselves, and they are in the heaven of a recondite pleasure, the ground of which is an ill-smelling lantern.",
+          "zh": "……“假定我们[在这样一部写实小说里]遇到类似我的提灯伙伴在海滨沙地所做的事，把孩子写得冷极了，一阵阵雨往他们身上啐，四周令人丧气，这些全都属实；又说他们的谈话又蠢又下流，这当然也属实。在旁观者眼里，他们*确实*又湿又冷，四周又阴郁；可若问他们自己，他们正置身于一种隐秘乐趣的天堂，而这乐趣的根却是一盏难闻的灯。"
+        },
+        {
+          "original": "\"For, to repeat, the ground of a man's joy is often hard to hit. It may hinge at times upon a mere accessory, like the lantern; it may reside in the mysterious inwards of psychology.... It has so little bond with externals ... that it may even touch them not, and the man's true life, for which he consents to live, lie together in the field of fancy.... In such a case the poetry runs underground. The observer (poor soul, with his documents!) is all abroad. For to look at the man is but to court deception. We shall see the trunk from which he draws his nourishment; but he himself is above and abroad in the green dome of foliage, hummed through by winds and nested in by nightingales. And the true realism were that of the poets, to climb after him like a squirrel, and catch some glimpse of the heaven in which he lives. And the true realism, always and everywhere, is that of the poets: to find out where joy resides, and give it a voice far beyond singing.",
+          "zh": "“因为值得再说一遍，一个人为什么快乐，往往难以猜中。有时仅仅系于一样配件，例如那盏灯；有时则栖居在幽深难解的内心……它跟外在事物的关联少得可怜……甚至可能根本不与它们相接，而那个人真正的人生，也就是他甘愿为之活下去的人生，整个都落在想象的原野上……在这种情况下，诗意潜行于地下。旁观者（可怜他手里捧着一沓材料！）却完全摸不着头脑。因为只看这个人，就是在招引错觉。我们看见的，是他从中汲取养分的树干；而他本人早在上方广阔的绿荫穹顶里，风在其间低鸣，夜莺在那里筑巢。真正的写实，该是诗人的写实：像松鼠那样随他向上攀去，得以一瞥他栖居的天堂。无论何时何地，真正的写实都是诗人的写实：寻出欢乐住在哪里，并给它一种远胜于歌唱的声音。"
+        },
+        {
+          "original": "\"For to miss the joy is to miss all. In the joy of the actors lies the sense of any action. That is the explanation, that the excuse. To one who has not the secret of the lanterns the scene upon the links is meaningless. And hence the haunting and truly spectral unreality of realistic books.... In each we miss the personal poetry, the enchanted atmosphere, that rainbow work of fancy that clothes what is naked and seems to ennoble what is base; in each, life falls dead like dough, instead of soaring away like a balloon into the colors of the sunset; each is true, each inconceivable; for no man lives in the external truth among salts and acids, but in the warm, phantasmagoric chamber of his brain, with the painted windows and the storied wall.\"[〔1〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_4)",
+          "zh": "“因为错过了欢乐，就错过了一切。任何行动的意义，都在行动者的欢乐里。这便是它的解释，也是它的辩护。不知灯笼秘密的人，看那片海滨草地上的情景，只会觉得毫无意义。写实的书之所以有一种挥之不去、确如幽灵般的不真实，也正在于此……每一本书都漏掉了个人的诗意、着了魔的氛围，以及想象力织就的彩虹，正是它为赤裸之物披上衣裳，使卑俗之物仿佛也变得高贵；每一本书里，生命都像一团面坯般死沉地坠落，而不是像气球一样飞入落日的彩霞；每一本都真实，却又都不可想象。因为没有人活在酸和盐之间的外在真实里，人是活在自己脑中那间温暖、幻象纷呈的屋子里，那里有彩绘的窗，也有讲述故事的墙。”[〔1〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_4)"
+        },
+        {
+          "original": "Note 1:  'The Lantern-bearers,' in the volume entitled 'Across the Plains.' Abridged in the quotation.",
+          "zh": "注 1：〈提灯人〉，收入《穿越平原》。此处引文有删节。"
+        },
+        {
+          "original": "These paragraphs are the best thing I know in all Stevenson. \"To miss the joy is to miss all.\" Indeed, it is. Yet we are but finite, and each one of us has some single specialized vocation of his own. And it seems as if energy in the service of its particular duties might be got only by hardening the heart toward everything unlike them. Our deadness toward all but one particular kind of joy would thus be the price we inevitably have to pay for being practical creatures. Only in some pitiful dreamer, some philosopher, poet, or romancer, or when the common practical man becomes a lover, does the hard externality give way, and a gleam of insight into the ejective world, as Clifford called it, the vast world of inner life beyond us, so different from that of outer seeming, illuminate our mind. Then the whole scheme of our customary values gets confounded, then our self is riven and its narrow interests fly to pieces, then a new centre and a new perspective must be found.",
+          "zh": "这几段是我在史蒂文森全部作品里读到的最精彩的文字。“错过了欢乐，就错过了一切。”的确如此。然而我们终究有限，每个人都有一门专属于自己的行当。我们似乎只有对与本分无关的一切硬起心肠，才能集中精力履行那些特定的职责。如此说来，除了某一种欢乐之外，对其余欢乐全无知觉，便是我们做务实之人所不得不付的代价。只有在某个可怜的梦想家、哲人、诗人或小说家那里，或者在一个平常只讲求实际的人坠入爱河时，那层坚硬的外在表象才会松动。克利福德所谓的“他心世界”——在我们之外、与外在表象大不相同的广大内心世界——才会透出一线光，照亮我们的心智。此时，我们惯常的整套价值秩序会被打乱，自我会被劈开，它那狭隘的利害会四散瓦解；我们必须另寻一个中心、一种新的视角。"
+        },
+        {
+          "original": "The change is well described by my colleague, Josiah Royce:—",
+          "zh": "我的同事乔赛亚·罗伊斯把这种变化描述得很好："
+        },
+        {
+          "original": "\"What, then, is our neighbor? Thou hast regarded his thought, his feeling, as somehow different from thine. Thou hast said, 'A pain in him is not like a pain in me, but something far easier to bear.' He seems to thee a little less living than thou; his life is dim, it is cold, it is a pale fire beside thy own burning desires.... So, dimly and by instinct hast thou lived with thy neighbor, and hast known him not, being blind. Thou hast made [of him] a thing, no Self at all. Have done with this illusion, and simply try to learn the truth. Pain is pain, joy is joy, everywhere, even as in thee. In all the songs of the forest birds; in all the cries of the wounded and dying, struggling in the captor's power; in the boundless sea where the myriads of water-creatures strive and die; amid all the countless hordes of savage men; in all sickness and sorrow; in all exultation and hope, everywhere, from the lowest to the noblest, the same conscious, burning, wilful life is found, endlessly manifold as the forms of the living creatures, unquenchable as the fires of the sun, real as these impulses that even now throb in thine own little selfish heart. Lift up thy eyes, behold that life, and then turn away, and forget it as thou canst; but, if thou hast *known* that, thou hast begun to know thy duty.\"[〔2〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_5)",
+          "zh": "“那么，你的邻人是什么？你一向认为他的想法、他的感受，与你的多少有些不同。你曾说：‘痛在他身上不像痛在我身上，那要容易忍受得多。’在你眼里，他的生命仿佛不及你的鲜活；他的生命昏暗而寒冷，在你灼热的欲望旁，只是一抹苍白的火光……你就这样朦朦胧胧、只凭本能与你的邻人一起生活；你是盲目的，因此并不认识他。你把他当成一件东西，根本不当成一个自我。丢掉这种幻觉吧，只管试着认识真实。无论在哪里，痛苦就是痛苦，欢乐就是欢乐，正如在你身上一样。在森林群鸟的一切歌声中；在身受创伤、奄奄一息、还在捕获者手下挣扎的生灵的一切哀号中；在无涯大海里，无数水中生物相争而死的地方；在那无数被称作野蛮的人群中；在一切疾病和忧伤中；在一切狂喜和希望中；无论何处，从最低微到最高贵，都有同样自觉、炽烈、出于自身意志的生命。它如生灵的形体一样千姿百态，如太阳的火焰一样无从熄灭，也如这些此刻还在你那小小自私心灵里搏动的冲动一样真实。抬起眼来，看看那生命，然后尽可转开脸，能忘便忘；但倘若你已经*认识*了那生命，你便开始懂得自己的义务了。”[〔2〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_5)"
+        },
+        {
+          "original": "Note 2:  The Religious Aspect of Philosophy, pp. 157-162 (abridged).",
+          "zh": "注 2：《哲学的宗教面向》，第 157–162 页（节引）。"
+        },
+        {
+          "original": "This higher vision of an inner significance in what, until then, we had realized only in the dead external way, often comes over a person suddenly; and, when it does so, it makes an epoch in his history. As Emerson says, there is a depth in those moments that constrains us to ascribe more reality to them than to all other experiences. The passion of love will shake one like an explosion, or some act will awaken a remorseful compunction that hangs like a cloud over all one's later day.",
+          "zh": "对于先前只从死寂的外部去把握的事物，有时人会骤然洞见它的内在意义；这样的发现一旦到来，便会划开他一生中的一个新时期。正如爱默生所说，那些时刻深邃至极，逼得我们承认：比起其他一切经验，它们更为真实。爱情的激情会像爆炸一样震撼一个人；又或者，自己做过的一件事会唤起悔恨的刺痛，仿佛一片云，笼罩此后所有日子。"
+        },
+        {
+          "original": "This mystic sense of hidden meaning starts upon us often from non-human natural things. I take this passage from 'Obermann,' a French novel that had some vogue in its day: \"Paris, March 7.—It was dark and rather cold. I was gloomy, and walked because I had nothing to do. I passed by some flowers placed breast-high upon a wall. A jonquil in bloom was there. It is the strongest expression of desire: it was the first perfume of the year. I felt all the happiness destined for man. This unutterable harmony of souls, the phantom of the ideal world, arose in me complete. I never felt anything so great or so instantaneous. I know not what shape, what analogy, what secret of relation it was that made me see in this flower a limitless beauty.... I shall never enclose in a conception this power, this immensity that nothing will express; this form that nothing will contain; this ideal of a better world which one feels, but which it would seem that nature has not made.\"[〔3〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_6)",
+          "zh": "这种对隐秘意义的神秘感触，常会由非人类的自然事物突然唤起。下面一段出自《奥伯曼》，一本曾经风行一时的法国小说：“巴黎，3 月 7 日。天昏暗，颇冷。我心中阴郁，闲来无事，便出去走走。我经过一些放在齐胸高墙上的花。其中有一朵盛开的黄水仙。它是渴望最强烈的表达；那是这一年的第一缕花香。我感到了命定属于人类的一切幸福。这难以言喻的心灵和谐，这理想世界的幻影，在我心里完整地浮现出来。我从未感到什么如此宏大，又来得如此猝然。我不知道是什么形态、什么相似之处，或是什么隐秘的关联，使我在这朵花中看到了无边的美……我永远不能用一个概念把它圈住：这种力量，这无法表达的无垠，这无处能够容纳的形态，这个更好的世界的理想——人能感觉到它，自然却似乎并没有造出它。”[〔3〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_6)"
+        },
+        {
+          "original": "Note 3:  De Sénancour: Obermann, Lettre XXX.",
+          "zh": "注 3：德·塞南古：《奥伯曼》，第三十封信。"
+        },
+        {
+          "original": "Wordsworth and Shelley are similarly full of this sense of a limitless significance in natural things. In Wordsworth it was a somewhat austere and moral significance,—a 'lonely cheer.'",
+          "zh": "华兹华斯和雪莱的笔下，也充满了这种自然万物蕴含无限意义的感受。对华兹华斯而言，它带着几分严峻和道德意味，是一种“孤独的欢欣”。"
+        },
+        {
+          "original": "> \"To every natural form, rock, fruit, or flower,  \n> Even the loose stones that cover the highway,  \n> I gave a moral life: I saw them feel  \n> Or linked them to some feeling: the great mass  \n> Lay bedded in some quickening soul, and all  \n> That I beheld respired with inward meaning.\"[〔4〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_7)",
+          "zh": "> “凡自然所成之物，岩石、果实或花朵，  \n> 乃至散落在道路上的碎石，  \n> 我都赋予它们道德的生命：我看见它们感受，  \n> 或把它们同某种感情联结起来；这万物整体  \n> 深植于某个赋予它生机的灵魂之中，而我  \n> 所看见的一切，都呼吸着内在的意义。”[〔4〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_7)"
+        },
+        {
+          "original": "Note 4:  The Prelude, Book III.",
+          "zh": "注 4：《序曲》，第三卷。"
+        },
+        {
+          "original": "\"Authentic tidings of invisible things!\" Just what this hidden presence in nature was, which Wordsworth so rapturously felt, and in the light of which he lived, tramping the hills for days together, the poet never could explain logically or in articulate conceptions. Yet to the reader who may himself have had gleaming moments of a similar sort the verses in which Wordsworth simply proclaims the fact of them come with a heart-satisfying authority:—",
+          "zh": "“看不见的事物传来的真切消息！”华兹华斯那样欣喜若狂地感到自然中某种隐而不见的存在，又活在它的光照下，一连数日跋涉于群山。但那究竟是什么，他却从未能用逻辑或清晰可述的概念解释出来。不过，如果读者自己也曾有过类似的灵光一现，那么华兹华斯这些仅仅宣告有过如此时刻的诗句，自有一种令人由衷信服的力量："
+        },
+        {
+          "original": "> \"Magnificent  \n> The morning rose, in memorable pomp,  \n> Glorious as ere I had beheld. In front  \n> The sea lay laughing at a distance; near  \n> The solid mountains shone, bright as the clouds,  \n> Grain-tinctured, drenched in empyrean light;  \n> And in the meadows and the lower grounds  \n> Was all the sweetness of a common dawn,—  \n> Dews, vapors, and the melody of birds,  \n> And laborers going forth to till the fields.\"  \n>\n> \"Ah! need I say, dear Friend, that to the brim  \n> My heart was full; I made no vows, but vows  \n> Were then made for me; bond unknown to me  \n> Was given, that I should be, else sinning greatly,  \n> A dedicated Spirit. On I walked,  \n> In thankful blessedness, which yet survives.\"[〔5〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_8)",
+          "zh": "> “何等壮丽，  \n> 清晨在难忘的盛仪中升起，  \n> 辉煌一如我往日所见。前方  \n> 大海在远处欢笑；近旁  \n> 坚实的山峦像云朵一般明亮，  \n> 泛着谷粒般的色泽，浸在九天的光辉里；  \n> 而草甸和低地上  \n> 则有平常黎明的一切甜美——  \n> 露珠、雾气、鸟儿的歌声，  \n> 还有走出家门去耕田的人们。”  \n>\n> “啊！亲爱的朋友，还用我告诉你吗？  \n> 我的心满得快要溢出；我没有起誓，却在那时  \n> 有誓言替我立下；一重我未曾知晓的约束  \n> 从此加在我身上：我须做一个献身于此的灵魂，  \n> 否则便犯了大过。我继续前行，  \n> 怀着感恩的幸福，那幸福至今仍在。”[〔5〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_8)"
+        },
+        {
+          "original": "Note 5:  The Prelude, Book IV.",
+          "zh": "注 5：《序曲》，第四卷。"
+        },
+        {
+          "original": "As Wordsworth walked, filled with his strange inner joy, responsive thus to the secret life of nature round about him, his rural neighbors, tightly and narrowly intent upon their own affairs, their crops and lambs and fences, must have thought him a very insignificant and foolish personage. It surely never occurred to any one of them to wonder what was going on inside of *him* or what it might be worth. And yet that inner life of his carried the burden of a significance that has fed the souls of others, and fills them to this day with inner joy.",
+          "zh": "华兹华斯这样走着，内心满是奇异的喜悦，感应着四周自然的隐秘生命。他那些乡间邻居一心只顾自己的庄稼、羊羔和篱笆，眼里容不下别的事，当时一定觉得他只是个无足轻重的傻子。他们中想必从未有人想到要问：在*他*心里究竟正在发生什么？那又有何价值？然而，他的内心生活所承载的意义养育了别人的心灵，直到今天，仍使人心中充满喜悦。"
+        },
+        {
+          "original": "Richard Jefferies has written a remarkable autobiographic document entitled The Story of my Heart. It tells, in many pages, of the rapture with which in youth the sense of the life of nature filled him. On a certain hill-top he says:—",
+          "zh": "理查德·杰弗里斯写过一部出色的自传体作品，名叫《我的心灵故事》。书中用了多页篇幅描述他年轻时体察自然的生命、为之如痴如醉的经历。他这样写自己在一处山顶的感受："
+        },
+        {
+          "original": "\"I was utterly alone with the sun and the earth. Lying down on the grass, I spoke in my soul to the earth, the sun, the air, and the distant sea, far beyond sight.... With all the intensity of feeling which exalted me, all the intense communion I held with the earth, the sun and sky, the stars hidden by the light, with the ocean,—in no manner can the thrilling depth of these feelings be written,—with these I prayed as if they were the keys of an instrument.... The great sun, burning with light, the strong earth,—dear earth,—the warm sky, the pure air, the thought of ocean, the inexpressible beauty of all filled me with a rapture, an ecstasy, an inflatus. With this inflatus, too, I prayed.... The prayer, this soul-emotion, was in itself, not for an object: it was a passion. I hid my face in the grass. I was wholly prostrated, I lost myself in the wrestle, I was rapt and carried away.... Had any shepherd accidentally seen me lying on the turf, he would only have thought I was resting a few minutes. I made no outward show. Who could have imagined the whirlwind of passion that was going on in me as I reclined there!\"[〔6〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_9)",
+          "zh": "“我独自与太阳和大地相处，全然无人与我同在。我躺在草地上，在灵魂中对大地、太阳、空气和远在视线之外的大海说话……怀着令我振奋的全部强烈感情，与大地、太阳与天空、被光芒遮住的星星、还有大海作如此强烈的交融——这种感情震撼人心的深度，无论如何也写不出来——我借着它们祈祷，仿佛它们是一件乐器的琴键……光芒灼灼的太阳，坚实而亲爱的大地，温暖的天空，洁净的空气，浮上心头的海洋，以及这一切无法言说的美，使我狂喜、陶醉、仿佛有神气灌入心中。我也怀着这股涌入的神气祈祷……那祈祷，那灵魂的激动，就是它自身，并不求取什么；它是一股激情。我把脸埋进草里。我全身伏倒，在那搏斗中忘了自己，不由自主地被带走，神驰心往……倘有牧羊人偶然看见我躺在草地上，他只会以为我在歇息片刻。我表面什么也没有显露。谁能想到我卧在那里时，体内正有一股激情的旋风！”[〔6〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_9)"
+        },
+        {
+          "original": "Surely, a worthless hour of life, when measured by the usual standards of commercial value. Yet in what other *kind* of value can the preciousness of any hour, made precious by any standard, consist, if it consist not in feelings of excited significance like these, engendered in some one, by what the hour contains?",
+          "zh": "按通常衡量商业价值的标准，这当然是生命中毫无价值的一小时。然而，不管用哪条标准来认定一小时是珍贵的，如果它的珍贵不就在于这一小时所包含的事物在某个人心里激起了如此强烈的意义感，那么，这珍贵还能属于哪一*类*价值呢？"
+        },
+        {
+          "original": "Yet so blind and dead does the clamor of our own practical interests make us to all other things, that it seems almost as if it were necessary to become worthless as a practical being, if one is to hope to attain to any breadth of insight into the impersonal world of worths as such, to have any perception of life's meaning on a large objective scale. Only your mystic, your dreamer, or your insolvent tramp or loafer, can afford so sympathetic an occupation, an occupation which will change the usual standards of human value in the twinkling of an eye, giving to foolishness a place ahead of power, and laying low in a minute the distinctions which it takes a hard-working conventional man a lifetime to build up. You may be a prophet, at this rate; but you cannot be a worldly success.",
+          "zh": "然而，我们自身实际利害的喧嚣，使我们对其他一切视而不见、毫无知觉。若想较为广泛地洞察那些不以个人利害为转移的价值本身，若想在宽广的客观尺度上领会些许人生的意义，一个人似乎非得先成为一个在实际事务中没有用处的人不可。只有神秘主义者、梦想家、身无分文的流浪汉或闲人，才有余裕从事这种设身处地的体察。这种体察转眼就会改变人们惯用的价值尺度，把痴愚列在权势之前，并在顷刻之间推倒一个勤奋守成的人花一辈子才立起的种种等级分别。这样下去，你或许会成为先知，却不可能成为世俗意义上的成功者。"
+        },
+        {
+          "original": "Note 6:  *Op. cit.*, Boston, Roberts, 1883, pp. 5, 6.",
+          "zh": "注 6：同前引书，波士顿：罗伯茨，1883 年，第 5、6 页。"
+        },
+        {
+          "original": "Walt Whitman, for instance, is accounted by many of us a contemporary prophet. He abolishes the usual human distinctions, brings all conventionalisms into solution, and loves and celebrates hardly any human attributes save those elementary ones common to all members of the race. For this he becomes a sort of ideal tramp, a rider on omnibus-tops and ferry-boats, and, considered either practically or academically, a worthless, unproductive being. His verses are but ejaculations—things mostly without subject or verb, a succession of interjections on an immense scale. He felt the human crowd as rapturously as Wordsworth felt the mountains, felt it as an overpoweringly significant presence, simply to absorb one's mind in which should be business sufficient and worthy to fill the days of a serious man. As he crosses Brooklyn ferry, this is what he feels:—",
+          "zh": "比如，我们许多人把沃尔特·惠特曼视为当代的先知。他摒弃人与人之间惯见的种种区分，消解一切因袭的规矩；除了人人共有的那些基本特质，他几乎不爱也不歌颂其他任何人的特质。为此，他成了某种理想的流浪汉，坐公共马车的车顶，乘渡船，无论从实用还是从学术的眼光看，都是个没用、没有产出的人。他的诗句不过是脱口而出的感叹，多半没有主语或动词，是一连串规模惊人的感叹词。人群令他陶醉，正如群山令华兹华斯陶醉。他感到它的存在意义重大，几乎令人不胜承受；单是全神贯注于此，就足够作为一个正经人终日从事、也值得从事的工作。渡过布鲁克林渡口时，他的感受是这样的："
+        },
+        {
+          "original": "> Flood-tide below me! I watch you, face to face;  \n> Clouds of the west! sun there half an hour high! I see  \n> you also face to face.  \n> Crowds of men and women attired in the usual costumes!  \n> how curious you are to me!  \n> On the ferry-boats, the hundreds and hundreds that cross,  \n> returning home, are more curious to me than you suppose;  \n> And you that shall cross from shore to shore years hence,  \n> are more to me, and more in my meditations, than you  \n> might suppose.  \n> Others will enter the gates of the ferry, and cross from  \n> shore to shore;  \n> Others will watch the run of the flood-tide;  \n> Others will see the shipping of Manhattan north and west,  \n> and the heights of Brooklyn to the south and east;  \n> Others will see the islands large and small;  \n> Fifty years hence, others will see them as they cross, the  \n> sun half an hour high.  \n> A hundred years hence, or ever so many hundred years  \n> hence, others will see them,  \n> Will enjoy the sunset, the pouring in of the flood-tide, the  \n> falling back to the sea of the ebb-tide.  \n> It avails not, neither time or place—distance avails not.  \n> Just as you feel when you look on the river and sky, so I  \n> felt;  \n> Just as any of you is one of a living crowd, I was one of a  \n> crowd;  \n> Just as you are refresh'd by the gladness of the river and  \n> the bright flow, I was refresh'd;  \n> Just as you stand and lean on the rail, yet hurry with the  \n> swift current, I stood, yet was hurried;  \n> Just as you look on the numberless masts of ships, and the  \n> thick-stemmed pipes of steamboats, I looked.  \n> I too many and many a time cross'd the river, the sun half  \n> an hour high;  \n> I watched the Twelfth-month sea-gulls—I saw them high in  \n> the air, with motionless wings, oscillating their bodies,  \n> I saw how the glistening yellow lit up parts of their bodies,  \n> and left the rest in strong shadow,  \n> I saw the slow-wheeling circles, and the gradual edging  \n> toward the south.  \n> Saw the white sails of schooners and sloops, saw the ships  \n> at anchor,  \n> The sailors at work in the rigging, or out astride the spars;  \n> The scallop-edged waves in the twilight, the ladled cups,  \n> the frolicsome crests and glistening;  \n> The stretch afar growing dimmer and dimmer, the gray  \n> walls of the granite store-houses by the docks;  \n> On the neighboring shores, the fires from the foundry chimneys  \n> burning high ... into the night,  \n> Casting their flicker of black ... into the clefts of streets.  \n> These, and all else, were to me the same as they are to you.[〔7〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_10)",
+          "zh": "> 我脚下的涨潮啊！我和你面对面，注视着你；  \n> 西边的云啊！还有再过半小时才落下的太阳啊！  \n> 我也面对面看见你们。  \n> 穿着平常衣服的男男女女啊！  \n> 你们在我眼里多么奇妙！  \n> 渡船上那成百上千渡河回家的人，  \n> 你们在我眼里比自己想象的更奇妙；  \n> 而多年之后将从此岸渡到彼岸的你们，  \n> 你们对我的意义、在我思绪中所占的位置，  \n> 也比你们想象的更大。  \n> 别人会走进渡口的门，从此岸渡向彼岸；  \n> 别人会看那涨潮奔涌；  \n> 别人会看曼哈顿北面和西面的船只，  \n> 也会看布鲁克林南面和东面的高地；  \n> 别人会看见大大小小的岛屿；  \n> 五十年后，别人渡河时也会看到它们，  \n> 那时太阳还要半小时才落下。  \n> 一百年后，或者再过许许多多个百年，  \n> 别人也会看到它们，  \n> 会欣赏日落、涨潮涌来，  \n> 欣赏退潮流归大海。  \n> 都不碍事，时间也好，地方也好，距离不碍事。  \n> 你们看着河流和天空时怎样感受，  \n> 我也怎样感受；  \n> 你们每个人都是活生生的人群中的一员，  \n> 我也是人群中的一员；  \n> 河流的欢快和明亮的水势怎样使你们神清气爽，  \n> 也怎样使我神清气爽；  \n> 你们站着倚住栏杆，却随急流匆匆前行，  \n> 我也站着，也被匆匆带向前去；  \n> 你们望着无数船桅和汽船粗粗的烟囱，  \n> 我也曾这样望着。  \n> 我也渡过这条河，一次又一次，  \n> 那时太阳还要半小时才落下；  \n> 我看着十二月的海鸥，看见它们飞在高空，  \n> 翅膀不动，身子轻轻摇摆；  \n> 我看那闪亮的黄光照亮它们身体的一部分，  \n> 其余部分却留在浓重的阴影里；  \n> 我看它们缓缓盘旋，  \n> 一点点往南移去。  \n> 看见双桅纵帆船和单桅帆船的白帆，看见抛锚的船只，  \n> 看见水手在索具间忙碌，或跨坐在伸出的帆桁上；  \n> 看见暮色中扇贝边似的波浪，勺子舀过般的水洼，  \n> 看见嬉闹般跃动、闪亮的浪尖；  \n> 看见远方越来越暗，看见码头边花岗岩仓库的灰墙；  \n> 看见邻近岸上铸造厂烟囱冒出的火焰，  \n> 高高地烧入……夜色，  \n> 把闪动的黑影投进……街道的缝隙。  \n> 这些，连同其余一切，对我就像对你们一样。[〔7〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_10)"
+        },
+        {
+          "original": "And so on, through the rest of a divinely beautiful poem. And, if you wish to see what this hoary loafer considered the most worthy way of profiting by life's heaven-sent opportunities, read the delicious volume of his letters to a young car-conductor who had become his friend:—",
+          "zh": "这首美得有如神作的诗，以下便这样写下去。若想知道这白头闲汉认为什么做法最不辜负上天赐给人生的机会，就去读他给一位已成为朋友的年轻车掌写的那本妙趣横生的书信集吧："
+        },
+        {
+          "original": "Note 7:  'Crossing Brooklyn Ferry' (abridged).",
+          "zh": "注 7：《过布鲁克林渡口》（节录）。"
+        },
+        {
+          "original": "\"NEW YORK, Oct. 9, 1868.",
+          "zh": "“纽约，1868 年 10 月 9 日。"
+        },
+        {
+          "original": "\"*Dear Pete*,—It is splendid here this forenoon—bright and cool. I was out early taking a short walk by the river only two squares from where I live.... Shall I tell you about [my life] just to fill up? I generally spend the forenoon in my room writing, etc., then take a bath fix up and go out about twelve and loafe somewhere or call on someone down town or on business, or perhaps if it is very pleasant and I feel like it ride a trip with some driver friend on Broadway from 23rd Street to Bowling Green, three miles each way. (Every day I find I have plenty to do, every hour is occupied with something.) You know it is a never ending amusement and study and recreation for me to ride a couple of hours on a pleasant afternoon on a Broadway stage in this way. You see everything as you pass, a sort of living, endless panorama—shops and splendid buildings and great windows: on the broad sidewalks crowds of women richly dressed continually passing, altogether different, superior in style and looks from any to be seen anywhere else—in fact a perfect stream of people—men too dressed in high style, and plenty of foreigners—and then in the streets the thick crowd of carriages, stages, carts, hotel and private coaches, and in fact all sorts of vehicles and many first class teams, mile after mile, and the splendor of such a great street and so many tall, ornamental, noble buildings many of them of white marble, and the gayety and motion on every side: you will not wonder how much attraction all this is on a fine day, to a great loafer like me, who enjoys so much seeing the busy world move by him, and exhibiting itself for his amusement, while he takes it easy and just looks on and observes.\"[〔8〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_11)",
+          "zh": "“*亲爱的皮特*：今天上午这里好极了，晴朗又凉爽。我一早出门，沿着离我住处只有两个街区的河边走了一小段……要不要说说［我的生活］，好把信写得长一点？我通常上午在自己的房间里写东西等等，然后洗个澡，收拾一下，十二点左右出门，找个地方闲逛，或到市区访人、办事；天气特别好而我又有兴致时，也许就和哪位当车夫的朋友沿百老汇大街坐上一趟公共马车，从二十三街到鲍灵格林，单程三英里。（我发现自己天天都有不少事情可做，每个钟头都被什么占着。）你知道，挑个宜人的下午这样坐上两小时百老汇的公共马车，对我来说是无穷无尽的消遣，也是观察学习和休息。一路什么都看得见，像一幅活生生、没有尽头的全景画：商店、气派的楼房、硕大的橱窗。宽阔的人行道上，衣着华丽的妇女络绎不绝，跟别处能见到的全然不同，风度与容貌都更出众；简直就是一股人潮。男士也穿得时髦，外国人也不少。街上是密密匝匝的马车、公共马车、货车、旅店用车和私人马车，实在是各种车都有，还有许多一流的驾车马匹，一英里接着一英里。那样一条宏伟的街道，那许多高大、华美、庄严的建筑，其中不少还是白大理石造的，四下都是欢快和动静。你就不会奇怪，在一个好天气里，这一切对我这样的头号闲汉有多大的吸引力了。我太喜欢看忙忙碌碌的世界从我身边经过，把自己展示出来供我消遣，而我只管悠哉悠哉地在一旁观看、观察。”[〔8〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_11)"
+        },
+        {
+          "original": "Note 8:  Calamus, Boston, 1897, pp. 41, 42.",
+          "zh": "注 8：《菖蒲》（Calamus），波士顿，1897 年，第 41、42 页。"
+        },
+        {
+          "original": "Truly a futile way of passing the time, some of you may say, and not altogether creditable to a grown-up man. And yet, from the deepest point of view, who knows the more of truth, and who knows the less,—Whitman on his omnibus-top, full of the inner joy with which the spectacle inspires him, or you, full of the disdain which the futility of his occupation excites?",
+          "zh": "你们中也许有人会说，这真是白白消磨时间，也不是一个成年人做来多么光彩的事。然而，从最深处来看，谁对真实知道得更多，谁又知道得更少呢？是坐在公共马车车顶、满怀眼前景象激起的内在欢喜的惠特曼，还是满心鄙夷、只因为他干的事看起来毫无用处的你？"
+        },
+        {
+          "original": "When your ordinary Brooklynite or New Yorker, leading a life replete with too much luxury, or tired and careworn about his personal affairs, crosses the ferry or goes up Broadway, *his* fancy does not thus 'soar away into the colors of the sunset' as did Whitman's, nor does he inwardly realize at all the indisputable fact that this world never did anywhere or at any time contain more of essential divinity, or of eternal meaning, than is embodied in the fields of vision over which his eyes so carelessly pass. There is life; and there, a step away, is death. There is the only kind of beauty there ever was. There is the old human struggle and its fruits together. There is the text and the sermon, the real and the ideal in one. But to the jaded and unquickened eye it is all dead and common, pure vulgarism, flatness, and disgust. \"Hech! it is a sad sight!\" says Carlyle, walking at night with some one who appeals to him to note the splendor of the stars. And that very repetition of the scene to new generations of men in *secula seculorum*, that eternal recurrence of the common order, which so fills a Whitman with mystic satisfaction, is to a Schopenhauer, with the emotional anæsthesia, the feeling of 'awful inner emptiness' from out of which he views it all, the chief ingredient of the tedium it instils. What is life on the largest scale, he asks, but the same recurrent inanities, the same dog barking, the same fly buzzing, forevermore? Yet of the kind of fibre of which such inanities consist is the material woven of all the excitements, joys, and meanings that ever were, or ever shall be, in this world.",
+          "zh": "普通的布鲁克林人或纽约人，不是生活奢华过头，就是为自己的私事累得烦恼忧心；当他们乘渡船或沿着百老汇大街走，*他们的*想象不会像惠特曼的那样“飞入落日的色彩里”。他们也丝毫不曾在内心领会这个无可争辩的事实：无论何时何地，这世上从未有过比他们眼光漫不经心扫过的景象更多的神圣实质或永恒意义。生命在那里；仅一步之遥，死亡也在那里。古往今来唯一那种美在那里。由来已久的人类奋斗和它的果实一道在那里。经文与布道都在那里，现实与理想合而为一。但在疲倦、尚未醒觉的眼里，一切都是死气沉沉、平平常常的，不过是俗气、乏味和惹人厌烦。卡莱尔与人夜间散步，有人请他留意群星的壮丽，他却说：“唉！看着真叫人伤心！”一代又一代人*世世代代*地见到同样的景象，寻常秩序永远重现，这叫惠特曼一般的人有了近乎神秘的满足；在叔本华那里，他从感情的麻木、从“内心可怕的空虚”中看这一切，这种重复恰是它使人厌倦的主要原因。他问，把人生放到最大的尺度来看，它不就是同样的无聊事反反复复、同样的狗叫、同样的苍蝇嗡鸣，永无休止吗？然而，世上曾经有过或将来会有的一切激动、欢欣和意义，正是用组成这些无聊事的那一类纤维织就的。"
+        },
+        {
+          "original": "To be rapt with satisfied attention, like Whitman, to the mere spectacle of the world's presence, is one way, and the most fundamental way, of confessing one's sense of its unfathomable significance and importance. But how can one attain to the feeling of the vital significance of an experience, if one have it not to begin with? There is no receipt which one can follow. Being a secret and a mystery, it often comes in mysteriously unexpected ways. It blossoms sometimes from out of the very grave wherein we imagined that our happiness was buried. Benvenuto Cellini, after a life all in the outer sunshine, made of adventures and artistic excitements, suddenly finds himself cast into a dungeon in the Castle of San Angelo. The place is horrible. Rats and wet and mould possess it. His leg is broken and his teeth fall out, apparently with scurvy. But his thoughts turn to God as they have never turned before. He gets a Bible, which he reads during the one hour in the twenty-four in which a wandering ray of daylight penetrates his cavern. He has religious visions. He sings psalms to himself, and composes hymns. And thinking, on the last day of July, of the festivities customary on the morrow in Rome, he says to himself: \"All these past years I celebrated this holiday with the vanities of the world: from this year henceforward I will do it with the divinity of God. And then I said to myself, 'Oh, how much more happy I am for this present life of mine than for all those things remembered!'\"[〔9〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_12)",
+          "zh": "像惠特曼那样，单是世界呈现在眼前的景象，就让人心满意足、凝神忘我，这是承认它的意义和重要性深不可测的一种方式，也是最根本的一种方式。但一个人起初若没有这种感受，又怎样才能感到一段经历对生命的重要意义呢？没有什么方子可以照着做。它是秘密，是谜，常以神秘而意想不到的方式到来。有时，它偏偏从我们以为埋葬了幸福的坟墓里开出花来。本韦努托·切利尼原先一直活在外界的阳光下，生活里满是冒险和艺术带来的兴奋，却突然发现自己已被投入圣安杰洛堡的地牢。那里可怕极了，老鼠横行，到处潮湿发霉。他摔断了腿，牙齿也掉了，显然是得了坏血病。可他的思想转向上帝，像从前从未有过的那样。他得到一本《圣经》；一天二十四小时里，只有一小时有一线游移的日光射进洞窟，他就趁那一小时读。他见到宗教的异象，独自唱起诗篇，又作赞美诗。七月的最后一天，他想到罗马惯例中次日举行的庆典，对自己说：“过去那些年，这个节日我总是以尘世的虚荣来庆祝；从今年起，我要在上帝的神圣中庆祝。”他又对自己说：“啊，比起记忆中那一切，我现在这样生活，幸福得多！”[〔9〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_12)"
+        },
+        {
+          "original": "Note 9:  Vita, lib. 2, chap. iv.",
+          "zh": "注 9：《自传》（Vita），第二卷第四章。"
+        },
+        {
+          "original": "But the great understander of these mysterious ebbs and flows is Tolstoï. They throb all through his novels. In his 'War and Peace,' the hero, Peter, is supposed to be the richest man in the Russian empire. During the French invasion he is taken prisoner, and dragged through much of the retreat. Cold, vermin, hunger, and every form of misery assail him, the result being a revelation to him of the real scale of life's values. \"Here only, and for the first time, he appreciated, because he was deprived of it, the happiness of eating when he was hungry, of drinking when he was thirsty, of sleeping when he was sleepy, and of talking when he felt the desire to exchange some words.... Later in life he always recurred with joy to this month of captivity, and never failed to speak with enthusiasm of the powerful and ineffaceable sensations, and especially of the moral calm which he had experienced at this epoch. When at daybreak, on the morrow of his imprisonment, he saw [I abridge here Tolstoï's description] the mountains with their wooded slopes disappearing in the grayish mist; when he felt the cool breeze caress him; when he saw the light drive away the vapors, and the sun rise majestically behind the clouds and cupolas, and the crosses, the dew, the distance, the river, sparkle in the splendid, cheerful rays,—his heart overflowed with emotion. This emotion kept continually with him, and increased a hundred-fold as the difficulties of his situation grew graver.... He learnt that man is meant for happiness, and that this happiness is in him, in the satisfaction of the daily needs of existence, and that unhappiness is the fatal result, not of our need, but of our abundance.... When calm reigned in the camp, and the embers paled, and little by little went out, the full moon had reached the zenith. The woods and the fields roundabout lay clearly visible; and, beyond the inundation of light which filled them, the view plunged into the limitless horizon. Then Peter cast his eyes upon the firmament, filled at that hour with myriads of stars. 'All that is mine,' he thought. 'All that is in me, is me! And that is what they think they have taken prisoner! That is what they have shut up in a cabin!' So he smiled, and turned in to sleep among his comrades.\"[〔10〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_13)",
+          "zh": "不过，最懂得这些神秘的起落的人是托尔斯泰。它们在他的小说各处跳动。在《战争与和平》里，主人公彼得被视为俄罗斯帝国最富有的人。法军入侵时，他被俘虏，法军撤退时他被押着走了很长一段路。寒冷、虱虫、饥饿和种种苦楚向他袭来，结果反倒让他看清了衡量人生价值的真正尺度。“仅仅在这里，也是平生第一次，他因为被剥夺，才懂得饿时进食、渴时喝水、困时睡觉，以及想与人说上几句话时能开口交谈，是多么幸福……后来他总是高兴地回想起被俘的这一个月，每每热切地说到那时强烈而难忘的感受，特别是内心所得的平静。被囚后第二天，天刚破晓，他看见［这里我将托尔斯泰的描写节略］林木覆盖的山坡隐入灰色的薄雾；他感到凉风轻抚；他看见光驱散雾气，太阳在云朵和圆顶后庄严升起，十字架、露水、远方和河流都在灿烂明快的光中闪耀，当时他的心里溢满了感动。这份感动一直伴着他；处境越是艰困，它反而增强了百倍……他明白了：人本是为了幸福而生，这幸福就在他自身，就在日常生活需要的满足之中；让人不幸的并不是匮乏，恰恰是丰裕……营地归于安静，余烬黯淡下来，一点点熄灭，满月已升到了中天。周围的树林和田野清晰可见；视线越过铺满其间的光潮，一直伸向无边的天际。这时彼得抬眼望着苍穹，满天繁星不计其数。‘这一切都是我的，’他想。‘我内心的这一切，就是我！他们还以为俘虏了这个我！他们以为把这个我关进了木屋！’于是他微微一笑，回到同伴中间，躺下睡了。”[〔10〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_13)"
+        },
+        {
+          "original": "Note 10:  La Guerre et la Paix, Paris, 1884, vol. iii. pp. 268, 275, 316.",
+          "zh": "注 10：法译本《战争与和平》（La Guerre et la Paix），巴黎，1884 年，第 3 卷，第 268、275、316 页。"
+        },
+        {
+          "original": "The occasion and the experience, then, are nothing. It all depends on the capacity of the soul to be grasped, to have its life-currents absorbed by what is given. \"Crossing a bare common,\" says Emerson, \"in snow puddles, at twilight, under a clouded sky, without having in my thoughts any occurrence of special good fortune, I have enjoyed a perfect exhilaration. I am glad to the brink of fear.\"",
+          "zh": "这样看来，场合和经历本身并不重要。一切都取决于心灵能不能被眼前的事物攫住，让生命的流动全然汇入其中。爱默生说：“黄昏时，在阴云密布的天空下，我踏过融雪积成的水洼，穿过一片光秃秃的公地；心里并没想着什么特别幸运的事，却感到无比振奋。我欣喜得几乎要害怕了。”"
+        },
+        {
+          "original": "Life is always worth living, if one have such responsive sensibilities. But we of the highly educated classes (so called) have most of us got far, far away from Nature. We are trained to seek the choice, the rare, the exquisite exclusively, and to overlook the common. We are stuffed with abstract conceptions, and glib with verbalities and verbosities; and in the culture of these higher functions the peculiar sources of joy connected with our simpler functions often dry up, and we grow stone-blind and insensible to life's more elementary and general goods and joys.",
+          "zh": "只要有这样易受感动的心灵，生活就总是值得过的。然而，我们这些所谓受过高等教育的人，大多早已离自然很远、很远了。我们受的训练是只寻求上品、珍奇与精妙，却对寻常事物视而不见。我们脑子里塞满抽象概念，满口辞藻，滔滔不绝；在培养这些较高等的机能时，与较简单的机能相伴的特有乐趣却往往干涸，于是面对生活中更基本、更普遍的好处与乐趣，我们既看不见，也感受不到。"
+        },
+        {
+          "original": "The remedy under such conditions is to descend to a more profound and primitive level. To be imprisoned or shipwrecked or forced into the army would permanently show the good of life to many an over-educated pessimist. Living in the open air and on the ground, the lop-sided beam of the balance slowly rises to the level line; and the over-sensibilities and insensibilities even themselves out. The good of all the artificial schemes and fevers fades and pales; and that of seeing, smelling, tasting, sleeping, and daring and doing with one's body, grows and grows. The savages and children of nature, to whom we deem ourselves so much superior, certainly are alive where we are often dead, along these lines; and, could they write as glibly as we do, they would read us impressive lectures on our impatience for improvement and on our blindness to the fundamental static goods of life. \"Ah! my brother,\" said a chieftain to his white guest, \"thou wilt never know the happiness of both thinking of nothing and doing nothing. This, next to sleep, is the most enchanting of all things. Thus we were before our birth, and thus we shall be after death. Thy people,... when they have finished reaping one field, they begin to plough another; and, if the day were not enough, I have seen them plough by moonlight. What is their life to ours,—the life that is as naught to them? Blind that they are, they lose it all! But we live in the present.\"[〔11〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_14)",
+          "zh": "在这种情形下，补救之道是降到一个更深、更原初的层次。坐牢、遭遇海难，或被迫入伍，都可能让不少受教育过度的悲观主义者从此认清生活的好处。露天而居，以地为席，原先歪斜的秤杆便慢慢回到水平；过敏和迟钝也逐渐趋于平衡。种种人为筹划与狂热的吸引力渐渐褪去；能看、能闻、能尝、能睡，能凭身体去冒险、去做事，这些好处却越来越鲜明。那些被我们称为“野蛮人”和“自然之子”、自以为远胜于他们的人，在这些方面往往活得鲜明，我们却常常犹如死了一般。要是他们也能像我们这样流利地写作，准会给我们上一堂令人难忘的课，讲讲我们怎样急于改进，又怎样看不见生活中那些根本而恒常的好处。“啊，我的兄弟，”一位酋长对白人客人说，“你永远不会知道，什么也不想、什么也不做，有多幸福。除了睡觉，这是世上最迷人的事。我们出生前就是这样，死后也将如此。你们的人……刚收完一块地，就动手耕另一块地；要是白天不够，我还见过他们借着月光耕地。跟我们的生活比，他们那种自己都不当回事的生活，又算得了什么？他们看不见，便把它全丢了！我们却活在当下。”[〔11〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_14)"
+        },
+        {
+          "original": "Note 11:  Quoted by Lotze, Microcosmus, English translation, vol. ii. p. 240.",
+          "zh": "注 11：转引自洛采《小宇宙》（*Microcosmus*）英译本，第 2 卷，第 240 页。"
+        },
+        {
+          "original": "The intense interest that life can assume when brought down to the non-thinking level, the level of pure sensorial perception, has been beautifully described by a man who *can* write,—Mr. W.H. Hudson, in his volume, \"Idle Days in Patagonia.\"",
+          "zh": "当生活降到无思虑的层次，也就是纯粹的感官知觉层次时，它会变得何等引人入胜！一位真正*会*写文章的人，W. H. 赫德森先生，在他的《巴塔哥尼亚闲居记》（*Idle Days in Patagonia*）一书里把这写得极美。"
+        },
+        {
+          "original": "\"I spent the greater part of one winter,\" says this admirable author, \"at a point on the Rio Negro, seventy or eighty miles from the sea.",
+          "zh": "“有一年冬天，我大半时间都住在内格罗河边一处地方，离海七八十英里。”这位了不起的作者写道。"
+        },
+        {
+          "original": "...\"It was my custom to go out every morning on horseback with my gun, and, followed by one dog, to ride away from the valley; and no sooner would I climb the terrace, and plunge into the gray, universal thicket, than I would find myself as completely alone as if five hundred instead of only five miles separated me from the valley and river. So wild and solitary and remote seemed that gray waste, stretching away into infinitude, a waste untrodden by man, and where the wild animals are so few that they have made no discoverable path in the wilderness of thorns.... Not once nor twice nor thrice, but day after day I returned to this solitude, going to it in the morning as if to attend a festival, and leaving it only when hunger and thirst and the westering sun compelled me. And yet I had no object in going,—no motive which could be put into words; for, although I carried a gun, there was nothing to shoot,—the shooting was all left behind in the valley.... Sometimes I would pass a whole day without seeing one mammal, and perhaps not more than a dozen birds of any size. The weather at that time was cheerless, generally with a gray film of cloud spread over the sky, and a bleak wind, often cold enough to make my bridle-hand quite numb.... At a slow pace, which would have seemed intolerable under other circumstances, I would ride about for hours together at a stretch. On arriving at a hill, I would slowly ride to its summit, and stand there to survey the prospect. On every side it stretched away in great undulations, wild and irregular. How gray it all was! Hardly less so near at hand than on the haze-wrapped horizon where the hills were dim and the outline obscured by distance. Descending from my outlook, I would take up my aimless wanderings again, and visit other elevations to gaze on the same landscape from another point; and so on for hours. And at noon I would dismount, and sit or lie on my folded poncho for an hour or longer. One day in these rambles I discovered a small grove composed of twenty or thirty trees, growing at a convenient distance apart, that had evidently been resorted to by a herd of deer or other wild animals. This grove was on a hill differing in shape from other hills in its neighborhood; and, after a time, I made a point of finding and using it as a resting-place every day at noon. I did not ask myself why I made choice of that one spot, sometimes going out of my way to sit there, instead of sitting down under any one of the millions of trees and bushes on any other hillside. I thought nothing about it, but acted unconsciously. Only afterward it seemed to me that, after having rested there once, each time I wished to rest again, the wish came associated with the image of that particular clump of trees, with polished stems and clean bed of sand beneath; and in a short time I formed a habit of returning, animal like, to repose at that same spot.",
+          "zh": "……“我惯常每天清晨带枪骑马出门，一条狗跟在后头，一路骑出河谷。刚登上阶地，一头扎进无边的灰色灌丛，我就已孤身一人，仿佛将我与河谷、河流隔开的不是五英里，而是五百英里。那片灰色荒地遥遥延伸，无穷无尽，显得何等荒野、寂寥、遥远！那里无人涉足，野兽也少得很，在那片荆棘里找不到一条它们走出来的小径……不是一回、两回或三回，而是日复一日，我都回到这一片寂静之地；清早去，仿佛去赴一个节庆，直到饥渴与西沉的太阳催促，我才离开。然而，我去并没有什么目的，也没有什么可以说得出口的动机；枪虽带着，却没东西可打，可以打猎的地方全留在身后的河谷里了……有时一整天也见不到一只哺乳动物，鸟无论大小，恐怕也总共不过十几只。那时天气阴郁，天上往往蒙着一层灰云，吹着凛冽的风，常冷得我握缰的手全然麻木……我会以很慢的速度一连骑上几个小时，换了别的情形，这种慢法一定叫人受不了。遇到一座山丘，我便慢慢骑到顶上，停在那里眺望。四面都是大片起伏，一直伸向远方，既荒莽又参差。全是灰色！近处跟烟霭笼罩的天际几乎一般灰；远处山丘暗淡，轮廓也因距离而模糊。从眺望处下来，我便继续漫无目的地游荡，再到别的高处去，从另一处看同一片风景；就这样一连几个钟头。到了中午，我便下马，在折好的斗篷上坐下或躺下，一待就是一个钟头，甚至更久。有一天这样漫游时，我发现一小片树林，由二三十棵树组成，间距恰好，看得出常有鹿群或别的野兽来这里。这片树林所在的山丘与附近诸丘形状不同；过了一阵子，我每天中午总会特意找到它，拿它作歇脚处。我并没问自己，为什么偏挑这一处，有时还特地绕道到这里坐下，而不随便在别的山坡上，从数不清的树木和灌丛里找一棵坐到下面。我没想过这事，只是不知不觉地这样做了。只是后来我才觉得，在那里歇过一次之后，每当我再想休息，心中便随之浮现那一簇树的样子：光亮的树干，底下是干净的沙地。没多久，我就像动物一样，养成了回到同一处歇息的习惯。"
+        },
+        {
+          "original": "\"It was, perhaps, a mistake to say that I would sit down and rest, since I was never tired; and yet, without being tired, that noon-day pause, during which I sat for an hour without moving, was strangely grateful. All day there would be no sound, not even the rustling of a leaf. One day, while *listening* to the silence, it occurred to my mind to wonder what the effect would be if I were to shout aloud. This seemed at the time a horrible suggestion, which almost made me shudder. But during those solitary days it was a rare thing for any thought to cross my mind. In the state of mind I was in, thought had become impossible. My state was one of *suspense* and *watchfulness*; yet I had no expectation of meeting an adventure, and felt as free from apprehension as I feel now while sitting in a room in London. The state seemed familiar rather than strange, and accompanied by a strong feeling of elation; and I did not know that something had come between me and my intellect until I returned to my former self,—to thinking, and the old insipid existence [again].",
+          "zh": "“说我坐下休息，或许不太对，因为我从来不累；可虽不累，那正午一动不动地坐一个钟头，竟让人有种说不出的舒畅。一整天都听不见一声响，连树叶的沙沙声也没有。有一天，我在*倾听*静默，忽然想到：如果我大喊一声，会怎样？那时这个念头显得可怕，几乎令我打颤。但在那些独处的日子里，我脑中极少闪过任何念头。处在那样的心境里，思考已不可能。我的状态是*悬而未发*与*凝神警觉*；可是我不期待遇上什么奇事，也毫无忧惧，就像此刻坐在伦敦一间屋子里一样。那状态与其说陌生，倒不如说熟悉，而且伴随着强烈的欣快。我并不知道自己和理智之间隔了一层，直到我回到从前的自己，回到思考，［再次］回到那乏味的旧日生活。"
+        },
+        {
+          "original": "\"I had undoubtedly *gone back*; and that state of intense watchfulness or alertness, rather, with suspension of the higher intellectual faculties, represented the mental state of the pure savage. He thinks little, reasons little, having a surer guide in his [mere sensory perceptions]. He is in perfect harmony with nature, and is nearly on a level, mentally, with the wild animals he preys on, and which in their turn sometimes prey on him.\"[〔12〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_15)",
+          "zh": "“我无疑是*退回去了*；那种高度凝神，或更确切地说高度警觉、同时搁置较高等智力机能的状态，正是所谓纯然‘野蛮人’的心智状态。他很少思考，也很少推理，因为他有一种更可靠的指引，即他的［纯粹感官知觉］。他与自然完全相谐；在心智上，他与自己捕猎的野兽几乎处在同一层次，而那些野兽有时也反过来捕猎他。”[〔12〕](https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#Footnote_A_15)"
+        },
+        {
+          "original": "Note 12:  *Op. cit.*, pp. 210-222 (abridged).",
+          "zh": "注 12：同上引书，第 210–222 页（节引）。"
+        },
+        {
+          "original": "For the spectator, such hours as Mr. Hudson writes of form a mere tale of emptiness, in which nothing happens, nothing is gained, and there is nothing to describe. They are meaningless and vacant tracts of time. To him who feels their inner secret, they tingle with an importance that unutterably vouches for itself. I am sorry for the boy or girl, or man or woman, who has never been touched by the spell of this mysterious sensorial life, with its irrationality, if so you like to call it, but its vigilance and its supreme felicity. The holidays of life are its most vitally significant portions, because they are, or at least should be, covered with just this kind of magically irresponsible spell.",
+          "zh": "在旁观者看来，赫德森先生所写的那些时光不过是一则空空如也的故事：什么也没有发生，什么也没得到，也没有东西可描述。那是毫无意义、空空荡荡的一段段时间。可对体会到其中秘密的人，它们却充盈着一种重要性，那分量不言而自明。我替那些无论男女老幼、从未被这种神秘的感官生活所吸引的人感到惋惜。你尽可称它非理性，它却那么警觉，又有至高的幸福。人生的休假时光是生命中最具切身意义的部分，因为这样的时光总是，或者至少本应，被一种奇妙的、不必负担责任的魔力所笼罩。"
+        },
+        {
+          "original": "And now what is the result of all these considerations and quotations? It is negative in one sense, but positive in another. It absolutely forbids us to be forward in pronouncing on the meaninglessness of forms of existence other than our own; and it commands us to tolerate, respect, and indulge those whom we see harmlessly interested and happy in their own ways, however unintelligible these may be to us. Hands off: neither the whole of truth nor the whole of good is revealed to any single observer, although each observer gains a partial superiority of insight from the peculiar position in which he stands. Even prisons and sick-rooms have their special revelations. It is enough to ask of each of us that he should be faithful to his own opportunities and make the most of his own blessings, without presuming to regulate the rest of the vast field.",
+          "zh": "那么，这番思考和引述得出了什么结果呢？从一方面看，它是否定的；从另一方面看，它是肯定的。它绝不容我们轻率地断言，与自己不同的生活方式毫无意义；同时它要求我们，对于那些照自己的方式无害地投入并快乐着的人，要宽容、尊重，任其自得，不论他们的乐趣在我们看来多么难懂。不要插手：没有哪个观察者能够见到真理的全貌或善的全貌，不过每个观察者都能因自己所处的独特位置，在某一部分看得比别人更透彻。即使牢房与病室也有其独特的启示。对我们每个人，有这样的要求便够了：不辜负自己的机会，尽享自己所得的福分，而不要擅自去规管那片广大天地的其余部分。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "affordance-conventions-and-design",
+    "title": "《可供性、惯例与设计》：按钮看起来能点，不等于用户知道点了会怎样",
+    "original": "Affordance, Conventions, and Design",
+    "date": "2026-12-20T12:00:00+08:00",
+    "byline": "唐·诺曼（Don Norman）｜《Interactions》，1999；作者网站重刊｜约 12–15 分钟",
+    "links": [
+      {
+        "label": "读作者原文",
+        "url": "https://jnd.org/affordance-conventions-and-design-part-2/"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "认知",
+      "产品管理"
+    ],
+    "summary": "诺曼区分三件事：系统实际允许什么动作，用户觉得自己能做什么，以及用户从惯例中学会怎样做。浏览器的手形光标是一种习得的提示，不是点击能力本身。界面只显示四个对象、任务却明确需要第五个时，人还可以靠逻辑推断有更多内容可找。设计不能只给控件加上可点击的外观，还要提供一致的概念模型和反馈。",
+    "caveat": "作者主张观察真实操作，但少量观察不能代表不同设备、文化背景和输入方式。能发现入口，也不保证能预判结果。",
+    "application": "给新用户一个选择对象并复制的任务，分别记录他在哪里找入口、点击前预期什么、完成后如何确认。"
+  },
+  {
+    "slug": "putting-students-on-the-path-to-learning",
+    "title": "《让学生走上学习之路》：不会的时候看范例，会了以后撤提示",
+    "original": "Putting Students on the Path to Learning: The Case for Fully Guided Instruction",
+    "date": "2026-12-20T14:00:00+08:00",
+    "byline": "Richard E. Clark、Paul A. Kirschner、John Sweller｜《American Educator》，2012 年春｜约 22–26 分钟",
+    "links": [
+      {
+        "label": "读期刊原文 PDF",
+        "url": "https://www.aft.org/sites/default/files/Clark.pdf"
+      }
+    ],
+    "topics": [
+      "教育",
+      "认知",
+      "学习方法"
+    ],
+    "summary": "没学过某种代数推导的学生如果直接解题，就得同时记住已知条件、探索下一步和追踪进度。作者综述的范例研究认为，这种搜索会占用本可用来理解解法的工作记忆。对新手，清楚示范再独立应用往往更有利；随着已有知识增加，原本需要的提示可能变得冗余，因而应逐步撤掉。",
+    "caveat": "文章针对缺少指导的探索；设有示范、提示和反馈的项目式学习不能一概归入此类。该综述也不是对所有年龄和任务的统一处方。",
+    "application": "用一题完整范例、一题留空部分步骤和隔天一道新题，分别检验能否看懂、独立回忆和迁移。"
+  },
+  {
+    "slug": "the-limits-of-arbitrage",
+    "title": "《套利的局限》",
+    "original": "The Limits of Arbitrage",
+    "date": "2026-12-20T16:00:00+08:00",
+    "byline": "Andrei Shleifer、Robert W. Vishny｜《The Journal of Finance》，1997｜约 45–55 分钟",
+    "links": [
+      {
+        "label": "读期刊原文（可能需订阅）",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1997.tb03807.x"
+      },
+      {
+        "label": "读公开全文 PDF（斯坦福大学课程存档）",
+        "url": "https://web.stanford.edu/~piazzesi/Reading/ShleiferVishny1997.pdf"
+      }
+    ],
+    "topics": [
+      "经济规律",
+      "价值投资",
+      "决策"
+    ],
+    "summary": "两份假设完全等价的德国国债期货，分别在伦敦和法兰克福以不同价格交易。即使到期必会收敛，价差短期扩张也能迫使交易者补保证金。论文进一步指出，套利者往往使用客户资本：投资者只能观察短期业绩时，账面亏损可能引发赎回，迫使套利者在机会变大时减仓，从而让偏离持续。",
+    "caveat": "模型简化了对基本价值的认识和资本进入方式。若新资金愿意在低点进入，反馈可能中断；不能用它把每一次亏损都解释为市场错误。",
+    "application": "分析一项长期决策时，分别列出会推翻原判断的事实，以及虽然判断不变却会迫使你提前退出的现金约束。"
+  },
+  {
+    "slug": "you-cant-have-a-rollback-button",
+    "title": "《别把回滚按钮当成时光机》",
+    "original": "You Can’t Have a Rollback Button",
+    "date": "2026-12-20T18:00:00+08:00",
+    "byline": "Dan McKinley｜作者博客，2017｜约 7–9 分钟",
+    "links": [
+      {
+        "label": "读作者原文",
+        "url": "https://mcfunley.com/you-cant-have-a-rollback-button"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "工程管理",
+      "产品管理"
+    ],
+    "summary": "旧程序预期缓存值是整数；新程序先写入无法解析的值再报错。把服务器换回旧代码，旧程序仍读到同一坏值。这个例子把代码版本和已经发生的状态变化分开：有副作用的发布未必能撤销。作者建议先低风险部署、逐步放量，并在故障发生时检查是否适合用小修复恢复读取或隔离问题。",
+    "caveat": "文章不是说回滚永远没用。无持久副作用或数据兼容做得好的改动仍适合回滚；向前修复同样需要验证边界。",
+    "application": "发布涉及进度的数据格式前，用旧版和新版分别读取同一份测试数据，再决定是可直接回滚，还是必须先兼容旧格式。"
+  },
+  {
+    "slug": "why-i-write-orwell",
+    "title": "《我为什么写作》",
+    "original": "Why I Write",
+    "date": "2026-12-20T20:00:00+08:00",
+    "byline": "乔治·奥威尔（George Orwell）｜《Gangrel》，1946；奥威尔基金会｜约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文（奥威尔基金会）",
+        "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/"
+      }
+    ],
+    "topics": [
+      "写作",
+      "独立思考",
+      "人生"
+    ],
+    "summary": "奥威尔小时候常在脑海里为自己的生活配旁白，从英雄冒险写到火柴盒边的光和追落叶的猫。西班牙内战改变了他想写什么，却没有抹掉他对句子、细节和事物的兴趣。他区分自我表现、审美、存史、政治四种写作动机，并以《向加泰罗尼亚致敬》保留证据材料、《动物庄园》融合政治目的和艺术形式，对照两种不同的取舍。",
+    "caveat": "这是一个作家对自身经历的回顾，不证明所有作品都要有政治目的。有立场也可能让作者忽略反证。",
+    "application": "动笔前写下想让读者看见的一个事实，以及什么证据会改变结论；若后者答不出，先把文章写成观察。"
+  },
+  {
+    "slug": "useful-work-versus-useless-toil",
+    "title": "《有用的劳动与无谓的苦役》",
+    "original": "Useful Work versus Useless Toil",
+    "date": "2026-12-20T22:00:00+08:00",
+    "byline": "威廉·莫里斯（William Morris）｜1884 年演讲，收入《Signs of Change》｜约 35–45 分钟",
+    "links": [
+      {
+        "label": "读原文（Longmans, Green, and Co. 1896 年版）",
+        "url": "https://www.gutenberg.org/cache/epub/3053/pg3053-images.html#page141"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "经济规律",
+      "生活方式"
+    ],
+    "summary": "莫里斯认为，勤劳不是判断工作价值的充分条件。值得做的劳动需要让人期待充分的休息、有用的成果，以及在工作中运用判断与手艺的乐趣。以装饰为例，工匠自主在器物上增添花样，与受命重复生产装饰，对做事者不是同一种劳动。他并不主张扔掉机器，而是主张把节省下来的时间用来缩短或分担必要但令人厌烦的活。",
+    "caveat": "演讲是对工业时代劳动条件的政治批评，不是对替代制度的实证检验。作者对手工业的描写也弱化了重复劳动的困难。",
+    "application": "评估一种提效工具时，记录执行、验证和返工总耗时，并区分省下的时间是用于休息、改善成果，还是只用于提高产量。",
+    "body": {
+      "language": "en",
+      "rights": "英文原作：威廉·莫里斯。依据 Longmans, Green, and Co. 1896 年版《Signs of Change》，Project Gutenberg #3053 标明美国公版；作者逝于 1896 年。中文为本站逐段译文。",
+      "rights_url": "https://www.gutenberg.org/ebooks/3053",
+      "blocks": [
+        {
+          "original": "## Useful Work versus Useless Toil",
+          "zh": "## 有用的劳动与无谓的苦役"
+        },
+        {
+          "original": "The above title may strike some of my readers as strange. It is assumed by most people nowadays that all work is useful, and by most well-to-to people that all work is desirable. Most people, well-to-do or not, believe that, even when a man is doing work which appears to be useless, he is earning his livelihood by it—he is “employed,” as the phrase goes; and most of those who are well-to-do cheer on the happy worker with congratulations and praises, if he is only “industrious” enough and deprives himself of all pleasure and holidays in the sacred cause of labour. In short, it has become an article of the creed of modern morality that all labour is good in itself—a convenient belief to those who live on the labour of others. But as to those on whom they live, I recommend them not to take it on trust, but to look into the matter a little deeper.",
+          "zh": "这个标题也许会让有些读者感到奇怪。如今大多数人认定，凡是工作都有用；多数富足者还认定，凡是工作都值得做。不论富足与否，大多数人都相信，一个人即使在做看似无用的事，毕竟也在靠它谋生，用时兴的话说，就是「有工作」。只要这位快活的劳动者足够「勤奋」，为了劳动这项神圣事业放弃一切乐趣和假日，多数富足者便会喝彩，向他道贺、称颂他。简言之，一切劳动本身都是善，已成了现代道德信条的一条教义。对靠别人劳动过活的人，这种信念很方便；至于供养着他们的人，我劝他们别轻信，还是把事情看得更深一些。"
+        },
+        {
+          "original": "Let us grant, first, that the race of man must either labour or perish. Nature does not give us our livelihood gratis; we must win it by toil of some sort or degree. Let us see, then, if she does not give us some compensation for this compulsion to labour, since certainly in other matters she takes care to make the acts necessary to the continuance of life in the individual and the race not only endurable, but even pleasurable.",
+          "zh": "且先承认，人类要么劳动，要么灭亡。大自然不会白送我们生计，我们总得付出某种或某种程度的辛劳才能取得。既然在别的事情上，她特意让维系个人与物种生命所必需的行为不仅可以忍受，甚至颇有乐趣，那么且来看看，她是否也给这不得不劳动的处境一些补偿。"
+        },
+        {
+          "original": "You may be sure that she does so, that it is of the nature of man, when he is not diseased, to take pleasure in his work under certain conditions. And, yet, we must say in the teeth of the hypocritical praise of all labour, whatsoever it may be, of which I have made mention, that there is some labour which is so far from being a blessing that it is a curse; that it would be better for the community and for the worker if the latter were to fold his hands and refuse to work, and either die or let us pack him off to the workhouse or prison—which you will.",
+          "zh": "可以肯定，她确实给了。人只要没有疾病，在一定条件下享受自己的工作，本是天性。然而，对于前面提到那种不问劳动是什么便一律称颂的虚伪论调，我们必须迎面说：有些劳动不仅不是福，反倒是祸；劳动者宁可袖手拒做，无论因此死去，还是被我们塞进济贫院或监狱，随你怎么处置，对他和社会都更好。"
+        },
+        {
+          "original": "Here, you see, are two kinds of work—one good, the other bad; one not far removed from a blessing, a lightening of life; the other a mere curse, a burden to life.",
+          "zh": "你看，这就有了两类工作，一类好，一类坏；一类近乎福分，使生活轻松，另一类纯属祸害，成为生活的负担。"
+        },
+        {
+          "original": "What is the difference between them, then? This: one has hope in it, the other has not. It is manly to do the one kind of work, and manly also to refuse to do the other.",
+          "zh": "那么两者差在哪里？差在一类有盼头，另一类没有。做前一类工作固然有骨气，拒做后一类也一样有骨气。"
+        },
+        {
+          "original": "What is the nature of the hope which, when it is present in work, makes it worth doing?",
+          "zh": "那么，工作中有了哪一种盼头，它才值得做呢？"
+        },
+        {
+          "original": "It is threefold, I think—hope of rest, hope of product, hope of pleasure in the work itself; and hope of these also in some abundance and of good quality; rest enough and good enough to be worth having; product worth having by one who is neither a fool nor an ascetic; pleasure enough for all for us to be conscious of it while we are at work; not a mere habit, the loss of which we shall feel as a fidgety man feels the loss of the bit of string he fidgets with.",
+          "zh": "我想有三种：盼能休息，盼有成果，也盼工作本身带来乐趣；而且每一种不仅要有，还要相当充足、够好。休息要够长、够好，才值得期待；成果要让既非愚人也非苦行者的人觉得值得拥有；工作的乐趣要足到我们人人都在做事时感受得到，不只是一个习惯，丢了才像手闲不住的人丢了手里摆弄的一小截绳子那样不自在。"
+        },
+        {
+          "original": "I have put the hope of rest first because it is the simplest and most natural part of our hope. Whatever pleasure there is in some work, there is certainly some pain in all work, the beast-like pain of stirring up our slumbering energies to action, the beast-like dread of change when things are pretty well with us; and the compensation for this animal pain is animal rest. We must feel while we are working that the time will come when we shall not have to work. Also the rest, when it comes, must be long enough to allow us to enjoy it; it must be longer than is merely necessary for us to recover the strength we have expended in working, and it must be animal rest also in this, that it must not be disturbed by anxiety, else we shall not be able to enjoy it. If we have this amount and kind of rest we shall, so far, be no worse off than the beasts.",
+          "zh": "我把对休息的盼望放在第一位，因为它最简单，也最自然。不管有些工作多有乐趣，一切工作必然有一点苦：像动物一样，把沉睡的精力唤起来行动会觉得吃力；日子过得还不错时，又本能地怕有变动。这种动物般的苦，其补偿是动物般的休息。我们工作时必须感到，总会有不必工作的时刻；等到休息来了，时间要长到可以享受，不能只够恢复工作消耗的体力。这休息还必须在另一层意义上像动物那样，不受焦虑打扰，否则我们享受不了。有了这样的休息，其分量与品质够好，至少在这一点上我们不比野兽差。"
+        },
+        {
+          "original": "As to the hope of product, I have said that Nature compels us to work for that. It remains for *us* to look to it that we *do* really produce something, and not nothing, or at least nothing that we want or are allowed to use. If we look to this and use our wills we shall, so far, be better than machines.",
+          "zh": "至于对成果的盼望，我说过，大自然迫使我们为它劳动。接下来要靠我们自己保证确实做出点东西，不是一无所获，或做出来的东西我们根本不想用、或者不被允许用。要是留心此事，并能贯彻自己的意愿，至少在这一点上，我们强过机器。"
+        },
+        {
+          "original": "The hope of pleasure in the work itself: how strange that hope must seem to some of my readers—to most of them! Yet I think that to all living things there is a pleasure in the exercise of their energies, and that even beasts rejoice in being lithe and swift and strong. But a man at work, making something which he feels will exist because he is working at it and wills it, is exercising the energies of his mind and soul as well as of his body. Memory and imagination help him as he works. Not only his own thoughts, but the thoughts of the men of past ages guide his hands; and, as a part of the human race, he creates. If we work thus we shall be men, and our days will be happy and eventful.",
+          "zh": "至于期待工作本身带来乐趣，这对有些读者，不，对多数读者来说，多么陌生！可我想，一切生物在施展自身力量时都有乐趣，连野兽也会为自己的灵活、敏捷与强健而欣喜。人工作时，如果感到自己正在造出某物，它之所以能存在，正是由于自己想做并且动手在做，那他施展的既是身体，也是心智与精神的力量。记忆和想象助他做事。指导他双手的，不但有他自己的思想，也有往昔人们的思想；他作为人类的一员而创造。如果我们这样劳动，才活得像个人，日子也会过得愉快而充实。"
+        },
+        {
+          "original": "Thus worthy work carries with it the hope of pleasure in rest, the hope of the pleasure in our using what it makes, and the hope of pleasure in our daily creative skill.",
+          "zh": "所以，值得做的工作包含三种盼头：休息时能够享受，使用自己所造之物时能够享受，每天施展创造技艺时也能享受。"
+        },
+        {
+          "original": "All other work but this is worthless; it is slaves’ work—mere toiling to live, that we may live to toil.",
+          "zh": "除此之外的劳动都毫无价值，是奴隶的活：无非为了活下去而苦干，活下去又只为接着苦干。"
+        },
+        {
+          "original": "Therefore, since we have, as it were, a pair of scales in which to weigh the work now done in the world, let us use them. Let us estimate the worthiness of the work we do, after so many thousand years of toil, so many promises of hope deferred, such boundless exultation over the progress of civilization and the gain of liberty.",
+          "zh": "既然我们仿佛有了一杆秤，可以衡量世上正在做的工作，那就用这杆秤来称一称吧。辛劳了几千年，一再许诺却让希望一再落空，又为文明进步和自由的获得欢呼不已，如今且评估一下，我们做的工作究竟值不值。"
+        },
+        {
+          "original": "Now, the first thing as to the work done in civilization and the easiest to notice is that it is portioned out very unequally amongst the different classes of society. First, there are people—not a few—who do no work, and make no pretence of doing any. Next, there are people, and very many of them, who work fairly hard, though with abundant easements and holidays, claimed and allowed; and lastly, there are people who work so hard that they may be said to do nothing else than work, and are accordingly called “the working classes,” as distinguished from the middle classes and the rich, or aristocracy, whom I have mentioned above.",
+          "zh": "说到文明社会里的劳动，首先也最容易看出来的是，它在各社会阶层之间分配得很不均。先有一群人，数目还不少，根本不劳动，也不装作在劳动。其次有为数众多的人，虽颇为辛苦，却有许多宽缓之处和假期，自己可以要求，也得到了许可。最后，还有一些人干得太苦，几乎可以说除了工作什么也没做。他们因此被称为「劳动阶级」，以和刚才提到的中产阶级及富人，也就是上层阶级区分。"
+        },
+        {
+          "original": "It is clear that this inequality presses heavily upon the “working” class, and must visibly tend to destroy their hope of rest at least, and so, in that particular, make them worse off than mere beasts of the field; but that is not the sum and end of our folly of turning useful work into useless toil, but only the beginning of it.",
+          "zh": "显然，这种不平等沉重地压在「劳动」阶级身上，至少明显会毁掉他们对休息的盼望，使他们在这一点上连田野里的野兽也不如；而把有用劳动变成无谓苦役的荒唐事，还远不止这一桩，这仅仅是开头。"
+        },
+        {
+          "original": "For first, as to the class of rich people doing no work, we all know that they consume a great deal while they produce nothing. Therefore, clearly, they have to be kept at the expense of those who do work, just as paupers have, and are a mere burden on the community. In these days there are many who have learned to see this, though they can see no further into the evils of our present system, and have formed no idea of any scheme for getting rid of this burden; though perhaps they have a vague hope that changes in the system of voting for members of the House of Commons may, as if by magic, tend in that direction. With such hopes or superstitions we need not trouble ourselves. Moreover, this class, the aristocracy, once thought most necessary to the State, is scant of numbers, and has now no power of its own, but depends on the support of the class next below it—the middle class. In fact, it is really composed either of the most successful men of that class, or of their immediate descendants.",
+          "zh": "先说不工作的一班富人。大家都知道，他们消费甚多，生产却全无。显然，正如赤贫者要靠人接济一样，他们由工作的人出钱供养，只是社会的负担。如今很多人已经看到了这一点，却看不出我们现行制度更深处的弊病，也没想出摆脱这项负担的办法；也许他们隐隐希望，改变选举下议院议员的投票制度，会像变魔术一样带来这种改变。我们大可不必为这类希望或迷信费心。再说，这个曾被视为国家最不可或缺的阶级，也就是贵族，人数本来就少，如今自身已没有权势，得依靠紧接在它下面的阶级，也就是中产阶级的支持。事实上，贵族的成员正是中产阶级中最成功的一批人，或是他们的直系后代。"
+        },
+        {
+          "original": "As to the middle class, including the trading, manufacturing, and professional people of our society, they do, as a rule, seem to work quite hard enough, and so at first sight might be thought to help the community, and not burden it. But by far the greater part of them, though they work, do not produce, and even when they do produce, as in the case of those engaged (wastefully indeed) in the distribution of goods, or doctors, or (genuine) artists and literary men, they consume out of all proportion to their due share. The commercial and manufacturing part of them, the most powerful part, spend their lives and energies in fighting amongst themselves for their respective shares of the wealth which they *force* the genuine workers to provide for them; the others are almost wholly the hangers-on of these; they do not work for the public, but a privileged class: they are the parasites of property, sometimes, as in the case of lawyers, undisguisedly so; sometimes, as the doctors and others above mentioned, professing to be useful, but too often of no use save as supporters of the system of folly, fraud, and tyranny of which they form a part. And all these we must remember have, as a rule, one aim in view; not the production of utilities, but the gaining of a position either for themselves or their children in which they will not have to work at all. It is their ambition and the end of their whole lives to gain, if not for themselves yet at least for their children, the proud position of being obvious burdens on the community. For their work itself in spite of the sham dignity with which they surround it, they care nothing: save a few enthusiasts, men of science, art or letters, who, if they are not the salt of the earth, are at least (and oh, the pity of it!) the salt of the miserable system of which they are the slaves, which hinders and thwarts them at every turn, and even sometimes corrupts them.",
+          "zh": "至于中产阶级，包括社会上经商、办制造业和从事各专业的人，通常看来已工作得相当卖力，乍看之下似乎在帮助社会，而不是拖累社会。但绝大多数人虽然工作，却不生产；即便有些人确有产出，例如从事商品分销（确实也做得浪费）的人、医生或真正的艺术家和文人，他们的消费也远超应得之份。其中最有势力的商界和制造业人士，把一生的精力都用来相互争抢各自那一份财富，而财富是他们逼真正的劳动者供出来的；其余的人几乎全是他们的依附者。这些人并不是为公众，而是为有特权的阶级工作：他们是依附财产而活的寄生者。有的如律师，毫不掩饰；有的如前面提到的医生等，自称有用，但太多时候，他们唯一的用处不过是维持自己身处的那套愚蠢、欺诈和暴虐的制度。须记住，这些人大抵只盯着一个目标，不是做出有用的东西，而是为自己或子女谋得一种地位，再也不必工作。他们的志向和一生的目的，是让自己，至少也让子女，坐上那堂而皇之成为社会负担的显赫位置。他们把工作装点得煞有介事，却并不在乎工作本身。少数对科学、艺术或文学抱有热忱者是例外；即使不是世上的盐，也至少是这可悲制度里的一撮盐，说来多么可惜！他们受这制度奴役，处处遭它妨碍和压制，有时甚至被它腐蚀。"
+        },
+        {
+          "original": "Here then is another class, this time very numerous and all-powerful, which produces very little and consumes enormously, and is therefore in the main supported, as paupers are, by the real producers. The class that remains to be considered produces all that is produced, and supports both itself and the other classes, though it is placed in a position of inferiority to them; real inferiority, mind you, involving a degradation both of mind and body. But it is a necessary consequence of this tyranny and folly that again many of these workers are not producers. A vast number of them once more are merely parasites of property, some of them openly so, as the soldiers by land and sea who are kept on foot for the perpetuating of national rivalries and enmities, and for the purposes of the national struggle for the share of the product of unpaid labour. But besides this obvious burden on the producers and the scarcely less obvious one of domestic servants, there is first the army of clerks, shop-assistants, and so forth, who are engaged in the service of the private war for wealth, which, as above said, is the real occupation of the well-to-do middle class. This is a larger body of workers than might be supposed, for it includes amongst others all those engaged in what I should call competitive salesmanship, or, to use a less dignified word, the puffery of wares, which has now got to such a pitch that there are many things which cost far more to sell than they do to make.",
+          "zh": "于是又有一个阶级，人数众多、权势极大，生产很少，消费极多，因此总体上也像贫民一样由真正的生产者供养。最后剩下的一个阶级造出一切产物，既养活自己，又养活另外两个阶级，却被放在低于他们的位置。请注意，那是真切的低下，身心都受到贬损。可这种暴虐和愚昧又必然造成一个结果：这些劳动者中有很多也不是生产者。他们中也有很大一群仅仅依附财产而活，有的明摆着就是，例如海陆两军的士兵，常备这些军队，无非为了延续国家间的竞争和仇怨，让各国争夺无偿劳动成果的份额。除了生产者这个显而易见的负担，以及差不多同样明显的仆役负担，其次还有浩浩荡荡的办事员、店员之类；他们投身为财富而打的私人战争，如前所说，那才是富裕中产的正业。这群劳动者比想象中还庞大，因为其中还有所有做我所谓的竞争性推销，或者说得不那么体面些，吹嘘商品的人。如今它发展到这种地步：许多东西卖出去的成本比造出来还高得多。"
+        },
+        {
+          "original": "Next there is the mass of people employed in making all those articles of folly and luxury, the demand for which is the outcome of the existence of the rich non-producing classes; things which people leading a manly and uncorrupted life would not ask for or dream of. These things, whoever may gainsay me, I will for ever refuse to call wealth: they are not wealth, but waste. Wealth is what Nature gives us and what a reasonable man can make out of the gifts of Nature for his reasonable use. The sunlight, the fresh air, the unspoiled face of the earth, food, raiment and housing necessary and decent; the storing up of knowledge of all kinds, and the power of disseminating it; means of free communication between man and man; works of art, the beauty which man creates when he is most a man, most aspiring and thoughtful—all things which serve the pleasure of people, free, manly and uncorrupted. This is wealth. Nor can I think of anything worth having which does not come under one or other of these heads. But think, I beseech you, of the product of England, the workshop of the world, and will you not be bewildered, as I am, at the thought of the mass of things which no sane man could desire, but which our useless toil makes—and sells?",
+          "zh": "再有一大群人，专生产各种荒唐的奢侈品。这方面的需求来自富有却不生产的阶级；生活有尊严、不受腐化的人，不会要这些东西，做梦也不会想到。无论谁反驳，我都永远拒绝把它们叫作财富；它们不是财富，而是浪费。财富是大自然给我们的东西，以及通情达理的人能用大自然的馈赠做出合用的东西。阳光、新鲜空气、未遭破坏的大地，必要而体面的衣、食、住；各种知识的积累与传播能力，自由的人际交流手段；艺术作品，以及人发挥最佳的人性、最有追求也最用心时创造的美；这一切让自由、有尊严、未受腐化的人们获得乐趣的事物，才是财富。我想不出有哪样值得拥有的东西，不归于以上某一类。但恳请诸位想想英格兰这个世界工厂的出品，要是想到那么多心智健全之人不会想要的东西，竟由我们的无谓苦役做出来，还卖出去，你们难道不会和我一样错愕吗？"
+        },
+        {
+          "original": "Now, further, there is even a sadder industry yet, which is forced on many, very many, of our workers—the making of wares which are necessary to them and their brethren, *because they are an inferior class*. For if many men live without producing, nay, must live lives so empty and foolish that they *force* a great part of the workers to produce wares which no one needs, not even the rich, it follows that most men must be poor; and, living as they do on wages from those whom they support, cannot get for their use the *goods* which men naturally desire, but must put up with miserable makeshifts for them, with coarse food that does not nourish, with rotten raiment which does not shelter, with wretched houses which may well make a town-dweller in civilization look back with regret to the tent of the nomad tribe, or the cave of the pre-historic savage. Nay, the workers must even lend a hand to the great industrial invention of the age—adulteration, and by its help produce for their own use shams and mockeries of the luxury of the rich; for the wage-earners must always live as the wage-payers bid them, and their very habits of life are *forced* on them by their masters.",
+          "zh": "再往下看，我们许许多多的劳动者身上，还有一门更可悲的行当被强加给他们：生产自己以及同伴因身处下等阶级而不得不用的货品。要知道，倘若许多人无需生产即可生活，甚至非得把日子过得如此空洞荒唐，逼一大部分劳动者生产无人需要、连富人都不需要的货，就必然有大多数人得受穷。穷人靠自己所供养的人发的工资生活，用不上人们自然想要的物品，只得凑合用糟糕的代用品：不能滋养身体的粗劣食物，不能蔽体的破烂衣服，简陋不堪的住房，甚至能让文明社会里的城里人怀念游牧部落的帐篷或史前野蛮人的山洞。何止如此，劳动者还要给这个时代一项重大的工业发明，即掺假，搭一把手，靠它给自己做出对富人奢侈品的假冒与拙劣仿制。因为挣工资的人向来只得照发工资的人吩咐的方式活，连生活习惯都是主人强加的。"
+        },
+        {
+          "original": "But it is waste of time to try to express in words due contempt of the productions of the much-praised cheapness of our epoch. It must be enough to say that this cheapness is necessary to the system of exploiting on which modern manufacture rests. In other words, our society includes a great mass of slaves, who must be fed, clothed, housed and amused as slaves, and that their daily necessity compels them to make the slave-wares whose use is the perpetuation of their slavery.",
+          "zh": "不过，想用言语充分道出对这个年代备受称颂的廉价货所应有的鄙夷，只是浪费时间。只须说，现代制造业赖以立足的剥削制度，离不开这种廉价。换句话说，我们的社会有大量奴隶，须照奴隶的标准吃、穿、住和娱乐；而他们的日常所需又逼他们自己制造供奴隶用的货品，使用这些货品，就把他们自身的奴役延续下去。"
+        },
+        {
+          "original": "To sum up, then, concerning the manner of work in civilized States, these States are composed of three classes—a class which does not even pretend to work, a class which pretends to work but which produces nothing, and a class which works, but is compelled by the other two classes to do work which is often unproductive.",
+          "zh": "概括一下文明国家的劳动状况：这些国家由三个阶级构成，一个连假装劳动都不屑，一个装作劳动却什么也不生产，一个确实劳动，却受前两个阶级逼迫而常做不出产的工作。"
+        },
+        {
+          "original": "Civilization therefore wastes its own resources, and will do so as long as the present system lasts. These are cold words with which to describe the tyranny under which we suffer; try then to consider what they mean.",
+          "zh": "因此，文明在浪费自己的资源；只要现行制度继续，就会一直如此。用这样冷冰冰的话来讲我们所承受的暴虐，诸位且想想这话的含义。"
+        },
+        {
+          "original": "There is a certain amount of natural material and of natural forces in the world, and a certain amount of labour-power inherent in the persons of the men that inhabit it. Men urged by their necessities and desires have laboured for many thousands of years at the task of subjugating the forces of Nature and of making the natural material useful to them. To our eyes, since we cannot see into the future, that struggle with Nature seems nearly over, and the victory of the human race over her nearly complete. And, looking backwards to the time when history first began, we note that the progress of that victory has been far swifter and more startling within the last two hundred years than ever before. Surely, therefore, we moderns ought to be in all ways vastly better off than any who have gone before us. Surely we ought, one and all of us, to be wealthy, to be well furnished with the good things which our victory over Nature has won for us.",
+          "zh": "世上天然材料和自然力量，存有一定数量；居住其间的人们本身也有一定的劳动能力。几千年来，人们在自身需要和愿望的驱使下辛劳，力求驾驭大自然的力量，使天然材料为自己所用。我们看不见未来，所以在我们眼里，与自然的这场较量仿佛快到尾声，人类似乎快要完胜。回望从有史以来的岁月，还会看到，在过去两百年里，人类得胜的进展远比以往任何时候更快、更惊人。照此说来，现代人理应在各方面都比前人好得多。我们理应人人富足，靠战胜自然赢来的好东西，要什么有什么。"
+        },
+        {
+          "original": "But what is the real fact? Who will dare to deny that the great mass of civilized men are poor? So poor are they that it is mere childishness troubling ourselves to discuss whether perhaps they are in some ways a little better off than their forefathers. They are poor; nor can their poverty be measured by the poverty of a resourceless savage, for he knows of nothing else than his poverty; that he should be cold, hungry, houseless, dirty, ignorant, all that is to him as natural as that he should have a skin. But for us, for the most of us, civilization has bred desires which she forbids us to satisfy, and so is not merely a niggard but a torturer also.",
+          "zh": "可实际情形怎样？谁敢否认，文明世界里绝大多数人都贫穷？他们穷到连争论他们某些方面也许比祖先好了一点，都是幼稚的。他们贫穷，还不能拿一无所凭的野蛮人的贫穷作为尺度，后者除了贫穷没见识过别的境况；挨冷、挨饿、无处栖身、肮脏、无知，在他看来跟自己有一身皮一样自然。而对我们，对我们中大多数人，文明唤起了欲望，却又不准我们满足。文明不只是个吝啬鬼，还是个折磨人的刽子手。"
+        },
+        {
+          "original": "Thus then have the fruits of our victory over Nature been stolen from us, thus has compulsion by Nature to labour in hope of rest, gain, and pleasure been turned into compulsion by man to labour in hope—of living to labour!",
+          "zh": "我们战胜自然所结的果实，就这样从手中被盗走了。自然原本迫使我们劳动，尚可盼到休息、收益和乐趣；如今却变成了人逼人劳动，唯一的盼头竟是活着继续劳动！"
+        },
+        {
+          "original": "What shall we do then, can we mend it?",
+          "zh": "那么我们该怎么办，能把它纠正过来吗？"
+        },
+        {
+          "original": "Well, remember once more that it is not our remote ancestors who achieved the victory over Nature, but our fathers, nay, our very selves. For us to sit hopeless and helpless then would be a strange folly indeed: be sure that we can amend it. What, then, is the first thing to be done?",
+          "zh": "好，请再记住，战胜自然的不是远古的祖先，而是我们的父辈，甚至就是我们自己。因此，我们若毫无希望、束手无策地坐着，那才是不可思议的愚蠢。要相信我们能够改变它。那么，要先做什么呢？"
+        },
+        {
+          "original": "We have seen that modern society is divided into two classes, one of which is *privileged* to be kept by the labour of the other—that is, it forces the other to work for it and takes from this inferior class everything that it *can* take from it, and uses the wealth so taken to keep its own members in a superior position, to make them beings of a higher order than the others: longer lived, more beautiful, more honoured, more refined than those of the other class. I do not say that it troubles itself about its members being positively long lived, beautiful or refined, but merely insists that they shall be so relatively to the inferior class. As also it cannot use the labour-power of the inferior class fairly in producing real wealth, it wastes it wholesale in the production of rubbish.",
+          "zh": "我们已经看到，现代社会分为两个阶级。一个享有依靠另一个的劳动而生活的特权，也就是说，它逼另一个为它工作，从这个下等阶级身上索取它能取走的一切，再用这样得到的财富使本阶级成员维持高位，变成更高等的人，比另一阶级的人更长寿、更美、更受尊敬、更文雅。我不是说它费心要让自己的成员真能长寿、美丽或文雅，而是说它只要求自己的成员在这些方面胜过下等阶级。它既不能公正地利用较低阶级的劳动能力去生产真正的财富，就把这些劳力大量浪费在生产垃圾上。"
+        },
+        {
+          "original": "It is this robbery and waste on the part of the minority which keeps the majority poor; if it could be shown that it is necessary for the preservation of society that this should be submitted to, little more could be said on the matter, save that the despair of the oppressed majority would probably at some time or other destroy Society. But it has been shown, on the contrary, even by such incomplete experiments, for instance, as Co-operation (so called), that the existence of a privileged class is by no means necessary for the production of wealth, but rather for the “government” of the producers of wealth, or, in other words, for the upholding of privilege.",
+          "zh": "正是少数人的这种掠夺和浪费，让多数人一直贫穷。如果有人能证明，社会要存续就必须忍受这一切，那么没多少话可说了，除了受压迫的多数人一旦绝望，恐怕迟早会毁了这个社会。但事实正好相反：甚至「合作制」之类并不完善的试验也已表明，生产财富根本不需要一个享有特权的阶级；它的存在倒是为了「统治」财富的生产者，换言之，是为了维持特权。"
+        },
+        {
+          "original": "The first step to be taken then is to abolish a class of men privileged to shirk their duties as men, thus forcing others to do the work which they refuse to do. All must work according to their ability, and so produce what they consume—that is, each man should work as well as he can for his own livelihood, and his livelihood should be assured to him; that is to say, all the advantages which society would provide for each and all of its members.",
+          "zh": "那么，第一步就是废除这样一个享有特权的阶级：他们可以逃避做人应尽的责任，把自己拒绝做的事强加给别人。人人都须按自己的能力劳动，生产自己所消费的东西。换句话说，每个人都应尽力劳动以维持自己的生计，而他的生计也应得到保障；也就是说，他应得享社会为每一个成员、也为全体成员提供的一切好处。"
+        },
+        {
+          "original": "Thus, at last, would true Society be founded. It would rest on equality of condition. No man would be tormented for the benefit of another—nay, no one man would be tormented for the benefit of Society. Nor, indeed, can that order be called Society which is not upheld for the benefit of every one of its members.",
+          "zh": "这样，一个真正的社会才终于得以建立。它以境况平等为基础。没有人会为另一个人的利益受折磨；不，甚至没有一个人会为了社会的利益受折磨。事实上，一种秩序如果不是为了其中每个成员的利益而维持，就不能称为社会。"
+        },
+        {
+          "original": "But since men live now, badly as they live, when so many people do not produce at all, and when so much work is wasted, it is clear that, under conditions where all produced and no work was wasted, not only would every one work with the certain hope of gaining a due share of wealth by his work, but also he could not miss his due share of rest. Here, then, are two out of the three kinds of hope mentioned above as an essential part of worthy work assured to the worker. When class robbery is abolished, every man will reap the fruits of his labour, every man will have due rest—leisure, that is. Some Socialists might say we need not go any further than this; it is enough that the worker should get the full produce of his work, and that his rest should be abundant. But though the compulsion of man’s tyranny is thus abolished, I yet demand compensation for the compulsion of Nature’s necessity. As long as the work is repulsive it will still be a burden which must be taken up daily, and even so would mar our life, even though the hours of labour were short. What we want to do is to add to our wealth without diminishing our pleasure. Nature will not be finally conquered till our work becomes a part of the pleasure of our lives.",
+          "zh": "如今，有那么多人根本不生产，又有那么多劳动白白耗费，但人们毕竟还能生活，尽管活得很糟。那么显然，如果人人都参与生产，而且没有劳动被浪费，每个人不仅可以有把握地指望凭劳动获得自己应得的一份财富，也一定能够得到自己应得的一份休息。因此，上面所说的、构成有价值劳动不可缺少的三种希望，劳动者就有了两种保障。阶级性的掠夺一旦消除，人人就会收获自己的劳动成果，也会得到应有的休息，也就是闲暇。有些社会主义者或许会说，不必再进一步了；劳动者能得到自己生产的全部成果，有充裕的休息，就够了。可是，人施加的暴政即使以这种方式消除了，我仍要求为自然的必然性所施加的强制取得补偿。只要工作本身令人厌恶，它就还是每天不得不重新担起的重担；即便劳动时间不长，它仍会损害我们的生活。我们希望增加财富而不减少快乐。直到工作本身成为我们生活乐趣的一部分，自然才算真正被征服。"
+        },
+        {
+          "original": "That first step of freeing people from the compulsion to labour needlessly will at least put us on the way towards this happy end; for we shall then have time and opportunities for bringing it about. As things are now, between the waste of labour-power in mere idleness and its waste in unproductive work, it is clear that the world of civilization is supported by a small part of its people; when all were working usefully for its support, the share of work which each would have to do would be but small, if our standard of life were about on the footing of what well-to-do and refined people now think desirable. We shall have labour-power to spare, and shall, in short, be as wealthy as we please. It will be easy to live. If we were to wake up some morning now, under our present system, and find it “easy to live,” that system would force us to set to work at once and make it hard to live; we should call that “developing our resources,” or some such fine name. The multiplication of labour has become a necessity for us, and as long as that goes on no ingenuity in the invention of machines will be of any real use to us. Each new machine will cause a certain amount of misery among the workers whose special industry it may disturb; so many of them will be reduced from skilled to unskilled workmen, and then gradually matters will slip into their due grooves, and all will work apparently smoothly again; and if it were not that all this is preparing revolution, things would be, for the greater part of men, just as they were before the new wonderful invention.",
+          "zh": "第一步是让人不再被迫做不必要的工作；这至少能使我们走上通往这一美好目标的道路，因为到那时，我们才会有时间、有机会去实现它。照现在的情形，劳动力有的浪费在纯粹的闲散上，有的浪费在不产生成果的工作上。显然，支撑文明世界的只是少数人。如果人人都为维持文明而有效劳动，而我们的生活水准大体相当于眼下富裕而讲究的人认为可取的水准，那么每个人所分担的工作便会很少。我们会有余裕的劳动力；简言之，想要多富足，就可以多富足。生活会变得容易。如果今天在现行制度下，我们某天一早醒来发现「生活容易」了，这套制度便会逼我们立刻动手，把生活重新变得艰难；我们还会给它起个漂亮名字，叫作「开发资源」或诸如此类。不断增加劳动已成为我们的必需。只要这一点不改变，发明机器时再巧妙的构思也不会给我们带来真正的好处。每一台新机器都会扰动某个行当，使其中的工人受些苦；相当一部分熟练工会降为非熟练工。随后事情又会渐渐落回旧轨，看起来一切重新顺畅运转。如果不是这一切正在为变革作准备，那么对大多数人而言，日子会跟那件了不起的新发明出现之前一模一样。"
+        },
+        {
+          "original": "But when revolution has made it “easy to live,” when all are working harmoniously together and there is no one to rob the worker of his time, that is to say, his life; in those coming days there will be no compulsion on us to go on producing things we do not want, no compulsion on us to labour for nothing; we shall be able calmly and thoughtfully to consider what we shall do with our wealth of labour-power. Now, for my part, I think the first use we ought to make of that wealth, of that freedom, should be to make all our labour, even the commonest and most necessary, pleasant to everybody; for thinking over the matter carefully I can see that the one course which will certainly make life happy in the face of all accidents and troubles is to take a pleasurable interest in all the details of life. And lest perchance you think that an assertion too universally accepted to be worth making, let me remind you how entirely modern civilization forbids it; with what sordid, and even terrible, details it surrounds the life of the poor, what a mechanical and empty life she forces on the rich; and how rare a holiday it is for any of us to feel ourselves a part of Nature, and unhurriedly, thoughtfully, and happily to note the course of our lives amidst all the little links of events which connect them with the lives of others, and build up the great whole of humanity.",
+          "zh": "但当变革使「生活变得容易」，人人一起和睦劳动，再没有人掠夺劳动者的时间，也就是掠夺他的生命时，在那未来的日子里，就没有人会逼我们继续生产自己不需要的东西，也没有人会逼我们徒劳工作。我们将能从容而审慎地考虑如何使用这笔充裕的劳动力。就我个人而言，我认为运用这笔财富、运用这份自由的第一件事，应是使一切劳动，即便是最普通、最必要的劳动，也能给每个人带来乐趣。我仔细想过，面对生活中的一切意外和烦恼，有一条路一定能使生活幸福，那就是对生活的每个细节都抱有欣然的兴趣。如果你们觉得这是人人皆知、不值一提的话，那么请想一想，现代文明恰恰多么彻底地妨碍了这种生活。它让穷人的生活充斥着污秽乃至可怕的细节，又逼富人过着何等机械而空虚的生活。我们何其难得有那样一个假日：感到自己是自然的一部分，能够不慌不忙、满怀思索和喜悦地看着自己的生活展开，看见细小的事件如何环环相扣，把我们和他人联结起来，组成全人类这个巨大的整体。"
+        },
+        {
+          "original": "But such a holiday our whole lives might be, if we were resolute to make all our labour reasonable and pleasant. But we must be resolute indeed; for no half measures will help us here. It has been said already that our present joyless labour, and our lives scared and anxious as the life of a hunted beast, are forced upon us by the present system of producing for the profit of the privileged classes. It is necessary to state what this means. Under the present system of wages and capital the “manufacturer” (most absurdly so called, since a manufacturer means a person who makes with his hands) having a monopoly of the means whereby the power to labour inherent in every man’s body can be used for production, is the master of those who are not so privileged; he, and he alone, is able to make use of this labour-power, which, on the other hand, is the only commodity by means of which his “capital,” that is to say, the accumulated product of past labour, can be made productive to him. He therefore buys the labour-power of those who are bare of capital and can only live by selling it to him; his purpose in this transaction is to increase his capital, to make it breed. It is clear that if he paid those with whom he makes his bargain the full value of their labour, that is to say, all that they produced, he would fail in his purpose. But since he is the monopolist of the means of productive labour, he can *compel* them to make a bargain better for him and worse for them than that; which bargain is that after they have earned their livelihood, estimated according to a standard high enough to ensure their peaceable submission to his mastership, the rest (and by far the larger part as a matter of fact) of what they produce shall belong to him, shall be his *property* to do as he likes with, to use or abuse at his pleasure; which property is, as we all know, jealously guarded by army and navy, police and prison; in short, by that huge mass of physical force which superstition, habit, fear of death by starvation—Ignorance, in one word, among the propertyless masses enables the propertied classes to use for the subjection of—their slaves.",
+          "zh": "然而，如果我们下定决心让所有劳动都合理而愉快，那么一生都可以像这样的假日。但我们的决心必须坚定，因为在这里，半途而废的办法毫无用处。前面已经说过，我们如今不得不从事毫无乐趣的劳动，终日像被围猎的野兽一样惊惧不安，这是现行生产制度强加的，因为它是为特权阶级牟利而生产。这里须说清这是什么意思。在现行的工资与资本制度下，「制造者」垄断着使每个人身上固有的劳动能力可用于生产的种种手段，因此成了不享有这种特权的人的主人。「制造者」这个叫法最为荒谬，因为该词本指亲手制作东西的人。他，而且只有他，能够利用这种劳动力；反过来说，劳动力又是唯一一种能使他的「资本」，也就是过去劳动的积累，为他产生收益的商品。因此，他买下那些没有资本、只能靠把劳动力卖给他才能活下去的人的劳动力。他做这笔买卖的目的是增加资本，让资本繁殖。显然，如果他把对方劳动的全部价值，也就是对方生产的一切，都付给跟他做这笔交易的人，他的目的就达不到。然而，由于他垄断了生产性劳动所需的手段，就能逼他们接受一个对自己更有利、对他们更不利的条件：等劳动者挣得糊口所需之后，剩下的产品（实际上是大得多的一部分）都属于他。所谓糊口所需，是按足以使劳动者安分顺从他支配的水准来估算的。余下的东西成了他的财产，任他随心处置，爱惜也好，糟蹋也好。众所周知，陆军、海军、警察和监狱严密守护着这些财产；归根结底，那是一支庞大的强制力量。正因为无产者中有迷信、积习和饿死的恐惧，简言之，有无知，有产阶级才能动用这支力量，使他们的奴隶屈服。"
+        },
+        {
+          "original": "Now, at other times, other evils resulting from this system may be put forward. What I want to point out now is the impossibility of our attaining to attractive labour under this system, and to repeat that it is this robbery (there is no other word for it) which wastes the available labour-power of the civilized world, forcing many men to do nothing, and many, very many more to do nothing useful; and forcing those who carry on really useful labour to most burdensome over-work. For understand once for all that the “manufacturer” aims primarily at producing, by means of the labour he has stolen from others, not goods but profits, that is, the “wealth” that is produced over and above the livelihood of his workmen, and the wear and tear of his machinery. Whether that “wealth” is real or sham matters nothing to him. If it sells and yields him a “profit” it is all right. I have said that, owing to there being rich people who have more money than they can spend reasonably, and who therefore buy sham wealth, there is waste on that side; and also that, owing to there being poor people who cannot afford to buy things which are worth making, there is waste on that side. So that the “demand” which the capitalist “supplies” is a false demand. The market in which he sells is “rigged” by the miserable inequalities produced by the robbery of the system of Capital and Wages.",
+          "zh": "这种制度带来的其他恶果，大可以另找时候讨论。现在我要指出，在这个制度下，我们不可能获得有吸引力的劳动；还要再说一遍，正是这种掠夺（找不出别的字眼）浪费了文明世界可用的劳动力，迫使许多人无所事事，迫使更多得多的人做不出任何有用的东西，又迫使真正从事有用劳动的人承受最繁重的过度劳动。必须一劳永逸地明白，所谓「制造者」利用从别人那里夺来的劳动，首先要生产的并非货物，而是利润，即扣除工人维生所需和机器损耗之后所产生的「财富」。至于那「财富」是真是假，他毫不在意；只要卖得掉，能给他带来「利润」，就行。我已经说过，有些富人的钱多得无从合理花用，便买入虚假的财富，这是一重浪费。另一方面，穷人买不起真正值得生产的东西，又造成一重浪费。因此，资本家「供应」的是虚假的「需求」。他出售商品的市场，受资本与工资制度的掠夺所造成的可悲不平等所操纵。"
+        },
+        {
+          "original": "It is this system, therefore, which we must be resolute in getting rid of, if we are to attain to happy and useful work for all. The first step towards making labour attractive is to get the means of making labour fruitful, the Capital, including the land, machinery, factories, &c., into the hands of the community, to be used for the good of all alike, so that we might all work at “supplying” the real “demands” of each and all—that is to say, work for livelihood, instead of working to supply the demand of the profit market—instead of working for profit—i.e., the power of compelling other men to work against their will.",
+          "zh": "所以，如果要让人人都能从事愉快而有用的劳动，我们必须决心摆脱这套制度。要让劳动变得有吸引力，第一步是把能使劳动取得成果的手段，也就是资本，包括土地、机器、工厂等等，交到共同体手里，为所有人的共同利益使用。这样，我们的工作就可以用来「供应」每个人和所有人的真实「需求」。也就是说，我们劳动是为了生活，不是为了满足逐利市场的需求；不是为了利润，即不是为了取得强迫他人违背意愿而劳动的权力。"
+        },
+        {
+          "original": "When this first step has been taken and men begin to understand that Nature wills all men either to work or starve, and when they are no longer such fools as to allow some the alternative of stealing, when this happy day is come, we shall then be relieved from the tax of waste, and consequently shall find that we have, as aforesaid, a mass of labour-power available, which will enable us to live as we please within reasonable limits. We shall no longer be hurried and driven by the fear of starvation, which at present presses no less on the greater part of men in civilized communities than it does on mere savages. The first and most obvious necessities will be so easily provided for in a community in which there is no waste of labour, that we shall have time to look round and consider what we really do want, that can be obtained without over-taxing our energies; for the often-expressed fear of mere idleness falling upon us when the force supplied by the present hierarchy of compulsion is withdrawn, is a fear which is but generated by the burden of excessive and repulsive labour, which we most of us have to bear at present.",
+          "zh": "一旦迈出这第一步，人们开始明白自然要求每个人要么劳动，要么挨饿，不再蠢到允许某些人以掠夺他人为出路，那幸福的一天就会到来。我们将不必再缴纳浪费这笔税，也就会如前面所说，有大量劳动力可以支配，使我们能够在合理范围内按自己喜欢的方式生活。我们将不再受饥饿的恐惧催逼；如今，大多数文明社会中的人所受的这种压力，并不比所谓野蛮人少。在一个不浪费劳动的共同体中，最基本、最明显的生活必需品很容易就能备齐；我们便有时间看看四周，想想自己真正想要什么，以及怎样不使自己疲于奔命就能取得它。人们常说，一旦撤去现有强制等级所提供的压力，我们就会陷入无所事事。其实这种恐惧，恰恰是我们大多数人现在不得不忍受的过量而可厌的劳动造成的。"
+        },
+        {
+          "original": "I say once more that, in my belief, the first thing which we shall think so necessary as to be worth sacrificing some idle time for, will be the attractiveness of labour. No very heavy sacrifice will be required for attaining this object, but some *will* be required. For we may hope that men who have just waded through a period of strife and revolution will be the last to put up long with a life of mere utilitarianism, though Socialists are sometimes accused by ignorant persons of aiming at such a life. On the other hand, the ornamental part of modern life is already rotten to the core, and must be utterly swept away before the new order of things is realized. There is nothing of it—there is nothing which could come of it that could satisfy the aspirations of men set free from the tyranny of commercialism.",
+          "zh": "我再说一遍，在我看来，我们首先会认为有一件事重要到值得牺牲一点闲暇，那就是使劳动有吸引力。要达到这个目的，不必作出太重大的牺牲，但一点牺牲是少不了的。我们有理由希望，刚刚走过一段斗争与变革时期的人，最不肯长期忍受纯粹讲求实用的生活，尽管无知的人有时反倒指责社会主义者追求的就是这种生活。另一方面，现代生活中用于增添情趣的部分已经腐烂透顶，在新秩序确立之前，必须把这部分彻底扫除。其中没有任何东西，也不可能从中生出任何东西，足以满足已经摆脱商业主义暴政的人们的向往。"
+        },
+        {
+          "original": "We must begin to build up the ornamental part of life—its pleasures, bodily and mental, scientific and artistic, social and individual—on the basis of work undertaken willingly and cheerfully, with the consciousness of benefiting ourselves and our neighbours by it. Such absolutely necessary work as we should have to do would in the first place take up but a small part of each day, and so far would not be burdensome; but it would be a task of daily recurrence, and therefore would spoil our day’s pleasure unless it were made at least endurable while it lasted. In other words, all labour, even the commonest, must be made attractive.",
+          "zh": "我们必须重新建设生活中增添情趣的那一面：身体与心灵、科学与艺术、社交与个人生活的种种乐趣。它应以人们心甘情愿、满怀兴致地工作，以及知道这样做既有益于自己又有益于邻人为基础。那些绝对需要有人做的工作，首先只会占每天的一小部分，就此而言不算负担；但它毕竟天天都得做，在做的时候如果不能使它至少可以忍受，它就会破坏一天的兴致。换言之，哪怕最普通的劳动，也必须让它有吸引力。"
+        },
+        {
+          "original": "How can this be done?—is the question the answer to which will take up the rest of this paper. In giving some hints on this question, I know that, while all Socialists will agree with many of the suggestions made, some of them may seem to some strange and venturesome. These must be considered as being given without any intention of dogmatizing, and as merely expressing my own personal opinion.",
+          "zh": "怎样才能做到？文章接下来都将回答这个问题。我会提出几点看法。许多建议会得到所有社会主义者的认同，但其中一些可能会让某些人觉得古怪而冒进。请把它们只当作我个人的意见，而不要把我看成有意提出什么教条。"
+        },
+        {
+          "original": "From all that has been said already it follows that labour, to be attractive, must be directed towards some obviously useful end, unless in cases where it is undertaken voluntarily by each individual as a pastime. This element of obvious usefulness is all the more to be counted on in sweetening tasks otherwise irksome, since social morality, the responsibility of man towards the life of man, will, in the new order of things, take the place of theological morality, or the responsibility of man to some abstract idea. Next, the day’s work will be short. This need not be insisted on. It is clear that with work unwasted it *can* be short. It is clear also that much work which is now a torment, would be easily endurable if it were much shortened.",
+          "zh": "由前面所说的一切可以推知，要让劳动有吸引力，它必须指向一个显然有用的目的，除非是个人自愿把它当作消遣。对于那些原本令人烦厌的任务，知道它确有用处，尤其可以让它变得好受一些；因为在新的秩序下，社会道德，即人对他人生活所负的责任，会取代神学道德，即人对某种抽象观念所负的责任。其次，每天的工作时间会很短。这一点无须多说。显然，劳动不被浪费，工时就能够缩短。也同样显然，许多现在令人饱受折磨的工作，若把时间大大缩短，就容易忍受了。"
+        },
+        {
+          "original": "Variety of work is the next point, and a most important one. To compel a man to do day after day the same task, without any hope of escape or change, means nothing short of turning his life into a prison-torment. Nothing but the tyranny of profit-grinding makes this necessary. A man might easily learn and practise at least three crafts, varying sedentary occupation with outdoor—occupation calling for the exercise of strong bodily energy for work in which the mind had more to do. There are few men, for instance, who would not wish to spend part of their lives in the most necessary and pleasantest of all work—cultivating the earth. One thing which will make this variety of employment possible will be the form that education will take in a socially ordered community. At present all education is directed towards the end of fitting people to take their places in the hierarchy of commerce—these as masters, those as workmen. The education of the masters is more ornamental than that of the workmen, but it is commercial still; and even at the ancient universities learning is but little regarded, unless it can in the long run be made *to pay*. Due education is a totally different thing from this, and concerns itself in finding out what different people are fit for, and helping them along the road which they are inclined to take. In a duly ordered society, therefore, young people would be taught such handicrafts as they had a turn for as a part of their education, the discipline of their minds and bodies; and adults would also have opportunities of learning in the same schools, for the development of individual capacities would be of all things chiefly aimed at by education, instead, as now, the subordination of all capacities to the great end of “money-making” for oneself—or one’s master. The amount of talent, and even genius, which the present system crushes, and which would be drawn out by such a system, would make our daily work easy and interesting.",
+          "zh": "再一点是工作的多样性，这是极为重要的一点。强迫一个人日复一日地做同一件事，看不到脱身或改变的希望，无异于把他的一生变成监狱里的折磨。除了一味榨取利润的暴政，没有什么非要如此不可。一个人完全可以学会并实践至少三门手艺，让久坐的工作和户外工作交替，让需要使出力气的活和更多动脑筋的活交替。例如，耕作是最不可缺少、也最令人愉快的工作之一，很少有人会不愿拿出生命的一部分来耕作。在一个组织有序的共同体里，教育所采取的形式，将是这种职业多样性得以实现的条件之一。现在，教育一味让人适应商业等级中的位置：一部分人去做主人，另一部分人去做工人。主人的教育较工人的教育多些文化修饰，但仍为了商业；甚至在古老的大学里，如果学问最终不能带来回报，也得不到多少重视。应有的教育完全是另一回事：找出不同的人适合做什么，并帮助他们沿着自己愿意走的路前进。所以，在组织得当的社会里，年轻人会把学习自己有天分的手工技艺，当作教育的一部分，用来锻炼心智和身体；成年人也有机会在同样的学校里学习。因为教育最主要的目的将是发展个人的各种才能，而不是像现在这样，把一切才能都置于一个巨大的目标之下：为自己，或为自己的主人「挣钱」。当前制度压灭了许多才能，甚至天才；这样的教育会把它们发掘出来，让日常工作变得轻松而有趣。"
+        },
+        {
+          "original": "Under this head of variety I will note one product of industry which has suffered so much from commercialism that it can scarcely be said to exist, and is, indeed, so foreign from our epoch that I fear there are some who will find it difficult to understand what I have to say on the subject, which I nevertheless must say, since it is really a most important one. I mean that side of art which is, or ought to be, done by the ordinary workman while he is about his ordinary work, and which has got to be called, very properly, Popular Art. This art, I repeat, no longer exists now, having been killed by commercialism. But from the beginning of man’s contest with Nature till the rise of the present capitalistic system, it was alive, and generally flourished. While it lasted, everything that was made by man was adorned by man, just as everything made by Nature is adorned by her. The craftsman, as he fashioned the thing he had under his hand, ornamented it so naturally and so entirely without conscious effort, that it is often difficult to distinguish where the mere utilitarian part of his work ended and the ornamental began. Now the origin of this art was the necessity that the workman felt for variety in his work, and though the beauty produced by this desire was a great gift to the world, yet the obtaining variety and pleasure in the work by the workman was a matter of more importance still, for it stamped all labour with the impress of pleasure. All this has now quite disappeared from the work of civilization. If you wish to have ornament, you must pay specially for it, and the workman is compelled to produce ornament, as he is to produce other wares. He is compelled to pretend happiness in his work, so that the beauty produced by man’s hand, which was once a solace to his labour, has now become an extra burden to him, and ornament is now but one of the follies of useless toil, and perhaps not the least irksome of its fetters.",
+          "zh": "说到多样性，我要举出劳动的一项产物。它在商业主义中受害之深，几乎不能说还存在；它和我们的时代如此格格不入，我担心有人会很难明白我要说什么。但这件事确实非常重要，不能不说。我要说的是艺术中由普通工匠在日常工作时做出来的、或者说本来应由他们做出来的那一部分。人们称它为「民间艺术」，这个名字很恰当。我再说一遍，这种艺术如今已经不复存在，被商业主义杀死了。但从人类开始与自然抗争，到现行资本主义制度兴起，它一直活着，而且往往十分兴盛。它还存在时，凡人所造之物都由人加以装饰，正如自然给自己造出的万物添上装饰。工匠做手头的东西时，很自然、全不费心地就给东西添上了装饰。你常常难以分辨他的工作做到哪儿仍纯为实用，从哪儿开始才算装饰。这种艺术源于工匠觉得工作需要变化。由此生出的美是给世界的一份厚礼，但更重要的是，工匠在工作中有了变化和乐趣：快乐因此在一切劳动上留下了印记。这一切如今已从文明社会的工作中消失。你想要装饰，就得专门为它付钱；工人被迫做出装饰，就和他被迫生产其他货物一样。他还得装作做得很开心。这样一来，人手创造的美，本来是劳动中的慰藉，如今倒成了额外负担；装饰遂成了无谓苦役中的一桩荒唐事，也许还是它最难耐的枷锁之一。"
+        },
+        {
+          "original": "Besides the short duration of labour, its conscious usefulness, and the variety which should go with it, there is another thing needed to make it attractive, and that is pleasant surroundings. The misery and squalor which we people of civilization bear with so much complacency as a necessary part of the manufacturing system, is just as necessary to the community at large as a proportionate amount of filth would be in the house of a private rich man. If such a man were to allow the cinders to be raked all over his drawing-room, and a privy to be established in each corner of his dining-room, if he habitually made a dust and refuse heap of his once beautiful garden, never washed his sheets or changed his tablecloth, and made his family sleep five in a bed, he would surely find himself in the claws of a commission *de lunatico*. But such acts of miserly folly are just what our present society is doing daily under the compulsion of a supposed necessity, which is nothing short of madness. I beg you to bring your commission of lunacy against civilization without more delay.",
+          "zh": "除了缩短工时、让人知道工作有用，并给工作带来应有的变化，还有一个条件能使劳动有吸引力：舒适宜人的环境。我们这些文明人如此心安理得地把穷困与污秽当成制造制度不可少的一部分；可它对整个社会的必要性，正如放进一个富人私宅里相应分量的污物一样。如果一个富人让人把煤渣耙得满客厅都是，让人在餐厅每个角落都搭一间茅厕，一贯把自己曾经美丽的花园当作灰土和垃圾堆，从不洗床单、换桌布，还让一家人五个挤在一张床上，那么他准会落到精神失常调查委员会手里。但我们现在的社会在某种所谓必然性的驱使下，每天做的恰恰就是这种吝啬而愚蠢的事；这种必然性简直是发疯。请你们不要再耽搁了，派出你们的委员会，调查文明是不是疯了。"
+        },
+        {
+          "original": "For all our crowded towns and bewildering factories are simply the outcome of the profit system. Capitalistic manufacture, capitalistic land-owning, and capitalistic exchange force men into big cities in order to manipulate them in the interests of capital; the same tyranny contracts the due space of the factory so much that (for instance) the interior of a great weaving-shed is almost as ridiculous a spectacle as it is a horrible one. There is no other necessity for all this, save the necessity for grinding profits out of men’s lives, and of producing cheap goods for the use (and subjection) of the slaves who grind. All labour is not yet driven into factories; often where it is there is no necessity for it, save again the profit-tyranny. People engaged in all such labour need by no means be compelled to pig together in close city quarters. There is no reason why they should not follow their occupations in quiet country homes, in industrial colleges, in small towns, or, in short, where they find it happiest for them to live.",
+          "zh": "因为我们所有拥挤的城市和令人眼花缭乱的工厂，都不过是逐利制度的产物。资本主义的制造、土地所有和交换，把人逼进大城市，以便按资本的利益支配他们。同一种暴政还把工厂应有的空间压缩到那样地步，譬如一座大织造工棚的内部，看起来跟它可怕的程度几乎一样滑稽。除非为了从人的一生中榨出利润，又给替它榨取利润的奴隶生产廉价货物供他们使用并使他们顺服，否则这一切都不是必需的。劳动还没有全部被赶进厂房，而那些已经被赶进去的工作，除了又是利润暴政作祟，也常常没有非进厂不可的理由。从事这些工作的人根本不必被逼得在狭窄的城区里像猪一样挤住在一起。没有什么理由不让他们在安静的乡居、工艺学校、小镇，简言之，在他们觉得住着最愉快的地方工作。"
+        },
+        {
+          "original": "As to that part of labour which must be associated on a large scale, this very factory system, under a reasonable order of things (though to my mind there might still be drawbacks to it), would at least offer opportunities for a full and eager social life surrounded by many pleasures. The factories might be centres of intellectual activity also, and work in them might well be varied very much: the tending of the necessary machinery might to each individual be but a short part of the day’s work. The other work might vary from raising food from the surrounding country to the study and practice of art and science. It is a matter of course that people engaged in such work, and being the masters of their own lives, would not allow any hurry or want of foresight to force them into enduring dirt, disorder, or want of room. Science duly applied would enable them to get rid of refuse, to minimize, if not wholly to destroy, all the inconveniences which at present attend the use of elaborate machinery, such as smoke, stench and noise; nor would they endure that the buildings in which they worked or lived should be ugly blots on the fair face of the earth. Beginning by making their factories, buildings, and sheds decent and convenient like their homes, they would infallibly go on to make them not merely negatively good, inoffensive merely, but even beautiful, so that the glorious art of architecture, now for some time slain by commercial greed, would be born again and flourish.",
+          "zh": "至于必须大规模协作的那部分劳动，在合理的秩序之下，恰恰是这个工厂制度，即使在我看来或许仍有弊端，至少能为充实、热烈而又富有乐趣的社会生活提供机会。工厂也可以是智力活动的中心，其中的工作尽可变得丰富多样；对每个人来说，照管必要的机器可能只占一天工时的一小部分。其余的工作，可以从利用周围乡野生产食物，到学习并实践艺术和科学，不一而足。理所当然，从事这些工作且能主宰自己生活的人，不会因为仓促或缺乏远见，就被迫忍受肮脏、混乱或空间不足。适当地运用科学，可以帮助他们处理废弃物，尽量减轻乃至彻底消除使用复杂机器如今所伴随的一切不便，如烟尘、恶臭和噪音。他们也不会忍受自己工作或生活的建筑成为美丽大地上的丑陋污点。他们会先把工厂、楼房和工棚收拾得像家一样体面、便利，接着一定会进一步使它们不只是没有坏处、不惹人厌，甚至变得美丽。于是，早已被商业贪婪扼杀的辉煌建筑艺术，也会再次诞生而繁盛。"
+        },
+        {
+          "original": "So, you see, I claim that work in a duly ordered community should be made attractive by the consciousness of usefulness, by its being carried on with intelligent interest, by variety, and by its being exercised amidst pleasurable surroundings. But I have also claimed, as we all do, that the day’s work should not be wearisomely long. It may be said, “How can you make this last claim square with the others? If the work is to be so refined, will not the goods made be very expensive?”",
+          "zh": "因此，你们可以看到：我主张在一个安排得当的共同体里，要从这些方面让工作有吸引力：人们知道它有用，动脑筋而有兴味地做它，工作常有变化，环境又令人愉快。但我也主张，正如人人都会主张的那样，一天的工作不能长得令人疲惫。有人可能会问：「你怎样让最后一条主张与前几条相容呢？如果劳动真要如此讲究，生产出来的货物岂不会十分昂贵？」"
+        },
+        {
+          "original": "I do admit, as I have said before, that some sacrifice will be necessary in order to make labour attractive. I mean that, if we *could* be contented in a free community to work in the same hurried, dirty, disorderly, heartless way as we do now, we might shorten our day’s labour very much more than I suppose we shall do, taking all kinds of labour into account. But if we did, it would mean that our new-won freedom of condition would leave us listless and wretched, if not anxious, as we are now, which I hold is simply impossible. We should be contented to make the sacrifices necessary for raising our condition to the standard called out for as desirable by the whole community. Nor only so. We should, individually, be emulous to sacrifice quite freely still more of our time and our ease towards the raising of the standard of life. Persons, either by themselves or associated for such purposes, would freely, and for the love of the work and for its results—stimulated by the hope of the pleasure of creation—produce those ornaments of life for the service of all, which they are now bribed to produce (or pretend to produce) for the service of a few rich men. The experiment of a civilized community living wholly without art or literature has not yet been tried. The past degradation and corruption of civilization may force this denial of pleasure upon the society which will arise from its ashes. If that must be, we will accept the passing phase of utilitarianism as a foundation for the art which is to be. If the cripple and the starveling disappear from our streets, if the earth nourish us all alike, if the sun shine for all of us alike, if to one and all of us the glorious drama of the earth—day and night, summer and winter—can be presented as a thing to understand and love, we can afford to wait awhile till we are purified from the shame of the past corruption, and till art arises again amongst people freed from the terror of the slave and the shame of the robber.",
+          "zh": "如前所说，我确实承认，要使劳动有吸引力，必须付出某些代价。我的意思是：在一个自由的共同体里，如果我们仍甘愿像现在这样仓促、肮脏、混乱、冷漠地工作，那么把一切劳动都算进去，一天的工时或许还能比我预计的缩短许多。但那样做，就意味着新获得的那份自由仍会使我们像现在一样无精打采、垂头丧气，甚至忧心忡忡，我认为这简直是不可能的。我们会乐意作出必要的牺牲，好让生活达到整个共同体所要求的、大家认为可取的水准。不止如此，每个人还会争相甘愿多拿出一些自己的时间、多牺牲几分安逸，去提高生活水准。为了做这事，有人单独做，有人相约协作。他们自愿去做，因为热爱工作和它的成果，也因为期待创造的快乐；他们会为所有人制作那些给生活增添情趣的东西。如今，人们却得靠利诱才会为少数富人制作、或装作制作这些东西。一个文明共同体全然离开艺术和文学而生活的实验，还从未尝试过。旧文明的堕落与败坏，也许会迫使从它灰烬中兴起的社会暂且舍弃这种享受。如果非如此不可，我们会接受那个只讲求实用的过渡阶段，作为未来艺术的根基。倘若街上再看不到残疾而困顿的人与忍饥挨饿的人，大地平等地养育我们每一个，太阳平等地照耀我们每一个；倘若每个人都能面对大地上这场壮丽的演出，日夜、冬夏，去理解它，去爱它，那么我们也等得起。等到我们洗清昔日败坏的耻辱，等到艺术在已经摆脱奴隶的恐惧和掠夺者的羞耻的人们中重新兴起。"
+        },
+        {
+          "original": "Meantime, in any case, the refinement, thoughtfulness, and deliberation of labour must indeed be paid for, but not by compulsion to labour long hours. Our epoch has invented machines which would have appeared wild dreams to the men of past ages, and of those machines we have as yet *made no use*.",
+          "zh": "不过，无论如何，工作要精致、周到、从容，确实得付出代价；但不能靠强迫人长时间劳动来支付。我们这个时代造出了过去的人只会视为狂想的机器，而那些机器迄今还没有被真正用在这件事上。"
+        },
+        {
+          "original": "They are called “labour-saving” machines—a commonly used phrase which implies what we expect of them; but we do not get what we expect. What they really do is to reduce the skilled labourer to the ranks of the unskilled, to increase the number of the “reserve army of labour”—that is, to increase the precariousness of life among the workers and to intensify the labour of those who serve the machines (as slaves their masters). All this they do by the way, while they pile up the profits of the employers of labour, or force them to expend those profits in bitter commercial war with each other. In a true society these miracles of ingenuity would be for the first time used for minimizing the amount of time spent in unattractive labour, which by their means might be so reduced as to be but a very light burden on each individual. All the more as these machines would most certainly be very much improved when it was no longer a question as to whether their improvement would “pay” the individual, but rather whether it would benefit the community.",
+          "zh": "它们叫作「节省劳动的」机器。这是个常用的说法，暗示着人们对它们的期待；可实际得到的并不是所期待的东西。它们实际上把熟练工降到非熟练工的行列，扩大了「劳动后备大军」，也就是说，使工人的生活更没有保障，并让伺候机器的人（正如奴隶伺候主人）劳动得更加紧张。它们一面顺带造成了这一切，一面又为雇主积累利润，或者迫使雇主在彼此激烈的商业战争中耗费那些利润。在一个真正的社会里，这些巧思的奇迹才会头一次被用来尽量减少人花在不愉快工作上的时间；靠它们，那类工作能减轻到每个人只需负担很轻的一点。何况一旦衡量改进的标准不再是某个人能不能「赚到钱」，而是共同体能不能受益，这些机器无疑还会大有改进。"
+        },
+        {
+          "original": "So much for the ordinary use of machinery, which would probably, after a time, be somewhat restricted when men found out that there was no need for anxiety as to mere subsistence, and learned to take an interest and pleasure in handiwork which, done deliberately and thoughtfully, could be made more attractive than machine work.",
+          "zh": "至于机器在一般工作中的使用，话就说到这里罢。一段时间后，它的使用或许反会有所收缩。这将发生在人们发现不必为单纯的糊口担忧，并学会从手工中获得兴味与快乐之后：仔细而从容地做手工，可以使它比机器作业更吸引人。"
+        },
+        {
+          "original": "Again, as people freed from the daily terror of starvation find out what they really wanted, being no longer compelled by anything but their own needs, they would refuse to produce the mere inanities which are now called luxuries, or the poison and trash now called cheap wares. No one would make plush breeches when there were no flunkies to wear them, nor would anybody waste his time over making oleomargarine when no one was *compelled* to abstain from real butter. Adulteration laws are only needed in a society of thieves—and in such a society they are a dead letter.",
+          "zh": "再说，当人们摆脱天天害怕饿死的恐惧，只为自己的需要而劳动，认清真正想要的东西时，他们就会拒绝制作那些如今叫做奢侈品的纯然无聊之物，也不肯制造如今叫做廉价商品的毒物和垃圾。没有穿丝绒马裤的仆役，便没人去做这种马裤；没有人被迫因买不起而不吃真正的黄油，也就不会有人浪费时间做人造黄油。只有盗贼成群的社会才需要反掺假法规；而在这样的社会里，这些法规又是一纸空文。"
+        },
+        {
+          "original": "Socialists are often asked how work of the rougher and more repulsive kind could be carried out in the new condition of things. To attempt to answer such questions fully or authoritatively would be attempting the impossibility of constructing a scheme of a new society out of the materials of the old, before we knew which of those materials would disappear and which endure through the evolution which is leading us to the great change. Yet it is not difficult to conceive of some arrangement whereby those who did the roughest work should work for the shortest spells. And again, what is said above of the variety of work applies specially here. Once more I say, that for a man to be the whole of his life hopelessly engaged in performing one repulsive and never-ending task, is an arrangement fit enough for the hell imagined by theologians, but scarcely fit for any other form of society. Lastly, if this rougher work were of any special kind, we may suppose that special volunteers would be called on to perform it, who would surely be forthcoming, unless men in a state of freedom should lose the sparks of manliness which they possessed as slaves.",
+          "zh": "人们经常问社会主义者，在新的情况下，那些较粗重、较令人厌恶的工作怎么做。想十足而权威地回答这个问题，就是想做一件不可能的事：在变革尚未完成、还不知道旧社会的哪些材料会在引向大变革的演进中消失、哪些会留下时，就拿旧社会的材料来构造一个新社会的蓝图。不过，不难想出这样一种安排：做最粗重工作的人，每次的工作时间最短。上面说过的工作多样性，也特别适用于这里。我再说一次，如果让一个人一辈子毫无希望地投身于一项令人厌恶而且永不结束的工作，那是神学家想象的地狱里才相宜的安排，放到任何其他社会里都很不相宜。最后，如果这类较粗重的工作需要某种专门条件，我们可以设想征集专门的志愿者来做。肯定会有人站出来，除非人在获得自由后，反倒失去了当奴隶时还保有的那一点做人应有的勇气。"
+        },
+        {
+          "original": "And yet if there be any work which cannot be made other than repulsive, either by the shortness of its duration or the intermittency of its recurrence, or by the sense of special and peculiar usefulness (and therefore honour) in the mind of the man who performs it freely,—if there be any work which cannot be but a torment to the worker, what then? Well, then, let us see if the heavens will fall on us if we leave it undone, for it were better that they should. The produce of such work cannot be worth the price of it.",
+          "zh": "可是，假如有一种工作，无论缩短每次做的时间、让它只间或轮到，还是让自愿做它的人感到它有特殊的用处，因而感到光荣，都不能使它不惹人厌恶；假如有一种工作，无论如何对劳动者都是折磨，那又怎么办？好吧，那就试试看不做它天会不会塌下来；天真塌下来反倒更好。这样的劳动，产物不可能抵得上它的代价。"
+        },
+        {
+          "original": "Now we have seen that the semi-theological dogma that all labour, under any circumstances, is a blessing to the labourer, is hypocritical and false; that, on the other hand, labour is good when due hope of rest and pleasure accompanies it. We have weighed the work of civilization in the balance and found it wanting, since hope is mostly lacking to it, and therefore we see that civilization has bred a dire curse for men. But we have seen also that the work of the world might be carried on in hope and with pleasure if it were not wasted by folly and tyranny, by the perpetual strife of opposing classes.",
+          "zh": "现在我们已经看到，那种半神学的教条，也就是不论在什么情况下，一切劳动对劳动者都是福分，是虚伪而错误的；另一方面，劳动有了应有的休息与快乐的希望相伴，便是好事。我们把文明社会的工作放到秤上衡量，发现它多半缺乏希望，因而分量不足；由此可见，文明为人们酿成了严重的祸患。但我们也看到，世上的工作原本可以满怀希望而且愉快地进行，只要它没有被愚蠢与暴政、被对立阶级之间无休止的冲突白白耗费。"
+        },
+        {
+          "original": "It is Peace, therefore, which we need in order that we may live and work in hope and with pleasure. Peace so much desired, if we may trust men’s words, but which has been so continually and steadily rejected by them in deeds. But for us, let us set our hearts on it and win it at whatever cost.",
+          "zh": "所以，我们所需要的是和平，以便带着希望、怀着快乐生活和工作。如果光听人们嘴上说，似乎人人如此渴望和平；可看他们的行动，却一再坚决拒绝和平。至于我们，就让我们一心追求它，不惜一切代价去赢得它。"
+        },
+        {
+          "original": "What the cost may be, who can tell? Will it be possible to win peace peaceably? Alas, how can it be? We are so hemmed in by wrong and folly, that in one way or other we must always be fighting against them: our own lives may see no end to the struggle, perhaps no obvious hope of the end. It may be that the best we can hope to see is that struggle getting sharper and bitterer day by day, until it breaks out openly at last into the slaughter of men by actual warfare instead of by the slower and crueller methods of “peaceful” commerce. If we live to see that, we shall live to see much; for it will mean the rich classes grown conscious of their own wrong and robbery, and consciously defending them by open violence; and then the end will be drawing near.",
+          "zh": "代价究竟会是什么，谁说得准？能以和平的方式赢得和平吗？唉，怎么可能呢？我们被不义和愚蠢层层包围，总得以这样或那样的方式与它们抗争。在我们有生之年，也许看不到这场斗争结束，甚至看不到它有什么结束的明显希望。我们所能指望看到的最好情形，也许不过是斗争一天比一天尖锐、惨烈，终于彻底公开地爆发为战争中的杀戮，取代「和平」商业那更缓慢、更残酷的手段。如果活到看见那一天，我们见到的就已经很多了；因为这意味着富有阶级已意识到自身的不义和掠夺，并有意识地用公开暴力加以维护，那时，终点也就渐渐临近了。"
+        },
+        {
+          "original": "But in any case, and whatever the nature of our strife for peace may be, if we only aim at it steadily and with singleness of heart, and ever keep it in view, a reflection from that peace of the future will illumine the turmoil and trouble of our lives, whether the trouble be seemingly petty, or obviously tragic; and we shall, in our hopes at least, live the lives of men: nor can the present times give us any reward greater than that.",
+          "zh": "但无论如何，无论我们为和平所作的斗争会是什么样子，只要我们坚定而专一地以它为目标，始终不让它离开视野，那未来和平的一点光辉，就会照亮我们生活中的动荡与烦恼，无论烦恼看来微不足道，还是明显带着悲剧色彩。这样，至少在希望之中，我们将过上真正属于人的生活；而在当下这个时代，我们不可能得到比这更大的报偿。"
+        }
+      ]
+    }
+  }
+]
