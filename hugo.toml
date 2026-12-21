@@ -26,6 +26,9 @@ enableGitInfo = true
   changeFreq = "weekly"
   priority = 0.5
 
+[minify]
+  disableXML = true
+
 [menu]
   [[menu.main]]
     name = "Latest"
