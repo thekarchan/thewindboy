@@ -7,3 +7,9 @@
 hugo_stats.json
 .DS_Store
 .hugo_build.lock
+
+# Auto-generated GEO files (generated during build by scripts/generate-llms.py)
+static/llms.txt
+static/llms-full.txt
+static/.well-known/llms.txt
+static/.well-known/llms-full.txt

@@ -8,6 +8,7 @@ import os
 import re
 import shutil
 import unicodedata
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -102,13 +103,28 @@ def parse_post(file_path: Path):
 
     return meta
 
+def is_future_post(date_raw: str, now: datetime) -> bool:
+    """Return True if the post's publish date is in the future (matches Hugo default)."""
+    raw = (date_raw or "").strip()
+    if not raw:
+        return False
+    try:
+        dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone(timedelta(hours=8)))
+        return dt > now
+    except ValueError:
+        return False
+
+
 def load_posts():
     posts = []
+    now = datetime.now(timezone.utc)
     for file_path in CONTENT_DIR.glob("*.md"):
         if file_path.name == "_index.md":
             continue
         p = parse_post(file_path)
-        if not p["draft"]:
+        if not p["draft"] and not is_future_post(p["date_raw"], now):
             posts.append(p)
 
     posts.sort(key=lambda x: str(x["date_raw"]), reverse=True)
