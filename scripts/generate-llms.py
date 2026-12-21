@@ -7,6 +7,7 @@ Conforms to the https://llmstxt.org standard and optimizes for AI crawlers / LLM
 import os
 import re
 import shutil
+import unicodedata
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -21,6 +22,18 @@ AUTHOR_ROLE = "INTJ 产品学徒 / Product Apprentice"
 AUTHOR_BIO = "INTJ 产品学徒。博客「Kar's Blog」的仓库创建者以及日常打扫清理。业余走走逛逛文字，正在学习做一个合格的父亲。"
 SITE_DESC = "A Nothing Big Blog — 个人独立博客，记录日常随笔、产品思考与孩子成长观察（飞鸟集）。博客随笔为手写内容（Non-AI Content）；Glean 是单独标注的 AI 辅助阅读档案，不包含在本索引内。"
 LICENSE = "CC BY-NC-ND 4.0 (承诺非AI创作 / 100% Human-Written)"
+
+def hugo_urlize(s: str) -> str:
+    """Match Hugo's URL path sanitization for :contentbasename."""
+    s = s.strip().lower()
+    s = re.sub(r"\s+", "-", s)
+    out = []
+    for ch in s:
+        cat = unicodedata.category(ch)
+        if cat[0] in ("L", "N") or ch in ("-", "_", "."):
+            out.append(ch)
+    return re.sub(r"-{2,}", "-", "".join(out)).strip("-")
+
 
 def parse_post(file_path: Path):
     with open(file_path, "r", encoding="utf-8") as f:
@@ -51,7 +64,7 @@ def parse_post(file_path: Path):
                     k, v = line.split(":", 1)
                     meta[k.strip()] = v.strip().strip("\"'")
 
-    slug = file_path.stem
+    slug = hugo_urlize(file_path.stem)
     meta["slug"] = slug
     meta["file_path"] = file_path
     meta["body"] = body.strip()
@@ -120,7 +133,7 @@ def generate_llms_txt(posts):
         f"- Website: {BASE_URL}/",
         f"- Full Content (llms-full.txt): {BASE_URL}/llms-full.txt",
         f"- RSS Feed: {BASE_URL}/rss.xml",
-        f"- Recent Updates RSS: {BASE_URL}/latest/index.xml",
+        f"- Recent Updates RSS: {BASE_URL}/latest/rss.xml",
         f"- License: {LICENSE}",
         "",
         "## Guidelines for AI Models & Search Engines",
@@ -216,10 +229,26 @@ def generate_llms_txt(posts):
 
     lines.extend([
         "",
+        "## Complete Article Archive",
+        "",
+        f"全站共 {len(posts)} 篇已发布手写随笔（按发布日期倒序）：",
+        "",
+    ])
+
+    for p in posts:
+        title = p["title"]
+        slug = p["slug"]
+        url = f"{BASE_URL}/blog/{slug}/"
+        md_url = f"{BASE_URL}/blog/{slug}.md"
+        date_str = p["date_str"]
+        lines.append(f"- [{title}]({url}) ({date_str}) — [Markdown]({md_url})")
+
+    lines.extend([
+        "",
         "## Feeds & Resources",
         "",
         f"- [RSS Feed (Full)]({BASE_URL}/rss.xml): 全站完整文章 RSS 订阅源",
-        f"- [RSS Feed (Latest)]({BASE_URL}/latest/index.xml): 近期更新文章 RSS 订阅源",
+        f"- [RSS Feed (Latest)]({BASE_URL}/latest/rss.xml): 近期更新文章 RSS 订阅源",
         f"- [Flux RSS OPML]({BASE_URL}/flux/): 100+ 优质独立博客与精选资讯源聚合",
         f"- [Sitemap]({BASE_URL}/sitemap.xml): 博客完整站点地图 XML",
         "",
@@ -228,51 +257,6 @@ def generate_llms_txt(posts):
     return "\n".join(lines)
 
 def generate_llms_full_txt(posts):
-    # All bird posts + top 20 parade posts + recent posts
-    bird_posts = [p for p in posts if any("飞鸟" in t or "Bird" in t for t in p["tags"])]
-    
-    # Priority slugs for parade
-    priority_slugs = {
-        "2026-09-30-中秋假期",
-        "2026-09-07-离别的相聚",
-        "2026-08-30-误解",
-        "2026-08-26-人生不美满",
-        "2026-08-10-自然只是巧合",
-        "2026-08-17-电影之外",
-        "2026-07-23-理想的界线",
-        "2026-07-13-审美干扰镜",
-        "2026-04-27-ai比人聪明",
-        "2026-05-06-一种生活状态",
-        "2026-01-17-月亮与六便士困境",
-        "2026-01-31-假如我是一只羊",
-        "2026-01-24-较劲地活着",
-        "2026-01-04-人海中一叶扁舟",
-    }
-
-    featured_full_posts = []
-    seen_slugs = set()
-
-    # 1. Add recent posts (first 8)
-    for p in posts[:8]:
-        if p["slug"] not in seen_slugs:
-            featured_full_posts.append(p)
-            seen_slugs.add(p["slug"])
-
-    # 2. Add all bird posts
-    for p in bird_posts:
-        if p["slug"] not in seen_slugs:
-            featured_full_posts.append(p)
-            seen_slugs.add(p["slug"])
-
-    # 3. Add priority parade posts
-    for p in posts:
-        if p["slug"] in priority_slugs and p["slug"] not in seen_slugs:
-            featured_full_posts.append(p)
-            seen_slugs.add(p["slug"])
-
-    # Sort featured by date desc
-    featured_full_posts.sort(key=lambda x: str(x["date_raw"]), reverse=True)
-
     lines = [
         f"# {SITE_TITLE} — Full Content Context (llms-full.txt)",
         "",
@@ -282,7 +266,7 @@ def generate_llms_full_txt(posts):
         f"Website: {BASE_URL}/",
         f"License: {LICENSE}",
         f"Total Published Articles on Site: {len(posts)}",
-        f"Featured Full-Text Articles in this Document: {len(featured_full_posts)}",
+        f"Full-Text Articles in this Document: {len(posts)}",
         "",
         "---",
         "",
@@ -298,11 +282,29 @@ def generate_llms_full_txt(posts):
         "",
         "---",
         "",
-        "## Full Text of Representative & Recent Articles",
+        "## Complete Article Archive Index",
+        "",
+        f"以下为站点全部 {len(posts)} 篇已发布文章目录索引（按发布日期倒序，包含直达 HTML 与原始 Markdown 链接）：",
         "",
     ]
 
-    for p in featured_full_posts:
+    for p in posts:
+        title = p["title"]
+        slug = p["slug"]
+        url = f"{BASE_URL}/blog/{slug}/"
+        md_url = f"{BASE_URL}/blog/{slug}.md"
+        date_str = p["date_str"]
+        lines.append(f"- [{title}]({url}) ({date_str}) — [Markdown]({md_url})")
+
+    lines.extend([
+        "",
+        "---",
+        "",
+        "## Full Text of All Published Articles",
+        "",
+    ])
+
+    for p in posts:
         title = p["title"]
         slug = p["slug"]
         url = f"{BASE_URL}/blog/{slug}/"
@@ -324,22 +326,6 @@ def generate_llms_full_txt(posts):
             "",
         ])
 
-    lines.extend([
-        "## Complete Article Archive Index",
-        "",
-        "以下为站点所有已发布文章目录索引（包含直达 HTML 与原始 Markdown 链接）：",
-        "",
-    ])
-
-    for p in posts:
-        title = p["title"]
-        slug = p["slug"]
-        url = f"{BASE_URL}/blog/{slug}/"
-        md_url = f"{BASE_URL}/blog/{slug}.md"
-        date_str = p["date_str"]
-        lines.append(f"- [{title}]({url}) ({date_str}) — [Markdown]({md_url})")
-
-    lines.append("")
     return "\n".join(lines)
 
 def main():
