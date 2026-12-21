@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "stokes-entitled-to-your-opinion",
+    "title": "《人人都有权发表意见，但不是每种意见都同样可信》",
+    "original": "No, you’re not entitled to your opinion",
+    "date": "2026-12-21T10:00:00+08:00",
+    "byline": "Patrick Stokes｜The Conversation，2012｜约 6–8 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://theconversation.com/no-youre-not-entitled-to-your-opinion-9978"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "独立思考"
+    ],
+    "summary": "表达的权利不等于自己的判断应被视为同样可信。斯托克斯以课堂争论区分个人口味、公共事务的价值判断和需要专业知识的事实主张，再以澳洲新闻报道为例说明：把两种说法并列，并不会让它们背后的证据变得同样有力。",
+    "caveat": "专业身份不是结论。判断证据是否可信，还要看证据能支持什么、适用范围在哪里。",
+    "application": "把争论中的说法拆成偏好、亲身经历和可核查的主张；只把得到支持的第三类写成事实。"
+  },
+  {
+    "slug": "strangler-fig-application",
+    "title": "《绞杀榕：不必等到重写完，才开始替换旧系统》",
+    "original": "Strangler Fig",
+    "date": "2026-12-21T12:00:00+08:00",
+    "byline": "Martin Fowler｜作者博客，2024｜约 5–7 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://martinfowler.com/bliki/StranglerFigApplication.html"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "产品管理"
+    ],
+    "summary": "整体重写不只是换技术：团队常常说不清旧系统的实际行为，其中一些也无需保留。福勒建议先交付能独立替换的一部分，让新旧系统暂时共存，再根据真实使用反馈继续迁移。临时代码会增加一些成本，换来的是更早获益和更小的单次变更风险。",
+    "caveat": "如果写入责任分不清，或双轨维护无法承担，分步迁移也会长期拖住团队。",
+    "application": "先选一个能由一小群人独立使用的流程，明确谁负责写入、怎样回退，以及什么条件满足后可以停用旧流程。"
+  },
+  {
+    "slug": "the-science-of-scientific-writing",
+    "title": "《科学写作：句子都读懂了，为什么还是没读懂这一段？》",
+    "original": "The Science of Scientific Writing",
+    "date": "2026-12-21T14:00:00+08:00",
+    "byline": "George D. Gopen、Judith A. Swan｜American Scientist，1990｜约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（作者提供的 PDF）",
+        "url": "https://georgegopen.com/wp-content/uploads/2026/04/the-science-of-scientific-writing-1.pdf"
+      },
+      {
+        "label": "公开全文（华盛顿大学存档）",
+        "url": "https://faculty.washington.edu/heagerty/Courses/b572/public/GopenSwan.pdf"
+      }
+    ],
+    "topics": [
+      "写作",
+      "认知",
+      "教育"
+    ],
+    "summary": "排表和写句子都有同一个问题：读者从结构推断信息之间的关系。作者用两张数据相同、布局不同的表引入这种差异，再示范如何把已知背景放在句首、缩短主语与动词的距离、给重点留出句末位置。改写一段地震研究时，句子更顺也让一个原先含混的证据问题显形：数据到底支持间隔会变化，还是波动之下仍能预测？",
+    "caveat": "这些是论文实例和编辑原则，不是理解率的对照实验；不宜不加区分地套用到其他语言或文体。",
+    "application": "让没参与设计的人读完一段操作说明后复述结果。如果他说不清，不妨先问操作规则是否写全，再改句式。"
+  },
+  {
+    "slug": "selling-out-howard-marks",
+    "title": "《什么时候该卖？先想清楚卖掉之后做什么》",
+    "original": "Selling Out",
+    "date": "2026-12-21T16:00:00+08:00",
+    "byline": "Howard Marks｜Oaktree Capital Management，2022｜约 18–22 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.oaktreecapital.com/insights/memo/selling-out"
+      }
+    ],
+    "topics": [
+      "价值投资",
+      "决策",
+      "长期主义"
+    ],
+    "summary": "卖出要同时看离开的资产和卖出所得将去哪里。马克斯区分了原判断变坏、出现更优的风险回报和持仓过于集中等理由，也指出为躲短跌而卖必须再做一次买回判断。文中的父子对话把两类风险摆在一起：持仓集中与把熟悉的资产换成陌生资产。",
+    "caveat": "亚马逊的成功是事后可见的；持有赢家的故事不能告诉人们当年该等哪些公司，也不构成未来回报的保证。",
+    "application": "给一个资源取舍写下两个具体去向，以及各自产出的可验证结果；不要只列继续投入的理由。"
+  },
+  {
+    "slug": "so-you-want-to-be-a-wizard",
+    "title": "《遇到难排查的故障，先找出哪一个判断错了》",
+    "original": "So you want to be a wizard",
+    "date": "2026-12-21T18:00:00+08:00",
+    "byline": "Julia Evans｜作者博客，SRECon 2017 演讲整理稿｜约 18–22 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://jvns.ca/blog/so-you-want-to-be-a-wizard/"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "独立思考",
+      "认知"
+    ],
+    "summary": "一台仍有 16 GB 空闲内存的机器开始使用交换空间，原因却在一组进程达到各自的内存限制。埃文斯用这个反例与同机 HTTP 延迟的案例说明：先说出自己认为系统会怎样，再用观察找出哪一步没有按预期发生。这也让向同事求助从泛泛而问，变成请他纠正一条具体判断。",
+    "caveat": "文章是实践经验，不意味着每个异常都值得排查到最底层，更不意味着某个案例里的配置改动可以普遍照搬。",
+    "application": "数据管道出现错误时，分别保存输入、关键变换和最终输出，找出第一处偏差，再决定修哪一层。"
+  },
+  {
+    "slug": "the-power-of-patience",
+    "title": "《耐心的力量：看过，不等于看见》",
+    "original": "The Power of Patience",
+    "date": "2026-12-21T20:00:00+08:00",
+    "byline": "Jennifer L. Roberts｜Harvard Magazine，2013｜约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.harvardmagazine.com/2013/10/the-power-of-patience"
+      }
+    ],
+    "topics": [
+      "教育",
+      "认知",
+      "生活方式"
+    ],
+    "summary": "罗伯茨要求艺术史学生先长时间观察作品，再查资料。她用自己观看科普利《抱飞鼠的男孩》的经历展示变化：先认出人物和动物，后来才留意男孩耳朵与飞鼠毛发、手指与水杯在构图上形成的呼应。她接着从作品跨洋运送和等待意见的历史出发，追问延迟是否也塑造了艺术家的表达。",
+    "caveat": "这是教学经验和艺术史解读，不能证明三小时最合适。能在画里指出的细节，也不等于能证实画家的意图。",
+    "application": "对着同一件图像先观察半分钟，再观察五分钟，分别记下一个可指出位置的细节和一个暂时不能证实的推测。"
+  },
+  {
+    "slug": "on-liberty-of-individuality",
+    "title": "《论个性：为什么值得亲自试一种活法》",
+    "original": "Of Individuality, as One of the Elements of Well-Being",
+    "date": "2026-12-21T22:00:00+08:00",
+    "byline": "约翰·斯图亚特·密尔（John Stuart Mill）｜《论自由》第三章，1859｜约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://utilitarianism.net/books/on-liberty-john-stuart-mill/3/"
+      },
+      {
+        "label": "Project Gutenberg 公版原著第三章",
+        "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm#Page_103"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "独立思考",
+      "人生"
+    ],
+    "summary": "密尔并不反对沿用前人的经验。他认为，弄清经验为何适合自己再作选择，与仅凭习俗行事，即使结果相同，也会培养出不同的判断能力。以衣鞋要合身为比喻，他主张在不伤害他人的条件下容许不同的生活实验，让个人和社会都有机会发现未曾考虑的选项。",
+    "caveat": "行事者与身边人常常共同承担选择的成本，现实很难划出一条完全清楚的边界。作者对中国历史的概括也有明显的时代局限。",
+    "application": "在做长期选择前，先比较两项小规模、可撤回的实践。分别记录实际结果和遇到阻力后是否仍愿继续。"
+  }
+]
