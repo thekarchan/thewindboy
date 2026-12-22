@@ -1,0 +1,512 @@
+[
+  {
+    "slug": "why-most-published-research-findings-are-false",
+    "title": "《为什么大多数已发表的研究结果是错误的》",
+    "original": "Why Most Published Research Findings Are False",
+    "date": "2026-12-22T10:00:00+08:00",
+    "byline": "John P. A. Ioannidis｜PLOS Medicine，2005 年 8 月｜约 25–30 分钟",
+    "links": [
+      {
+        "label": "读原文（期刊 PDF）",
+        "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.0020124&type=printable"
+      },
+      {
+        "label": "出版社正文",
+        "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124"
+      },
+      {
+        "label": "2007 年回应",
+        "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040168"
+      },
+      {
+        "label": "2022 年勘误",
+        "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004085"
+      }
+    ],
+    "topics": [
+      "认知",
+      "独立思考",
+      "决策"
+    ],
+    "summary": "统计显著性不等于研究结论为真的概率。作者用先验真实关联比例、检验效能、假阳性率和偏差建立模型。假定检验 10 万种关联、仅约 10 种真实、效能 60%、假阳性率 5%，预期约 6 个真阳性和约 5,000 个假阳性，显著发现中的真阳性约占 0.12%。这是模型的示例，不是实测医学研究的比例。预先确定研究方案、完整呈现数据和综合独立证据，比单独寻找显著结果更有价值。",
+    "caveat": "标题的范围大于模型直接能证明的内容。2007 年 Goodman 与 Greenland 提出把证据二分会低估部分研究的证据强度；2022 年勘误纠正了表 2 的括号。",
+    "application": "在开展实验前指定主指标和成功标准；完整保留样本，把探索性发现留待新一轮独立验证。",
+    "body": {
+      "language": "en",
+      "rights": "© 2005 John P. A. Ioannidis。PLOS Medicine 原文按 Creative Commons Attribution License（署名许可，原文未注明版本）开放，允许使用、传播、复制及翻译，须正确引用原作。本页中文为译文；原文 DOI 10.1371/journal.pmed.0020124，图表来自期刊。表 2 附 2022 年同许可勘误图。",
+      "rights_url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+      "blocks": [
+        {
+          "original": "## Summary",
+          "zh": "## 摘要"
+        },
+        {
+          "original": "There is increasing concern that most current published research findings are false. The probability that a research claim is true may depend on study power and bias, the number of other studies on the same question, and, importantly, the ratio of true to no relationships among the relationships probed in each scientific field. In this framework, a research finding is less likely to be true when the studies conducted in a field are smaller; when effect sizes are smaller; when there is a greater number and lesser preselection of tested relationships; where there is greater flexibility in designs, definitions, outcomes, and analytical modes; when there is greater financial and other interest and prejudice; and when more teams are involved in a scientific field in chase of statistical significance. Simulations show that for most study designs and settings, it is more likely for a research claim to be false than true. Moreover, for many current scientific fields, claimed research findings may often be simply accurate measures of the prevailing bias. In this essay, I discuss the implications of these problems for the conduct and interpretation of research.",
+          "zh": "越来越多的人担忧，当前发表的大多数研究发现是错误的。一项研究主张为真的概率，可能取决于研究的统计效能和偏差、针对同一问题的其他研究数量，尤其取决于各科学领域所探究的关系中，真实关系与不存在的关系之比。在这个框架下，当某一领域的研究规模更小、效应量更小、受检验关系的数量更多而事先筛选更少时，或设计、定义、结局和分析方式的灵活性更大、经济和其他利益及偏见更强、更多团队追逐统计显著性时，研究发现为真的可能性就更低。模拟显示，在大多数研究设计及情境下，一项研究主张为假的可能性超过为真。除此之外，在许多当前的科学领域，声称的研究发现可能往往只是在准确衡量普遍存在的偏差。本文讨论这些问题对研究开展和结果解释的意义。"
+        },
+        {
+          "original": "Published research findings are sometimes refuted by subsequent evidence, with ensuing confusion and disappointment. Refutation and controversy is seen across the range of research designs, from clinical trials and traditional epidemiological studies [1–3] to the most modern molecular research [4,5]. There is increasing concern that in modern research, false findings may be the majority or even the vast majority of published research claims [6–8]. However, this should not be surprising. It can be proven that most claimed research findings are false. Here I will examine the key factors that influence this problem and some corollaries thereof.",
+          "zh": "已经发表的研究发现有时会被后续证据推翻，随之而来的是困惑和失望。从临床试验、传统流行病学研究[1–3]到最先进的分子研究[4,5]，各种研究设计都存在反驳和争议。越来越多的人担心，在现代研究中，虚假发现可能占已发表研究主张的大多数，甚至绝大多数[6–8]。不过，这不应该让人惊讶。我们可以证明，大多数声称的研究发现都是错误的。本文将考察影响这一问题的关键因素及其若干推论。"
+        },
+        {
+          "original": "## Modeling the Framework for False Positive Findings",
+          "zh": "## 为假阳性发现建立模型框架"
+        },
+        {
+          "original": "Several methodologists have pointed out [9–11] that the high rate of nonreplication (lack of confirmation) of research discoveries is a consequence of the convenient, yet ill-founded strategy of claiming conclusive research findings solely on the basis of a single study assessed by formal statistical significance, typically for a *p*-value less than 0.05. Research is not most appropriately represented and summarized by *p*-values, but, unfortunately, there is a widespread notion that medical research articles should be interpreted based only on *p*-values. Research findings are defined here as any relationship reaching formal statistical significance, e.g., effective interventions, informative predictors, risk factors, or associations. “Negative” research is also very useful. “Negative” is actually a misnomer, and the misinterpretation is widespread. However, here we will target relationships that investigators claim exist, rather than null findings.",
+          "zh": "几位方法学研究者指出[9–11]，研究发现难以重复（未获确认）的比例很高，是一种方便却缺乏充分依据的策略所造成的结果：仅凭单项研究达到形式上的统计显著性（通常指 p 值小于 0.05），就宣称获得了确定性的研究发现。p 值并不是表达和归纳研究最恰当的方式，但令人遗憾的是，人们普遍认为医学研究文章应仅以 p 值来解释。本文把研究发现定义为任何达到形式统计显著性的关系，例如有效的干预措施、具有预测信息的指标、风险因素或关联。“阴性”研究同样十分有用。“阴性”其实是个不恰当的称呼，这种误解也很普遍。不过，本文将关注研究者声称存在的关系，而非无效结果。"
+        },
+        {
+          "original": "> It can be proven that most claimed research findings are false",
+          "zh": "> 可以证明，大多数声称的研究发现是错误的。"
+        },
+        {
+          "original": "As has been shown previously, the probability that a research finding is indeed true depends on the prior probability of it being true (before doing the study), the statistical power of the study, and the level of statistical significance [10,11]. Consider a 2 × 2 table in which research findings are compared against the gold standard of true relationships in a scientific field. In a research field both true and false hypotheses can be made about the presence of relationships. Let *R* be the ratio of the number of “true relationships” to “no relationships” among those tested in the field. *R* is characteristic of the field and can vary a lot depending on whether the field targets highly likely relationships or searches for only one or a few true relationships among thousands and millions of hypotheses that may be postulated. Let us also consider, for computational simplicity, circumscribed fields where either there is only one true relationship (among many that can be hypothesized) or the power is similar to find any of the several existing true relationships. The pre-study probability of a relationship being true is *R*/(*R* + 1). The probability of a study finding a true relationship reflects the power 1 - β (one minus the Type II error rate). The probability of claiming a relationship when none truly exists reflects the Type I error rate, α. Assuming that *c* relationships are being probed in the field, the expected values of the 2 × 2 table are given in Table 1. After a research finding has been claimed based on achieving formal statistical significance, the post-study probability that it is true is the positive predictive value, PPV. The PPV is also the complementary probability of what Wacholder et al. have called the false positive report probability [10]. According to the 2 × 2 table, one gets PPV = (1 - β)*R*/(*R* - βR + α). A research finding is thus more likely true than false if (1 - β)*R* > α. Since usually the vast majority of investigators depend on a = 0.05, this means that a research finding is more likely true than false if (1 - β)*R* > 0.05.",
+          "zh": "如前所述，一项研究发现确实为真的概率取决于其为真的先验概率（开展研究之前）、研究的统计效能以及统计显著性水平[10,11]。考虑一张 2×2 表格，把研究发现与某科学领域真实关系这一金标准进行比较。在研究领域中，人们可以就关系的存在提出真实或虚假的假设。令 R 为该领域受检验的“真实关系”数量与“不存在的关系”数量之比。R 是领域的特征，其值会有很大差异，取决于该领域针对的是极有可能存在的关系，还是在成千上万乃至上百万个可能提出的假设中寻找一个或少数真实关系。为了便于计算，我们还考虑范围有限的领域：在诸多假设中只存在一个真实的关系，或存在多个真实关系而发现其中任意关系的效能相似。一项关系在研究前为真的概率是 R/(R+1)。研究找到真实关系的概率反映了效能 1−β（即 1 减去第二类错误率）。在关系实际上不存在时却声称存在的概率，反映第一类错误率 α。假定该领域探究 c 个关系，2×2 表格的期望值见表 1。基于达到形式上的统计显著性而声称获得研究发现后，该发现为真的研究后概率就是阳性预测值 PPV。PPV 也是 Wacholder 等人所谓假阳性报告概率的互补概率[10]。根据这张 2×2 表，可得 PPV＝(1−β)R/(R−βR+α)。因而，若 (1−β)R＞α，一项研究发现更可能为真而不是为假。由于通常绝大多数研究者取 α＝0.05，这意味着 (1−β)R＞0.05 时，研究发现更可能为真而非为假。"
+        },
+        {
+          "original": "Table 1. Research Findings and True Relationships\n\n![Table 1](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.t001)",
+          "zh": "表 1. 研究发现与真实关系\n\n![原文表 1](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.t001)"
+        },
+        {
+          "original": "What is less well appreciated is that bias and the extent of repeated independent testing by different teams of investigators around the globe may further distort this picture and may lead to even smaller probabilities of the research findings being indeed true. We will try to model these two factors in the context of similar 2 × 2 tables.",
+          "zh": "较少受到重视的是，偏差以及全球不同研究团队反复独立检验的程度，可能进一步扭曲这种情况，使研究发现确为真的概率更低。我们将尝试用类似的 2×2 表格对这两个因素建模。"
+        },
+        {
+          "original": "## Bias",
+          "zh": "## 偏差"
+        },
+        {
+          "original": "First, let us define bias as the combination of various design, data, analysis, and presentation factors that tend to produce research findings when they should not be produced. Let *u* be the proportion of probed analyses that would not have been “research findings,” but nevertheless end up presented and reported as such, because of bias. Bias should not be confused with chance variability that causes some findings to be false by chance even though the study design, data, analysis, and presentation are perfect. Bias can entail manipulation in the analysis or reporting of findings. Selective or distorted reporting is a typical form of such bias. We may assume that *u* does not depend on whether a true relationship exists or not. This is not an unreasonable assumption, since typically it is impossible to know which relationships are indeed true. In the presence of bias (Table 2), one gets PPV = ([1 - β]*R* + *u*β*R*)/(*R* + α − β*R* + *u* − *u*α + *u*β*R*), and PPV decreases with increasing *u*, unless 1 − β ≤ α, i.e., 1 − β ≤ 0.05 for most situations. Thus, with increasing bias, the chances that a research finding is true diminish considerably. This is shown for different levels of power and for different pre-study odds in Figure 1. Conversely, true research findings may occasionally be annulled because of reverse bias. For example, with large measurement errors relationships are lost in noise [12], or investigators use data inefficiently or fail to notice statistically significant relationships, or there may be conflicts of interest that tend to “bury” significant findings [13]. There is no good large-scale empirical evidence on how frequently such reverse bias may occur across diverse research fields. However, it is probably fair to say that reverse bias is not as common. Moreover measurement errors and inefficient use of data are probably becoming less frequent problems, since measurement error has decreased with technological advances in the molecular era and investigators are becoming increasingly sophisticated about their data. Regardless, reverse bias may be modeled in the same way as bias above. Also reverse bias should not be confused with chance variability that may lead to missing a true relationship because of chance.",
+          "zh": "首先，把偏差定义为各种设计、数据、分析与呈现因素的组合，这些因素倾向于产生本不应产生的研究发现。设 u 为被探究的分析中，本不会成为“研究发现”，却因偏差最终被呈现和报告为发现的比例。不要把偏差与随机变异混淆；即使研究的设计、数据、分析和呈现完全无误，随机变异也可能使某些发现偶然为假。偏差可能涉及操纵分析或发现的报告。选择性或歪曲性报告是其中一种典型形式。我们可以假定 u 不取决于真实关系是否存在。这并非不合理的假设，因为通常不可能知道哪些关系确实为真。在存在偏差时（表 2），可得 PPV＝([1−β]R+uβR)/(R+α−βR+u−uα+uβR)。除非 1−β≤α，也就是在大多数情况下 1−β≤0.05，否则 PPV 会随 u 增加而减小。随着偏差增加，研究发现为真的机会显著降低。图 1 展示了不同效能和不同研究前赔率下的情况。反过来，真实的研究发现有时也可能因反向偏差而被抹去。例如，测量误差很大时，关联会淹没在噪声中[12]；或者研究者没有有效利用数据，未注意到统计显著的关系；也可能存在倾向于“埋没”显著发现的利益冲突[13]。不同研究领域中反向偏差出现的频率，目前缺乏优质的大规模经验性证据。不过，可以合理地说，反向偏差没有那么常见。此外，测量误差随分子时代的技术进步而减少，研究者处理数据的能力越来越成熟，因而测量误差和数据利用低效可能正变得不那么普遍。无论如何，反向偏差可以用上述偏差的同样方式建模。也不能把反向偏差与可能偶然遗漏真实关系的随机变异混淆。"
+        },
+        {
+          "original": "Figure 1. PPV (Probability That a Research Finding Is True) as a Function of the Pre-Study Odds for Various Levels of Bias, *u*\n\nPanels correspond to power of 0.20, 0.50, and 0.80.\n\n![Figure 1](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.g001)",
+          "zh": "图 1. 不同偏差水平 u 下，PPV（研究发现为真的概率）与研究前赔率的关系。\n\n各面板分别对应效能 0.20、0.50 和 0.80。\n\n![原文图 1](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.g001)"
+        },
+        {
+          "original": "Table 2. Research Findings and True Relationships in the Presence of Bias\n\n![Original Table 2](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.t002)\n\n[2022 correction: the original table is missing parentheses in the Research Finding = Yes / True Relationship = No equation](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004085).\n\n![Corrected Table 2](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.1004085.t001)",
+          "zh": "表 2. 存在偏差时的研究发现与真实关系\n\n[2022 年勘误：原表中研究发现＝是、真实关系＝否的公式缺失括号，以下附修正版本。](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004085)\n\n![修正后的表 2](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.1004085.t001)"
+        },
+        {
+          "original": "## Testing by Several Independent Teams",
+          "zh": "## 多个独立团队的检验"
+        },
+        {
+          "original": "Several independent teams may be addressing the same sets of research questions. As research efforts are globalized, it is practically the rule that several research teams, often dozens of them, may probe the same or similar questions. Unfortunately, in some areas, the prevailing mentality until now has been to focus on isolated discoveries by single teams and interpret research experiments in isolation. An increasing number of questions have at least one study claiming a research finding, and this receives unilateral attention. The probability that at least one study, among several done on the same question, claims a statistically significant research finding is easy to estimate. For *n* independent studies of equal power, the 2 × 2 table is shown in Table 3: PPV = *R*(1 − β*ⁿ*)/(*R* + 1 − [1 − α]*ⁿ* − *R*β*ⁿ*) (not considering bias). With increasing number of independent studies, PPV tends to decrease, unless 1 - β < a, i.e., typically 1 − β < 0.05. This is shown for different levels of power and for different pre-study odds in Figure 2. For *n* studies of different power, the term β*ⁿ* is replaced by the product of the terms β*ᵢ* for *i* = 1 to *n*, but inferences are similar.",
+          "zh": "多个独立团队可能正在研究同一组问题。随着研究活动全球化，多个研究团队（往往是几十个）探究相同或相似的问题，实际上已成为常态。不幸的是，某些领域迄今占主导地位的心态，是关注单个团队的孤立发现，并孤立地解释研究实验。越来越多的问题至少有一项研究声称获得了发现，而这一发现受到片面关注。同一问题开展多项研究时，至少一项研究声称发现统计显著关系的概率很容易估计。对于 n 个效能相等的独立研究，表 3 给出 2×2 表：PPV＝R(1−βⁿ)/(R+1−[1−α]ⁿ−Rβⁿ)（不考虑偏差）。随着独立研究数量增加，除非 1−β＜α，即通常 1−β＜0.05，否则 PPV 倾向于降低。图 2 展示了不同效能和研究前赔率下的这种情形。对于效能不同的 n 项研究，βⁿ 用 i 从 1 到 n 的 βᵢ 之积替代，但推论类似。"
+        },
+        {
+          "original": "Figure 2. PPV (Probability That a Research Finding Is True) as a Function of the Pre-Study Odds for Various Numbers of Conducted Studies, *n*\n\nPanels correspond to power of 0.20, 0.50, and 0.80.\n\n![Figure 2](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.g002)",
+          "zh": "图 2. 在开展的不同研究数量 n 下，PPV（研究发现为真的概率）与研究前赔率的关系。\n\n各面板分别对应效能 0.20、0.50 和 0.80。\n\n![原文图 2](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.g002)"
+        },
+        {
+          "original": "Table 3. Research Findings and True Relationships in the Presence of Multiple Studies\n\n![Table 3](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.t003)",
+          "zh": "表 3. 存在多项研究时的研究发现与真实关系\n\n![原文表 3](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.t003)"
+        },
+        {
+          "original": "## Corollaries",
+          "zh": "## 推论"
+        },
+        {
+          "original": "A practical example is shown in Box 1. Based on the above considerations, one may deduce several interesting corollaries about the probability that a research finding is indeed true.",
+          "zh": "框 1 给出了一个实际示例。根据以上考虑，我们可以推导出关于研究发现确实为真概率的若干有意思的推论。"
+        },
+        {
+          "original": "## Box 1. An Example: Science at Low Pre-Study Odds",
+          "zh": "## 框 1：示例——研究前赔率低的科学研究"
+        },
+        {
+          "original": "Let us assume that a team of investigators performs a whole genome association study to test whether any of 100,000 gene polymorphisms are associated with susceptibility to schizophrenia. Based on what we know about the extent of heritability of the disease, it is reasonable to expect that probably around ten gene polymorphisms among those tested would be truly associated with schizophrenia, with relatively similar odds ratios around 1.3 for the ten or so polymorphisms and with a fairly similar power to identify any of them. Then *R* = 10/100,000 = 10⁻⁴, and the pre-study probability for any polymorphism to be associated with schizophrenia is also *R*/(*R* + 1) = 10⁻⁴. Let us also suppose that the study has 60% power to find an association with an odds ratio of 1.3 at α = 0.05. Then it can be estimated that if a statistically significant association is found with the *p*-value barely crossing the 0.05 threshold, the post-study probability that this is true increases about 12-fold compared with the pre-study probability, but it is still only 12 × 10⁻⁴.",
+          "zh": "假设一组研究者开展全基因组关联研究，检验十万个基因多态性中是否有任何一个与精神分裂症易感性有关。根据对该疾病遗传程度的了解，合理的预期是，约有十个被检验的基因多态性确实与精神分裂症有关；这十个左右的多态性，其优势比相似，大约为 1.3，识别其中任何一个的效能也相近。那么 R＝10/100,000＝10⁻⁴，任一多态性与精神分裂症相关的研究前概率也为 R/(R+1)＝10⁻⁴。再假设在 α＝0.05 时，该研究有 60% 的效能发现优势比为 1.3 的关联。可以估计，如果发现统计显著的关联，且 p 值刚刚跨过 0.05 的阈值，那么它为真的研究后概率与研究前相比增加约 12 倍，但仍只有 12×10⁻⁴。"
+        },
+        {
+          "original": "Now let us suppose that the investigators manipulate their design, analyses, and reporting so as to make more relationships cross the *p* = 0.05 threshold even though this would not have been crossed with a perfectly adhered to design and analysis and with perfect comprehensive reporting of the results, strictly according to the original study plan. Such manipulation could be done, for example, with serendipitous inclusion or exclusion of certain patients or controls, post hoc subgroup analyses, investigation of genetic contrasts that were not originally specified, changes in the disease or control definitions, and various combinations of selective or distorted reporting of the results. Commercially available “data mining” packages actually are proud of their ability to yield statistically significant results through data dredging. In the presence of bias with *u* = 0.10, the post-study probability that a research finding is true is only 4.4 × 10⁻⁴. Furthermore, even in the absence of any bias, when ten independent research teams perform similar experiments around the world, if one of them finds a formally statistically significant association, the probability that the research finding is true is only 1.5 × 10⁻⁴, hardly any higher than the probability we had before any of this extensive research was undertaken!",
+          "zh": "现在假设研究者操纵设计、分析与报告，使更多关系跨过 p＝0.05 的阈值，即使在完全遵守原始研究方案、分析严格且结果完全如实报告时本不会跨过阈值。这种操纵例如可能包括偶然地纳入或排除某些患者或对照、事后亚组分析、研究原先未规定的遗传对比、改变疾病或对照定义，以及选择性或歪曲性地报告结果的各种组合。市售的“数据挖掘”软件甚至以能够通过反复从数据中搜寻而产出统计显著结果为傲。若存在 u＝0.10 的偏差，一项研究发现为真的研究后概率仅为 4.4×10⁻⁴。此外，即使不存在任何偏差，若世界各地十个独立研究团队进行类似实验，其中一个发现形式上统计显著的关联，则这一发现为真的概率只有 1.5×10⁻⁴，几乎没有高于开展这些大量研究之前的概率！"
+        },
+        {
+          "original": "**Corollary 1: The smaller the studies conducted in a scientific field, the less likely the research findings are to be true.** Small sample size means smaller power and, for all functions above, the PPV for a true research finding decreases as power decreases towards 1 − β = 0.05. Thus, other factors being equal, research findings are more likely true in scientific fields that undertake large studies, such as randomized controlled trials in cardiology (several thousand subjects randomized) [14] than in scientific fields with small studies, such as most research of molecular predictors (sample sizes 100-fold smaller) [15].",
+          "zh": "**推论 1：科学领域开展的研究越小，研究发现为真的可能性就越低。** 小样本意味着较低的效能，而且在上述全部函数中，当效能向 1−β＝0.05 降低，真实研究发现的 PPV 也随之降低。因此，其他因素相同，开展大型研究的科学领域，如心脏病学随机对照试验（随机分配数千名受试者）[14]，其研究发现比开展小型研究的领域，如大多数分子预测因子的研究（样本量小一百倍）[15]，更可能为真。"
+        },
+        {
+          "original": "**Corollary 2: The smaller the effect sizes in a scientific field, the less likely the research findings are to be true.** Power is also related to the effect size. Thus research findings are more likely true in scientific fields with large effects, such as the impact of smoking on cancer or cardiovascular disease (relative risks 3–20), than in scientific fields where postulated effects are small, such as genetic risk factors for multigenetic diseases (relative risks 1.1–1.5) [7]. Modern epidemiology is increasingly obliged to target smaller effect sizes [16]. Consequently, the proportion of true research findings is expected to decrease. In the same line of thinking, if the true effect sizes are very small in a scientific field, this field is likely to be plagued by almost ubiquitous false positive claims. For example, if the majority of true genetic or nutritional determinants of complex diseases confer relative risks less than 1.05, genetic or nutritional epidemiology would be largely utopian endeavors.",
+          "zh": "**推论 2：科学领域的效应量越小，研究发现为真的可能性越低。** 效能也与效应量有关。因此，在具有较大效应的领域，如吸烟对癌症或心血管病的影响（相对风险 3–20），研究发现比效应较小的领域，如多基因疾病的遗传风险因素（相对风险 1.1–1.5）[7]，更可能为真。现代流行病学越来越不得不针对较小的效应量[16]。因此，预计真实研究发现所占比例会下降。按照同样思路，如果一个科学领域里的真实效应量很小，这一领域就很可能几乎遍布假阳性主张。例如，如果复杂疾病的大多数真实遗传或营养决定因素带来的相对风险不到 1.05，那么开展遗传或营养流行病学研究将很大程度上成为不切实际的事业。"
+        },
+        {
+          "original": "**Corollary 3: The greater the number and the lesser the selection of tested relationships in a scientific field, the less likely the research findings are to be true.** As shown above, the post-study probability that a finding is true (PPV) depends a lot on the pre-study odds *(R)*. Thus, research findings are more likely true in confirmatory designs, such as large phase III randomized controlled trials, or meta-analyses thereof, than in hypothesis-generating experiments. Fields considered highly informative and creative given the wealth of the assembled and tested information, such as microarrays and other high-throughput discovery-oriented research [4,8,17], should have extremely low PPV.",
+          "zh": "**推论 3：科学领域所检验的关系越多、筛选越少，研究发现为真的可能性越低。** 如上所示，研究发现为真的研究后概率（PPV）很大程度上取决于研究前赔率（R）。所以，验证性研究设计，如大型 III 期随机对照试验或对其进行的荟萃分析，其发现比生成假设的实验更可能为真。因收集和检验信息量丰富而被认为极有信息量、富有创造性的领域，例如微阵列技术和其他面向发现的高通量研究[4,8,17]，其 PPV 应当极低。"
+        },
+        {
+          "original": "**Corollary 4: The greater the flexibility in designs, definitions, outcomes, and analytical modes in a scientific field, the less likely the research findings are to be true.** Flexibility increases the potential for transforming what would be “negative” results into “positive” results, i.e., bias, *u*. For several research designs, e.g., randomized controlled trials [18–20] or meta-analyses [21,22], there have been efforts to standardize their conduct and reporting. Adherence to common standards is likely to increase the proportion of true findings. The same applies to outcomes. True findings may be more common when outcomes are unequivocal and universally agreed (e.g., death) rather than when multifarious outcomes are devised (e.g., scales for schizophrenia outcomes) [23]. Similarly, fields that use commonly agreed, stereotyped analytical methods (e.g., Kaplan-Meier plots and the log-rank test) [24] may yield a larger proportion of true findings than fields where analytical methods are still under experimentation (e.g., artificial intelligence methods) and only “best” results are reported. Regardless, even in the most stringent research designs, bias seems to be a major problem. For example, there is strong evidence that selective outcome reporting, with manipulation of the outcomes and analyses reported, is a common problem even for randomized trails [25]. Simply abolishing selective publication would not make this problem go away.",
+          "zh": "**推论 4：科学领域的设计、定义、结局与分析方式越灵活，研究发现为真的可能性越低。** 灵活性增加了把本为“阴性”的结果转变为“阳性”结果的可能性，也就是增加偏差 u。人们已尝试对多种研究设计的实施及报告进行标准化，例如随机对照试验[18–20]或荟萃分析[21,22]。遵守共同标准可能提高真实发现的比例。结局指标也是如此。与设计出多种结局指标（例如精神分裂症结局量表）[23]相比，结局明确无歧义、得到普遍认可（例如死亡）时，真实发现可能更常见。同样，采用共同认可且标准化的分析方法（例如 Kaplan-Meier 图和对数秩检验）[24]的领域，比仍在试验分析方法（例如人工智能方法）而只报告“最佳”结果的领域，可能具有较高的真实发现比例。不过，即使在最严格的研究设计中，偏差似乎仍是重大问题。例如，有强有力的证据表明，选择性报告结局、操纵所报告的结局和分析，即便在随机试验中也是常见问题[25]。仅仅取消选择性发表，并不能解决这个问题。"
+        },
+        {
+          "original": "**Corollary 5: The greater the financial and other interests and prejudices in a scientific field, the less likely the research findings are to be true.** Conflicts of interest and prejudice may increase bias, *u*. Conflicts of interest are very common in biomedical research [26], and typically they are inadequately and sparsely reported [26,27]. Prejudice may not necessarily have financial roots. Scientists in a given field may be prejudiced purely because of their belief in a scientific theory or commitment to their own findings. Many otherwise seemingly independent, university-based studies may be conducted for no other reason than to give physicians and researchers qualifications for promotion or tenure. Such nonfinancial conflicts may also lead to distorted reported results and interpretations. Prestigious investigators may suppress via the peer review process the appearance and dissemination of findings that refute their findings, thus condemning their field to perpetuate false dogma. Empirical evidence on expert opinion shows that it is extremely unreliable [28].",
+          "zh": "**推论 5：科学领域中的经济及其他利益和偏见越强，研究发现为真的可能性就越低。** 利益冲突与偏见可能增加偏差 u。利益冲突在生物医学研究中很常见[26]，而通常报告不充分且很少[26,27]。偏见未必有经济根源。某一领域的科学家可能纯粹因为相信一种科学理论，或坚持自己的发现而产生偏见。许多看似独立的大学研究，可能只是为了让医生和研究人员获得晋升或终身教职的资格。这类非经济利益冲突也可能导致所报告结果及解释被歪曲。享有声望的研究者可能通过同行评议阻止反驳其发现的研究出现和传播，从而迫使整个领域继续维持错误的教条。有关专家意见的经验性证据显示，专家意见极不可靠[28]。"
+        },
+        {
+          "original": "**Corollary 6: The hotter a scientific field (with more scientific teams involved), the less likely the research findings are to be true.** This seemingly paradoxical corollary follows because, as stated above, the PPV of isolated findings decreases when many teams of investigators are involved in the same field. This may explain why we occasionally see major excitement followed rapidly by severe disappointments in fields that draw wide attention. With many teams working on the same field and with massive experimental data being produced, timing is of the essence in beating competition. Thus, each team may prioritize on pursuing and disseminating its most impressive “positive” results. “Negative” results may become attractive for dissemination only if some other team has found a “positive” association on the same question. In that case, it may be attractive to refute a claim made in some prestigious journal. The term Proteus phenomenon has been coined to describe this phenomenon of rapidly alternating extreme research claims and extremely opposite refutations [29]. Empirical evidence suggests that this sequence of extreme opposites is very common in molecular genetics [29].",
+          "zh": "**推论 6：科学领域越热门（参与的科研团队越多），研究发现为真的可能性越低。** 这一看似矛盾的推论源于上述事实：同一领域有许多研究团队参与时，孤立发现的 PPV 会降低。这可能解释为何在广受关注的领域，我们有时会先看到极大的兴奋，继而迅速遭遇严重失望。许多团队在同一领域开展工作并产出大量实验数据，抢占先机就变得至关重要。于是，每个团队都可能优先追求和传播最令人印象深刻的“阳性”结果。只有当其他团队已就同一问题发现“阳性”关联时，“阴性”结果才可能具有传播吸引力，例如反驳某权威期刊发表的主张。人们创造了“普罗透斯现象”这个术语来描述极端研究主张与完全相反的反驳快速交替的现象[29]。经验性证据表明，这种极端对立的序列在分子遗传学中相当常见[29]。"
+        },
+        {
+          "original": "These corollaries consider each factor separately, but these factors often influence each other. For example, investigators working in fields where true effect sizes are perceived to be small may be more likely to perform large studies than investigators working in fields where true effect sizes are perceived to be large. Or prejudice may prevail in a hot scientific field, further undermining the predictive value of its research findings. Highly prejudiced stakeholders may even create a barrier that aborts efforts at obtaining and disseminating opposing results. Conversely, the fact that a field is hot or has strong invested interests may sometimes promote larger studies and improved standards of research, enhancing the predictive value of its research findings. Or massive discovery-oriented testing may result in such a large yield of significant relationships that investigators have enough to report and search further and thus refrain from data dredging and manipulation.",
+          "zh": "这些推论分别考虑每个因素，但这些因素经常相互影响。例如，认为真实效应量较小的领域的研究者，可能比认为真实效应量较大的领域的研究者更愿意开展大型研究。又或者，热点科学领域中偏见可能占主导，进一步削弱其研究发现的预测价值。偏见很强的利益相关者甚至可能设置障碍，使获取和传播相反结果的努力夭折。反过来，领域热门或有强烈利益投入，有时也可能促进大型研究和研究标准的改进，提高研究发现的预测价值。或者，大量面向发现的检验可能产生如此多显著关联，以至于研究者有足够的发现可供报告和进一步探究，从而不再反复挖掘数据、操纵结果。"
+        },
+        {
+          "original": "## Most Research Findings Are False for Most Research Designs and for Most Fields",
+          "zh": "## 多数研究设计和多数领域中的研究发现大多为假"
+        },
+        {
+          "original": "In the described framework, a PPV exceeding 50% is quite difficult to get. Table 4 provides the results of simulations using the formulas developed for the influence of power, ratio of true to non-true relationships, and bias, for various types of situations that may be characteristic of specific study designs and settings. A finding from a well-conducted, adequately powered randomized controlled trial starting with a 50% pre-study chance that the intervention is effective is eventually true about 85% of the time. A fairly similar performance is expected of a confirmatory meta-analysis of good-quality randomized trials: potential bias probably increases, but power and pre-test chances are higher compared to a single randomized trial. Conversely, a meta-analytic finding from inconclusive studies where pooling is used to “correct” the low power of single studies, is probably false if *R* ≤ 1:3. Research findings from underpowered, early-phase clinical trials would be true about one in four times, or even less frequently if bias is present. Epidemiological studies of an exploratory nature perform even worse, especially when underpowered, but even well-powered epidemiological studies may have only a one in five chance being true, if *R* = 1:10. Finally, in discovery-oriented research with massive testing, where tested relationships exceed true ones 1,000-fold (e.g., 30,000 genes tested, of which 30 may be the true culprits) [30,31], PPV for each claimed relationship is extremely low, even with considerable standardization of laboratory and statistical methods, outcomes, and reporting thereof to minimize bias.",
+          "zh": "在上述框架下，获得超过 50% 的 PPV 相当困难。表 4 给出了模拟结果：采用已推导出的关于效能、真实与非真实关系比例及偏差影响的公式，并使用可能代表特定研究设计和情境的各种取值。一项开展良好、效能充足、且研究前干预有效的概率为 50% 的随机对照试验，其研究发现最终约有 85% 的概率为真。对高质量随机试验的验证性荟萃分析也预期有相当类似的表现：相比单个随机试验，潜在偏差可能增加，但效能及检验前概率更高。反过来，如果对结论不明确的研究进行荟萃分析，以合并结果来“纠正”单个研究的低效能，而 R≤1:3，那么这种荟萃分析发现可能为假。效能不足的早期临床试验的发现，大约四次中仅一次为真，如果存在偏差则可能更低。探索性流行病学研究表现更差，尤其在效能不足的情况下；但即便效能充足，若 R＝1:10，研究发现为真的概率也可能只有五分之一。最后，在面向发现、进行大量检验的研究中，如果受检验关系超过真实关系一千倍（如检验 30,000 个基因，其中可能只有 30 个是真正的致病因素）[30,31]，即使为了尽量减少偏差而对实验室和统计方法、结局以及报告作大量标准化，每项声称存在的关系的 PPV 仍极低。"
+        },
+        {
+          "original": "Table 4. PPV of Research Findings for Various Combinations of Power (1 - ß), Ratio of True to Not-True Relationships *(R)*, and Bias *(u)*\n\nThe estimated PPVs (positive predictive values) are derived assuming a = 0.05 for a single study.\n\nRCT, randomized controlled trial.\n\n![Table 4](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.t004)",
+          "zh": "表 4. 不同效能（1−β）、真实与非真实关系之比（R）和偏差（u）组合下的研究发现 PPV。\n\n估算的 PPV（阳性预测值）基于单项研究 α＝0.05 的假定。RCT，随机对照试验。\n\n估算的 PPV（阳性预测值）基于单项研究 α＝0.05 的假定。RCT，随机对照试验。\n\n![原文表 4](https://journals.plos.org/plosmedicine/article/figure/image?size=medium&id=10.1371/journal.pmed.0020124.t004)"
+        },
+        {
+          "original": "## Claimed Research Findings May Often Be Simply Accurate Measures of the Prevailing Bias",
+          "zh": "## 声称的研究发现可能常常仅是对普遍存在的偏差的准确衡量"
+        },
+        {
+          "original": "As shown, the majority of modern biomedical research is operating in areas with very low pre- and post-study probability for true findings. Let us suppose that in a research field there are no true findings at all to be discovered. History of science teaches us that scientific endeavor has often in the past wasted effort in fields with absolutely no yield of true scientific information, at least based on our current understanding. In such a “null field,” one would ideally expect all observed effect sizes to vary by chance around the null in the absence of bias. The extent that observed findings deviate from what is expected by chance alone would be simply a pure measure of the prevailing bias.",
+          "zh": "正如上文所示，现代生物医学研究大多在真实发现的研究前和研究后概率很低的领域开展。假设一个研究领域根本不存在可供发现的真实发现。科学史告诉我们，过去科学研究常常在完全没有真实科学信息产出的领域白费功夫，至少按照我们现在的理解如此。在这种“零效应领域”，如果不存在偏差，理想情况下可以预期所有观察到的效应量都偶然围绕零效应波动。观察到的发现偏离纯随机预期的程度，就仅仅是普遍存在的偏差的纯粹度量。"
+        },
+        {
+          "original": "For example, let us suppose that no nutrients or dietary patterns are actually important determinants for the risk of developing a specific tumor. Let us also suppose that the scientific literature has examined 60 nutrients and claims all of them to be related to the risk of developing this tumor with relative risks in the range of 1.2 to 1.4 for the comparison of the upper to lower intake tertiles. Then the claimed effect sizes are simply measuring nothing else but the net bias that has been involved in the generation of this scientific literature. Claimed effect sizes are in fact the most accurate estimates of the net bias. It even follows that between “null fields,” the fields that claim stronger effects (often with accompanying claims of medical or public health importance) are simply those that have sustained the worst biases.",
+          "zh": "例如，假设实际上没有任何营养素或膳食模式是某特定肿瘤发病风险的重要决定因素。又假设科学文献研究了 60 种营养素，声称它们均与该肿瘤的发生风险相关，并且在比较摄入量上三分位与下三分位时，相对风险介于 1.2 至 1.4 之间。那么声称的效应量只是在衡量这一批科学文献产生过程中涉及的净偏差。声称的效应量事实上就是净偏差最准确的估计。进一步说，在不同“零效应领域”之间，那些声称效应较强的领域（往往伴随医学或公共卫生重要性的主张），只是承受了最严重偏差的领域。"
+        },
+        {
+          "original": "For fields with very low PPV, the few true relationships would not distort this overall picture much. Even if a few relationships are true, the shape of the distribution of the observed effects would still yield a clear measure of the biases involved in the field. This concept totally reverses the way we view scientific results. Traditionally, investigators have viewed large and highly significant effects with excitement, as signs of important discoveries. Too large and too highly significant effects may actually be more likely to be signs of large bias in most fields of modern research. They should lead investigators to careful critical thinking about what might have gone wrong with their data, analyses, and results.",
+          "zh": "对于 PPV 很低的领域，少数真实关系不会给这一总体图景带来太多扭曲。即使存在一些真实关系，观察效应的分布形态仍会清楚地表征该领域所涉及的偏差。这一概念彻底颠倒了我们看待科学结果的方式。传统上，研究者将大效应且高度显著的结果视为重大发现的标志，对此感到兴奋。效应过大且显著性过高，在多数现代研究领域中，实际上反倒可能更像是巨大偏差的标志。这些结果应该促使研究者仔细、批判性地思考其数据、分析和结果可能出了什么问题。"
+        },
+        {
+          "original": "Of course, investigators working in any field are likely to resist accepting that the whole field in which they have spent their careers is a “null field.” However, other lines of evidence, or advances in technology and experimentation, may lead eventually to the dismantling of a scientific field. Obtaining measures of the net bias in one field may also be useful for obtaining insight into what might be the range of bias operating in other fields where similar analytical methods, technologies, and conflicts may be operating.",
+          "zh": "当然，在任何领域工作的研究者，都很可能抵制接受这样一个事实：他们整个职业生涯投入的领域是一个“零效应领域”。不过，来自其他途径的证据或技术与实验的进步，可能最终使某个科学领域被瓦解。获取一个领域的净偏差度量，也可能有助于了解采用类似分析方法和技术、且存在类似利益冲突的其他领域中，偏差可能处于什么范围。"
+        },
+        {
+          "original": "## How Can We Improve the Situation?",
+          "zh": "## 如何改善这种情况？"
+        },
+        {
+          "original": "Is it unavoidable that most research findings are false, or can we improve the situation? A major problem is that it is impossible to know with 100% certainty what the truth is in any research question. In this regard, the pure “gold” standard is unattainable. However, there are several approaches to improve the post-study probability.",
+          "zh": "大多数研究发现为假是否不可避免，还是说我们能够改善这种情况？一个重大问题是，任何研究问题都不可能以百分之百的确定性知道真相是什么。就此而言，纯粹的“金”标准不可获得。不过，有几种途径可以提高研究后概率。"
+        },
+        {
+          "original": "Better powered evidence, e.g., large studies or low-bias meta-analyses, may help, as it comes closer to the unknown “gold” standard. However, large studies may still have biases and these should be acknowledged and avoided. Moreover, large-scale evidence is impossible to obtain for all of the millions and trillions of research questions posed in current research. Large-scale evidence should be targeted for research questions where the pre-study probability is already considerably high, so that a significant research finding will lead to a post-test probability that would be considered quite definitive. Large-scale evidence is also particularly indicated when it can test major concepts rather than narrow, specific questions. A negative finding can then refute not only a specific proposed claim, but a whole field or considerable portion thereof. Selecting the performance of large-scale studies based on narrow-minded criteria, such as the marketing promotion of a specific drug, is largely wasted research. Moreover, one should be cautious that extremely large studies may be more likely to find a formally statistical significant difference for a trivial effect that is not really meaningfully different from the null [32–34].",
+          "zh": "效能较高的证据，例如大型研究或低偏差的荟萃分析，可能有所帮助，因为它们更接近未知的金标准。不过，大型研究仍可能存在偏差，应当予以承认和避免。此外，面对当前研究中提出的数以百万乃至万亿计的问题，不可能对每一个问题都获得大规模证据。大规模证据应针对研究前概率已相当高的研究问题，这样显著的研究发现会带来可被认为相当确定的检验后概率。若大规模证据能够检验重要概念而非狭窄、具体的问题，也特别有必要。一个阴性发现于是可以不仅反驳一项具体主张，而且反驳整个领域或其相当大的一部分。根据狭隘标准选取要开展的大型研究，例如为了推广某种药物而进行研究，很大程度上是浪费研究资源。此外，应当谨慎：规模极大的研究可能更易在微不足道、与零效应实际上没有实质差别的效应上发现形式上的统计显著差异[32–34]。"
+        },
+        {
+          "original": "Second, most research questions are addressed by many teams, and it is misleading to emphasize the statistically significant findings of any single team. What matters is the totality of the evidence. Diminishing bias through enhanced research standards and curtailing of prejudices may also help. However, this may require a change in scientific mentality that might be difficult to achieve. In some research designs, efforts may also be more successful with upfront registration of studies, e.g., randomized trials [35]. Registration would pose a challenge for hypothesis-generating research. Some kind of registration or networking of data collections or investigators within fields may be more feasible than registration of each and every hypothesis-generating experiment. Regardless, even if we do not see a great deal of progress with registration of studies in other fields, the principles of developing and adhering to a protocol could be more widely borrowed from randomized controlled trials.",
+          "zh": "其次，大多数研究问题由众多团队共同探究，强调任一单个团队统计显著的发现会产生误导。重要的是全部证据的总体。通过提高研究标准和减少偏见来降低偏差，可能也有助益。不过，这或许需要科学思维方式的改变，而这样的改变可能难以实现。在某些研究设计中，提前注册研究的尝试也可能更成功，例如随机试验[35]。注册对生成假设的研究来说是个挑战。与注册每一项生成假设的实验相比，在领域内部对数据收集或研究人员实行某种登记或建立网络可能更可行。不管怎样，即使其他领域的研究注册未取得很大进展，制定和遵守方案的原则也可从随机对照试验中得到更广泛借鉴。"
+        },
+        {
+          "original": "Finally, instead of chasing statistical significance, we should improve our understanding of the range of *R* values—the pre-study odds—where research efforts operate [10]. Before running an experiment, investigators should consider what they believe the chances are that they are testing a true rather than a non-true relationship. Speculated high *R* values may sometimes then be ascertained. As described above, whenever ethically acceptable, large studies with minimal bias should be performed on research findings that are considered relatively established, to see how often they are indeed confirmed. I suspect several established “classics” will fail the test [36].",
+          "zh": "最后，与其追逐统计显著性，不如加深对研究所处 R 值（研究前赔率）范围的理解[10]。开展实验之前，研究者应考虑他们认为正在检验的关系为真而非不真实的机会有多大。对于推测的较高 R 值，有时可予以确认。如上所述，只要伦理上可接受，就应该针对被认为相对成熟的研究发现，开展偏差最小的大型研究，看看这些发现实际得到确认的频率。我怀疑，有些已确立的“经典”发现会无法通过检验[36]。"
+        },
+        {
+          "original": "Nevertheless, most new discoveries will continue to stem from hypothesis-generating research with low or very low pre-study odds. We should then acknowledge that statistical significance testing in the report of a single study gives only a partial picture, without knowing how much testing has been done outside the report and in the relevant field at large. Despite a large statistical literature for multiple testing corrections [37], usually it is impossible to decipher how much data dredging by the reporting authors or other research teams has preceded a reported research finding. Even if determining this were feasible, this would not inform us about the pre-study odds. Thus, it is unavoidable that one should make approximate assumptions on how many relationships are expected to be true among those probed across the relevant research fields and research designs. The wider field may yield some guidance for estimating this probability for the isolated research project. Experiences from biases detected in other neighboring fields would also be useful to draw upon. Even though these assumptions would be considerably subjective, they would still be very useful in interpreting research claims and putting them in context.",
+          "zh": "不过，大多数新发现仍将来自研究前赔率很低或极低的生成假设研究。我们应该承认，在不知道报告之外和相关领域总体已经进行了多少检验的情形下，单项研究报告中的统计显著性检验只提供部分图景。尽管关于多重检验校正有大量统计学文献[37]，通常仍不可能查明报告作者或其他研究团队在发表研究发现之前进行了多少反复数据搜寻。即使可能查明这一点，它也不能告诉我们研究前赔率。因此，不可避免地要就相关研究领域和研究设计所探究的关系中，预计有多少真实关系作大致假设。更广泛的领域也许可以帮助估算孤立研究项目的这一概率。其他相邻领域发现偏差的经验也值得借鉴。尽管这些假设必然相当主观，在解释研究主张并将其置于相应背景中时，仍十分有用。"
+        },
+        {
+          "original": "## References",
+          "zh": "## 参考文献"
+        },
+        {
+          "original": "1. Ioannidis JP, Haidich AB, Lau J (2001) Any casualties in the clash of randomised and observational evidence? BMJ 322: 879–880.",
+          "zh": "1. Ioannidis JP, Haidich AB, Lau J (2001) Any casualties in the clash of randomised and observational evidence? BMJ 322: 879–880.（题名译文：随机与观察性证据的冲突中是否存在牺牲品？）"
+        },
+        {
+          "original": "2. Lawlor DA, Davey Smith G, Kundu D, Bruckdorfer KR, Ebrahim S (2004) Those confounded vitamins: What can we learn from the differences between observational versus randomised trial evidence? Lancet 363: 1724–1727.",
+          "zh": "2. Lawlor DA, Davey Smith G, Kundu D, Bruckdorfer KR, Ebrahim S (2004) Those confounded vitamins: What can we learn from the differences between observational versus randomised trial evidence? Lancet 363: 1724–1727.（题名译文：那些存在混杂的维生素：从观察性与随机试验证据的差异中，我们能学到什么？）"
+        },
+        {
+          "original": "3. Vandenbroucke JP (2004) When are observational studies as credible as randomised trials? Lancet 363: 1728–1731.",
+          "zh": "3. Vandenbroucke JP (2004) When are observational studies as credible as randomised trials? Lancet 363: 1728–1731.（题名译文：观察性研究何时与随机试验同样可信？）"
+        },
+        {
+          "original": "4. Michiels S, Koscielny S, Hill C (2005) Prediction of cancer outcome with microarrays: A multiple random validation strategy. Lancet 365: 488–492.",
+          "zh": "4. Michiels S, Koscielny S, Hill C (2005) Prediction of cancer outcome with microarrays: A multiple random validation strategy. Lancet 365: 488–492.（题名译文：使用微阵列预测癌症结局：多次随机验证策略）"
+        },
+        {
+          "original": "5. Ioannidis JPA, Ntzani EE, Trikalinos TA, Contopoulos-Ioannidis DG (2001) Replication validity of genetic association studies. Nat Genet 29: 306–309.",
+          "zh": "5. Ioannidis JPA, Ntzani EE, Trikalinos TA, Contopoulos-Ioannidis DG (2001) Replication validity of genetic association studies. Nat Genet 29: 306–309.（题名译文：遗传关联研究的重复验证有效性）"
+        },
+        {
+          "original": "6. Colhoun HM, McKeigue PM, Davey Smith G (2003) Problems of reporting genetic associations with complex outcomes. Lancet 361: 865–872.",
+          "zh": "6. Colhoun HM, McKeigue PM, Davey Smith G (2003) Problems of reporting genetic associations with complex outcomes. Lancet 361: 865–872.（题名译文：涉及复杂结局的遗传关联报告问题）"
+        },
+        {
+          "original": "7. Ioannidis JP (2003) Genetic associations: False or true? Trends Mol Med 9: 135–138.",
+          "zh": "7. Ioannidis JP (2003) Genetic associations: False or true? Trends Mol Med 9: 135–138.（题名译文：遗传关联：假还是为真？）"
+        },
+        {
+          "original": "8. Ioannidis JPA (2005) Microarrays and molecular research: Noise discovery? Lancet 365: 454–455.",
+          "zh": "8. Ioannidis JPA (2005) Microarrays and molecular research: Noise discovery? Lancet 365: 454–455.（题名译文：微阵列与分子研究：发现的是噪声吗？）"
+        },
+        {
+          "original": "9. Sterne JA, Davey Smith G (2001) Sifting the evidence—What's wrong with significance tests. BMJ 322: 226–231.",
+          "zh": "9. Sterne JA, Davey Smith G (2001) Sifting the evidence—What's wrong with significance tests. BMJ 322: 226–231.（题名译文：筛选证据：显著性检验有何问题）"
+        },
+        {
+          "original": "10. Wacholder S, Chanock S, Garcia-Closas M, Elghormli L, Rothman N (2004) Assessing the probability that a positive report is false: An approach for molecular epidemiology studies. J Natl Cancer Inst 96: 434–442.",
+          "zh": "10. Wacholder S, Chanock S, Garcia-Closas M, Elghormli L, Rothman N (2004) Assessing the probability that a positive report is false: An approach for molecular epidemiology studies. J Natl Cancer Inst 96: 434–442.（题名译文：估计阳性报告为假的概率：一种用于分子流行病学研究的方法）"
+        },
+        {
+          "original": "11. Risch NJ (2000) Searching for genetic determinants in the new millennium. Nature 405: 847–856.",
+          "zh": "11. Risch NJ (2000) Searching for genetic determinants in the new millennium. Nature 405: 847–856.（题名译文：新千年中寻找遗传决定因素）"
+        },
+        {
+          "original": "12. Kelsey JL, Whittemore AS, Evans AS, Thompson WD (1996) Methods in observational epidemiology, 2nd ed. New York: Oxford U Press. 432 p.",
+          "zh": "12. Kelsey JL, Whittemore AS, Evans AS, Thompson WD (1996) Methods in observational epidemiology, 2nd ed. New York: Oxford U Press. 432 p.（题名译文：观察性流行病学方法（第二版））"
+        },
+        {
+          "original": "13. Topol EJ (2004) Failing the public health—Rofecoxib, Merck, and the FDA. N Engl J Med 351: 1707–1709.",
+          "zh": "13. Topol EJ (2004) Failing the public health—Rofecoxib, Merck, and the FDA. N Engl J Med 351: 1707–1709.（题名译文：公共卫生的失守：罗非昔布、默克与 FDA）"
+        },
+        {
+          "original": "14. Yusuf S, Collins R, Peto R (1984) Why do we need some large, simple randomized trials? Stat Med 3: 409–422.",
+          "zh": "14. Yusuf S, Collins R, Peto R (1984) Why do we need some large, simple randomized trials? Stat Med 3: 409–422.（题名译文：为何需要一些大型、简单的随机试验？）"
+        },
+        {
+          "original": "15. Altman DG, Royston P (2000) What do we mean by validating a prognostic model? Stat Med 19: 453–473.",
+          "zh": "15. Altman DG, Royston P (2000) What do we mean by validating a prognostic model? Stat Med 19: 453–473.（题名译文：我们所说的验证预后模型意味着什么？）"
+        },
+        {
+          "original": "16. Taubes G (1995) Epidemiology faces its limits. Science 269: 164–169.",
+          "zh": "16. Taubes G (1995) Epidemiology faces its limits. Science 269: 164–169.（题名译文：流行病学面临自身局限）"
+        },
+        {
+          "original": "17. Golub TR, Slonim DK, Tamayo P, Huard C, Gaasenbeek M, et al. (1999) Molecular classification of cancer: Class discovery and class prediction by gene expression monitoring. Science 286: 531–537.",
+          "zh": "17. Golub TR, Slonim DK, Tamayo P, Huard C, Gaasenbeek M, et al. (1999) Molecular classification of cancer: Class discovery and class prediction by gene expression monitoring. Science 286: 531–537.（题名译文：癌症的分子分类：通过监测基因表达发现和预测类别）"
+        },
+        {
+          "original": "18. Moher D, Schulz KF, Altman DG (2001) The CONSORT statement: Revised recommendations for improving the quality of reports of parallel-group randomised trials. Lancet 357: 1191–1194.",
+          "zh": "18. Moher D, Schulz KF, Altman DG (2001) The CONSORT statement: Revised recommendations for improving the quality of reports of parallel-group randomised trials. Lancet 357: 1191–1194.（题名译文：CONSORT 声明：改进平行组随机试验报告质量的修订建议）"
+        },
+        {
+          "original": "19. Ioannidis JP, Evans SJ, Gotzsche PC, O'Neill RT, Altman DG, et al. (2004) Better reporting of harms in randomized trials: An extension of the CONSORT statement. Ann Intern Med 141: 781–788.",
+          "zh": "19. Ioannidis JP, Evans SJ, Gotzsche PC, O'Neill RT, Altman DG, et al. (2004) Better reporting of harms in randomized trials: An extension of the CONSORT statement. Ann Intern Med 141: 781–788.（题名译文：更好地报告随机试验中的危害：CONSORT 声明的扩展）"
+        },
+        {
+          "original": "20. International Conference on Harmonisation E9 Expert Working Group (1999) ICH Harmonised Tripartite Guideline. Statistical principles for clinical trials. Stat Med 18: 1905–1942.",
+          "zh": "20. International Conference on Harmonisation E9 Expert Working Group (1999) ICH Harmonised Tripartite Guideline. Statistical principles for clinical trials. Stat Med 18: 1905–1942.（题名译文：ICH 协调三方指南：临床试验统计原则）"
+        },
+        {
+          "original": "21. Moher D, Cook DJ, Eastwood S, Olkin I, Rennie D, et al. (1999) Improving the quality of reports of meta-analyses of randomised controlled trials: The QUOROM statement. Quality of Reporting of Meta-analyses. Lancet 354: 1896–1900.",
+          "zh": "21. Moher D, Cook DJ, Eastwood S, Olkin I, Rennie D, et al. (1999) Improving the quality of reports of meta-analyses of randomised controlled trials: The QUOROM statement. Quality of Reporting of Meta-analyses. Lancet 354: 1896–1900.（题名译文：改进随机对照试验荟萃分析的报告质量：QUOROM 声明（荟萃分析报告质量））"
+        },
+        {
+          "original": "22. Stroup DF, Berlin JA, Morton SC, Olkin I, Williamson GD, et al. (2000) Meta-analysis of observational studies in epidemiology: A proposal for reporting. Meta-analysis of Observational Studies in Epidemiology (MOOSE) group. JAMA 283: 2008–2012.",
+          "zh": "22. Stroup DF, Berlin JA, Morton SC, Olkin I, Williamson GD, et al. (2000) Meta-analysis of observational studies in epidemiology: A proposal for reporting. Meta-analysis of Observational Studies in Epidemiology (MOOSE) group. JAMA 283: 2008–2012.（题名译文：流行病学观察性研究的荟萃分析：报告建议（MOOSE 工作组））"
+        },
+        {
+          "original": "23. Marshall M, Lockwood A, Bradley C, Adams C, Joy C, et al. (2000) Unpublished rating scales: A major source of bias in randomised controlled trials of treatments for schizophrenia. Br J Psychiatry 176: 249–252.",
+          "zh": "23. Marshall M, Lockwood A, Bradley C, Adams C, Joy C, et al. (2000) Unpublished rating scales: A major source of bias in randomised controlled trials of treatments for schizophrenia. Br J Psychiatry 176: 249–252.（题名译文：未发表的评定量表：精神分裂症治疗随机对照试验的主要偏差来源）"
+        },
+        {
+          "original": "24. Altman DG, Goodman SN (1994) Transfer of technology from statistical journals to the biomedical literature. Past trends and future predictions. JAMA 272: 129–132.",
+          "zh": "24. Altman DG, Goodman SN (1994) Transfer of technology from statistical journals to the biomedical literature. Past trends and future predictions. JAMA 272: 129–132.（题名译文：从统计学期刊向生物医学文献转移技术：过去趋势与未来预测）"
+        },
+        {
+          "original": "25. Chan AW, Hrobjartsson A, Haahr MT, Gotzsche PC, Altman DG (2004) Empirical evidence for selective reporting of outcomes in randomized trials: Comparison of protocols to published articles. JAMA 291: 2457–2465.",
+          "zh": "25. Chan AW, Hrobjartsson A, Haahr MT, Gotzsche PC, Altman DG (2004) Empirical evidence for selective reporting of outcomes in randomized trials: Comparison of protocols to published articles. JAMA 291: 2457–2465.（题名译文：随机试验选择性报告结局的经验性证据：研究方案与发表文章的比较）"
+        },
+        {
+          "original": "26. Krimsky S, Rothenberg LS, Stott P, Kyle G (1998) Scientific journals and their authors' financial interests: A pilot study. Psychother Psychosom 67: 194–201.",
+          "zh": "26. Krimsky S, Rothenberg LS, Stott P, Kyle G (1998) Scientific journals and their authors' financial interests: A pilot study. Psychother Psychosom 67: 194–201.（题名译文：科学期刊及其作者的经济利益：初步研究）"
+        },
+        {
+          "original": "27. Papanikolaou GN, Baltogianni MS, Contopoulos-Ioannidis DG, Haidich AB, Giannakakis IA, et al. (2001) Reporting of conflicts of interest in guidelines of preventive and therapeutic interventions. BMC Med Res Methodol 1: 3.",
+          "zh": "27. Papanikolaou GN, Baltogianni MS, Contopoulos-Ioannidis DG, Haidich AB, Giannakakis IA, et al. (2001) Reporting of conflicts of interest in guidelines of preventive and therapeutic interventions. BMC Med Res Methodol 1: 3.（题名译文：预防性和治疗性干预指南中利益冲突的报告）"
+        },
+        {
+          "original": "28. Antman EM, Lau J, Kupelnick B, Mosteller F, Chalmers TC (1992) A comparison of results of meta-analyses of randomized control trials and recommendations of clinical experts. Treatments for myocardial infarction. JAMA 268: 240–248.",
+          "zh": "28. Antman EM, Lau J, Kupelnick B, Mosteller F, Chalmers TC (1992) A comparison of results of meta-analyses of randomized control trials and recommendations of clinical experts. Treatments for myocardial infarction. JAMA 268: 240–248.（题名译文：随机对照试验荟萃分析结果与临床专家推荐的比较：心肌梗死治疗）"
+        },
+        {
+          "original": "29. Ioannidis JP, Trikalinos TA (2005) Early extreme contradictory estimates may appear in published research: The Proteus phenomenon in molecular genetics research and randomized trials. J Clin Epidemiol 58: 543–549.",
+          "zh": "29. Ioannidis JP, Trikalinos TA (2005) Early extreme contradictory estimates may appear in published research: The Proteus phenomenon in molecular genetics research and randomized trials. J Clin Epidemiol 58: 543–549.（题名译文：已发表研究中早期可能出现极端相互矛盾的估计：分子遗传学研究及随机试验中的普罗透斯现象）"
+        },
+        {
+          "original": "30. Ntzani EE, Ioannidis JP (2003) Predictive ability of DNA microarrays for cancer outcomes and correlates: An empirical assessment. Lancet 362: 1439–1444.",
+          "zh": "30. Ntzani EE, Ioannidis JP (2003) Predictive ability of DNA microarrays for cancer outcomes and correlates: An empirical assessment. Lancet 362: 1439–1444.（题名译文：DNA 微阵列预测癌症结局及相关因素的能力：经验性评估）"
+        },
+        {
+          "original": "31. Ransohoff DF (2004) Rules of evidence for cancer molecular-marker discovery and validation. Nat Rev Cancer 4: 309–314.",
+          "zh": "31. Ransohoff DF (2004) Rules of evidence for cancer molecular-marker discovery and validation. Nat Rev Cancer 4: 309–314.（题名译文：癌症分子标志物发现及验证的证据规则）"
+        },
+        {
+          "original": "32. Lindley DV (1957) A statistical paradox. Biometrika 44: 187–192.",
+          "zh": "32. Lindley DV (1957) A statistical paradox. Biometrika 44: 187–192.（题名译文：一个统计学悖论）"
+        },
+        {
+          "original": "33. Bartlett MS (1957) A comment on D.V. Lindley's statistical paradox. Biometrika 44: 533–534.",
+          "zh": "33. Bartlett MS (1957) A comment on D.V. Lindley's statistical paradox. Biometrika 44: 533–534.（题名译文：关于 D. V. Lindley 统计学悖论的评论）"
+        },
+        {
+          "original": "34. Senn SJ (2001) Two cheers for P-values. J Epidemiol Biostat 6: 193–204.",
+          "zh": "34. Senn SJ (2001) Two cheers for P-values. J Epidemiol Biostat 6: 193–204.（题名译文：为 p 值喝彩两次）"
+        },
+        {
+          "original": "35. De Angelis C, Drazen JM, Frizelle FA, Haug C, Hoey J, et al. (2004) Clinical trial registration: A statement from the International Committee of Medical Journal Editors. N Engl J Med 351: 1250–1251.",
+          "zh": "35. De Angelis C, Drazen JM, Frizelle FA, Haug C, Hoey J, et al. (2004) Clinical trial registration: A statement from the International Committee of Medical Journal Editors. N Engl J Med 351: 1250–1251.（题名译文：临床试验注册：国际医学期刊编辑委员会的声明）"
+        },
+        {
+          "original": "36. Ioannidis JPA (2005) Contradicted and initially stronger effects in highly cited clinical research. JAMA 294: 218–228.",
+          "zh": "36. Ioannidis JPA (2005) Contradicted and initially stronger effects in highly cited clinical research. JAMA 294: 218–228.（题名译文：高被引临床研究中被反驳以及最初较强的效应）"
+        },
+        {
+          "original": "37. Hsueh HM, Chen JJ, Kodell RL (2003) Comparison of methods for estimating the number of true null hypotheses in multiplicity testing. J Biopharm Stat 13: 675–689.",
+          "zh": "37. Hsueh HM, Chen JJ, Kodell RL (2003) Comparison of methods for estimating the number of true null hypotheses in multiplicity testing. J Biopharm Stat 13: 675–689.（题名译文：多重检验中估计真实零假设数量的方法比较）"
+        },
+        {
+          "original": "## Abbreviation",
+          "zh": "## 缩写"
+        },
+        {
+          "original": "PPV — positive predictive value",
+          "zh": "PPV：阳性预测值"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-product-minded-software-engineer",
+    "title": "《具备产品思维的软件工程师》",
+    "original": "The Product-Minded Software Engineer",
+    "date": "2026-12-22T12:00:00+08:00",
+    "byline": "Gergely Orosz｜The Pragmatic Engineer，2019 年（2022 年更新）｜约 10–14 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://blog.pragmaticengineer.com/the-product-minded-engineer/"
+      }
+    ],
+    "topics": [
+      "产品管理",
+      "软件开发",
+      "产品设计"
+    ],
+    "summary": "产品思维强的工程师能在用户需求与技术实现之间来回切换。作者归纳九项特质，包括理解需求背后的原因、提出实现成本与产品价值的双向取舍、早期获取反馈、上线后观察真实行为并检视结果。一个完整的工程循环也应当成为产品判断的反馈循环。",
+    "caveat": "文章是作者工作经验的归纳，不是受控实验。参与产品决策并不保证判断正确；罕见但可能造成严重数据损失的情形不能只凭发生频率忽略。",
+    "application": "遇到成本较高的功能时，先提出一个更小的替代方案，再让未参与设计的用户完成真实任务，验证是否解决原问题。"
+  },
+  {
+    "slug": "resilient-cultural-practices-mexican-immigrant-families",
+    "title": "《儿童参与家务和父母的教育期望：墨西哥移民家庭中的文化延续》",
+    "original": "Resilient Cultural Practices in Mexican Immigrant Families: Children’s Helping and Parental Goals and Aspirations",
+    "date": "2026-12-22T14:00:00+08:00",
+    "byline": "A. López-Fraire、M. Correa-Chávez｜Behavioral Sciences，2025 年 1 月 8 日｜约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（开放获取）",
+        "url": "https://www.mdpi.com/2076-328X/15/1/50"
+      }
+    ],
+    "topics": [
+      "教育",
+      "亲子关系",
+      "个人成长"
+    ],
+    "summary": "研究访谈了 20 位美国拉丁裔移民家庭家长，孩子年龄 8–10 岁。19 位谈到家务的家长中，18 位报告儿童有参与，20 位家长均表达较高的教育期望。作者借助观察并参与式学习（LOPI）框架，将家务理解为儿童学习怎样为家庭贡献的一种方式；实际参与与未来的学业期望可以并存。",
+    "caveat": "小样本质性访谈依赖家长自述，不是对行为的直接观察，不能据此证明家务会提高学业表现或取消奖励一定更有效。",
+    "application": "在日常家务中为孩子留下安全、力所能及的参与机会，具体描述他们的实际贡献，而不是仅以奖惩来推动参与。"
+  },
+  {
+    "slug": "entrepreneurship-productive-unproductive-destructive",
+    "title": "《生产性、非生产性与破坏性创业》",
+    "original": "Entrepreneurship: Productive, Unproductive, and Destructive",
+    "date": "2026-12-22T16:00:00+08:00",
+    "byline": "William J. Baumol｜Journal of Political Economy，1990 年 10 月｜约 40–50 分钟",
+    "links": [
+      {
+        "label": "出版社原文（可能需订阅）",
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/261712"
+      },
+      {
+        "label": "斯坦福大学公开 PDF",
+        "url": "https://web.stanford.edu/~avner/Greif_228_2007/Baumol%201990%20JPE%20Entrepreneurship.pdf"
+      }
+    ],
+    "topics": [
+      "经济规律",
+      "商业思维",
+      "价值投资"
+    ],
+    "summary": "创业人才可以创造新增价值，也可以通过寻租转移既有利益，甚至通过破坏性行为损害社会财富。中世纪水磨经营者既可能改进技术来提高效率，也可能通过诉讼排除竞争者。鲍莫尔借历史材料提出：与其只研究一个社会拥有多少创业者，更应理解不同活动的相对回报如何影响人才流向。",
+    "caveat": "历史材料主要是二手研究，不能构成严格因果检验。诉讼与并购有时能改善效率，并不等同于寻租。",
+    "application": "评估商业模式时，区分减少客户成本、提高产出所创造的收入，与主要由转移既有利益产生的收入。"
+  },
+  {
+    "slug": "the-tail-at-scale",
+    "title": "《规模化系统中的长尾延迟》",
+    "original": "The Tail at Scale",
+    "date": "2026-12-22T18:00:00+08:00",
+    "byline": "Jeffrey Dean、Luiz André Barroso｜Communications of the ACM，2013 年 2 月｜约 25–30 分钟",
+    "links": [
+      {
+        "label": "读原文（作者公开 PDF）",
+        "url": "https://www.barroso.org/publications/TheTailAtScale.pdf"
+      },
+      {
+        "label": "Google Research 论文页",
+        "url": "https://research.google/pubs/the-tail-at-scale/"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "产品设计",
+      "决策"
+    ],
+    "summary": "单个组件少见的慢响应会在需等待多个组件的系统中放大。假设独立的 100 台服务器各有 1% 的超时概率，等待全部服务器时至少一次超时的概率约 63%。作者介绍延迟对冲、关联取消、分区、选择性复制和在合适情形下提前返回部分结果等方法。BigTable 基准的对冲请求使 P99.9 从 1,800ms 降至 74ms，增加约 2% 请求。",
+    "caveat": "结果依赖特定基础设施和独立延迟来源；共享瓶颈可能被重复请求加剧。带副作用的操作不能盲目重复执行。",
+    "application": "模拟批量处理中单项超时，记录其余条目是否可用、失败项是否明确标记；不要把缺少必要证据的输出计作完成。"
+  },
+  {
+    "slug": "the-pleasures-of-eating-wendell-berry",
+    "title": "《吃饭的乐趣》",
+    "original": "The Pleasures of Eating",
+    "date": "2026-12-22T20:00:00+08:00",
+    "byline": "Wendell Berry｜1989 年随笔，收录于 What Are People For?（1990）｜约 15–18 分钟",
+    "links": [
+      {
+        "label": "读原文（Center for Ecoliteracy 经授权刊载）",
+        "url": "https://www.ecoliteracy.org/article/wendell-berry-pleasures-eating"
+      }
+    ],
+    "topics": [
+      "生活方式",
+      "人生",
+      "经济规律"
+    ],
+    "summary": "贝里把饮食视为参与农业的行为。商品化的食品可能遮蔽消费者与土地、季节、生产者和劳动的关系。文章建议在能力范围内种植、烹饪、认识食物来源和观察生长过程，让饮食的乐趣不仅来自味觉，也来自对食物如何来到餐桌的理解。",
+    "caveat": "这是一篇关于伦理与生活方式的随笔，而非不同农业模式的实证比较。当地生产不一定具有更低的环境成本，亲自种植、烹饪也受时间和条件约束。",
+    "application": "选一种常见食材，了解其产地和收获时节，再亲手做一道简单的菜。"
+  },
+  {
+    "slug": "of-the-standard-of-taste-hume",
+    "title": "《论趣味的标准》",
+    "original": "Of the Standard of Taste",
+    "date": "2026-12-22T22:00:00+08:00",
+    "byline": "David Hume｜1757 年，Hume Texts Online 收录 1777 年版本｜约 40–50 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://davidhume.org/texts/empl1/st"
+      },
+      {
+        "label": "1757 年初版转录",
+        "url": "https://en.wikisource.org/wiki/Four_Dissertations/Of_the_Standard_of_Taste"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "产品设计",
+      "认知"
+    ],
+    "summary": "感受是主观的，但感知和分辨细节的能力可以不同。休谟引用两位品酒者发现皮革味和铁味、最终酒桶中的带皮绳钥匙印证其判断的故事，讨论审美经验的可训练性。他认为审美判断需要细腻感受、健全理解、练习、比较和尽可能摆脱偏见；同时也承认性情、时代、文化造成的一些偏好无需统一。",
+    "caveat": "如何确认有资格的批评者而不以他们喜欢公认作品作为循环证明？休谟自身的历史与宗教偏见也提醒读者留意所谓普遍标准的限度。",
+    "application": "匿名比较两个设计，指出具体比例、轮廓、负空间和辨识度，再区分可论证的缺陷与个人风格偏好。"
+  }
+]
