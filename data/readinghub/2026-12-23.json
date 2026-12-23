@@ -1,0 +1,359 @@
+[
+  {
+    "slug": "on-being-the-right-size-haldane",
+    "title": "论合适的尺度",
+    "original": "On Being the Right Size",
+    "date": "2026-12-23T10:00:00+08:00",
+    "byline": "J. B. S. Haldane · 1926 年随笔，收录于《Possible Worlds and Other Essays》（1927）· 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文（1927 年原书章节 PDF）",
+        "url": "https://gwern.net/doc/biology/1927-haldane-possibleworldsandotheressays-ch3-onbeingtherightsize.pdf"
+      }
+    ],
+    "topics": [
+      "认知",
+      "科学史",
+      "独立思考"
+    ],
+    "summary": "霍尔丹用平方－立方定律解释生物尺度改变时所面临的物理限制。若一个物体的三个线性尺寸同时放大十倍，体积与质量在密度不变时增为一千倍，横截面积则只增为一百倍，支撑单位面积所承受的重量会增大十倍。微小生物能够通过体表满足气体交换需要，体积增大则需要更复杂的呼吸和运输结构；小型温血动物的相对散热面积更大，维持体温的成本也更高。",
+    "caveat": "这篇随笔发表于一个世纪前，部分生理数据与分类并不代表现代科学结论。从生物尺度推及政治制度的比喻不是数学定律本身的推论。",
+    "quickread": "从开篇巨人的例子读起，再比较气体交换与散热的讨论。",
+    "application": "设计大屏版本时比较单栏与双栏结构，而不是简单放大手机界面。用同一阅读任务测试返回列表所需的操作成本。"
+  },
+  {
+    "slug": "stephen-wan-staff-engineer-samsara",
+    "title": "从解决问题，到帮助别人解决问题：Stephen Wan 的工程师成长经历",
+    "original": "Stephen Wan - Staff Engineer at Samsara",
+    "date": "2026-12-23T12:00:00+08:00",
+    "byline": "Stephen Wan（受访者）· StaffEng · 2020 年 9 月 · 约 16–20 分钟",
+    "links": [
+      {
+        "label": "读原文（完整访谈）",
+        "url": "https://staffeng.com/stories/stephen-wan/"
+      }
+    ],
+    "topics": [
+      "职业发展",
+      "软件开发",
+      "组织协作"
+    ],
+    "summary": "Wan 在早期调试 React 回调顺序问题时，导师没有直接给出答案，而是指导他阅读框架源码。他从修复问题中获得了更扎实的技术理解。后来推动分布式追踪系统时，他让未来的系统负责人参与设计讨论、演示和接入，而非把工作全部包揽；采访时系统已由其他团队维护。访谈还区分指导（Mentorship）与举荐、创造机会（Sponsorship），前者帮助能力增长，后者提供运用能力的机会。",
+    "caveat": "访谈是个体工作经历，不能作为普遍晋升公式；早期进入成长中的公司所积累的组织知识和信任也很难复刻。",
+    "quickread": "关注调试 React 的经历、分布式追踪项目如何移交，以及对 Mentorship 和 Sponsorship 的区分。",
+    "application": "与有经验的同行交流时，带上一份可解释的架构或失败案例，请对方指出最可能出错的部分及验证方式。"
+  },
+  {
+    "slug": "intergenerational-effects-parents-math-anxiety",
+    "title": "父母数学焦虑的代际影响：为什么辅导越多，未必学得越好",
+    "original": "Intergenerational Effects of Parents’ Math Anxiety on Children’s Math Achievement and Anxiety",
+    "date": "2026-12-23T14:00:00+08:00",
+    "byline": "Erin A. Maloney、Gerardo Ramirez、Elizabeth A. Gunderson、Susan C. Levine、Sian L. Beilock · Psychological Science · 2015 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "读原文（期刊页面，访问受限；全文见下方链接）",
+        "url": "https://journals.sagepub.com/doi/10.1177/0956797615592630"
+      },
+      {
+        "label": "大学学术档案（公开完整 PDF）",
+        "url": "https://sites.temple.edu/cognitionlearning/files/2015/09/Maloney-et-al-2015.pdf"
+      }
+    ],
+    "topics": [
+      "教育",
+      "亲子关系",
+      "心理学"
+    ],
+    "summary": "研究追踪美国中西部29所学校的438名一、二年级儿童，比较学年初与学年末的数学表现和数学焦虑，并收集家长的数学焦虑和辅导频率。频繁辅导的情况下，家长数学焦虑越高，儿童数学进步越少；在较少辅导的情况下，关联不显著。相关模式在控制初始成绩以及部分家庭、教师和学校因素后仍存在，阅读成绩未出现同样的交互关系。作者的统计模型提示儿童数学成绩可能是家长与儿童数学焦虑之间的中介。",
+    "caveat": "观察性研究并非随机实验。辅导频率来自自报，也没有直接测量具体辅导行为；无法认定减少辅导必然改善成绩或父母造成儿童焦虑。",
+    "quickread": "先看方法及结果的图1，再看讨论中提出但尚未直接验证的传递机制。",
+    "application": "辅导一道难题时先请学习者说明卡在哪一步，再给小提示，观察后续能否独立完成，而非仅凭辅导时长判断效果。"
+  },
+  {
+    "slug": "the-economic-lives-of-the-poor",
+    "title": "穷人的经济生活",
+    "original": "The Economic Lives of the Poor",
+    "date": "2026-12-23T16:00:00+08:00",
+    "byline": "Abhijit V. Banerjee、Esther Duflo · Journal of Economic Perspectives · 2007 · 约 50–65 分钟",
+    "links": [
+      {
+        "label": "读原文（美国经济学会期刊）",
+        "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.21.1.141"
+      },
+      {
+        "label": "斯坦福大学存档（公开完整 PDF）",
+        "url": "https://cpi.stanford.edu/_media/pdf/Reference%20Media/Banerjee%20and%20Duflo_2007_Development%20Economics.pdf"
+      }
+    ],
+    "topics": [
+      "经济规律",
+      "长期主义",
+      "社会学"
+    ],
+    "summary": "两位作者利用13个国家的家庭调查，分析极端贫困者的消费、储蓄、工作与风险应对。在印度乌代布尔的农村极贫样本中，94%的家庭从事不止一种谋生活动；分散风险与获得专业化收益之间存在取舍。同一地区的极贫家庭通过非正式渠道借款的平均月利率为3.84%。缺少可靠保险、廉价信贷和资产，可能使投资规模难以扩大。即便收入低，一些家庭仍会为庆典等社会活动支出，显示消费并非仅仅追求生存。",
+    "caveat": "跨国调查在年份、价格水平、测量方式上不一致，既不能确立某个贫困成因的因果关系，也不宜用当年的数据描述当今的贫困人口。",
+    "quickread": "重点看 Lack of Specialization、The Problem of Scale、The Market for Credit and the Poor 与末尾解释部分。",
+    "application": "分析看似低效的选择前，先区分当事人是否能承担失败、是否有资源等待回报，以及其他选项是否实际可行。"
+  },
+  {
+    "slug": "hints-for-computer-system-design-lampson",
+    "title": "计算机系统设计的经验法则",
+    "original": "Hints for Computer System Design",
+    "date": "2026-12-23T18:00:00+08:00",
+    "byline": "Butler W. Lampson · ACM SOSP · 1983（修订版）· 约 50–65 分钟",
+    "links": [
+      {
+        "label": "读原文（修订版全文，塔夫茨大学存档）",
+        "url": "https://www.cs.tufts.edu/~nr/cs257/archive/butler-lampson/Hints%20for%20computer%20system%20design.html"
+      }
+    ],
+    "topics": [
+      "软件设计",
+      "可靠性",
+      "产品设计"
+    ],
+    "summary": "Lampson 从 Xerox PARC 的操作系统、编辑器和网络设计中总结功能、速度与故障容忍三个方面的经验。接口提供服务承诺，过度通用化可能使基础功能也承担额外开销。常见路径应追求低延迟，极端情况则需要确保继续推进并可恢复。缓存减少昂贵计算，但只用于加速的提示值可能错误；不可逆操作前应根据可信状态验证，例如在文件系统中利用索引加速定位并核实实际磁盘页。",
+    "caveat": "作者明确将这些原则称为经验建议而非普适定律。隐藏实现细节、接口简单与性能之间存在冲突；历史硬件环境下的具体性能数字不能直接照搬。",
+    "quickread": "可先读 Keep it simple、Handling all the cases、Speed 的缓存和提示部分，以及 Fault-tolerance。",
+    "application": "把图片编辑工具的截取、打码、复制作为独立主路径，测量未主动调用 OCR 的冷启动是否受识别引擎初始化拖累。"
+  },
+  {
+    "slug": "the-extended-mind-clark-chalmers",
+    "title": "延展心智：我们的思考止于大脑吗？",
+    "original": "The Extended Mind",
+    "date": "2026-12-23T20:00:00+08:00",
+    "byline": "Andy Clark、David J. Chalmers · Analysis · 1998 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "读原文（作者公开完整正文）",
+        "url": "https://www.consc.net/papers/extended.html"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "认知",
+      "知识管理"
+    ],
+    "summary": "作者提出主动外在主义：在恰当的耦合关系中，环境中的工具可能不仅辅助思考，而且构成认知过程的一部分。旋转俄罗斯方块以判断是否适配，是通过改变外部环境帮助认识的行动。思想实验中，Inga 通过生物记忆找到博物馆；Otto 因记忆障碍依靠长期随身携带、容易取得且信任的笔记本达到同样目的。作者认为，外部信息发挥记忆的作用时，不应仅因它在身体之外便排除其认知地位。",
+    "caveat": "这是哲学论证，不证明外部工具本身具有意识。不同立场可以认可工具重要性，却认为它是辅助条件而不是认知本身；自动生成的信息也不等于可信和经认可的记忆。",
+    "quickread": "读 Extended Cognition 中俄罗斯方块例子，再看 Otto 的思想实验与 Beyond the Outer Limits 中的适用条件。",
+    "application": "面对复杂决策时，在笔记中呈现几个备选、依据和反对理由，重新组织它们的关系，看外部操作是否揭示此前未发现的矛盾。"
+  },
+  {
+    "slug": "the-philosophy-of-composition-poe",
+    "title": "创作的哲学",
+    "original": "The Philosophy of Composition",
+    "date": "2026-12-23T22:00:00+08:00",
+    "byline": "Edgar Allan Poe（埃德加·爱伦·坡）· Graham’s Magazine · 1846（正文依据 1907 年版）· 约 22–28 分钟",
+    "links": [
+      {
+        "label": "读原文（1907 年版完整文章）",
+        "url": "https://www.gutenberg.org/cache/epub/55749/pg55749-images.html#Philosophy"
+      },
+      {
+        "label": "1846 年首次刊载版本（爱伦·坡协会存档）",
+        "url": "https://www.eapoe.org/works/essays/philcomp.htm"
+      }
+    ],
+    "topics": [
+      "文学",
+      "哲学",
+      "写作"
+    ],
+    "summary": "坡通过回顾《乌鸦》的创作，提出先确定希望带给读者的效果，再依次考虑长度、基调、叠句、角色、空间和情节节奏。他以高潮反向组织叙事，让乌鸦反复说出 Nevermore，但恋人的提问逐渐从普通转为切身的哀伤，同一词获得变化的情感力量。诗中鸟起初滑稽、后来肃穆，窗外暴风雨与室内宁静形成对照，最终借象征暗示挥之不去的怀念。",
+    "caveat": "这份事后回顾不能独立证明创作过程确如作者所述。诗歌应追求何种效果与统一性也具有作者个人审美色彩，并非所有优秀作品都应预先决定结局。",
+    "quickread": "从开头确定效果的段落读起，再看叠句、高潮与末两节象征意义的论述。",
+    "application": "先自由写一版文章，再从希望留给读者的最终印象反向删改。比较两版的表达效果，不把方法变成机械公式。",
+    "body": {
+      "language": "en",
+      "rights": "公版（1846 年原作，作者卒于 1849 年；1907 年版由 Project Gutenberg 标注美国公版）。仅收录该篇原文和新译中文，不含版面插图或编者材料。",
+      "rights_url": "https://www.gutenberg.org/ebooks/55749",
+      "blocks": [
+        {
+          "original": "## The Philosophy of Composition",
+          "zh": "## 创作的哲学"
+        },
+        {
+          "original": "Charles Dickens, in a note now lying before me, alluding to an examination I once made of the mechanism of “Barnaby Rudge,” says—“By the way, are you aware that Godwin wrote his ‘Caleb Williams’ backwards? He first involved his hero in a web of difficulties, forming the second volume, and then, for the first, cast about him for some mode of accounting for what had been done.”",
+          "zh": "查尔斯·狄更斯在一封此刻就摆在我面前的短信里，提到我曾经对《巴纳比·拉奇》的结构所作的考察，说道：“顺便问一句，你知道戈德温是倒着写他的《凯莱布·威廉斯》的吗？他先让主人公陷入一张困难交织的网，由此构成第二卷，然后才为第一卷寻找一种解释已经发生之事的办法。”"
+        },
+        {
+          "original": "I cannot think this the precise mode of procedure on the part of Godwin—and indeed what he himself acknowledges, is not altogether in accordance with Mr. Dickens’ idea—but the author of “Caleb Williams” was too good an artist not to perceive the advantage derivable from at least a somewhat similar process. Nothing is more clear than that every plot, worth the name, must be elaborated to its dénouement before anything be attempted with the pen. It is only with the dénouement constantly in view that we can give a plot its indispensable air of consequence, or causation, by making the incidents, and especially the tone at all points, tend to the development of the intention.",
+          "zh": "我不认为戈德温采用的恰恰就是这种写法；实际上，他自己的叙述与狄更斯先生的说法也并不完全一致。不过，《凯莱布·威廉斯》的作者是如此出色的艺术家，不可能不明白至少是某种类似过程所能带来的好处。再清楚不过的是，每一个真正称得上情节的构思，都必须在动笔前一直推敲到它的结局。只有始终将结局放在眼前，才能使情节具有不可缺少的必然性或因果感，让各处的事件，尤其是语调，一齐趋向于预定意图的展开。"
+        },
+        {
+          "original": "There is a radical error, I think, in the usual mode of constructing a story. Either history affords a thesis—or one is suggested by an incident of the day—or, at best, the author sets himself to work in the combination of striking events to form merely the basis of his narrative—designing, generally, to fill in with description, dialogue, or autorial comment, whatever crevices of fact, or action, may, from page to page, render themselves apparent.",
+          "zh": "我以为，通常构造故事的方法存在一个根本错误。或由历史提供一个主题，或由时事中的某个事件引出主题；即使在最好的情况下，作者也不过着手组合一些引人注目的事件，把它们当作叙事的基础，然后打算用描写、对话或作者的评论，去填补一页页写下去时逐渐显露出来的事实或行动之间的缝隙。"
+        },
+        {
+          "original": "I prefer commencing with the consideration of an effect. Keeping originality always in view—for he is false to himself who ventures to dispense with so obvious and so easily attainable a source of interest—I say to myself, in the first place, “Of the innumerable effects, or impressions, of which the heart, the intellect, or (more generally) the soul is susceptible, what one shall I, on the present occasion, select?” Having chosen a novel, first, and secondly a vivid effect, I consider whether it can be best wrought by incident or tone—whether by ordinary incidents and peculiar tone, or the converse, or by peculiarity both of incident and tone—afterward looking about me (or rather within) for such combinations of event, or tone, as shall best aid me in the construction of the effect.",
+          "zh": "我宁愿先考虑一种效果。始终不忘原创性，因为胆敢放弃这样明显而又容易获得的趣味来源，便是对自己不忠。我首先问自己：“在心灵、理智，或者更广义地说在灵魂所能感受的无数效果或印象中，这一次我究竟要选哪一种？”先选定新鲜的、其次选定鲜明的效果，然后考虑最好以事件还是以基调来造成它：是以平常的事件配以独特的基调，还是反过来，抑或事件和基调均具独特性。此后我才四下搜寻（不如说向内心搜寻）最有助于构造这一效果的事件或基调的组合。"
+        },
+        {
+          "original": "I have often thought how interesting a magazine paper might be written by any author who would—that is to say who could—detail, step by step, the processes by which any one of his compositions attained its ultimate point of completion. Why such a paper has never been given to the world, I am much at a loss to say—but, perhaps, the autorial vanity has had more to do with the omission than any one other cause. Most writers—poets in especial—prefer having it understood that they compose by a species of fine phrenzy—an ecstatic intuition—and would positively shudder at letting the public take a peep behind the scenes, at the elaborate and vacillating crudities of thought—at the true purposes seized only at the last moment—at the innumerable glimpses of idea that arrived not at the maturity of full view—at the fully matured fancies discarded in despair as unmanageable—at the cautious selections and rejections—at the painful erasures and interpolations—in a word, at the wheels and pinions—the tackle for scene-shifting—the stepladders and demon-traps—the cock’s feathers, the red paint and the black patches, which, in ninety-nine cases out of the hundred, constitute the properties of the literary histrio.",
+          "zh": "我常想，如果某位作者愿意，也就是说能够，把自己的一篇作品如何逐步达到最终完成状态的过程详细写下来，那会是一篇何等有趣的杂志文章。我实在难以解释为什么这样的文章从未公之于世；但或许作者的虚荣心比其他任何原因都更能解释这一缺憾。大多数作家，特别是诗人，更愿意让人相信他们凭借某种美妙的狂热、陶醉的直觉来创作；如果让公众窥见幕后的一切，他们简直会不寒而栗：那些精心推敲却摇摆不定的粗糙想法、直到最后一刻才捕捉到的真正意图、无数未能成熟为完整见解的念头、因无法驾驭而绝望地舍弃的成熟幻想、谨慎的取舍、痛苦的删除和插入。一句话，就是那些齿轮与小齿轮、换景用的器械、梯子与舞台机关、公鸡羽毛、红颜料和黑贴片：在一百次中有九十九次，它们才是这位文学演员的道具。"
+        },
+        {
+          "original": "I am aware, on the other hand, that the case is by no means common, in which an author is at all in condition to retrace the steps by which his conclusions have been attained. In general, suggestions, having arisen pell-mell, are pursued and forgotten in a similar manner.",
+          "zh": "另一方面，我也知道，作者竟能回溯自己得出结论的步骤，这实在不是常见的情形。通常，种种建议纷至沓来，作者同样杂乱无章地追随它们，又同样将它们忘掉。"
+        },
+        {
+          "original": "For my own part, I have neither sympathy with the repugnance alluded to, nor at any time the least difficulty in recalling to mind the progressive steps of any of my compositions; and, since the interest of an analysis, or reconstruction, such as I have considered a desideratum, is quite independent of any real or fancied interest in the thing analyzed, it will not be regarded as a breach of decorum on my part to show the modus operandi by which some one of my own works was put together. I select “The Raven,” as most generally known. It is my design to render it manifest that no one point in its composition is referable either to accident or intuition—that the work proceeded, step by step, to its completion with the precision and rigid consequence of a mathematical problem.",
+          "zh": "就我自己而言，我既不赞同上面所说的那种反感，也从来不觉得回想自己的任何一篇作品逐步成形的过程有什么困难。而且，我所设想的那种分析或重构本身的趣味，与被分析之物是否真正或被认为有趣全然无关。因此，展示我自己某篇作品如何组合而成的办法，并不应被视为有失体统。我选取最为人熟知的《乌鸦》。我的用意在于说明，其创作中没有一个环节可以归因于偶然或直觉；这部作品逐步走向完成，具有一道数学题般的精确性和严密的逻辑结果。"
+        },
+        {
+          "original": "Let us dismiss, as irrelevant to the poem, per se, the circumstance—or say the necessity—which, in, the first place, gave rise to the intention of composing a poem that should suit at once the popular and the critical taste.",
+          "zh": "让我们先撇开与诗本身无关的境况，或者说那种使我当初萌生写一首既合大众口味又合批评家口味的诗的必要性。"
+        },
+        {
+          "original": "We commence, then, with this intention.",
+          "zh": "于是，我们就从这个意图开始。"
+        },
+        {
+          "original": "The initial consideration was that of extent. If any literary work is too long to be read at one sitting, we must be content to dispense with the immensely important effect derivable from unity of impression—for, if two sittings be required, the affairs of the world interfere, and everything like totality is at once destroyed. But since, ceteris paribus, no poet can afford to dispense with anything that may advance his design, it but remains to be seen whether there is, in extent, any advantage to counterbalance the loss of unity which attends it. Here I say No, at once. What we term a long poem is, in fact, merely a succession of brief ones—that is to say, of brief poetical effects. It is needless to demonstrate that a poem is such, only inasmuch as it intensely excites, by elevating, the soul; and all intense excitements are, through a psychal necessity, brief. For this reason, at least one-half of the “Paradise Lost” is essentially prose—a succession of poetical excitements interspersed, inevitably, with corresponding depressions—the whole being deprived, through the extremeness of its length, of the vastly important artistic element, totality, or unity, of effect.",
+          "zh": "最初要考虑的是篇幅。如果一部文学作品太长，不能一口气读完，我们便不得不甘愿放弃印象统一所产生的极其重要的效果。因为如果需要读两次，世事就会介入，一切类似完整性的东西立即遭到破坏。但是，在其他条件相同的情况下，任何诗人都舍不得放弃有助于实现其设计的东西，那么剩下的问题就是：篇幅的增加究竟有没有什么好处，可以抵消随之而来的统一性的丧失？对此我立即回答：没有。我们所谓的长诗，实际上只是许多短诗的相继排列，也就是说，是一系列短暂的诗意效果。不言而喻，诗之所以为诗，只在于它通过提升灵魂使之强烈激动；而按照心理的必然规律，一切强烈的激动都是短暂的。正因如此，《失乐园》至少有一半实质上是散文：它由一连串诗意的激动与不可避免地穿插其间的相应低落构成；由于篇幅极长，整部作品反而丧失了那极其重要的艺术因素，即效果的整体性或统一性。"
+        },
+        {
+          "original": "It appears evident, then, that there is a distinct limit, as regards length, to all works of literary art—the limit of a single sitting—and that, although in certain classes of prose composition, such as “Robinson Crusoe” (demanding no unity), this limit may be advantageously overpassed, it can never properly be overpassed in a poem. Within this limit, the extent of a poem may be made to bear mathematical relation to its merit—in other words, to the excitement or elevation—again, in other words, to the degree of the true poetical effect which it is capable of inducing; for it is clear that the brevity must be in direct ratio to the intensity of the intended effect:—this, with one proviso—that a certain degree of duration is absolutely requisite for the production of any effect at all.",
+          "zh": "因此，很显然，一切文学艺术作品的篇幅都有一道明确的界限，即一次阅读所能涵盖的限度。虽然某些散文创作，例如《鲁滨逊漂流记》（它不要求这种统一性），可以有益地超过这道限度，但是诗绝不能恰当地超出它。在这个限度以内，诗的篇幅可以同其价值构成数学关系，换言之，同它所能引起的兴奋或提升、再换言之，同真正诗意效果的程度相关。意图达到的效果越强烈，作品便必须越简短。不过附有一个条件：产生任何效果都绝对需要一定的持续时间。"
+        },
+        {
+          "original": "Holding in view these considerations, as well as that degree of excitement which I deemed not above the popular, while not below the critical, taste, I reached at once what I conceived the proper length for my intended poem—a length of about one hundred lines. It is, in fact, a hundred and eight.",
+          "zh": "考虑到这些因素，以及我认为既不超出大众趣味、又不低于批评家趣味的激动程度，我马上确定了自己计划写的诗的适当长度，大约一百行。实际上是108行。"
+        },
+        {
+          "original": "My next thought concerned the choice of an impression, or effect, to be conveyed; and here I may as well observe that, throughout the construction, I kept steadily in view the design of rendering the work universally appreciable. I should be carried too far out of my immediate topic were I to demonstrate a point upon which I have repeatedly insisted, and which, with the poetical, stands not in the slightest need of demonstration—the point, I mean, that Beauty is the sole legitimate province of the poem. A few words, however, in elucidation of my real meaning, which some of my friends have evinced a disposition to misrepresent. That pleasure which is at once the most intense, the most elevating, and the most pure, is, I believe, found in the contemplation of the beautiful. When, indeed, men speak of Beauty, they mean, precisely, not a quality, as is supposed, but an effect; they refer, in short, just to that intense and pure elevation of soul—not of intellect, or of heart—upon which I have commented, and which is experienced in consequence of contemplating “the beautiful.” Now I designate Beauty as the province of the poem, merely because it is an obvious rule of Art that effects should be made to spring from direct causes—that objects should be attained through means best adapted for their attainment—no one as yet having been weak enough to deny that the peculiar elevation alluded to is most readily attained in the poem. Now the object, Truth, or the satisfaction of the intellect, and the object, Passion, or the excitement of the heart, are, although attainable, to a certain extent, in poetry, far more readily attainable in prose. Truth, in fact, demands a precision, and Passion a homeliness (the truly passionate will comprehend me) which are absolutely antagonistic to that Beauty which, I maintain, is the excitement, or pleasurable elevation, of the soul. It by no means follows from anything here said, that Passion, or even Truth, may not be introduced, and even profitably introduced, into a poem—for they may serve in elucidation, or aid the general effect, as do discords in music, by contrast—but the true artist will always contrive, first, to tone them into proper subservience to the predominant aim, and, secondly, to enveil them, as far as possible, in that Beauty which is the atmosphere and the essence of the poem.",
+          "zh": "接着我要考虑选择传达什么样的印象或效果。这里不妨指出，在整个构造过程中，我始终抱着使作品能够为普遍读者欣赏的目的。我若论证一个自己曾反复坚持、诗人们丝毫不认为需要论证的观点，就会离眼前的主题太远。我指的是，美是诗唯一正当的领域。不过，我愿用几句话阐明自己的真正意思，因为有些朋友似乎有意曲解了它。我相信，最强烈、最能提升灵魂而又最纯粹的快乐，恰恰来自对美的观照。事实上，人们说到美时，所指的准确说来并不是如一般所认为的那样的一种性质，而是一种效果；简言之，指的正是我已经谈到的那种强烈而纯粹的灵魂的提升，而不是理智或感情的提升，这种体验来自对美的观照。现在，我之所以指定美为诗的领域，仅仅是因为艺术有一条明显的法则：应让效果由直接原因产生，应通过最适合达成目标的手段来达到目标。迄今没有谁会愚蠢到否认上面所说的那种特殊提升最容易在诗中获得。另一方面，真，即理智的满足，以及激情，即内心的激动，虽可在一定程度上借诗实现，却远比在诗中更容易通过散文实现。事实上，真要求精确，激情要求质朴（真正有激情的人会理解我的意思），这与我所主张的美，即灵魂的激动或愉悦的提升，完全相悖。以上的话却绝不意味着激情，甚至真理，不能进入诗，乃至不能有益地进入诗。它们可以用来阐明或通过对照促进整体效果，就像音乐中的不协和音那样。然而，真正的艺术家总会设法，第一，调节它们，使其恰当地服从于主要目标；第二，尽可能将它们笼罩在美之中，因为美是诗的氛围与本质。"
+        },
+        {
+          "original": "Regarding, then, Beauty as my province, my next question referred to the tone of its highest manifestation—and all experience has shown that this tone is one of sadness. Beauty of whatever kind, in its supreme development, invariably excites the sensitive soul to tears. Melancholy is thus the most legitimate of all the poetical tones.",
+          "zh": "既然我把美视为自己的领域，接下来的问题便是它最高表现形式的基调。一切经验都表明，这种基调是悲伤。无论何种美，在发展到极致时，总会使敏感的灵魂落泪。因此，忧郁是诗的种种基调中最正当的一种。"
+        },
+        {
+          "original": "The length, the province, and the tone, being thus determined, I betook myself to ordinary induction, with the view of obtaining some artistic piquancy which might serve me as a keynote in the construction of the poem—some pivot upon which the whole structure might turn. In carefully thinking over all the usual artistic effects—or more properly points, in the theatrical sense—I did not fail to perceive immediately that no one had been so universally employed as that of the refrain. The universality of its employment sufficed to assure me of its intrinsic value, and spared me the necessity of submitting it to analysis. I considered it, however, with regard to its susceptibility of improvement, and soon saw it to be in a primitive condition. As commonly used, the refrain, or burden, not only is limited to lyric verse, but depends for its impression upon the force of monotone—both in sound and thought. The pleasure is deduced solely from the sense of identity—of repetition. I resolved to diversify, and so heighten, the effect, by adhering, in general, to the monotone of sound, while I continually varied that of thought: that is to say, I determined to produce continuously novel effects, by the variation of the application of the refrain—the refrain itself remaining, for the most part, unvaried.",
+          "zh": "篇幅、领域和基调既已确定，我便使用通常的归纳方法，希望找到一点能够作为全诗构造主调的艺术上的妙处，一种可以让整个结构围绕着转动的枢纽。我仔细思索一切惯用的艺术效果，或者用戏剧术语更准确地说，一切效果点，随即发现没有什么比叠句（refrain）用得更普遍。其使用的普遍性已足以使我确信它的内在价值，省去了分析它的必要。但我仍思考它是否可以改进，很快便发现它处于相当原始的状态。通常使用的叠句或副歌，不仅仅局限于抒情诗，而且其印象依赖声音和思想两方面的单调重复。快感完全来自相同感、重复感。我决定大体保持声音的单调一致，却不断改变思想的内容，以使效果多样化并由此增强效果。也就是说，我决定通过改变叠句的具体应用，不断产生新的效果，而叠句本身大体保持不变。"
+        },
+        {
+          "original": "These points being settled, I next bethought me of the nature of my refrain. Since its application was to be repeatedly varied, it was clear that the refrain itself must be brief, for there would have been an insurmountable difficulty in frequent variations of application in any sentence of length. In proportion to the brevity of the sentence, would, of course, be the facility of the variation. This led me at once to a single word as the best refrain.",
+          "zh": "这些事项既定，我接着考虑叠句的性质。由于它的应用要一再变化，显然叠句本身必须简短；任何较长的句子要频繁改变应用方式，都会面临不可克服的困难。句子越简短，变化自然就越容易。这立刻使我想到，最好的叠句是单独一个词。"
+        },
+        {
+          "original": "The question now arose as to the character of the word.",
+          "zh": "现在出现的问题是，应该选一个怎样的词。"
+        },
+        {
+          "original": "Having made up my mind to a refrain, the division of the poem into stanzas was, of course, a corollary, the refrain forming the close of each stanza. That such a close, to have force, must be sonorous and susceptible of protracted emphasis, admitted no doubt; and these considerations inevitably led me to the long “o” as the most sonorous vowel, in connection with “r” as the most producible consonant.",
+          "zh": "既已决定使用叠句，把诗分成诗节自然是由此而来的结果，叠句成为每一节的结尾。毫无疑问，这样的结尾如果要有力量，就必须音调响亮并能够延长重读。这些考虑不可避免地把我引向长音“o”，这个最响亮的元音，并将它同最能拖长发音的辅音“r”结合。"
+        },
+        {
+          "original": "The sound of the refrain being thus determined, it became necessary to select a word embodying this sound, and at the same time in the fullest possible keeping with that melancholy which I had predetermined as the tone of the poem. In such a search it would have been absolutely impossible to overlook the word “Nevermore.” In fact, it was the very first which presented itself.",
+          "zh": "叠句的声音由此确定，就必须挑选一个体现这种音响，同时最大限度符合我预先指定的忧郁基调的词。在这样的搜寻中，绝不可能漏掉“Nevermore”（永不再）一词。实际上，它是第一个浮现在我脑海中的词。"
+        },
+        {
+          "original": "The next desideratum was a pretext for the continuous use of the one word “Nevermore.” In observing the difficulty which I at once found in inventing a sufficiently plausible reason for its continuous repetition, I did not fail to perceive that this difficulty arose solely from the pre-assumption that the word was to be so continuously or monotonously spoken by a human being—I did not fail to perceive, in short, that the difficulty lay in the reconciliation of this monotony with the exercise of reason on the part of the creature repeating the word. Here, then, immediately arose the idea of a non-reasoning creature capable of speech; and, very naturally, a parrot, in the first instance, suggested itself, but was superseded forthwith by a Raven, as equally capable of speech, and infinitely more in keeping with the intended tone.",
+          "zh": "下一步是为持续使用“Nevermore”这个词寻找一个由头。我立即发现，要编造一个足够可信的理由，说明为什么这个词不断重复，并不容易。思考这种困难时，我发觉它完全来自一个预先的设想，即由一个人来如此持续或者单调地说这个词。简言之，困难就在于如何调和这种单调性与发出这个词的生物的理性活动。于是，我立刻想到了一个不具理性却能够说话的生物。很自然，我首先想到鹦鹉，但它马上被乌鸦取代，后者也能说话，而且比鹦鹉更符合我所设定的基调。"
+        },
+        {
+          "original": "I had now gone so far as the conception of a Raven—the bird of ill omen—monotonously repeating the one word, “Nevermore,” at the conclusion of each stanza, in a poem of melancholy tone, and in length about one hundred lines. Now, never losing sight of the object supremeness, or perfection, at all points, I asked myself—“Of all melancholy topics, what, according to the universal understanding of mankind, is the most melancholy?” Death—was the obvious reply. “And when,” I said, “is this most melancholy of topics most poetical?” From what I have already explained at some length, the answer, here also, is obvious—“When it most closely allies itself to Beauty: the death, then, of a beautiful woman is, unquestionably, the most poetical topic in the world—and equally is it beyond doubt that the lips best suited for such topic are those of a bereaved lover.”",
+          "zh": "现在我的构想已经进展到这样一个地步：在一首基调忧郁、约一百行长的诗中，有一只不祥的乌鸦，在每一节结尾单调地重复“Nevermore”一词。现在，在任何环节都不忘至高无上、尽善尽美的目标，我问自己：“按照人类普遍的理解，在一切忧郁的题材中，哪一种最令人忧郁？”显然，答案是死亡。“那么，”我问，“这个最忧郁的题材在什么时候最具诗意呢？”根据我已经相当详细的解释，这个答案同样显而易见：“当它与美最紧密地联系在一起的时候。因此，一个美丽女子的死亡，无疑是世界上最富诗意的主题；同样毋庸置疑，最适合讲述这个主题的人，是失去爱人的恋人。”"
+        },
+        {
+          "original": "I had now to combine the two ideas, of a lover lamenting his deceased mistress and a Raven continuously repeating the word “Nevermore.” I had to combine these, bearing in mind my design of varying, at every turn, the application of the word repeated; but the only intelligible mode of such combination is that of imagining the Raven employing the word in answer to the queries of the lover. And here it was that I saw at once the opportunity afforded for the effect on which I had been depending—that is to say, the effect of the variation of application. I saw that I could make the first query propounded by the lover—the first query to which the Raven should reply “Nevermore”—that I could make this first query a commonplace one—the second less so—the third still less, and so on, until at length the lover—startled from his original nonchalance by the melancholy character of the word itself, by its frequent repetition, and by a consideration of the ominous reputation of the fowl that uttered it—is at length excited to superstition, and wildly propounds queries of a far different character—queries whose solution he has passionately at heart—propounds them half in superstition and half in that species of despair which delights in self-torture—propounds them not altogether because he believes in the prophetic or demoniac character of the bird (which, reason assures him, is merely repeating a lesson learned by rote) but because he experiences a phrenzied pleasure in so modeling his questions as to receive from the expected “Nevermore,” the most delicious because the most intolerable of sorrow. Perceiving the opportunity thus afforded me—or, more strictly, thus forced upon me in the progress of the construction—I first established in mind the climax, or concluding query—that query to which “Nevermore” should be in the last place an answer—that in reply to which this word “Nevermore” should involve the utmost conceivable amount of sorrow and despair.",
+          "zh": "我现在必须把两个观念结合起来：一位哀悼亡故爱人的恋人，以及一只不断重复“Nevermore”一词的乌鸦。在组合它们时，我必须牢记自己每次都要改变那个重复词的应用方式的设计；唯一可理解的组合办法，就是设想乌鸦用它回答恋人的一系列问题。就在这里，我立即看到了我一直寄望的那种效果的机会，也就是应用方式发生变化的效果。我看出，我可以使恋人提出的第一个问题，即乌鸦首次以“Nevermore”作答的问题十分平常，第二个稍不平常，第三个更不平常，以此类推。最后，那个词本身的忧郁性质、它的频繁重复以及说出这个词的鸟不祥的名声，使恋人从原先漫不经心的状态中惊醒，直到他被激得陷入迷信，疯狂地提出性质迥异的问题，那是他满怀热望要获得解答的问题。他一半出于迷信，一半出于那种以自我折磨为乐的绝望，提出这些问题。他并不完全是因为相信鸟有预言或魔鬼的能力（理智告诉他，它不过是在机械地重复背熟的词）才这样做，而是因为他如此安排自己的问题，以从预期的“Nevermore”中获得一种狂热的快感，那是最无法忍受、因而也最甘美的悲伤。看清这种机会，或更确切地说，构造过程把这种机会推到我面前，我首先在心中确立了高潮，即最后的提问：那个最终得到“Nevermore”回答的问题，一个使这词的回答包含最大程度可以想象的悲伤与绝望的问题。"
+        },
+        {
+          "original": "Here, then, the poem may be said to have its beginning—at the end, where all works of art should begin—for it was here, at this point of my pre-considerations, that I first put pen to paper in the composition of the stanza:",
+          "zh": "那么，在这里可以说诗有了它的开端：在结尾处，也就是一切艺术作品应当开始的地方。因为正是在这里，在先前考虑达到这一点时，我才第一次动笔写下这一诗节："
+        },
+        {
+          "original": "> “Prophet!” said I, “thing of evil!—prophet still, if bird or devil!  \n> By that heaven that bends above us—by that God we both adore—  \n> Tell this soul with sorrow laden if, within the distant Aidenn,  \n> It shall clasp a sainted maiden whom the angels name Lenore—  \n> Clasp a rare and radiant maiden whom the angels name Lenore.”  \n> Quoth the Raven, “Nevermore.”",
+          "zh": "> “先知！”我说，“邪恶之物！不论是鸟还是魔鬼，依然是先知！  \n> 凭我们头上拱起的苍天，凭我们共同敬奉的上帝，  \n> 告诉这个满载哀伤的灵魂，在遥远的伊甸园里，  \n> 他能否拥抱那位天使称为丽诺尔的圣洁少女，  \n> 拥抱那位天使称为丽诺尔的稀世、光辉的少女？”  \n> 乌鸦说：“永不再。”"
+        },
+        {
+          "original": "I composed this stanza, at this point, first that, by establishing the climax, I might the better vary and graduate, as regards seriousness and importance, the preceding queries of the lover; and, secondly, that I might definitely settle the rhythm, the meter, and the length and general arrangement of the stanza, as well as graduate the stanzas which were to precede, so that none of them might surpass this in rhythmical effect. Had I been able, in the subsequent composition, to construct more vigorous stanzas, I should, without scruple, have purposely enfeebled them, so as not to interfere with the climacteric effect.",
+          "zh": "我在这个阶段写成这一节，第一是为了通过确立高潮，更好地变换恋人先前提出的问题，使其在严肃性和重要性上逐步升级；第二是为了明确确定韵律、格律、诗节长度及其总体布局，同时给前面的诗节划定层次，使它们在韵律效果上都不超越这一节。即使我能在后续创作中写出更有力量的诗节，也会毫不犹豫地有意削弱它们，以免干扰高潮所产生的效果。"
+        },
+        {
+          "original": "And here I may as well say a few words of the versification. My first object (as usual) was originality. The extent to which this has been neglected, in versification, is one of the most unaccountable things in the world. Admitting that there is little possibility of variety in mere rhythm, it is still clear that the possible varieties of meter and stanza are absolutely infinite—and yet, for centuries, no man, in verse, has ever done, or ever seemed to think of doing, an original thing. The fact is, that originality (unless in minds of very unusual force) is by no means a matter, as some suppose, of impulse or intuition. In general, to be found, it must be elaborately sought, and although a positive merit of the highest class, demands in its attainment less of invention than negation.",
+          "zh": "在这里也不妨谈几句诗的格律。和往常一样，我的首要目标是独创性。格律创作中这一点竟被忽略到如此程度，实在是世上最不可思议的事情之一。即便承认单纯的韵律几乎没有多少变化的可能，格律和诗节的种种可能变化却显然完全是无穷的。然而几个世纪以来，诗人们既未做出过什么原创之事，甚至似乎从未想到这样做。事实是，独创性（除非对于才力非凡的心灵）绝不像有些人以为的那样是冲动或直觉的问题。一般说来，要发现它，就必须付出周密的探索。它虽是一种最高等级的积极优点，但达到它所要求的，往往与其说是发明，不如说是否定。"
+        },
+        {
+          "original": "Of course, I pretend to no originality in either the rhythm or meter of “The Raven.” The former is trochaic—the latter is octameter acatalectic, alternating with heptameter catalectic repeated in the refrain of the fifth verse, and terminating with tetrameter catalectic. Less pedantically—the feet employed throughout (trochees) consist of a long syllable followed by a short: the first line of the stanza consists of eight of these feet—the second of seven and a half (in effect two-thirds)—the third of eight—the fourth of seven and a half—the fifth the same—the sixth, three and a half. Now, each of these lines, taken individually, has been employed before, and what originality “The Raven” has, is in their combination into stanza: nothing even remotely approaching this combination has ever been attempted. The effect of this originality of combination is aided by other unusual and some altogether novel effects, arising from an extension of the application of the principles of rhyme and alliteration.",
+          "zh": "当然，我无意声称《乌鸦》在韵律或格律上有任何独创性。前者是扬抑格（trochaic），后者是完整八音步格（octameter acatalectic）与缺尾七音步格（heptameter catalectic）交替，后者在第五行叠句中重复，最后以缺尾四音步格（tetrameter catalectic）结束。说得不那么学究气些，全诗使用的音步（扬抑格），由一个长音节接一个短音节构成：每一节的第一行由八个这样的音步组成；第二行是七个半（实际上是三分之二）；第三行八个；第四行七个半；第五行也是七个半；第六行三个半。这些诗行各自而言，过去都有人使用过；《乌鸦》的独创性就在于它们组成诗节的方式，从未有人尝试过任何哪怕稍微接近这种组合的形式。这样的组合所产生的独创效果，还受到一些不寻常的甚至完全新颖的效果的辅助，它们来自押韵和头韵原则应用范围的扩展。"
+        },
+        {
+          "original": "The next point to be considered was the mode of bringing together the lover and the Raven—and the first branch of this consideration was the locale. For this the most natural suggestion might seem to be a forest, or the fields—but it has always appeared to me that a close circumscription of space is absolutely necessary to the effect of insulated incident: it has the force of a frame to a picture. It has an indisputable moral power in keeping concentrated the attention, and, of course, must not be confounded with mere unity of place.",
+          "zh": "下一点需要考虑的是如何让恋人和乌鸦相遇，而这首先涉及地点。最自然的设想似乎是森林或田野，但在我看来，要产生一个独立事件的效果，对空间的严格限定绝对必要；它具有画框之于画作的力量。在集中注意力方面，它具有不容置疑的精神力量，当然不能把它混同于单纯的地点统一。"
+        },
+        {
+          "original": "I determined, then, to place the lover in his chamber—in a chamber rendered sacred to him by memories of her who had frequented it. The room is represented as richly furnished—this, in mere pursuance of the ideas I have already explained on the subject of beauty as the sole true poetical thesis.",
+          "zh": "于是，我决定让恋人待在自己的房间里，在一间因那位经常来到这里的女子的记忆而使他视之为神圣的房间里。这个房间被描写得布置华美，不过是为了贯彻我已经解释过的观念，即美是诗唯一真正的主题。"
+        },
+        {
+          "original": "The locale being thus determined, I had now to introduce the bird—and the thought of introducing him through the window was inevitable. The idea of making the lover suppose, in the first instance, that the flapping of the wings of the bird against the shutter is a “tapping” at the door, originated in a wish to increase, by prolonging, the reader’s curiosity, and in a desire to admit the incidental effect arising from the lover’s throwing open the door, finding all dark, and thence adopting the half-fancy that it was the spirit of his mistress that knocked.",
+          "zh": "地点既已确定，现在我必须引入那只鸟，而让它从窗户进来的想法是不可避免的。我让恋人最初以为鸟翅膀拍打窗板的声音是在敲房门，其想法来自延长读者的好奇心从而增强好奇心的愿望，同时也希望引出这样一种附带效果：恋人猛地打开门，只发现一片漆黑，于是半信半疑地想，敲门的是他爱人的幽灵。"
+        },
+        {
+          "original": "I made the night tempestuous, first, to account for the Raven’s seeking admission, and, secondly, for the effect of contrast with the (physical) serenity within the chamber.",
+          "zh": "我安排了一个暴风雨之夜，首先是为了说明乌鸦为何寻求入内，其次是为了同房间内物质环境上的宁静造成对比。"
+        },
+        {
+          "original": "I made the bird alight on the bust of Pallas, also for the effect of contrast between the marble and the plumage—it being understood that the bust was absolutely suggested by the bird—the bust of Pallas being chosen, first, as most in keeping with the scholarship of the lover, and, secondly, for the sonorousness of the word, Pallas, itself.",
+          "zh": "我让乌鸦落在帕拉斯（Pallas）的半身像上，也是为了使大理石和乌鸦的羽毛形成对比。要明白，半身像完全是由鸟引出的想法；选择帕拉斯的半身像，首先是为了契合恋人的博学，其次是因为“Pallas”这个词本身音韵响亮。"
+        },
+        {
+          "original": "About the middle of the poem, also, I have availed myself of the force of contrast, with a view of deepening the ultimate impression. For example, an air of the fantastic—approaching as nearly to the ludicrous as was admissible—is given to the Raven’s entrance. He comes in “with many a flirt and flutter.”",
+          "zh": "在诗的中段附近，我也运用了对比的力量，以加深最终的印象。例如，我赋予乌鸦登场一种怪诞的气氛，在允许的范围内尽可能接近滑稽。它在一次次摆动翅膀的扑扇中进来了。"
+        },
+        {
+          "original": "> Not the least obeisance made he; not a minute stopped or stayed he;  \n> But, with mien of lord or lady, perched above my chamber door.",
+          "zh": "> 它一点也不欠身致意，也不曾停留片刻；  \n> 却俨然一位贵族或贵妇，栖坐在我的房门上方。"
+        },
+        {
+          "original": "In the two stanzas which follow, the design is more obviously carried out:",
+          "zh": "在随后的两节诗中，这个设计得到了更明显的体现："
+        },
+        {
+          "original": "> Then this ebony bird beguiling my sad fancy into smiling.  \n> By the grave and stern decorum of the countenance it wore,  \n> “Though thy crest be shorn and shaven, thou,” I said, “art sure no craven,  \n> Ghastly grim and ancient Raven wandering from the Nightly shore—  \n> Tell me what thy lordly name is on the Night’s Plutonian shore!”  \n> Quoth the Raven, “Nevermore.”\n\n> Much I marvelled this ungainly fowl to bear discourse so plainly,  \n> Though its answer little meaning—little relevancy bore;  \n> For we cannot help agreeing that no living human being  \n> Ever yet was blessed with seeing bird above his chamber door—  \n> Bird or beast upon the sculptured bust above his chamber door,  \n> With such name as “Nevermore.”",
+          "zh": "> 这只乌黑的鸟让我的哀愁思绪忍不住一笑，  \n> 因它的神情是那般庄严而肃穆，  \n> “尽管你的头冠削剪光秃，”我说，“你定不是懦夫，  \n> 可怕而阴森的古老乌鸦，从夜之岸游荡而来，  \n> 告诉我你在黑夜冥界之岸的尊贵名字！”  \n> 乌鸦说：“永不再。”\n\n> 我十分惊奇这只笨拙的鸟竟能如此清楚地讲话，  \n> 尽管它的答话几乎毫无意义，也几乎不着边际；  \n> 因为我们不得不同意，世上还有哪个活着的人  \n> 曾有幸看见一只鸟在自己的房门上方，  \n> 一只鸟或兽在自己房门上方的雕刻半身像上，  \n> 竟名叫“永不再”。"
+        },
+        {
+          "original": "The effect of the dénouement being thus provided for, I immediately drop the fantastic for a tone of the most profound seriousness—this tone commencing in the stanza directly following the one last quoted, with the line:",
+          "zh": "结局的效果有了这些铺垫，我马上舍弃怪诞，转入一种最深刻的严肃基调。这种基调始于紧接着上引最后一节的下一节，它的开头是："
+        },
+        {
+          "original": "> But the Raven, sitting lonely on that placid bust, spoke only, etc.",
+          "zh": "> 然而乌鸦孤独地坐在那宁静的半身像上，只说……等等。"
+        },
+        {
+          "original": "From this epoch the lover no longer jests—no longer sees anything even of the fantastic in the Raven’s demeanour. He speaks of him as a “grim, ungainly, ghastly, gaunt, and ominous bird of yore,” and feels the “fiery eyes” burning into his “bosom’s core.” This revolution of thought, or fancy, on the lover’s part, is intended to induce a similar one on the part of the reader—to bring the mind into a proper frame for the dénouement—which is now brought about as rapidly and as directly as possible.",
+          "zh": "从这个时刻起，恋人不再开玩笑，也不再觉得乌鸦的举止有丝毫怪诞。他称它为一只“阴森、笨拙、可怖、瘦削而不祥的昔日之鸟”，并感觉那双“燃烧的眼睛”灼入他的“胸膛深处”。恋人思想或想象的这一转变，意在引起读者相似的转变，让读者的心境适合迎接结局；如今，这个结局便尽可能迅速而直接地到来。"
+        },
+        {
+          "original": "With the dénouement proper—with the Raven’s reply, “Nevermore,” to the lover’s final demand if he shall meet his mistress in another world—the poem, in its obvious phase, that of a simple narrative, may be said to have its completion. So far, everything is within the limits of the accountable—of the real. A Raven, having learned by rote the single word, “Nevermore,” and having escaped from the custody of its owner, is driven at midnight, through the violence of a storm, to seek admission at a window from which a light still gleams,—the chamber-window of a student, occupied half in poring over a volume, half in dreaming of a beloved mistress deceased. The casement being thrown open at the fluttering of the bird’s wings, the bird itself perches on the most convenient seat out of the immediate reach of the student, who, amused by the incident and the oddity of the visitor’s demeanour, demands of it, in jest and without looking for a reply, its name. The Raven, addressed, answers with its customary word, “Nevermore,” a word which finds immediate echo in the melancholy heart of the student, who, giving utterance aloud to certain thoughts suggested by the occasion, is again startled by the fowl’s repetition of “Nevermore.” The student now guesses the state of the case, but is impelled, as I have before explained, by the human thirst for self-torture, and in part by superstition, to propound such queries to the bird as will bring him, the lover, the most of the luxury of sorrow, through the anticipated answer, “Nevermore.” With the indulgence, to the extreme, of this self-torture, the narration, in what I have termed its first or obvious phase, has a natural termination, and so far there has been no overstepping of the limits of the real.",
+          "zh": "当真正的结局到来，即恋人最后问自己是否能在另一个世界与爱人重逢时，乌鸦以“Nevermore”作答，至此，从诗的显明层面，也就是一个简单故事来看，可以说它完成了。在此以前，一切都处于可以解释的、现实的范围之内。一只机械地背会了“Nevermore”这一个词的乌鸦，从主人的管束中逃脱，在午夜被猛烈的暴风雨所驱赶，向一扇仍透着灯光的窗户寻求进入。那是一个学生的房间，他一半在研读书卷，一半在追忆亡故的爱人。鸟扑扇翅膀，于是窗户被打开，它便落在最方便而学生一时又够不着的地方。学生为此事及来访者怪异的举止逗乐，开玩笑地询问它的名字，并不期待答复。被问及的乌鸦以自己惯常的“Nevermore”作答，这个词立即在学生忧郁的心中引发回响；这番情境使他产生某些念头并脱口而出，乌鸦再度重复“Nevermore”，他又一次被震动。如今学生已猜到鸟是怎么回事，却如我先前解释的，被人渴望自我折磨的倾向以及部分迷信所驱使，向乌鸦提出种种问题，期待借那个预知的“Nevermore”的答案，为自己这位恋人带来最大限度的悲伤之乐。随着这种自我折磨被放纵到极致，叙事在我称作第一层或显明层的阶段有了自然的终止，而至此并没有超越现实的范围。"
+        },
+        {
+          "original": "But in subjects so handled, however skilfully, or with however vivid an array of incident, there is always a certain hardness or nakedness which repels the artistical eye. Two things are invariably required: first, some amount of complexity, or, more properly, adaptation; and, secondly, some amount of suggestiveness—some under-current, however indefinite, of meaning. It is this latter, in especial, which imparts to a work of art so much of that richness (to borrow from colloquy a forcible term) which we are too fond of confounding with the ideal. It is the excess of the suggested meaning—it is the rendering this the upper- instead of the under-current of the theme—which turns into prose (and that of the very flattest kind) the so-called poetry of the so-called transcendentalists.",
+          "zh": "可是，像这样处理的题材，无论技巧何等娴熟，无论事件安排怎样鲜活，总是有些生硬或赤裸，令艺术家的眼光感到不适。一向需要两样东西：第一，一定程度的复杂性，或更确切地说，彼此的配合；第二，一定程度的暗示性，也就是某种含义的潜流，不论它怎样模糊。尤其是后者，赋予艺术作品一种丰富性（借用口语中的一个有力说法），而我们太爱把这种丰富性混同于理想化。正是暗示的含义过多，正是让这样的含义变成主题表面上流淌的明流而非潜流，才使那些所谓超验主义者的所谓诗歌沦为散文，且是最平淡的散文。"
+        },
+        {
+          "original": "Holding these opinions, I added the two concluding stanzas of the poem—their suggestiveness being thus made to pervade all the narrative which has preceded them. The under-current of meaning is rendered first apparent in the lines:",
+          "zh": "怀着这样的见解，我给诗加上了最后两节，使它们的暗示性由此贯穿此前的全部叙事。意义的潜流首次在以下诗行显现出来："
+        },
+        {
+          "original": "> “Take thy beak from out my heart, and take thy form from off my door!”  \n> Quoth the Raven, “Nevermore.”",
+          "zh": "> “把你的喙从我的心中拔出去，把你的身影从我的门上移开！”  \n> 乌鸦说：“永不再。”"
+        },
+        {
+          "original": "It will be observed that the words, “from out my heart,” involve the first metaphorical expression in the poem. They, with the answer, “Nevermore,” dispose the mind to seek a moral in all that has been previously narrated. The reader begins now to regard the Raven as emblematical—but it is not until the very last line of the very last stanza, that the intention of making him emblematical of Mournful and Never-ending Remembrance is permitted distinctly to be seen:",
+          "zh": "读者会注意到，“从我的心中”这些词包含全诗首次使用的比喻性表达。它们和回答“Nevermore”一起，使人心中开始寻找此前全部叙事中的寓意。读者现在开始把乌鸦看作一种象征，但直到最后一节的最后一行，才被允许清楚看见诗人让乌鸦象征哀伤而永不终止的怀念的意图："
+        },
+        {
+          "original": "> And the Raven, never flitting, still is sitting, still is sitting  \n> On the pallid bust of Pallas just above my chamber door;  \n> And his eyes have all the seeming of a demon’s that is dreaming,  \n> And the lamp-light o’er him streaming throws his shadow on the floor;  \n> And my soul from out that shadow that lies floating on the floor  \n> Shall be lifted—nevermore!",
+          "zh": "> 乌鸦从未飞走，至今仍栖坐着，仍栖坐着，  \n> 就在我房门上方苍白的帕拉斯半身像上；  \n> 它的双眼完全像一只正在做梦的魔鬼的眼睛，  \n> 灯光流过它的身躯，将它的影子投在地板上；  \n> 而我的灵魂，要从那浮在地板上的影子里  \n> 升起——永不再！"
+        }
+      ]
+    }
+  }
+]
