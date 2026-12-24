@@ -1,0 +1,606 @@
+[
+  {
+    "slug": "the-fixation-of-belief",
+    "title": "信念的确立",
+    "original": "The Fixation of Belief",
+    "date": "2026-12-24T10:00:00+08:00",
+    "byline": "Charles Sanders Peirce（查尔斯·桑德斯·皮尔士） · Popular Science Monthly，1877 年 11 月 · 约 35–40 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://peirce.org/writings/p107.html"
+      },
+      {
+        "label": "1877 年初刊转录（本文双语正文来源）",
+        "url": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/November_1877/Illustrations_of_the_Logic_of_Science_I"
+      },
+      {
+        "label": "初刊扫描件（Texas Tech University）",
+        "url": "https://www.depts.ttu.edu/pragmaticism/collections/works/csp_ms/P00107.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "认知",
+      "独立思考"
+    ],
+    "summary": "皮尔士从怀疑与信念的心理关系出发，区分固执法、权威法、先验法和科学法。前三种方法能够建立确信感，却分别受到回避反证、群体权威和理性风尚的限制。科学探究的特别之处在于让认识接受独立于个人愿望的观察和公共检验，并允许推理方法本身被修正。",
+    "caveat": "作者关于充分探究最终趋向共同真理的论述属于哲学立场，并非所有问题均适用的经验定律；价值判断与审美判断也不能完全以实验解决。文中带有时代印记的例证用于批判压制异见的认识方式。",
+    "quickread": "从第五节开始阅读四种确立信念的方法，回看第三、四节关于怀疑和探究的论证。本站双语正文依据 1877 年初刊。",
+    "application": "为一个尚未验证的职业或产品判断列出支持证据、可能推翻判断的证据，以及改变决策的具体条件。",
+    "body": {
+      "language": "en",
+      "rights": "Charles Sanders Peirce（1839–1914），1877 年 11 月发表于《Popular Science Monthly》第 12 卷第 1–15 页；原作公版（作者逝世逾 70 年、美国首刊早于 1931 年）。英文采用 Wikisource 同期扫描版转录，对照原刊修正两处转录误字；转录及本站中文译文按 CC BY-SA 4.0 署名、相同方式共享。",
+      "rights_url": "https://cspeirce.omeka.net/items/show/2",
+      "blocks": [
+        {
+          "original": "## I.",
+          "zh": "## 一"
+        },
+        {
+          "original": "Few persons care to study logic, because everybody conceives himself to be proficient enough in the art of reasoning already. But I observe that this satisfaction is limited to one's own ratiocination, and does not extend to that of other men.",
+          "zh": "很少有人愿意学习逻辑，因为每个人都自以为早已相当精通推理的艺术。但我注意到，这种满意仅限于自己的推理，并不延及他人的推理。"
+        },
+        {
+          "original": "We come to the full possession of our power of drawing inferences the last of all our faculties, for it is not so much a natural gift as a long and difficult art. The history of its practice would make a grand subject for a book. The mediaeval schoolmen, following the Romans, made logic the earliest of a boy's studies after grammar, as being very easy. So it was, as they understood it. Its fundamental principle, according to them, was, that all knowledge rests on either authority or reason; but that whatever is deduced by reason depends ultimately on a premise derived from authority. Accordingly, as soon as a boy was perfect in the syllogistic procedure, his intellectual kit of tools was held to be complete.",
+          "zh": "在我们所有能力之中，充分掌握推论的能力是最晚的，因为它与其说是一种天赋，不如说是一门漫长而艰难的技艺。它的实践史足以成为一部大书的宏伟主题。中世纪的经院学者沿袭罗马人的做法，认为逻辑非常容易，把它放在男孩学习语法之后的首要位置。依照他们的理解，的确如此。据他们所说，逻辑的基本原理是：所有知识都建立在权威或理性上；但凡由理性推导出的东西，最终都依赖来自权威的一个前提。因此，只要一个男孩完全掌握了三段论程序，他的智识工具箱就被认为已经齐全。"
+        },
+        {
+          "original": "To Roger Bacon, that remarkable mind who in the middle of the thirteenth century was almost a scientific man, the schoolmen's conception of reasoning appeared only an obstacle to truth. He saw that experience alone teaches anything—a proposition which to us seems easy to understand, because a distinct conception of experience has been handed down to us from former generations; which to him also seemed perfectly clear, because its difficulties had not yet unfolded themselves. Of all kinds of experience, the best, he thought, was interior illumination, which teaches many things about Nature which the external senses could never discover, such as the transubstantiation of bread.",
+          "zh": "在十三世纪中叶，那位非凡的思想家罗杰·培根，几乎称得上一位科学家；在他看来，经院学者的推理观只是真理的障碍。他看到，只有经验能够教会我们任何东西——这一命题对我们来说似乎很容易理解，因为前人已经将清晰的经验概念传给我们；对他来说，它似乎也完全清楚，因为其中的困难尚未显现出来。在所有经验之中，他认为最好的乃是内在的启示，它教给我们许多外部感官永远无法发现的关于自然之事，例如面包的实体转化。"
+        },
+        {
+          "original": "Four centuries later, the more celebrated Bacon, in the first book of his \"Novum Organum,\" gave his clear account of experience as something which must be open to verification and reëxamination. But, superior as Lord Bacon's conception is to earlier notions, a modern reader who is not in awe of his grandiloquence is chiefly struck by the inadequacy of his view of scientific procedure. That we have only to make some crude experiments, to draw up briefs of the results in certain blank forms, to go through these by rule, checking off everything disproved and setting down the alternatives, and that thus in a few years physical science would be finished up—what an idea! \"He wrote on science like a Lord Chancellor,\" indeed.",
+          "zh": "四个世纪之后，更负盛名的培根勋爵在《新工具》第一卷中，明确指出经验必须能够经受核实与重新审查。但是，尽管培根勋爵的观念远比早先的高明，一个不为其华丽辞藻所震慑的现代读者，最深的感受却是他对科学程序的看法并不充分。仿佛我们只需做一些粗糙的实验，将结果摘要填入某些空白表格，再按规则逐项检查，划掉已被证伪的所有东西，记下其他可能性，这样几年之内自然科学就会全部完成——这是何等的想法！他确实“像一位大法官那样论述科学”。"
+        },
+        {
+          "original": "The early scientists, Copernicus, Tycho Brahe, Kepler, Galileo, and Gilbert, had methods more like those of their modern brethren. Kepler undertook to draw a curve through the places of Mars;[1] and his greatest service to science was in impressing on men's minds that this was the thing to be done if they wished to improve astronomy; that they were not to content themselves with inquiring whether one system of epicycles was better than another, but that they were to sit down to the figures and find out what the curve, in truth, was. He accomplished this by his incomparable energy and courage, blundering along in the most inconceivable way (to us), from one irrational hypothesis to another, until, after trying twenty-two of these, he fell, by the mere exhaustion of his invention, upon the orbit which a mind well furnished with the weapons of modern logic would have tried almost at the outset.",
+          "zh": "早期的科学家哥白尼、第谷·布拉赫、开普勒、伽利略与吉尔伯特，其方法更接近现代同行。开普勒着手绘制一条穿过火星各位置的曲线；[1] 他对科学最大的贡献在于使人们深刻认识到，要改进天文学就必须做这件事；不能满足于探问一个本轮体系是否优于另一个，而应坐下来面对数值，找出这条曲线究竟是什么。开普勒凭借无与伦比的精力和勇气完成了它，他以一种（在我们看来）最不可思议的方式磕磕绊绊地前进，从一个不合理的假设转向另一个，尝试了二十二个这样的假设后，仅凭穷尽自己的构想，终于碰到了那条拥有现代逻辑武器的头脑几乎一开始便会尝试的轨道。"
+        },
+        {
+          "original": "In the same way, every work of science great enough to be remembered for a few generations affords some exemplification of the defective state of the art of reasoning of the time when it was written; and each chief step in science has been a lesson in logic. It was so when Lavoisier and his contemporaries took up the study of chemistry. The old chemist's maxim had been, \"*Lege, lege, lege, labora, ora, et relege*\" Lavoisier's method was not to read and pray, not to dream that some long and complicated chemical process would have a certain effect, to put it into practice with dull patience, after its inevitable failure to dream that with some modification it would have another result, and to end by publishing the last dream as a fact: his way was to carry his mind into his laboratory, and to make of his alembics and cucurbits instruments of thought, giving a new conception of reasoning, as something which was to be done with one's eyes open, by manipulating real things instead of words and fancies.",
+          "zh": "同样，任何伟大到足以让几代人铭记的科学著作，都在一定程度上例示了它写作时推理技艺的欠缺状态；科学中的每个重要进步，也都是一堂逻辑课。拉瓦锡及其同时代人着手研究化学时也是如此。旧时化学家的格言是：“*Lege, lege, lege, labora, ora, et relege*（阅读、阅读、阅读，劳动、祈祷、再阅读）。”拉瓦锡的方法不是阅读和祈祷，不是幻想某个漫长复杂的化学过程会产生某种效果，然后以迟钝的耐心付诸实践，在不可避免的失败之后，又幻想通过某种修改便会得到另一个结果，最后把最近一次幻想作为事实发表；他的方法是把思想带进实验室，把蒸馏器和蒸馏瓶变成思考的工具，从而赋予推理一种新观念：推理必须睁着眼睛进行，操作真实事物，而不是操弄词语和幻想。"
+        },
+        {
+          "original": "The Darwinian controversy is, in large part, a question of logic. Mr. Darwin proposed to apply the statistical method to biology. The same thing had been done in a widely different branch of science, the theory of gases. Though unable to say what the movements of any particular molecule of a gas would be on a certain hypothesis regarding the constitution of this class of bodies, Clausius and Maxwell were yet able, by the application of the doctrine of probabilities, to predict that in the long run such and such a proportion of the molecules would, under given circumstances, acquire such and such velocities; that there would take place, every second, such and such a number of collisions, etc.; and from these propositions were able to deduce certain properties of gases, especially in regard to their heat-relations. In like manner, Darwin, while unable to say what the operation of variation and natural selection in any individual case will be, demonstrates that in the long run they will adapt animals to their circumstances. Whether or not existing animal forms are due to such action, or what position the theory ought to take, forms the subject of a discussion in which questions of fact and questions of logic are curiously interlaced.",
+          "zh": "关于达尔文的争论，在很大程度上是一个逻辑问题。达尔文提出将统计方法应用于生物学。同样的事此前已在一个截然不同的科学分支——气体理论——中做过。尽管在关于这类物质构成的某个假设下，克劳修斯和麦克斯韦无法说出任一特定气体分子的运动情况，却能够借助概率理论预言：从长期看，在给定条件下，分子中将有某一比例达到某些速度；每秒将发生某一数量的碰撞，等等。由这些命题，他们能够推导出气体的某些性质，尤其是与热有关的性质。类似地，达尔文虽然无法说明变异和自然选择在任何个别情形中怎样起作用，却论证了从长期看它们会使动物适应环境。现有动物形态是否是这种作用的产物，或者这一理论应占据什么地位，构成了一场讨论的主题，其中事实问题与逻辑问题奇妙地交织在一起。"
+        },
+        {
+          "original": "## II.",
+          "zh": "## 二"
+        },
+        {
+          "original": "The object of reasoning is to find out, from the consideration of what we already know, something else which we do not know. Consequently, reasoning is good if it be such as to give a true conclusion from true premises, and not otherwise. Thus, the question of its validity is purely one of fact and not of thinking. A being the premises and B the conclusion, the question is, whether these facts are really so related that if A is B is. If so, the inference is valid; if not, not. It is not in the least the question whether, when the premises are accepted by the mind, we feel an impulse to accept the conclusion also. It is true that we do generally reason correctly by nature. But that is an accident; the true conclusion would remain true if we had no impulse to accept it; and the false one would remain false, though we could not resist the tendency to believe in it.",
+          "zh": "推理的目的，是通过考察我们已经知道的东西，找出另外一些我们不知道的东西。因此，当且仅当它能够从真实的前提得出真实的结论时，推理才是好的。所以，其有效性完全是事实问题，而不是思维问题。设 A 为前提，B 为结论，问题在于，这些事实是否实际上具有这样的关系：如果 A 成立，B 就成立。如果是，推论有效；否则无效。这丝毫不是说，当心灵接受前提时，我们是否觉得有一种冲动要一并接受结论。诚然，我们通常天生能正确推理。但这只是偶然；即使没有接受真实结论的冲动，它仍然真实；即使无法抵抗相信虚假结论的倾向，它仍然虚假。"
+        },
+        {
+          "original": "We are, doubtless, in the main logical animals, but we are not perfectly so. Most of us, for example, are naturally more sanguine and hopeful than logic would justify. We seem to be so constituted that in the absence of any facts to go upon we are happy and self-satisfied; so that the effect of experience is continually to contract our hopes and aspirations. Yet a lifetime of the application of this corrective does not usually eradicate our sanguine disposition. Where hope is unchecked by any experience, it is likely that our optimism is extravagant. Logicality in regard to practical matters is the most useful quality an animal can possess, and might, therefore, result from the action of natural selection; but outside of these it is probably of more advantage to the animal to have his mind filled with pleasing and encouraging visions, independently of their truth; and thus, upon unpractical subjects, natural selection might occasion a fallacious tendency of thought.",
+          "zh": "毫无疑问，我们主要是有逻辑的动物，但并不完全如此。例如，我们大多数人天生比逻辑所能证明合理的程度更为乐观、更富希望。我们似乎生来就是如此：在没有任何事实可供依据时，我们会感到快乐和自满；因此，经验的作用不断使我们的希望和抱负收缩。然而，即便终身运用这种矫正手段，通常也无法根除我们的乐观性情。在希望不受任何经验制约的地方，我们的乐观很可能膨胀过度。在实际事务方面具有逻辑性，是动物所能拥有的最有用的品质，因此这可能是自然选择作用的结果；但在实际事务之外，无论真伪，心中充满令人愉快且鼓舞人心的景象，或许对动物更有利；由此，在非实际的主题上，自然选择可能导致错误的思维倾向。"
+        },
+        {
+          "original": "That which determines us, from given premises, to draw one inference rather than another, is some habit of mind, whether it be constitutional or acquired. The habit is good or otherwise, according as it produces true conclusions from true premises or not; and an inference is regarded as valid or not, without reference to the truth or falsity of its conclusion specially, but according as the habit which determines it is such as to produce true conclusions in general or not. The particular habit of mind which governs this or that inference may be formulated in a proposition whose truth depends on the validity of the inferences which the habit determines; and such a formula is called a *guiding principle* of inference. Suppose, for example, that we observe that a rotating disk of copper quickly comes to rest when placed between the poles of a magnet, and we infer that this will happen with every disk of copper. The guiding principle is, that what is true of one piece of copper is true of another. Such a guiding principle with regard to copper would be much safer than with regard to many other substances—brass, for example.",
+          "zh": "决定我们从给定前提得出一种而非另一种推论的，是某种心智习惯，无论这种习惯是先天的，还是后天习得的。习惯的好坏，取决于它是否从真实的前提产生真实的结论；一个推论是否有效，不在于其特定结论的真假，而在于决定该推论的习惯在一般情况下能否产生真实的结论。支配这个或那个推论的特定心智习惯，可以表述为一个命题，其真实性取决于这个习惯所决定的推论是否有效；这样的公式称为推论的*指导原则（guiding principle）*。例如，假设我们观察到一个旋转的铜盘放在磁铁两极之间时很快停止，并推断每一个铜盘都是如此。指导原则是：对一块铜成立的事情，对另一块铜也成立。关于铜的这一指导原则，比关于许多其他材料（例如黄铜）的同类原则可靠得多。"
+        },
+        {
+          "original": "A book might be written to signalize all the most important of these guiding principles of reasoning. It would probably be, we must confess, of no service to a person whose thought is directed wholly to practical subjects, and whose activity moves along thoroughly-beaten paths. The problems which present themselves to such a mind are matters of routine which he has learned once for all to handle in learning his business. But let a man venture into an unfamiliar field, or where his results are not continually checked by experience, and all history shows that the most masculine intellect will ofttimes lose his orientation and waste his efforts in directions which bring him no nearer to his goal, or even carry him entirely astray. He is like a ship in the open sea, with no one on board who understands the rules of navigation. And in such a case some general study of the guiding principles of reasoning would be sure to be found useful.",
+          "zh": "我们可以写一本书，特别指出所有最重要的推理指导原则。但必须承认，对于一个思想完全指向实际事务、活动沿着极为熟悉的道路前进的人，这本书或许毫无用处。他面对的问题是日常惯例，在学会自己的业务时就已一劳永逸地学会了如何处理。但一个人如果冒险进入陌生领域，或者其结果不能不断得到经验检验，全部历史都表明，即便是最强健的智力，也常常会迷失方向，将努力浪费在不能使自己更接近目标、甚至会领自己完全误入歧途的方向上。他仿佛置身公海的一艘船，船上没有任何人懂得航行规则。在这样的情况下，对推理指导原则进行一些一般性的研究，肯定会有用处。"
+        },
+        {
+          "original": "The subject could hardly be treated, however, without being first limited; since almost any fact may serve as a guiding principle. But it so happens that there exists a division among facts, such that in one class are all those which are absolutely essential as guiding principles, while in the others are all which have any other interest as objects of research. This division is between those which are necessarily taken for granted in asking whether a certain conclusion follows from certain premises, and those which are not implied in that question. A moment's thought will show that a variety of facts are already assumed when the logical question is first asked. It is implied, for instance, that there are such states of mind as doubt and belief—that a passage from one to the other is possible, the object of thought remaining the same, and that this transition is subject to some rules which all minds are alike bound by. As these are facts which we must already know before we can have any clear conception of reasoning at all, it cannot be supposed to be any longer of much interest to inquire into their truth or falsity. On the other hand, it is easy to believe that those rules of reasoning which are deduced from the very idea of the process are the ones which are the most essential; and, indeed, that so long as it conforms to these it will, at least, not lead to false conclusions from true premises. In point of fact, the importance of what may be deduced from the assumptions involved in the logical question turns out to be greater than might be supposed, and this for reasons which it is difficult to exhibit at the outset. The only one which I shall here mention is, that conceptions which are really products of logical reflection, without being readily seen to be so, mingle with our ordinary thoughts, and are frequently the causes of great confusion. This is the case, for example, with the conception of quality. A quality as such is never an object of observation. We can see that a thing is blue or green, but the quality of being blue and the quality of being green are not things which we see; they are products of logical reflection. The truth is, that common-sense, or thought as it first emerges above the level of the narrowly practical, is deeply imbued with that bad logical quality to which the epithet *metaphysical* is commonly applied; and nothing can clear it up but a severe course of logic.",
+          "zh": "然而，如果不先加以限定，这一主题几乎无法处理，因为几乎任何事实都可以作为一项指导原则。恰好，事实之间存在一种划分：在一类中，是所有作为指导原则绝对不可或缺的事实；在其他各类中，是所有作为研究对象而具有任何其他意义的事实。这条界线存在于在询问某个结论是否从某些前提推出时必须视为理所当然的事实，与不包含在该问题中的事实之间。稍加思考便会发现，当逻辑问题首次提出时，各种事实早已被预设。例如，它蕴含着心灵中有怀疑和信念这样的状态；在思考对象不变的情况下，从一种状态转向另一种状态是可能的；这种转变受到所有心灵共同遵守的某些规则约束。因为这些事实是我们在对推理形成任何清晰概念之前便必须知道的，所以探究它们是真是假，大概已经没多大意义。另一方面，不难相信，那些从推理过程本身的概念中推导出的推理规则，才是最根本的；事实上，只要推理符合这些规则，至少不会从真实前提导出虚假结论。实际上，从逻辑问题蕴含的假设中所能推导出的东西，其重要性比可能预料的更大；原因在一开始很难展现。我在这里仅指出一点：一些实际上是逻辑反思产物的概念，却不容易被看出是如此，它们混入我们的日常思想，往往造成极大的混乱。例如，性质这一概念就是如此。性质本身从来不是观察的对象。我们能见到一个东西是蓝色或绿色，但蓝色这一性质和绿色这一性质并不是我们所见的事物；它们是逻辑反思的产物。事实是，常识，或刚刚超越狭隘实际层面的思考，深深沾染了那种通常被冠以“*形而上学的*”一词的糟糕逻辑品质；唯有严格的逻辑训练才能将它澄清。"
+        },
+        {
+          "original": "## III.",
+          "zh": "## 三"
+        },
+        {
+          "original": "We generally know when we wish to ask a question and when we wish to pronounce a judgment, for there is a dissimilarity between the sensation of doubting and that of believing.",
+          "zh": "我们通常知道自己何时想提出问题，何时想作出判断，因为怀疑的感受与相信的感受有所不同。"
+        },
+        {
+          "original": "But this is not all which distinguishes doubt from belief. There is a practical difference. Our beliefs guide our desires and shape our actions. The Assassins, or followers of the Old Man of the Mountain, used to rush into death at his least command, because they believed that obedience to him would insure everlasting felicity. Had they doubted this, they would not have acted as they did. So it is with every belief, according to its degree. The feeling of believing is a more or less sure indication of there being established in our nature some habit which will determine our actions. Doubt never has such an effect.",
+          "zh": "但这并不是怀疑与信念的全部区别。二者还有一个实践上的区别。信念引导我们的欲望，塑造我们的行为。刺客派，即“山中老人”的追随者，以前会因他最微小的命令而欣然赴死，因为他们认为服从他的命令将确保永远的幸福。假如他们曾对此怀疑，便不会那样行动。任何信念都是如此，只是程度有所不同。相信的感受，或多或少是一个可靠的标志：我们的本性中已经建立了某种将决定我们行为的习惯。怀疑从来不产生这样的效果。"
+        },
+        {
+          "original": "Nor must we overlook a third point of difference. Doubt is an uneasy and dissatisfied state from which we struggle to free ourselves and pass into the state of belief; while the latter is a calm and satisfactory state which we do not wish to avoid, or to change to a belief in anything else.[2] On the contrary, we cling tenaciously, not merely to believing, but to believing just what we do believe.",
+          "zh": "我们也不可忽略第三项区别。怀疑是一种不安且不满足的状态，我们努力从中挣脱，进入信念的状态；而后者是一种平静、令人满足的状态，我们不愿逃避它，也不愿将它更换成对于其他东西的信念。[2] 相反，我们执着地坚持，不只是坚持相信，而是坚持恰恰相信我们已经相信的东西。"
+        },
+        {
+          "original": "Thus, both doubt and belief have positive effects upon us, though very different ones. Belief does not make us act at once, but puts us into such a condition that we shall behave in a certain way, when the occasion arises. Doubt has not the least effect of this sort, but stimulates us to action until it is destroyed. This reminds us of the irritation of a nerve and the reflex action produced thereby; while for the analogue of belief, in the nervous system, we must look to what are called nervous associations—for example, to that habit of the nerves in consequence of which the smell of a peach will make the mouth water.",
+          "zh": "这样，怀疑和信念都对我们产生积极的效应，尽管两者非常不同。信念不会使我们立刻行动，但会使我们处于这样一种状态：当时机到来时，我们会以某种方式行动。怀疑完全没有这种效果，却会刺激我们采取行动，直至怀疑消失。这使我们想到神经受到刺激以及由此产生的反射动作；而在神经系统中，我们必须到所谓的神经联结中去寻找与信念相似的事物，例如，由于神经形成的某种习惯，闻到桃子的香味就会使人流口水。"
+        },
+        {
+          "original": "## IV.",
+          "zh": "## 四"
+        },
+        {
+          "original": "The irritation of doubt causes a struggle to attain a state of belief. I shall term this struggle *inquiry*, though it must be admitted that this is sometimes not a very apt designation.",
+          "zh": "怀疑带来的烦扰，引起一种旨在达到信念状态的挣扎。我把这种挣扎称为*探究（inquiry）*，尽管必须承认，这个称谓有时并不十分恰当。"
+        },
+        {
+          "original": "The irritation of doubt is the only immediate motive for the struggle to attain belief. It is certainly best for us that our beliefs should be such as may truly guide our actions so as to satisfy our desires; and this reflection will make us reject any belief which does not seem to have been so formed as to insure this result. But it will only do so by creating a doubt in the place of that belief. With the doubt, therefore, the struggle begins, and with the cessation of doubt it ends. Hence, the sole object of inquiry is the settlement of opinion. We may fancy that this is not enough for us, and that we seek, not merely an opinion, but a true opinion. But put this fancy to the test, and it proves groundless; for as soon as a firm belief is reached we are entirely satisfied, whether the belief be true or false. And it is clear that nothing out of the sphere of our knowledge can be our object, for nothing which does not affect the mind can be the motive for a mental effort. The most that can be maintained is, that we seek for a belief that we shall *think* to be true. But we think each one of our beliefs to be true, and, indeed, it is mere tautology to say so.",
+          "zh": "怀疑带来的烦扰，是力求获得信念的唯一直接动机。我们的信念能真正引导我们的行为，使其满足我们的欲望，对我们当然最为有利；这样的反思会使我们拒绝任何看起来未以保证这一结果的方式形成的信念。但这种反思只有在产生一个怀疑以取代该信念时才能做到这一点。因此，挣扎始于怀疑，终止于怀疑的消除。所以，探究的唯一目的就是确立意见。我们也许会幻想，这对我们仍不够，我们寻求的不仅是一个意见，而是一个真实的意见。但对这一幻想进行检验，就可发现它毫无根据；因为一旦形成牢固的信念，无论该信念是真是假，我们便完全满足了。而且很明显，我们知识范围之外的任何东西都不可能成为我们的目的，因为不影响心灵的任何东西，都不可能成为心智努力的动机。我们最多只能说，我们寻求的是我们会*认为*真实的信念。但我们认为自己的每个信念都是真实的，事实上，这么说不过是一种同义反复。"
+        },
+        {
+          "original": "That the settlement of opinion is the sole end of inquiry is a very important proposition. It sweeps away, at once, various vague and erroneous conceptions of proof. A few of these may be noticed here.",
+          "zh": "确立意见是探究的唯一目的，这是一个非常重要的命题。它一下子消除了种种含混和错误的证明观念。在这里可以指出其中几个。"
+        },
+        {
+          "original": "1. Some philosophers have imagined that to start an inquiry it was only necessary to utter a question or set it down upon paper, and have even recommended us to begin our studies with questioning everything! But the mere putting of a proposition into the interrogative form does not stimulate the mind to any struggle after belief. There must be a real and living doubt, and without this all discussion is idle.",
+          "zh": "1. 一些哲学家曾想象，开始一项探究，只需要说出一个问题，或将它写在纸上；他们甚至建议我们从质疑一切开始研究！但是，仅把命题变成疑问形式，却不会刺激心灵展开任何寻求信念的挣扎。必须有一个真实且鲜活的怀疑；没有这种怀疑，一切讨论都是徒劳。"
+        },
+        {
+          "original": "2. It is a very common idea that a demonstration must rest on some ultimate and absolutely indubitable propositions. These, according to one school, are first principles of a general nature; according to another, are first sensations. But, in point of fact, an inquiry, to have that completely satisfactory result called demonstration, has only to start with propositions perfectly free from all actual doubt. If the premises are not in fact doubted at all, they cannot be more satisfactory than they are.",
+          "zh": "2. 一种十分常见的观念是，论证必须建立在某些终极的、绝对不容怀疑的命题上。按照一个学派的看法，这些是一般性质的第一原理；按照另一个学派的看法，则是最初的感觉。但事实上，一项探究若要取得被称作论证的完全令人满意的结果，只须从完全没有实际怀疑的命题开始。如果人们事实上根本不怀疑这些前提，那么它们已经令人满意得不能再满意。"
+        },
+        {
+          "original": "3. Some people seem to love to argue a point after all the world is fully convinced of it. But no further advance can be made. When doubt ceases, mental action on the subject comes to an end; and, if it did go on, it would be without a purpose.",
+          "zh": "3. 有些人似乎喜欢在全世界都对某一点完全确信之后，还争论这一点。但这时已无法再取得进展。当怀疑停止，关于这一主题的心智活动也就终止了；若它继续，便是没有目的的活动。"
+        },
+        {
+          "original": "## V.",
+          "zh": "## 五"
+        },
+        {
+          "original": "If the settlement of opinion is the sole object of inquiry, and if belief is of the nature of a habit, why should we not attain the desired end, by taking any answer to a question which we may fancy, and constantly reiterating it to ourselves, dwelling on all which may conduce to that belief, and learning to turn with contempt and hatred from anything which might disturb it? This simple and direct method is really pursued by many men. I remember once being entreated not to read a certain newspaper lest it might change my opinion upon free-trade. \"Lest I might be entrapped by its fallacies and misstatements,\" was the form of expression. \"You are not,\" my friend said, \"a special student of political economy. You might, therefore, easily be deceived by fallacious arguments upon the subject. You might, then, if you read this paper, be led to believe in protection. But you admit that free-trade is the true doctrine; and you do not wish to believe what is not true.\" I have often known this system to be deliberately adopted. Still oftener, the instinctive dislike of an undecided state of mind, exaggerated into a vague dread of doubt, makes men cling spasmodically to the views they already take. The man feels that, if he only holds to his belief without wavering, it will be entirely satisfactory. Nor can it be denied that a steady and immovable faith yields great peace of mind. It may, indeed, give rise to inconveniences, as if a man should resolutely continue to believe that fire would not burn him, or that he would be eternally damned if he received his *ingesta* otherwise than through a stomach-pump. But then the man who adopts this method will not allow that its inconveniences are greater than its advantages. He will say, \"I hold steadfastly to the truth, and the truth is always wholesome.\" And in many cases it may very well be that the pleasure he derives from his calm faith overbalances any inconveniences resulting from its deceptive character. Thus, if it be true that death is annihilation, then the man who believes that he will certainly go straight to heaven when he dies, provided he have fulfilled certain simple observances in this life, has a cheap pleasure which will not be followed by the least disappointment. A similar consideration seems to have weight with many persons in religious topics, for we frequently hear it said, \"Oh, I could not believe so-and-so, because I should be wretched if I did.\" When an ostrich buries its head in the sand as danger approaches, it very likely takes the happiest course. It hides the danger, and then calmly says there is no danger; and, if it feels perfectly sure there is none, why should it raise its head to see? A man may go through life, systematically keeping out of view all that might cause a change in his opinions, and if he only succeeds—basing his method, as he does, on two fundamental psychological laws—I do not see what can be said against his doing so. It would be an egotistical impertinence to object that his procedure is irrational, for that only amounts to saying that his method of settling belief is not ours. He does not propose to himself to be rational, and, indeed, will often talk with scorn of man's weak and illusive reason. So let him think as he pleases.",
+          "zh": "如果确立意见是探究的唯一目的，而信念具有习惯的性质，那么，为什么我们不能通过这样的方法达到预期目的：挑选自己喜欢的某个问题的任何答案，不断向自己重复它，专注于一切有助于形成该信念的事物，学会鄙夷并憎恨一切可能扰动它的事物，从而避开它们呢？许多人的确采取这种简单直接的方法。我记得有人曾一次恳求我不要阅读某份报纸，以免改变我关于自由贸易的意见。他的说法是：“免得我落入它的谬论与错误陈述的陷阱。”我的朋友说：“你不是政治经济学的专门研究者。因此，很容易被关于该主题的谬误论证所欺骗。那么，如果你阅读这份报纸，可能会转而相信保护贸易。但是，你承认自由贸易是真实的学说，也不希望相信不真实的东西。”我常常知道，有人刻意采用这种方法。更常见的是，人们本能地不喜欢尚未作出决定的心境，这种不喜欢被夸大为对怀疑的一种模糊恐惧，使人突然死死抓住自己已有的观点。这样的人觉得，只要不动摇地坚持信念，它就会让人完全满意。不可否认，稳定而不可动摇的信念确实给人以极大的心灵平静。诚然，这可能导致不便：例如某人坚决相信火烧不伤他，或者如果不是借助胃泵摄入自己的食物（*ingesta*），就会永远被定罪。但采取这种方法的人不会承认它的不便超过其优点。他会说：“我坚定地坚持真理，而真理总是有益的。”在许多情况下，他从平静信念中获得的愉悦，很可能确实超过其欺骗性质所造成的任何不便。因此，假如死亡确实意味着湮灭，那么，相信此生只须遵守某些简单的宗教仪式、死后就肯定能直接进入天堂的人，便获得了不会伴随丝毫失望的廉价愉悦。在宗教问题上，许多人似乎重视类似的考虑，因为我们经常听人说：“哦，我无法相信某某事情，因为如果我相信了，我会非常痛苦。”当危险临近时，鸵鸟把头埋在沙子里，很可能选择了最快乐的道路。它把危险遮蔽起来，然后平静地说没有危险；如果它完全确定没有危险，又为什么要抬起头来看呢？一个人可以一生系统地避开一切可能使自己的意见发生改变的东西，只要他成功了——像他那样将方法建立在两条基本心理规律上——我就看不出对此有何反对的理由。反对说他的程序不合理，将是一种自以为是的冒失，因为这不过是说他确立信念的方法不是我们的方法。他并没有打算让自己变得理性，甚至往往会轻蔑地谈论人类薄弱而虚幻的理性。那么，让他随自己的心意去想吧。"
+        },
+        {
+          "original": "But this method of fixing belief, which may be called the method of tenacity, will be unable to hold its ground in practice. The social impulse is against it. The man who adopts it will find that other men think differently from him, and it will be apt to occur to him, in some saner moment, that their opinions are quite as good as his own, and this will shake his confidence in his belief. This conception, that another man's thought or sentiment may be equivalent to one's own, is a distinctly new step, and a highly important one. It arises from an impulse too strong in man to be suppressed, without danger of destroying the human species. Unless we make ourselves hermits, we shall necessarily influence each other's opinions; so that the problem becomes how to fix belief, not in the individual merely, but in the community.",
+          "zh": "但这种可以称为*固执的方法（method of tenacity）*的确立信念方式，在实践中无法立足。社会性冲动与它相对抗。采取这种方法的人会发现，别人想得和自己不同；在自己某个较为清醒的时刻，他很可能想到，别人的意见和他的意见同样好，这就会动摇他对自己信念的确信。意识到另一个人的思想或情感可能与自己的相当，这是明显的新一步，而且非常重要。它源于人类身上一种过于强烈的冲动，若要压制它，就有毁灭人类的危险。除非我们变成隐士，否则我们必然会影响彼此的意见；于是，问题就成为如何确立信念，而不只是确立个人的信念，而是确立共同体的信念。"
+        },
+        {
+          "original": "Let the will of the state act, then, instead of that of the individual. Let an institution be created which shall have for its object to keep correct doctrines before the attention of the people, to reiterate them perpetually, and to teach them to the young; having at the same time power to prevent contrary doctrines from being taught, advocated, or expressed. Let all possible causes of a change of mind be removed from men's apprehensions. Let them be kept ignorant, lest they should learn of some reason to think otherwise than they do. Let their passions be enlisted, so that they may regard private and unusual opinions with hatred and horror. Then, let all men who reject the established belief be terrified into silence. Let the people turn out and tar-and-feather such men, or let inquisitions be made into the manner of thinking of suspected persons, and, when they are found guilty of forbidden beliefs, let them be subjected to some signal punishment. When complete agreement could not otherwise be reached, a general massacre of all who have not thought in a certain way has proved a very effective means of settling opinion in a country. If the power to do this be wanting, let a list of opinions be drawn up, to which no man of the least independence of thought can assent, and let the faithful be required to accept all these propositions, in order to segregate them as radically as possible from the influence of the rest of the world.",
+          "zh": "那么，让国家的意志代替个人的意志起作用吧。建立一个机构，以使正确的学说始终呈现在人民眼前、永远重复它们并把它们教给年轻人为宗旨；同时让它拥有阻止相反学说被传授、倡导或表达的权力。让一切可能导致思想改变的原因远离人们的认识。让他们保持无知，免得他们发现有什么理由可以采取不同于现有的想法。调动他们的情绪，使他们以憎恨和恐惧看待私人及不寻常的意见。随后，让一切拒绝既定信念的人吓得噤声。让人们出动，给这些人涂上柏油并粘上羽毛，或者让审讯调查可疑者的思维方式，当他们被发现持有被禁止的信念、被认定有罪时，便对其施加某种显眼的惩罚。当其他方式都不能达到完全一致时，对一切不按某种方式思考的人实施普遍的屠杀，曾被证明是使一国意见趋于一致的一种非常有效的手段。假如缺乏采取这种手段的权力，就拟出一份任何稍有独立思想的人都无法赞同的意见清单，要求信徒接受所有这些命题，以便尽可能彻底地将他们与其他世界的影响隔绝。"
+        },
+        {
+          "original": "This method has, from the earliest times, been one of the chief means of upholding correct theological and political doctrines, and of preserving their universal or catholic character. In Rome, especially, it has been practised from the days of Numa Pompilius to those of Pius Nonus. This is the most perfect example in history; but wherever there is a priesthood—and no religion has been without one—this method has been more or less made use of. Wherever there is an aristocracy, or a guild, or any association of a class of men whose interests depend or are supposed to depend on certain propositions, there will be inevitably found some traces of this natural product of social feeling. Cruelties always accompany this system; and when it is consistently carried out, they become atrocities of the most horrible kind in the eyes of any rational man. Nor should this occasion surprise, for the officer of a society does not feel justified in surrendering the interests of that society for the sake of mercy, as he might his own private interests. It is natural, therefore, that sympathy and fellowship should thus produce a most ruthless power.",
+          "zh": "自古以来，这种方法便是维护正确的神学与政治学说、保存其普遍性或大公性质的主要手段之一。在罗马尤其如此，从努马·庞皮留斯时代一直实践到庇护九世时代。这是历史上最完美的例子；但只要有祭司阶层的地方——没有宗教不曾拥有这一阶层——这种方法或多或少都被运用过。任何地方只要存在一个贵族阶层、一个行会，或是某个群体的联合体，而其利益依赖于某些命题，或者被认为依赖于某些命题，就必然可以发现这种社会感情的自然产物的一些痕迹。残酷行为总是伴随这种体系，当它被一贯贯彻时，在任何理性的人眼里，这些行为都会变成极为可怕的暴行。这并不应该引起惊讶，因为一个团体的负责人不会认为自己有权为慈悲而牺牲该团体的利益，就像他可能放弃自己的私人利益那样。因此，同情与交谊竟产生一种极其无情的力量，也就不足为奇。"
+        },
+        {
+          "original": "In judging this method of fixing belief, which may be called the method of authority, we must, in the first place, allow its immeasurable mental and moral superiority to the method of tenacity. Its success is proportionately greater; and, in fact, it has over and over again worked the most majestic results. The mere structures of stone which it has caused to be put together—in Siam, for example, in Egypt, and in Europe—have many of them a sublimity hardly more than rivaled by the greatest works of Nature. And, except the geological epochs, there are no periods of time so vast as those which are measured by some of these organized faiths. If we scrutinize the matter closely, we shall find that there has not been one of their creeds which has remained always the same; yet the change is so slow as to be imperceptible during one person's life, so that individual belief remains sensibly fixed. For the mass of mankind, then, there is perhaps no better method than this. If it is their highest impulse to be intellectual slaves, then slaves they ought to remain.",
+          "zh": "在评判这种可称为*权威的方法（method of authority）*的确立信念方式时，我们首先必须承认，它在心智和道德上远胜固执的方法，程度无可估量。它的成功也相应更大；事实上，它曾屡次造成极其宏伟的成果。仅就它促使人们建造的石头建筑而言，例如在暹罗、埃及和欧洲，其中许多建筑的崇高，只有自然界最伟大的作品勉强可以与之匹敌。除了地质年代之外，没有其他时间跨度能像这些有组织的信仰中的一些所经历的那样漫长。如果仔细探究，我们将发现它们的任何一项信条都不曾始终保持不变；然而，这种变化十分缓慢，慢到在一个人的一生中几乎察觉不到，所以个人的信念实际上保持固定。那么，对人类大众而言，或许没有比这更好的方法了。如果他们最高的冲动是成为智识上的奴隶，那么他们就应继续做奴隶。"
+        },
+        {
+          "original": "But no institution can undertake to regulate opinions upon every subject. Only the most important ones can be attended to, and on the rest men's minds must be left to the action of natural causes. This imperfection will be no source of weakness so long as men are in such a state of culture that one opinion does not influence another—that is, so long as they cannot put two and two together. But in the most priestridden states some individuals will be found who are raised above that condition. These men possess a wider sort of social feeling; they see that men in other countries and in other ages have held to very different doctrines from those which they themselves have been brought up to believe; and they cannot help seeing that it is the mere accident of their having been taught as they have, and of their having been surrounded with the manners and associations they have, that has caused them to believe as they do and not far differently. And their candor cannot resist the reflection that there is no reason to rate their own views at a higher value than those of other nations and other centuries; and this gives rise to doubts in their minds.",
+          "zh": "可是，没有任何机构能够承担规范人们关于每一个主题的意见。它只能注意最重要的主题；在其他方面，必须让人们的心灵听凭自然原因的作用。只要人们的文化状态使一个意见不影响另一个意见，也就是说只要他们不能把两个简单的事情联系起来，这种不完美就不会成为弱点的来源。但在最受祭司统治的国家，也能发现一些超越这种状态的个人。这些人具有更广泛的社会感情；他们看到，其他国家、其他时代的人们所信奉的学说与自己从小被教导相信的学说十分不同；他们不能不看到，仅仅是自己碰巧受到那样的教导，碰巧处于那样的风俗与交往环境中，才使自己相信现在所相信的东西，而不是截然不同的东西。他们的坦诚使他们无法抵挡这样一种反思：没有理由认为自己的观点比其他民族和其他世纪的观点更有价值；这种反思使他们心中生起怀疑。"
+        },
+        {
+          "original": "They will further perceive that such doubts as these must exist in their minds with reference to every belief which seems to be determined by the caprice either of themselves or of those who originated the popular opinions. The willful adherence to a belief, and the arbitrary forcing of it upon others, must, therefore, both be given up, and a new method of settling opinions must be adopted, which shall not only produce an impulse to believe, but shall also decide what proposition it is which is to be believed. Let the action of natural preferences be unimpeded, then, and under their influence let men, conversing together and regarding matters in different lights, gradually develop beliefs in harmony with natural causes. This method resembles that by which conceptions of art have been brought to maturity. The most perfect example of it is to be found in the history of metaphysical philosophy. Systems of this sort have not usually rested upon any observed facts, at least not in any great degree. They have been chiefly adopted because their fundamental propositions seemed \"agreeable to reason.\" This is an apt expression; it does not mean that which agrees with experience, but that which we find ourselves inclined to believe. Plato, for example, finds it agreeable to reason that the distances of the celestial spheres from one another should be proportional to the different lengths of strings which produce harmonious chords. Many philosophers have been led to their main conclusions by considerations like this; but this is the lowest and least developed form which the method takes, for it is clear that another man might find Kepler's theory, that the celestial spheres are proportional to the inscribed and circumscribed spheres of the different regular solids, more agreeable to *his* reason. But the shock of opinions will soon lead men to rest on preferences of a far more universal nature. Take, for example, the doctrine that man only acts selfishly—that is, from the consideration that acting in one way will afford him more pleasure than acting in another. This rests on no fact in the world, but it has had a wide acceptance as being the only reasonable theory.",
+          "zh": "他们会进一步察觉，对于每一种看似由自己或形成流行意见的人们的任性所决定的信念，这样的怀疑必定存在于他们的心中。因此，任性地坚持某种信念和任意迫使他人接受它，这两件事都必须放弃；必须采用一种新的确立意见的方法，它不仅要产生相信的冲动，还要决定究竟应该相信哪个命题。那么，让自然偏好的作用畅行无阻吧。在其影响下，让人们彼此交谈，以不同角度看待事物，从而逐渐形成与自然原因协调的信念。这种方法类似于艺术观念日益成熟的方式。其最完美的例证可以在形而上学哲学史中找到。这类体系通常不以任何观察到的事实为基础，至少不是在很大程度上如此。它们被采纳，主要是因为它们的基本命题似乎“合乎理性”。这个说法很恰当；它不是指与经验相符的东西，而是指我们发现自己倾向于相信的东西。例如，柏拉图认为，天球彼此的距离理应与产生和谐和弦的弦长成比例。许多哲学家的主要结论正是在这类考虑下得出的；但这是该方法所采取的最初级、最不成熟的形式，因为另一个人显然可能发现开普勒的理论更合乎*他的*理性，即天球与不同正多面体的内接和外接球成比例。不过，意见的碰撞很快会引导人们安顿于更具普遍性质的偏好上。例如，认为人只会自私地行动的学说——即人因觉得某种做法会给自己带来比另一种做法更多的愉悦而行动。它并不建立在世界上任何事实上，却曾作为唯一合理的理论而被广泛接受。"
+        },
+        {
+          "original": "This method is far more intellectual and respectable from the point of view of reason than either of the others which we have noticed. But its failure has been the most manifest. It makes of inquiry something similar to the development of taste; but taste, unfortunately, is always more or less a matter of fashion, and accordingly metaphysicians have never come to any fixed agreement, but the pendulum has swung backward and forward between a more material and a more spiritual philosophy, from the earliest times to the latest. And so from this, which has been called the *a priori* method, we are driven, in Lord Bacon's phrase, to a true induction. We have examined into this *a priori* method as something which promised to deliver our opinions from their accidental and capricious element. But development, while it is a process which eliminates the effect of some casual circumstances, only magnifies that of others. This method, therefore, does not differ in a very essential way from that of authority. The government may not have lifted its finger to influence my convictions; I may have been left outwardly quite free to choose, we will say, between monogamy and polygamy, and, appealing to my conscience only, I may have concluded that the latter practice is in itself licentious. But when I come to see that the chief obstacle to the spread of Christianity among a people of as high culture as the Hindoos has been a conviction of the immorality of our way of treating women, I cannot help seeing that, though governments do not interfere, sentiments in their development will be very greatly determined by accidental causes. Now, there are some people, among whom I must suppose that my reader is to be found, who, when they see that any belief of theirs is determined by any circumstance extraneous to the facts, will from that moment not merely admit in words that that belief is doubtful, but will experience a real doubt of it, so that it ceases to be a belief.",
+          "zh": "从理性的角度来看，这一方法比前面所讨论的两种方法更有智识性、更值得尊重。但它的失败也最为明显。它使探究变得类似于趣味的发展；遗憾的是，趣味总或多或少是一种时尚，因此形而上学家始终没有达成固定的共识；从最早的时期到最近，钟摆在偏重物质的哲学与偏重精神的哲学之间来回摆动。于是，从这种曾被称为*先验方法（a priori method）*的方式出发，我们被迫走向培根勋爵所谓真正的归纳。我们曾考察这一*先验方法*，把它看成有希望使我们的意见摆脱偶然与任性因素的东西。但发展虽然是一个消除某些偶然环境影响的过程，却只会扩大其他偶然环境的影响。因此，这种方法与权威的方法并无十分本质的区别。政府可能连一根手指都没动过来影响我的信念；譬如，表面上我可以完全自由地在一夫一妻制与一夫多妻制之间作选择，仅诉诸自己的良知，或许得出了后一种做法本身淫荡的结论。但当我看到，在像印度人这样的文化程度很高的民族中，妨碍基督教传播的主要障碍，是他们确信我们对待妇女的方式是不道德的，我就不能不看到，即使政府不干预，情感在发展中，在极大程度上也将由偶然原因决定。现在，有这样一些人——我必须假定我的读者就在他们之中——当他们看到自己的某个信念由与事实无关的任何情形所决定时，从那一刻起，他们不但会在口头上承认该信念可疑，还会真正感到怀疑，使它不再是一种信念。"
+        },
+        {
+          "original": "To satisfy our doubts, therefore, it is necessary that a method should be found by which our beliefs may be caused by nothing human, but by some external permanency—by something upon which our thinking has no effect. Some mystics imagine that they have such a method in a private inspiration from on high. But that is only a form of the method of tenacity, in which the conception of truth as something public is not yet developed. Our external permanency would not be external, in our sense, if it was restricted in its influence to one individual. It must be something which affects, or might affect, every man. And, though these affections are necessarily as various as are individual conditions, yet the method must be such that the ultimate conclusion of every man shall be the same. Such is the method of science. Its fundamental hypothesis, restated in more familiar language, is this: There are real things, whose characters are entirely independent of our opinions about them; those realities affect our senses according to regular laws, and, though our sensations are as different as our relations to the objects, yet, by taking advantage of the laws of perception, we can ascertain by reasoning how things really are, and any man, if he have sufficient experience and reason enough about it, will be led to the one true conclusion. The new conception here involved is that of reality. It may be asked how I know that there are any realities. If this hypothesis is the sole support of my method of inquiry, my method of inquiry must not be used to support my hypothesis. The reply is this: 1. If investigation cannot be regarded as proving that there are real things, it at least does not lead to a contrary conclusion; but the method and the conception on which it is based remain ever in harmony. No doubts of the method, therefore, necessarily arise from its practice, as is the case with all the others. 2. The feeling which gives rise to any method of fixing belief is a dissatisfaction at two repugnant propositions. But here already is a vague concession that there is some *one* thing to which a proposition should conform. Nobody, therefore, can really doubt that there are realities, or, if he did, doubt would not be a source of dissatisfaction. The hypothesis, therefore, is one which every mind admits. So that the social impulse does not cause me to doubt it. 3. Everybody uses the scientific method about a great many things, and only ceases to use it when he does not know how to apply it. 4. Experience of the method has not led me to doubt it, but, on the contrary, scientific investigation has had the most wonderful triumphs in the way of settling opinion. These afford the explanation of my not doubting the method or the hypothesis which it supposes; and not having any doubt, nor believing that anybody else whom I could influence has, it would be the merest babble for me to say more about it. If there be anybody with a living doubt upon the subject, let him consider it.",
+          "zh": "因此，为使我们的怀疑得到满足，必须找到一种方法，使我们的信念不由任何人类的因素造成，而由某种外在的恒常之物造成——一种我们的思维不会对其产生影响的东西。有些神秘主义者以为，来自上方的私人启示就给他们提供了这一方法。但这仅仅是固执的方法的一种形式，其中关于真理是一种公共事物的观念尚未形成。如果我们的外在恒常之物的影响仅限于某一个人，那么从我们的意义上说它就不是外在的。它必须是影响或可能影响每个人的东西。虽然这些影响必然像个体条件那样各不相同，方法却必须使每个人最终得出相同的结论。这就是科学的方法。用更熟悉的语言重述其基本假设如下：存在真实的事物，其特性完全独立于我们关于它们的意见；这些实在按照规则的定律作用于我们的感觉；虽然我们的感觉像我们与对象的关系一样各有不同，然而利用知觉的定律，我们就可以通过推理确定事物实际上如何；任何人只要拥有足够的经验并对此进行足够的推理，就会被引向那一个真实的结论。这里涉及的新观念是实在的观念。有人可能问，我怎么知道任何实在存在呢？如果这一假设是我的探究方法的唯一支持，那么就不应使用我的探究方法来支持该假设。回答如下：1. 即使探究不能被视为证明真实事物的存在，它至少不会导出相反的结论；相反，方法和它所依据的观念始终协调。因此，实践这种方法不会像所有其他方法的实践那样，必然产生对方法本身的怀疑。2. 产生任何确立信念方法的感受，是对两个相互排斥的命题的不满足。然而这已经是一个含糊的承认：存在某*一个*命题所应符合的东西。因此，没有人能够真正怀疑存在实在；倘若他真如此怀疑，怀疑就不会成为不满足的来源。因此，这一假设是每个人的心灵都承认的。这样，社会性冲动不会让我怀疑它。3. 每个人都在许多事情上使用科学方法，只有当不知道如何运用时才停止使用它。4. 对这一方法的经验没有使我怀疑它；相反，科学探究在确立意见上获得了最令人惊叹的胜利。这些解释了我为什么不怀疑这一方法及其所假定的假设；由于我自己没有怀疑，也不认为任何我能够影响的人具有这样的怀疑，那么对此再多说就只是无谓的絮叨了。如果有人对于这个主题怀有鲜活的怀疑，让他去思考吧。"
+        },
+        {
+          "original": "To describe the method of scientific investigation is the object of this series of papers. At present I have only room to notice some points of contrast between it and other methods of fixing belief.",
+          "zh": "描述科学探究的方法，是这一系列文章的目的。目前篇幅只容我指出它与其他确立信念的方法之间的某些对照之处。"
+        },
+        {
+          "original": "This is the only one of the four methods which presents any distinction of a right and a wrong way. If I adopt the method of tenacity and shut myself out from all influences, whatever I think necessary to doing this is necessary according to that method. So with the method of authority: the state may try to put down heresy by means which, from a scientific point of view, seem very ill-calculated to accomplish its purposes; but the only test *on that method* is what the state thinks, so that it cannot pursue the method wrongly. So with the *a priori* method. The very essence of it is to think as one is inclined to think. All metaphysicians will be sure to do that, however they may be inclined to judge each other to be perversely wrong. The Hegelian system recognizes every natural tendency of thought as logical, although it be certain to be abolished by counter-tendencies. Hegel thinks there is a regular system in the succession of these tendencies, in consequence of which, after drifting one way and the other for a long time, opinion will at last go right. And it is true that metaphysicians get the right ideas at last; Hegel's system of Nature represents tolerably the science of that day; and one may be sure that whatever scientific investigation has put out of doubt will presently receive *a priori* demonstration on the part of the metaphysicians. But with the scientific method the case is different. I may start with known and observed facts to proceed to the unknown; and yet the rules which I follow in doing so may not be such as investigation would approve. The test of whether I am truly following the method is not an immediate appeal to my feelings and purposes, but, on the contrary, itself involves the application of the method. Hence it is that bad reasoning as well as good reasoning is possible; and this fact is the foundation of the practical side of logic.",
+          "zh": "四种方法之中，唯有这一种呈现出正确方式与错误方式的区别。如果我采取固执的方法，并让自己隔绝于一切影响，那么，凡我认为为了这样做而必需的事情，依据这一方法就是必需的。权威的方法也是如此：国家可能试图使用从科学观点看很难达成它的目标的手段来压制异端；但*按照这种方法*的唯一检验标准是国家如何想，因此国家不可能错误地贯彻该方法。*先验方法*亦然。其本质正是根据一个人倾向于怎样思考来思考。所有形而上学家肯定都会这样做，无论他们多么倾向于认为彼此顽固地犯了错误。黑格尔的体系承认一切自然的思想倾向都合乎逻辑，尽管它们必定会被相反的倾向废除。黑格尔认为，这些倾向相互承继的过程中有一套规律的体系，使意见在一个方向与另一个方向间长期漂移之后，最终会走向正确。的确，形而上学家最终会获得正确的观念；黑格尔的自然体系在相当程度上代表了当时的科学；而且可以肯定，无论科学探究使什么东西脱离疑问，它不久都会获得形而上学家的*先验*论证。但科学方法的情况有所不同。我可能从已知的、经过观察的事实出发，走向未知的东西；而我在这么做时所遵循的规则，可能并不是探究所会认可的规则。检验我是否真正遵循这一方法，不是直接诉诸我的感受和目的，而相反，该检验本身就需要运用这一方法。因此，坏的推理和好的推理都是可能的；这一事实正是逻辑的实践一面的基础。"
+        },
+        {
+          "original": "It is not to be supposed that the first three methods of settling opinion present no advantage whatever over the scientific method. On the contrary, each has some peculiar convenience of its own. The *a priori* method is distinguished for its comfortable conclusions. It is the nature of the process to adopt whatever belief we are inclined to, and there are certain flatteries to the vanity of man which we all believe by nature, until we are awakened from our pleasing dream by some rough facts. The method of authority will always govern the mass of mankind; and those who wield the various forms of organized force in the state will never be convinced that dangerous reasoning ought not to be suppressed in some way. If liberty of speech is to be untrammeled from the grosser forms of constraint, then uniformity of opinion will be secured by a moral terrorism to which the respectability of society will give its thorough approval. Following the method of authority is the path of peace. Certain non-conformities are permitted; certain others (considered unsafe) are forbidden. These are different in different countries and in different ages; but, wherever you are, let it be known that you seriously hold a tabooed belief, and you may be perfectly sure of being treated with a cruelty less brutal but more refined than hunting you like a wolf. Thus, the greatest intellectual benefactors of mankind have never dared, and dare not now, to utter the whole of their thought; and thus a shade of *prima facie* doubt is cast upon every proposition which is considered essential to the security of society. Singularly enough, the persecution does not all come from without; but a man torments himself and is oftentimes most distressed at finding himself believing propositions which he has been brought up to regard with aversion. The peaceful and sympathetic man will, therefore, find it hard to resist the temptation to submit his opinions to authority. But most of all I admire the method of tenacity for its strength, simplicity, and directness. Men who pursue it are distinguished for their decision of character, which becomes very easy with such a mental rule. They do not waste time in trying to make up their minds what they want, but, fastening like lightning upon whatever alternative comes first, they hold to it to the end, whatever happens, without an instant's irresolution. This is one of the splendid qualities which generally accompany brilliant, unlasting success. It is impossible not to envy the man who can dismiss reason, although we know how it must turn out at last.",
+          "zh": "不能认为，确立意见的前三种方法，与科学方法相比全无优势。恰恰相反，每一种都有自己独特的便利。*先验方法*因其令人舒服的结论而突出。这一过程的本性是接受我们倾向于相信的任何信念；对人类虚荣心的某些谄媚是我们天生全都会相信的，直到我们从愉快的梦中被某些粗暴的事实惊醒。权威的方法将永远统治人类大众；而那些掌握国家中各种有组织力量的人，也永远不会被说服相信危险的推理不应当以某种方式受到压制。如果言论自由得以摆脱较为粗鄙的限制形式，那么意见的一致性也将由一种得到社会体面人士全心认可的道德恐怖主义确保。遵循权威的方法乃是平静的道路。某些不一致的意见被允许；某些其他的（被认为不安全的）则被禁止。这些意见因国家与时代不同而不同；但无论你身处何处，一旦人们知道你认真地抱有一个被禁止的信念，你完全可以肯定，自己会受到比把你像狼一样猎杀更少野蛮、但更为精细的残酷对待。因此，人类最伟大的智识恩人从来不敢，如今也不敢，说出自己思想的全部；借此，每个被认为对社会安全至关重要的命题，都蒙上一层*初步*怀疑的阴影。奇怪的是，迫害并非全来自外部；一个人还会折磨自己，而且往往在发现自己相信一些从小被教育要厌恶的命题时感到最为痛苦。因此，和平且富同情心的人会觉得很难抵抗将自己的意见提交给权威的诱惑。不过，我最钦佩的还是固执的方法的力量、简单与直接。遵循这一方法的人以性格果断著称，有了这样的思维规则，果断就变得非常容易。他们不会浪费时间试图决定自己想要什么，而是闪电般抓住首先出现的任何一个选项，不论发生什么，坚持到底，没有一瞬的犹豫。这是通常伴随辉煌而不持久的成功的卓越品质之一。尽管我们知道最终会有什么结果，却仍不可能不羡慕这样能将理性弃之不顾的人。"
+        },
+        {
+          "original": "Such are the advantages which the other methods of settling opinion have over scientific investigation. A man should consider well of them; and then he should consider that, after all, he wishes his opinions to coincide with the fact, and that there is no reason why the results of these three methods should do so. To bring about this effect is the prerogative of the method of science. Upon such considerations he has to make his choice—a choice which is far more than the adoption of any intellectual opinion, which is one of the ruling decisions of his life, to which, when once made, he is bound to adhere. The force of habit will sometimes cause a man to hold on to old beliefs, after he is in a condition to see that they have no sound basis. But reflection upon the state of the case will overcome these habits, and he ought to allow reflection its full weight. People sometimes shrink from doing this, having an idea that beliefs are wholesome which they cannot help feeling rest on nothing. But let such persons suppose an analogous though different case from their own. Let them ask themselves what they would say to a reformed Mussulman who should hesitate to give up his old notions in regard to the relations of the sexes; or to a reformed Catholic who should still shrink from reading the Bible. Would they not say that these persons ought to consider the matter fully, and clearly understand the new doctrine, and then ought to embrace it, in its entirety? But, above all, let it be considered that what is more wholesome than any particular belief is integrity of belief, and that to avoid looking into the support of any belief from a fear that it may turn out rotten is quite as immoral as it is disadvantageous. The person who confesses that there is such a thing as truth, which is distinguished from falsehood simply by this, that if acted on it will carry us to the point we aim at and not astray, and then, though convinced of this, dares not know the truth and seeks to avoid it, is in a sorry state of mind indeed.",
+          "zh": "以上便是其他确立意见的方法较之科学探究所具有的优势。一个人应认真考虑它们；然后，他应当考虑，归根结底，他希望自己的意见符合事实，而没有理由相信这三种方法的结果应当符合事实。带来这种效果乃是科学方法的特权。基于这样的考虑，他必须作出选择——这种选择远不只是采纳任何智识上的意见，而是支配他人生的决定之一，一旦作出，他便有义务坚持它。习惯的力量有时会使一个人继续持守旧信念，即便他已经能够看出它们没有牢靠的基础。但对实际情况的反思将克服这些习惯，他应当让反思充分发挥作用。有时人们不愿如此，觉得有些信念尽管无法不感到它们没有任何依据，却仍然有益。但让这样的人假设一种类似却与自己不同的情形吧。让他们问自己，假如一个改信宗教的穆斯林在放弃旧有的男女关系观念上犹豫不决，或者一位改信新教的天主教徒仍不愿阅读《圣经》，他们会对这些人说什么？他们不都会说，这些人应当充分考虑这一问题，清楚地理解新的学说，然后完整地接受它吗？但最重要的是，要考虑到，比任何特定信念都更有益的是信念的诚实完整性；因为害怕某种信念的支持依据可能是腐坏的而避免审查它，这既是不利的，也是不道德的。一个人承认存在一种称为真理的东西，真理与谬误的区别仅仅在于，若按真理行动，它会把我们带到目标而不是引入歧途；之后，尽管对此深信不疑，他却不敢知道真理，并设法避开它，这个人确实处于可悲的心态。"
+        },
+        {
+          "original": "Yes, the other methods do have their merits: a clear logical conscience does cost something—just as any virtue, just as all that we cherish, costs us dear. But we should not desire it to be otherwise. The genius of a man's logical method should be loved and reverenced as his bride, whom he has chosen from all the world. He need not contemn the others; on the contrary, he may honor them deeply, and in doing so he only honors her the more. But she is the one that he has chosen, and he knows that he was right in making that choice. And having made it, he will work and fight for her, and will not complain that there are blows to take, hoping that there may be as many and as hard to give, and will strive to be the worthy knight and champion of her from the blaze of whose splendors he draws his inspiration and his courage.",
+          "zh": "是的，其他方法确实有其优点；一种清白的逻辑良知确实需要付出代价——正如任何德性、我们所珍视的一切都需要付出高昂代价一样。但我们不应该希望情况有所不同。一个人的逻辑方法的精神，应像他从整个世界挑选出来的新娘那样受到爱与敬重。他不必鄙视其他方法；相反，他或许会深深敬重它们，这样也只会使他更加敬重自己的方法。但后者是他已经选择的那一个，他知道自己作出了正确的选择。既然作出了选择，他便会为她劳动并奋斗，不会抱怨有打击要承受，而希望自己也能回以同样众多、同样有力的打击；他将努力成为她当之无愧的骑士和捍卫者，从她光辉的照耀中汲取自己的灵感与勇气。"
+        },
+        {
+          "original": "## Notes",
+          "zh": "## 注释"
+        },
+        {
+          "original": "1. Not quite so, but as nearly so as can be told in a few words.",
+          "zh": "1. 并不完全如此，但在少数几句话能说明的范围内，已尽可能接近实际。"
+        },
+        {
+          "original": "2. I am not speaking of secondary effects occasionally produced by the interference of other impulses.",
+          "zh": "2. 我说的不是其他冲动的干扰偶尔产生的次级效应。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "reflections-on-a-decade-of-self-employment",
+    "title": "自主创业十年：一个软件创业者的复盘",
+    "original": "Reflections on a Decade of Self-Employment",
+    "date": "2026-12-24T12:00:00+08:00",
+    "byline": "Aaron Stannard · 作者个人博客，2022 年 8 月 17 日 · 约 18–20 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://aaronstannard.com/decade-self-employment/"
+      }
+    ],
+    "topics": [
+      "独立开发",
+      "商业思维",
+      "产品管理"
+    ],
+    "summary": "作者回顾 MarkedUp 与 Petabridge 两段创业经历：前者约十四个月才开始收费，随后发现目标客户难以获利；后者围绕 Akka.NET 服务客户。作者强调验证持续需求和支付意愿、招聘同时增加支出与培训机会成本，以及让团队围绕少数共同目标工作。",
+    "caveat": "事后复盘不能证明更早收费必然使公司成功；开源项目也可能具有学习、公益和生态价值，不应只用营收衡量。",
+    "quickread": "对照两个创业案例，留意收费时机、招聘的双重消耗和组织共同目标。",
+    "application": "为一个现有产品先识别具体用户群，验证他们实际上如何处理问题、问题出现的频率、现有方案成本和支付意愿，再决定是否开发新功能。"
+  },
+  {
+    "slug": "the-cost-of-interrupted-work",
+    "title": "工作被打断的代价：更快的速度，更大的压力",
+    "original": "The Cost of Interrupted Work: More Speed and Stress",
+    "date": "2026-12-24T14:00:00+08:00",
+    "byline": "Gloria Mark、Daniela Gudith、Ulrich Klocke · CHI 2008 · 约 15–18 分钟",
+    "links": [
+      {
+        "label": "读原文（作者大学存档 PDF）",
+        "url": "https://www.ics.uci.edu/~gmark/chi08-mark.pdf"
+      },
+      {
+        "label": "期刊出处",
+        "url": "https://doi.org/10.1145/1357054.1357072"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "认知",
+      "生活方式"
+    ],
+    "summary": "48 名参与者在模拟环境完成邮件任务。扣除处理打断的时间，未中断、同主题中断和不同主题中断的平均用时分别为 22.77、20.31、20.60 分钟；邮件错误和礼貌程度没有显著组间差异，但被打断时邮件更短。20 分压力量表对应为 6.92、9.46、9.13。作者认为参与者可能加快节奏以补偿中断，同时承担额外心理负荷。",
+    "caveat": "对象主要是学生，实验时间短、任务单一；扣除中断的完成速度并不等于整体效率，也不能据此推断长期多任务工作后果。",
+    "quickread": "查看任务与实验设计、表 1 的时间数据和表 3 的心理负荷数据，注意时间指标排除了中断本身。",
+    "application": "比较一次不中断的学习时段与平时习惯，在同类任务下记录结束时能否独立解释概念、实际用时和疲劳程度。"
+  },
+  {
+    "slug": "agency-costs-of-free-cash-flow",
+    "title": "自由现金流的代理成本：为什么赚钱的公司仍会毁掉价值",
+    "original": "Agency Costs of Free Cash Flow, Corporate Finance, and Takeovers",
+    "date": "2026-12-24T16:00:00+08:00",
+    "byline": "Michael C. Jensen · American Economic Review 76(2)，1986 年 5 月 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读原文（期刊出处，可能需订阅）",
+        "url": "https://www.jstor.org/stable/1818789"
+      },
+      {
+        "label": "完整论文（俄亥俄州立大学存档 PDF）",
+        "url": "https://cpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2016/12/Jensen-1986-free-cash-flows-14lmoes.pdf"
+      }
+    ],
+    "topics": [
+      "价值投资",
+      "商业思维",
+      "经济学"
+    ],
+    "summary": "Jensen 区分正净现值项目需要的资本和超出这些机会的自由现金流：管理者的扩张激励可能导致低收益投资与收购。文中引用 1975–1981 年美国石油行业研究，发现增加勘探开发投入的公告伴随负面股价反应。返还资本或有约束的债务结构可能减少浪费，但其效用依赖投资机会和财务风险。",
+    "caveat": "论文提出治理与资本配置理论，并承认破产成本和待检验预测；公告反应不能证明长期价值，也不是负债越高越好的规律。",
+    "quickread": "读自由现金流的定义、债务的治理作用与石油公司例证，区分平均利润与新增投入回报。",
+    "application": "分析一家现金充裕的企业时，比较三年再投资、收购、分红和回购，检查新增投入的可观察回报及其他资本用途。"
+  },
+  {
+    "slug": "memshrink",
+    "title": "MemShrink：Firefox 是如何降低内存占用的",
+    "original": "MemShrink",
+    "date": "2026-12-24T18:00:00+08:00",
+    "byline": "Kyle Huey · The Performance of Open Source Software · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（开放许可全文）",
+        "url": "https://aosabook.org/en/posa/memshrink.html"
+      },
+      {
+        "label": "书籍目录与许可",
+        "url": "https://aosabook.org/en/"
+      },
+      {
+        "label": "Creative Commons BY 3.0 Unported",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "性能优化",
+      "工程实践"
+    ],
+    "summary": "Firefox 4 改善 JavaScript 和图形性能却出现内存退步。MemShrink 首先完善内存来源的观测与诊断，随后解决关闭页面仍被引用、分配粒度、碎片化等问题。约 4 KB 的布局分配请求因额外开销落入 8 KB 档位，一项布局密集测试修复后由 2 GB 降至 1.3 GB。工程师将打开和关闭真实网页的负载加入持续回归测试，而不是只看空闲内存。",
+    "caveat": "历史案例与测试指标不能直接推广到今天的所有浏览器和设备；缓存并非必然浪费，仍需结合交互速度与实际资源压力。",
+    "quickread": "先读内存报告、泄漏和内存分配部分，再看真实工作负载的自动回归。",
+    "application": "对两个客户端采用同一任务、会话和关闭流程，逐阶段测量总进程内存、CPU、交互延迟和关闭后的资源回收，判断架构改动价值。",
+    "body": {
+      "language": "en",
+      "rights": "Kyle Huey，《The Performance of Open Source Software》原文及图示，依据 CC BY 3.0 Unported 许可转载；中文为本站翻译（改编），原作者与来源见上。",
+      "rights_url": "https://aosabook.org/en/",
+      "blocks": [
+        {
+          "original": "## Introduction",
+          "zh": "## 引言"
+        },
+        {
+          "original": "Firefox has long had a reputation for using too much memory. The accuracy of that reputation has varied over the years but it has stuck with the browser. Every Firefox release in the past several years has been met by skeptical users with the question \"Did they fix the memory leak yet?\" We shipped Firefox 4 in March 2011 after a lengthy beta cycle and several missed ship dates–and it was met by the same questions. While Firefox 4 was a significant step forward for the web in areas such as open video, JavaScript performance, and accelerated graphics, it was unfortunately a significant step backwards in memory usage.",
+          "zh": "长期以来，Firefox 一直有内存占用过高的名声。这一印象在不同年份的准确程度有所变化，但始终挥之不去。过去几年的每次 Firefox 发布都会遇到持怀疑态度的用户发问：“内存泄漏修好了吗？”我们在经历了漫长的测试周期和多次错过发布日期之后，于 2011 年 3 月发布 Firefox 4，迎接我们的仍然是同样的问题。尽管 Firefox 4 在开放视频、JavaScript 性能和图形加速等方面为 Web 带来了显著进步，遗憾的是，内存使用却明显倒退了。"
+        },
+        {
+          "original": "The web browser space has become very competitive in recent years. With the rise of mobile devices, the release of Google Chrome, and Microsoft reinvesting in the web, Firefox has found itself having to contend with a number of excellent and well-funded competitors instead of just a moribund Internet Explorer. Google Chrome in particular has gone to great lengths to provide a fast and slim browsing experience. We began to learn the hard way that being a good browser was no longer good enough; we needed to be an excellent browser. As Mike Shaver, at the time VP of Engineering at Mozilla and a longtime Mozilla contributor, said, \"this is the world we wanted, and this is the world we made.\"",
+          "zh": "近些年，Web 浏览器领域的竞争愈发激烈。随着移动设备的兴起、Google Chrome 的发布，以及微软重新投资 Web，Firefox 不得不与数个资金充裕的优秀竞争者竞争，而不再只是面对一个垂死的 Internet Explorer。尤其是 Google Chrome，为了提供快速且轻量的浏览体验付出了巨大努力。我们逐渐从艰难的经验中得知，一款好浏览器已不够，我们必须成为一款卓越的浏览器。正如时任 Mozilla 工程副总裁、长期 Mozilla 贡献者 Mike Shaver 所说，这是我们想要的世界，也是我们创造的世界。"
+        },
+        {
+          "original": "That is where we found ourselves in early 2011. Firefox's market share was flat or declining while Google Chrome was enjoying a fast rise to prominence. Although we had begun to close the gap on performance, we were still at a significant competitive disadvantage on memory consumption as Firefox 4 invested in faster JavaScript and accelerated graphics often at the cost of increased memory consumption. After Firefox 4 shipped, a group of engineers led by Nicholas Nethercote started the MemShrink project to get memory consumption under control. Today, nearly a year and a half later, that concerted effort has radically altered Firefox's memory consumption and reputation. The \"memory leak\" is a thing of the past in most users' minds, and Firefox often comes in as one of the slimmest browsers in comparisons. In this chapter we will explore the efforts we made to improve Firefox’s memory usage and the lessons we learned along the way.",
+          "zh": "这就是 2011 年初我们所处的境地。Firefox 的市场份额停滞或下降，而 Chrome 正迅速崛起。虽然我们开始缩小性能差距，却仍在内存消耗上处于显著的竞争劣势，因为 Firefox 4 投资于更快的 JavaScript 和加速图形，代价往往是更高的内存消耗。Firefox 4 发布后，一群由 Nicholas Nethercote 带领的工程师发起 MemShrink 项目，以控制内存消耗。如今，近一年半过去了，这项共同努力已彻底改变了 Firefox 的内存表现与口碑。在大多数用户心中，“内存泄漏”已成为过去，Firefox 在比较中往往跻身最轻量的浏览器。本章将探讨我们为改善 Firefox 内存使用所做的努力，以及沿途学到的经验。"
+        },
+        {
+          "original": "## Architecture Overview",
+          "zh": "## 架构概览"
+        },
+        {
+          "original": "You will need a basic grasp of what Firefox does and how it works to make sense of the problems we encountered and the solutions we found.",
+          "zh": "要理解我们遇到的问题及找到的解决方案，首先需要基本了解 Firefox 做什么、又是如何运行的。"
+        },
+        {
+          "original": "A modern web browser is fundamentally a virtual machine for running untrusted code. This code is some combination of HTML, CSS, and JavaScript (JS) provided by third parties. There is also code from Firefox add-ons and plugins. The virtual machine provides capabilities for computation, layout and styling of text, images, network access, offline storage, and even access to hardware-accelerated graphics. Some of these capabilities are provided through APIs designed for the task at hand; many others are available through APIs that have been repurposed for entirely new uses. Because of the way the web has evolved, web browsers must be very liberal in what they accept, and what browsers were designed to handle 15 years ago may no longer be relevant to providing a high-performance experience today.",
+          "zh": "现代 Web 浏览器本质上是一台运行不受信任代码的虚拟机。这些代码由第三方提供，通常是 HTML、CSS 与 JavaScript（JS）的某种组合，也包括 Firefox 扩展和插件的代码。虚拟机提供计算、文本与图像布局和样式、网络访问、离线存储，甚至对硬件加速图形的访问等能力。其中一些通过专为相应任务设计的 API 提供；另一些则来自被改用于全新用途的 API。由于 Web 的演进方式，浏览器必须宽容地处理输入，而 15 年前浏览器被设计来处理的事物，对于今天提供高性能体验来说可能已不再适用。"
+        },
+        {
+          "original": "Firefox is powered by the Gecko layout engine and the Spidermonkey JS engine. Both are primarily developed for Firefox, but are separate and independently reusable pieces of code. Like all widely used layout and JS engines, both are written in C++. Spidermonkey implements the JS virtual machine including garbage collection and multiple flavors of just-in-time compilation (JIT). Gecko implements most APIs visible to a web page including the DOM, graphical rendering via software or hardware pipelines, page and text layout, a full networking stack, and much more. Together they provide the platform that Firefox is built on. The Firefox user interface, including the address bar and navigation buttons, is just a series of special web pages that run with enhanced privileges. These privileges allow them access to all sorts of features that normal web pages cannot see. We call these special, built-in, privileged pages *chrome* (no relation to Google Chrome) as opposed to *content*, or normal web pages.",
+          "zh": "Firefox 由 Gecko 布局引擎和 Spidermonkey JS 引擎驱动。两者主要为 Firefox 开发，但它们是独立、可分别复用的代码模块。与所有广泛使用的布局及 JS 引擎一样，两者都使用 C++ 编写。Spidermonkey 实现 JS 虚拟机，包括垃圾回收与多种即时编译（JIT）。Gecko 实现网页可见的大部分 API，包括 DOM、通过软件或硬件流水线进行图形渲染、页面和文本布局、完整网络协议栈乃至更多功能。两者共同提供构建 Firefox 的平台。Firefox 的用户界面（包括地址栏和导航按钮）实际上是一组拥有额外权限的特殊网页。这些权限允许它们访问普通网页无法看到的各种功能。我们把这些内置的、拥有特权的页面称为 chrome（与 Google Chrome 无关），以区别于 content，即普通网页。"
+        },
+        {
+          "original": "For our purposes, the most interesting details about Spidermonkey and Gecko are how they manage memory. We can categorize memory in the browser based on two characteristics: how it is allocated and how it is freed. Dynamically allocated memory (the *heap*) is obtained in large chunks from the operating system and divided into requested quantities by the heap allocator. There are two main heap allocators: the specialized garbage-collected heap allocator used for the garbage-collected memory (the *GC heap*) in Spidermonkey, and jemalloc, which is used by everything else in Spidermonkey and Gecko. There are also three methods of freeing memory: manually, via reference counting, and via garbage collection.",
+          "zh": "就我们的目的而言，Spidermonkey 和 Gecko 最有趣之处在于它们如何管理内存。我们可以依据两项特征对浏览器中的内存分类：如何分配，以及如何释放。动态分配的内存（堆）由操作系统按大块提供，堆分配器再按请求大小切分。主要有两种堆分配器：Spidermonkey 用于垃圾回收内存（GC 堆）的专用垃圾回收堆分配器，以及供 Spidermonkey 和 Gecko 其他所有部分使用的 jemalloc。另外还有三种释放内存的方法：手动释放、引用计数与垃圾回收。"
+        },
+        {
+          "original": "![Figure 5.1 - Memory management in Firefox](https://aosabook.org/en/posa/memshrink-images/figure1.png)",
+          "zh": "![图 5.1 - Firefox 的内存管理](https://aosabook.org/en/posa/memshrink-images/figure1.png)"
+        },
+        {
+          "original": "Figure 5.1 - Memory management in Firefox",
+          "zh": "图 5.1 - Firefox 的内存管理"
+        },
+        {
+          "original": "The GC heap in Spidermonkey contains objects, functions, and most of the other things created by running JS. We also store implementation details whose lifetimes are linked to these objects in the GC heap. This heap uses a fairly standard incremental mark-and-sweep collector that has been heavily optimized for performance and responsiveness. This means that every now and then the garbage collector wakes up and looks at all the memory in the GC heap. Starting from a set of \"roots\" (/such as the global object of the page you are viewing) it \"marks\" all the objects in the heap that are reachable. It then \"sweeps\" all the objects that are not marked and reuses that memory when needed.",
+          "zh": "Spidermonkey 的 GC 堆包含对象、函数，以及运行 JS 时创建的大多数其他东西。我们还会在 GC 堆中保存生命周期与这些对象关联的实现细节。该堆采用相当标准的增量式标记清除收集器，并为性能和响应速度进行了大量优化。这意味着垃圾收集器会不时唤醒，检查 GC 堆中的全部内存。它从一组“根”（例如你正在查看的页面的全局对象）出发，“标记”堆中所有可达的对象，然后“清除”所有不可达的对象，以便在需要时复用内存。"
+        },
+        {
+          "original": "In Gecko most memory is reference counted. With reference counting the number of references to a given piece of memory is tracked. When that number reaches zero the memory is freed. While reference counting is technically a form of garbage collection, for this discussion we distinguish it from garbage collection schemes that require specialized code (i.e., a *garbage collector*) to periodically reclaim memory. Simple reference counting is unable to deal with cycles, where one piece of memory A references another piece of memory B, and vice versa. In this situation both A and B have reference counts of 1, and are never freed. Gecko has a specialized tracing garbage collector specifically to collect these cycles which we call the *cycle collector*. The cycle collector manages only certain classes that are known to participate in cycles and opt in to cycle collection, so we can think of the cycle collected heap as a subset of the reference counted heap. The cycle collector also works with the garbage collector in Spidermonkey to handle cross-language memory management so that C++ code can hold references to JS objects and vice versa.",
+          "zh": "Gecko 中大部分内存采用引用计数。引用计数跟踪指向某块内存的引用数量，当计数达到零时便释放内存。从技术上说，引用计数也是一种垃圾回收；但在本文讨论中，我们把它与需要专门代码（即垃圾收集器）定期回收内存的方案区分开来。简单的引用计数无法处理循环：例如内存 A 引用另一个内存 B，反之亦然。在这种情况下，A 和 B 的引用计数都为 1，永远不会被释放。Gecko 有一种专门追踪循环的垃圾收集器，我们称之为循环收集器（cycle collector）。它只管理已知参与循环并选择加入循环收集的某些类，因此可以把循环收集堆看成引用计数堆的子集。循环收集器还与 Spidermonkey 的垃圾收集器协作，处理跨语言内存管理，让 C++ 代码可以持有 JS 对象的引用，反之亦然。"
+        },
+        {
+          "original": "There is also plenty of manually managed memory in both Spidermonkey and Gecko. This encompasses everything from the internal memory of arrays and hashtables to buffers of image and script source data. There are also other specialized allocators layered on top of manually managed memory. One example is an arena allocator. Arenas are used when a large number of separate allocations can all be freed simultaneously. An arena allocator obtains chunks of memory from the main heap allocator and subdivides them as requested. When the arena is no longer needed the arena returns those chunks to the main heap without having to individually free the many smaller allocations. Gecko uses an arena allocator for page layout data, which can be thrown away all at once when a page is no longer needed. Arena allocation also allows us to implement security features such as *poisoning*, where we overwrite the deallocated memory so it cannot be used in a security exploit.",
+          "zh": "Spidermonkey 和 Gecko 也有相当多手动管理的内存，涵盖数组和哈希表的内部内存、图像与脚本源数据缓冲区等。还有一些其他专用分配器构建在手动管理的内存之上，例如 arena 分配器。当大量独立分配的内存可以一起释放时，就会使用 arena。它从主堆分配器取得大块内存，再按请求切分。当不再需要 arena 时，它会将这些大块内存归还给主堆，无须逐一释放内部更小的分配。Gecko 将 arena 分配器用于页面布局数据，当页面不再需要时，这些数据可以被一次性丢弃。Arena 分配还使我们能够实施诸如 poisoning 的安全特性，即覆写已释放的内存，使其无法被用于安全漏洞利用。"
+        },
+        {
+          "original": "There are several other custom memory management systems in small parts of Firefox, used for a variety of different reasons, but they are not relevant to our discussion. Now that you have a brief overview of Firefox’s memory architecture, we can discuss the problems we found and how to fix them.",
+          "zh": "Firefox 还有若干用于小部分代码的自定义内存管理系统，各有不同原因，但与本文讨论无关。既然你已经大致了解 Firefox 的内存架构，我们就来讨论发现的问题与解决方案。"
+        },
+        {
+          "original": "## You Make What You Measure",
+          "zh": "## 衡量什么，就改善什么"
+        },
+        {
+          "original": "The first step of fixing a problem is figuring out what the problem is. The strict definition of a memory leak, allocating memory from the operating system (OS) and not releasing it back to the OS, does not cover all the situations we are interested in improving. Some situations that we encounter that are not “leaks” in the strict sense:",
+          "zh": "解决问题的第一步是弄清问题是什么。内存泄漏的严格定义是：从操作系统（OS）分配内存却不将其释放回操作系统。这个定义并不能涵盖所有我们关心的待改善情况。有些情形严格说并不算“泄漏”："
+        },
+        {
+          "original": "- A data structure requires twice as much memory as it needs to.\n- Memory that is no longer used is not released until a timer expires.\n- Many copies of the same large buffer (strings, image data, etc.) exist throughout the program.",
+          "zh": "- 某个数据结构所需的内存是实际需要的两倍。\n- 已不再使用的内存要等到计时器到期后才释放。\n- 同一个大型缓冲区（字符串、图像数据等）在程序各处存在许多副本。"
+        },
+        {
+          "original": "This is all complicated even further by the fact that most of the memory in Firefox’s heap is subject to some form of garbage collection and so memory that is no longer used will not be released until the next time the GC runs. We have taken to using the term “leak” very loosely to encompass any situation that results in Firefox being less memory-efficient than it could reasonably be. This is consistent with the way our users employ the term as well: most users and even web developers cannot tell if high memory usage is due to a true leak or any number of other factors at work in the browser.",
+          "zh": "问题更加复杂，因为 Firefox 堆中的大多数内存都受某种形式的垃圾回收管理，所以不再使用的内存可能要等到 GC 下一次运行才会释放。我们开始非常宽泛地使用“泄漏”一词，指所有导致 Firefox 的内存效率低于合理水平的情形。这也符合用户使用这个词的方式：多数用户甚至 Web 开发者，无法分辨内存使用高到底是真正的泄漏，还是浏览器中其他诸多因素导致的。"
+        },
+        {
+          "original": "When MemShrink began we did not have much insight into the browser’s memory usage. Identifying the nature of memory problems often required using complex tools like Massif or lower-level tools like GDB. These tools have several disadvantages:",
+          "zh": "MemShrink 开始时，我们对浏览器的内存使用洞察很有限。要识别内存问题的本质，往往需要使用 Massif 等复杂工具，或 GDB 等更底层的工具。这些工具存在若干缺点："
+        },
+        {
+          "original": "- They are designed for developers and are not easy to use.\n- They are not aware of Firefox internals (such as the implementation details of the various heaps).\n- They are not \"always on\"–you have to be using them when the problem happens.",
+          "zh": "- 它们面向开发人员设计，不易使用。\n- 它们不了解 Firefox 内部机制（例如各种堆的实现细节）。\n- 它们并非始终开启；问题出现时必须正在使用它们。"
+        },
+        {
+          "original": "In exchange for these disadvantages you get some very powerful tools. To address these disadvantages over time we built a suite of custom tools to gain more insight with less work into the behavior of the browser.",
+          "zh": "作为这些缺点的交换，你得到的是十分强大的工具。为克服这些缺点，我们逐渐构建了一套定制工具，以较少的工作量获得对浏览器行为的更多洞察。"
+        },
+        {
+          "original": "The first of these tools is `about:memory`. First introduced in Firefox 3.6, it originally displayed simple statistics about the heap, such as the amount of memory mapped, and committed. Later measurements for some things of interest to particular developers were added, such as the memory used by the embedded SQLite database engine and the amount of memory used by the accelerated graphics subsystem. We call these measurements *memory reporters*. Other than these one-off additions `about:memory` remained a primitive tool presenting a few summary statistics on memory usage. Most memory did not have a memory reporter and was not specifically accounted for in `about:memory`. Even so, `about:memory` can be used by anyone without a special tool or build of Firefox just by typing it into the browser's address bar. This would become the \"killer feature\".",
+          "zh": "第一种工具是 `about:memory`。它最早在 Firefox 3.6 中引入，最初只显示堆的简单统计，例如已映射和已提交的内存量。后来添加了某些开发者感兴趣的度量，例如嵌入的 SQLite 数据库引擎和加速图形子系统所使用的内存。我们把这些测量器称为 *memory reporters*（内存报告器）。除了这些零散的新增项，`about:memory` 仍是一个仅展示少量内存使用汇总统计的原始工具。大部分内存没有相应的报告器，因而没有在 `about:memory` 中具体归类。即便如此，任何人都无需特殊工具或特殊构建版本，只要在浏览器地址栏中输入 `about:memory`，就能使用它。这后来成为一个关键功能。"
+        },
+        {
+          "original": "Well before MemShrink was a gleam in anyone’s eye the JavaScript engine in Firefox was refactored to split the monolithic global GC heap into a collection of smaller subheaps called compartments. These compartments separate things like chrome and content (privileged and unprivileged code, respectively) memory, as well as the memory of different web sites. The primary motivation for this change was security, but it turned out to be very useful for MemShrink. Shortly after this was implemented we prototyped a tool called `about:compartments` that displayed all of the compartments, how much memory they use, and how they use that memory. `about:compartments` was never integrated directly into Firefox, but after MemShrink started it was modified and combined into `about:memory`.",
+          "zh": "早在任何人萌生 MemShrink 的想法之前，Firefox 的 JavaScript 引擎就已重构，将单一的全局 GC 堆拆分为一组较小的子堆，称为 compartments（隔离区）。这些隔离区将 chrome 和 content（即特权及非特权代码）的内存分开，同时也区分不同网站的内存。这项改动的首要动机是安全，但后来证明对 MemShrink 非常有用。实现后不久，我们便开发了一个名为 `about:compartments` 的工具原型，显示所有隔离区、各自使用多少内存以及如何使用这些内存。`about:compartments` 从未直接集成进 Firefox，但在 MemShrink 启动后，它被修改并合并到 `about:memory`。"
+        },
+        {
+          "original": "While adding this compartment reporting to `about:memory`, we realized that incorporating similar reporting for other allocations would enable useful heap profiling without specialized tools like Massif. `about:memory` was changed so that instead of producing a series of summary statistics it displayed a tree breaking down memory usage into a large number of different uses. We then started to add reporters for other types of large heap allocations such as the layout subsystem. One of our earliest metric-driven efforts was driving down the amount of *heap-unclassified*, memory that was not covered by a memory reporter. We picked a pretty arbitrary number, 10% of the total heap, and set out to get heap-unclassified down to that amount in average usage scenarios. Ultimately it would turn out that 10% was too low a number to reach. There are simply too many small one-off allocations in the browser to get heap-unclassified reliably below approximately 15%. Reducing the amount of heap-unclassified increases the insight into how memory is being used by the browser.",
+          "zh": "为 `about:memory` 添加隔离区报告功能时，我们意识到为其他内存分配加入类似报告，就能在不使用 Massif 之类专用工具的情况下进行有用的堆分析。我们改造了 `about:memory`，让它不再只显示一系列汇总统计，而是以树形结构把内存使用拆分为众多不同用途。随后，我们开始为布局子系统等其他类型的大型堆分配添加报告器。我们最早由指标驱动的工作之一，就是降低 *heap-unclassified*（未被任何内存报告器覆盖的堆内存）的数量。我们选了一个相当随意的数字，即总堆的 10%，并着手在平均使用场景中把未分类内存降到这个水平。最终事实证明，10% 太低，无法达到。浏览器中存在太多细小且一次性的分配，无法将未分类堆内存稳定降到约 15% 以下。降低未分类堆内存量可以增进我们对浏览器如何使用内存的理解。"
+        },
+        {
+          "original": "To reduce the amount of heap-unclassified we wrote a tool, christened the Dark Matter Detector (DMD), that helped track down the unreported heap allocations. It works by replacing the heap allocator and inserting itself into the `about:memory` reporting process and matching reported memory blocks to allocated blocks. It then summarizes the unreported memory allocations by call site. Running DMD on a Firefox session produces lists of call sites responsible for heap-unclassified. Once the source of the allocations was identified, finding the responsible component and a developer to add a memory reporter for it proceeded quickly. Within a few months we had a tool that could tell you things like “all the Facebook pages in your browser are using 250 MB of memory, and here is the breakdown of how that memory is being used.”",
+          "zh": "为减少未分类堆内存，我们编写了一款工具，取名 Dark Matter Detector（暗物质探测器，DMD），帮助追踪未报告的堆分配。它通过替换堆分配器，嵌入 `about:memory` 的报告流程，并将已报告的内存块与已分配的内存块匹配。然后，它按照调用位置汇总未报告的内存分配。在 Firefox 会话上运行 DMD，会生成造成未分类堆内存的调用位置列表。一旦确定了分配来源，找到负责的组件和能够为它添加内存报告器的开发人员就很快了。几个月内，我们就拥有了一款能告诉你类似信息的工具：浏览器中所有 Facebook 页面共使用 250 MB 内存，并能够展示这些内存具体用于何处。"
+        },
+        {
+          "original": "We also developed another tool (called *Measure and Save*) for debugging memory problems once they were identified. This tool dumps representations of both the JS heap and the cycle-collected C++ heap to a file. We then wrote a series of analysis scripts that can traverse the combined heap and answer questions like “what is keeping this object alive?” This enabled a lot of useful debugging techniques, from just examining the heap graph for links that should have been broken to dropping into a debugger and setting breakpoints on specific objects of interest.",
+          "zh": "我们还开发了另一个工具（称为 Measure and Save，测量与保存），用来在内存问题已被识别后进行调试。该工具将 JS 堆和采用循环收集的 C++ 堆的表示都转储到文件中。随后我们编写了一系列分析脚本，可遍历这两个堆的组合，回答诸如“是什么让这个对象继续存活？”之类的问题。这使得许多有用的调试手段成为可能，从直接检查堆图中本应断开的连接，到进入调试器并针对特定的关注对象设置断点。"
+        },
+        {
+          "original": "A major benefit of these tools is that, unlike with a tool such as Massif, you can wait until the problem appears before using the tool. Many heap profilers (including Massif) must be started when the program starts, not partway through after a problem appears. Another benefit that these tools have is that the information can be analyzed and used without having the problem reproduced in front of you. Together they allow users to capture information for the problem they are seeing and send it to developers when those developers cannot reproduce the problem. Expecting users of a web browser, even those sophisticated enough to file bugs in a bug tracker, to use GDB or Massif on the browser is usually asking too much. But loading `about:memory` or running a small snippet of JavaScript to get data to attach to a bug report is a much less arduous task. Generic heap profilers capture a lot of information, but come with a lot of costs. We were able to write a set of tools tailored to our specific needs that offered us significant benefits over the generic tools.",
+          "zh": "这些工具的一大益处是，与 Massif 等工具不同，你可以等到问题发生后再使用它们。许多堆分析器（包括 Massif）必须在程序启动时就启动，而不能等到程序运行了一段时间、问题出现后再使用。另一项益处是，不必让问题在眼前重现，也能分析和使用这些信息。结合起来，它们让遇到问题的用户能够收集相关信息，并在开发人员无法复现问题时发送给他们。期待浏览器用户，哪怕他们足够熟练、能够在缺陷跟踪系统中提交报告，在浏览器上使用 GDB 或 Massif，通常都是要求过高。但是，打开 `about:memory`，或者运行一小段 JavaScript 来获取数据并附在缺陷报告中，就容易得多。通用堆分析器能捕获海量信息，但伴随许多成本。我们能够编写一套针对自身具体需求的工具，与通用工具相比取得了显著益处。"
+        },
+        {
+          "original": "It is not always worth investing in custom tooling; there is a reason we use GDB instead of writing a new debugger for each piece of software we build. But for those situations where the existing tools cannot deliver you the information you need in the way you want it, we found that custom tooling can be a big win. It took us about a year of part-time work on `about:memory` to get to a point where we considered it complete. Even today we are still adding new features and reporters when necessary. Custom tools are a significant investment. An extensive digression on the subject is beyond the scope of this chapter, but you should consider carefully the benefits and costs of custom tools before writing them.",
+          "zh": "投入自定义工具并非总是值得；我们使用 GDB，而不是为每个自建的软件都编写新的调试器，自然有其原因。但在现有工具无法以我们需要的方式提供所需信息的情况下，我们发现定制工具可能很有价值。经过大约一年间断投入的工作，`about:memory` 才达到我们认为完整的状态。即使今天，我们仍会在必要时为它增加功能和报告器。定制工具是一项重要投资。对此展开详细论述超出了本章范围，但在编写之前，你应仔细考虑定制工具的收益与成本。"
+        },
+        {
+          "original": "## Low-Hanging Fruit",
+          "zh": "## 先解决容易取得成果的问题"
+        },
+        {
+          "original": "The tools that we built provided us significantly more visibility into memory usage in the browser than we had previously. After using them for a while we began to get a feel for what was normal and what was not. Spotting things that were not normal and were possibly bugs became very easy. Large amounts of heap-unclassified pointed to usage of more arcane web features that we had not yet added memory reporters for or leaks in Gecko’s internals. High memory usage in strange places in the JS engine could indicate that the code was hitting some unoptimized or pathological case. We were able to use this information to track down and fix the worst bugs in Firefox.",
+          "zh": "我们构建的工具，让我们比之前更加了解浏览器的内存使用情况。使用一段时间后，我们开始掌握什么是正常的，因而很容易发现异常、可能是缺陷的情况。大量未分类堆内存指向一些较少被使用、尚未添加内存报告器的网页功能，或 Gecko 内部的泄漏。JS 引擎中某些奇怪位置的高内存占用，可能说明代码遇到了未经优化或病态的情况。利用这些信息，我们得以追踪并修复 Firefox 中最严重的缺陷。"
+        },
+        {
+          "original": "One anomaly we noticed early on was that sometimes a compartment would stick around for a page that had already been closed, even after forcing the garbage collector to run repeatedly. Sometimes these compartments would eventually go away on their own and sometimes they would last indefinitely. We named these leaks *zombie compartments*. These were some of our most serious leaks, because the amount of memory a web page can use is unbounded. We fixed a number of these bugs in both Gecko and the Firefox UI code, but it soon became apparent that the largest source of zombie compartments was add-ons. Dealing with leaks in add-ons stymied us for several months before we found a solution that is discussed later in this chapter. Most of these zombie compartments, both in Firefox and in add-ons, were caused by long-lived JS objects maintaining references to short-lived JS objects. The long-lived JS objects are typically objects attached to the browser window, or even global singletons, while the short-lived JS objects might be objects from web pages.",
+          "zh": "我们早期注意到的一个异常是：有时，即使反复强制垃圾收集器运行，已经关闭的网页对应的隔离区仍会留存。有些隔离区最终会自行消失，有些则可能无限期存在。我们把这类泄漏命名为 *zombie compartments*（僵尸隔离区）。它们是我们最严重的泄漏之一，因为一个网页可以占用的内存量并没有上限。我们修复了 Gecko 和 Firefox UI 代码中的一些此类缺陷，却很快发现，扩展是僵尸隔离区最大的来源。处理扩展泄漏让我们困扰了数月，直到找到本章后文所谈及的解决方案。无论是在 Firefox 还是扩展内部，大多数这类僵尸隔离区都由长生命周期的 JS 对象持续持有短生命周期 JS 对象的引用造成。长生命周期的 JS 对象通常附着于浏览器窗口，甚至是全局单例，而短生命周期的 JS 对象则可能来自网页。"
+        },
+        {
+          "original": "Because of the way the DOM and JS work, a reference to a single object from a web page will keep the entire page and its global object (and anything reachable from that) alive. This can easily add up to many megabytes of memory. One of the subtler aspects of a garbage collected system is that the GC only reclaims memory when it is unreachable, not when the program is done using it. It is up to the programmer to ensure that memory that will not be used again is unreachable. Failing to remove all references to an object has even more severe consequences when the lifetime of the referrer and the referent are expected to differ significantly. Memory that should be reclaimed relatively quickly (such as the memory used for a web page) is instead tied to the lifetime of the longer lived referrer (such as the browser window or the application itself).",
+          "zh": "鉴于 DOM 和 JS 的工作机制，对某个网页中单个对象的引用会使整个网页以及其全局对象（连同由此可达的一切）保持存活。这很容易累积到数 MB 内存。垃圾回收系统一个更微妙的方面是：GC 只有在内存不可达时才回收，而不是程序使用完它时就回收。确保不会再次使用的内存变得不可达，是程序员的责任。如果引用者和被引用者的预期生命周期差异很大，未能移除对象的所有引用会造成更加严重的后果。本应较快回收的内存（例如网页内存）反而被绑定到寿命更长的引用者（例如浏览器窗口，或应用程序本身）的生命周期。"
+        },
+        {
+          "original": "Fragmentation in the JS heap was also a problem for us for a similar reason. We often saw that closing a lot of web pages did not cause Firefox’s memory usage, as reported by the operating system, to decline significantly. The JS engine allocates memory from the operating system in megabyte-sized chunks and subdivides that chunk amongst different compartments as needed. These chunks can only be released back to the operating system when they are completely unused. We found that allocation of new chunks was almost always caused by web content demanding more memory, but that the last thing keeping a chunk from being released was often a chrome compartment. Mixing a few long-lived objects into a chunk full of short-lived objects prevented us from reclaiming that chunk when web pages were closed. We solved this by segregating chrome and content compartments so that any given chunk has either chrome or content allocations. This significantly increased the amount of memory we could return to the operating system when tabs are closed.",
+          "zh": "JS 堆碎片化也曾由于类似原因给我们带来麻烦。我们常常发现，关闭大量网页后，操作系统报告的 Firefox 内存使用量并没有显著下降。JS 引擎从操作系统取得 MB 大小的内存块，然后按需要在不同隔离区之间切分。只有当整个内存块完全不再使用时，才能将它归还操作系统。我们发现，分配新的内存块几乎总是因为网页内容需要更多内存，但阻止内存块释放的最后一项却往往是 chrome 隔离区。将少量长生命周期对象混入大量短生命周期对象所在的内存块，使我们在关闭网页时无法回收该块。我们通过隔离 chrome 与 content 的隔离区来解决这一问题，使每个给定内存块要么是 chrome 分配，要么是 content 分配。这样显著增加了关闭标签页时能够返还操作系统的内存量。"
+        },
+        {
+          "original": "We discovered another problem caused in part by a technique to reduce fragmentation. Firefox's primary heap allocator is a version of jemalloc modified to work on Windows and Mac OS X. Jemalloc is designed to reduce memory loss due to fragmentation. One of the techniques it uses to do this is rounding allocations up to various size classes, and then allocating those size classes in contiguous chunks of memory. This ensures that when space is freed it can later be reused for a similar size allocation. It also entails wasting some space for the rounding. We call this wasted space *slop*. The worst case for certain size classes can involve wasting almost 50% of the space allocated. Because of the way jemalloc size classes are structured, this usually happens just after passing a power of two (e.g., 17 rounds up to 32 and 1025 rounds up to 2048).",
+          "zh": "我们发现的另一个问题，部分源于旨在减少碎片化的技术。Firefox 的主堆分配器是一个经过修改、可在 Windows 与 Mac OS X 上运行的 jemalloc 版本。Jemalloc 的设计目的是减少碎片化引起的内存损失。它采用的技术之一是把分配向上取整到各种大小类别，然后在连续的内存块中分配这些类别。这确保空间释放后可以被相似大小的分配复用。它也会带来一些取整导致的空间浪费，我们称之为 slop。某些类别最坏的情况可能浪费几乎 50% 的分配空间。根据 jemalloc 大小类别的组织方式，这通常发生在刚超过 2 的幂时（例如 17 向上取整到 32，1025 向上取整到 2048）。"
+        },
+        {
+          "original": "Often when allocating memory you do not have much choice in the amount you ask for. Adding extra bytes to an allocation for a new instance of a class is rarely useful. Other times you have some flexibility. If you are allocating space for a string you can use extra space to avoid having to reallocate the buffer if later the string is appended to. When this flexibility presents itself, it makes sense to ask for an amount that exactly matches a size class. That way memory that would have been \"wasted\" as slop is available for use at no extra cost. Usually code is written to ask for powers of two because those fit nicely into pretty much every allocator ever written and do not require special knowledge of the allocator.",
+          "zh": "分配内存时，你通常对请求的大小没有太多选择。例如为一个类的新实例额外分配字节，通常没什么用处。其他时候则存在一些灵活性。如果你正在为字符串分配空间，可利用多出的空间，避免稍后追加字符串时重新分配缓冲区。当存在这种灵活性时，请求一个恰好匹配大小类别的内存量就有意义。这样，原本会被浪费的 slop 就能在不产生额外成本的情况下使用。通常代码会请求 2 的幂次方大小，因为这些数值与几乎所有曾编写过的分配器都很吻合，也不需要特别了解分配器。"
+        },
+        {
+          "original": "We found lots of code in Gecko that was written to take advantage of this technique, and several places that tried to and got it wrong. Multiple pieces of code attempted to allocate a nice round chunk of memory, but got the math slightly wrong, and ended up allocating just beyond what they intended. Because of the way jemalloc's size classes are constructed, this often led to wasting nearly 50% of the allocated space as slop. One particularly egregious example was in an arena allocator implementation used for layout data structures. The arena attempted to get 4 KB chunks from the heap. It also tacked on a few words for bookkeeping purposes which resulted in it asking for slightly over 4 KB, which got rounded to 8 KB. Fixing that mistake saved over 3 MB of slop on GMail alone. On a particularly layout-heavy test case it saved over 700 MB of slop, reducing the browser's total memory consumption from 2 GB to 1.3 GB.",
+          "zh": "我们发现 Gecko 中有大量代码旨在利用这一技术，但其中一些实际却做错了。多个代码片段试图分配大小为整齐数值的内存块，却在计算时略有偏差，最终分配量刚好超过预期。由于 jemalloc 大小类别的构造方式，这经常导致将近 50% 的分配空间作为 slop 浪费。一个特别严重的例子出现在用于布局数据结构的 arena 分配器实现中。Arena 试图从堆中取得 4 KB 的块，但为了记录管理信息额外附加了几个机器字，导致请求略大于 4 KB，被向上取整到 8 KB。修正这个错误，仅在 GMail 中就节约了超过 3 MB 的 slop；在一个布局特别密集的测试用例中，它节约了超过 700 MB，使浏览器总内存消耗从 2 GB 降到 1.3 GB。"
+        },
+        {
+          "original": "We encountered a similar problem with SQLite. Gecko uses SQLite as the database engine for features such as history and bookmarks. SQLite is written to give the embedding application a lot of control over memory allocation, and is very meticulous about measuring its own memory usage. To keep those measurements it adds a couple words which pushes the allocation over into the next size class. Ironically the instrumentation needed to keep track of memory consumption ends up doubling consumption while causing significant underreporting. We refer to these sorts of bugs as \"clownshoes\" because they are both comically bad and result in lots of wasted empty space, just like a clown's shoes.",
+          "zh": "我们也在 SQLite 上遇到了一个类似问题。Gecko 使用 SQLite 作为历史记录、书签等功能的数据库引擎。SQLite 的编写方式让嵌入它的应用对内存分配拥有大量控制权，并十分严谨地测量自身内存使用。为保存这些测量信息，它附加几个机器字，从而将分配推入下一个大小类别。讽刺的是，用于跟踪内存消耗的监测代码，最后反而使消耗翻倍，还导致实际内存占用被严重低报。我们称这种缺陷为“clownshoes（小丑鞋）”，因为它们既滑稽地糟糕，又像小丑鞋那样浪费大量空白空间。"
+        },
+        {
+          "original": "## Not Your Fault Does Not Mean Not Your Problem",
+          "zh": "## 不是你的错，不等于不是你的问题"
+        },
+        {
+          "original": "Over the course of several months we made great strides in improving memory consumption and fixing leaks in Firefox. Not all of our users were seeing the benefits of that work though. It became clear that a significant number of the memory problems our users were seeing were originating in add-ons. Our tracking bug for leaky add-ons eventually counted over 100 confirmed reports of add-ons that caused leaks.",
+          "zh": "几个月间，我们在降低 Firefox 内存占用、修复泄漏方面取得了巨大进展。不过，并非所有用户都享受到这些工作的益处。我们逐渐清楚地看到，用户所遭遇的大量内存问题源自扩展。用于追踪存在泄漏的扩展的缺陷条目，最终累计了超过 100 份经确认的扩展泄漏报告。"
+        },
+        {
+          "original": "Historically Mozilla has tried to have it both ways with add-ons. We have marketed Firefox as an extensible browser with a rich selection of add-ons. But when users report performance problems with those add-ons we simply tell users not to use them. The sheer number of add-ons that caused memory leaks made this situation untenable. Many Firefox add-ons are distributed through Mozilla’s `addons.mozilla.org` (AMO). AMO has review policies intended to catch common problems in add-ons. We began to get an idea of the scope of the problem when AMO reviewers started testing add-ons for memory leaks with tools like `about:memory`. A number of tested add-ons proved to have problems such as zombie compartments. We began reaching out to add-on authors, and we put together a list of best practices and common mistakes that caused leaks. Unfortunately this had rather limited success. While some add-ons did get fixed by their authors, most did not.",
+          "zh": "过去 Mozilla 在扩展问题上试图两头兼顾。我们宣传 Firefox 是一款可扩展的浏览器，拥有丰富的扩展可供选择；但当用户报告这些扩展导致的性能问题时，我们只是告诉他们不要用这些扩展。造成内存泄漏的扩展数量太多，使这一状况无法持续。许多 Firefox 扩展通过 Mozilla 的 `addons.mozilla.org`（AMO）分发。AMO 有旨在捕捉常见扩展问题的审核政策。当 AMO 审核人员开始使用 `about:memory` 等工具测试扩展是否存在泄漏时，我们初步了解了问题的规模。一些经过测试的扩展被证实存在僵尸隔离区等问题。我们开始联系扩展作者，并整理了一份最佳实践及导致泄漏的常见错误列表。遗憾的是，收效十分有限。一些作者修复了自己的扩展，但大多数没有。"
+        },
+        {
+          "original": "There were a number of reasons why this proved ineffective. Not all add-ons are regularly updated. Add-on authors are volunteers with their own schedules and priorities. Debugging memory leaks can be hard, especially if you cannot reproduce the problem in the first place. The heap dumping tool we described earlier is very powerful and makes gathering information easy but analyzing the output is still complicated and too much to expect add-on authors to do. Finally, there were no strong incentives to fix leaks. Nobody wants to ship bad software, but you can't always fix everything. People may also be more interested in doing what *they* want to do than what *we* want them to do.",
+          "zh": "这项工作收效不佳有多方面原因。并非所有扩展都定期更新；扩展作者是志愿者，有各自的日程与优先事项。内存泄漏的调试可能很难，尤其是无法从一开始就复现问题时。前面描述的堆转储工具非常强大，采集信息很方便；但分析输出仍然复杂，要求扩展作者使用它并不现实。最后，没有强有力的激励去修复泄漏。没有人想发布糟糕的软件，但你不可能解决所有问题。人们也可能更关心自己想做的事，而不是我们希望他们做的事。"
+        },
+        {
+          "original": "For a long time we talked about creating incentives for fixing leaks. Add-ons have caused other performance problems for Mozilla too, so we have discussed making add-on performance data visible in AMO or in Firefox itself. The theory was that being able to inform users of the performance effects the add-ons they have installed or are about to install would help them make informed decisions about the add-ons they use. The first problem with this is that users of consumer-facing software like web browsers are usually not capable of making informed decisions about those tradeoffs. How many of Firefox’s 400 million users understand what a memory leak is and can evaluate whether it is worth suffering through it to be able to use some random add-on? Second, dealing with performance impacts of add-ons this way required buy-in from a lot of different parts of the Mozilla community. The people who make up the add-on community, for example, were not thrilled about the idea of smacking add-ons with a banhammer. Finally, a large percentage of Firefox add-ons are not installed through AMO at all, but are bundled with other software. We have very little leverage over those add-ons short of trying to block them. For these reasons we abandoned our attempts to create those incentives.",
+          "zh": "我们曾长期讨论如何建立激励，让扩展作者修复泄漏。扩展也造成了 Mozilla 的其他性能问题，因此，我们讨论过让扩展的性能信息在 AMO 或 Firefox 本身中可见。理论是：让用户了解已安装或即将安装的扩展对性能的影响，会帮助他们明智选择扩展。但首先，浏览器这类面向消费者的软件用户，通常缺乏就此作权衡的能力。Firefox 的 4 亿用户中，有多少人了解什么是内存泄漏，并能衡量是不是值得忍受它来使用某个扩展？其次，以这种方式处理扩展的性能影响，需要 Mozilla 社区许多不同部分的支持。组成扩展社区的人并不热衷用禁令惩罚扩展。最后，相当一部分 Firefox 扩展根本不通过 AMO 安装，而是与其他软件一起捆绑分发。除了试图屏蔽它们之外，我们几乎没有影响力。出于这些原因，我们放弃了构建这种激励的尝试。"
+        },
+        {
+          "original": "The other reason we abandoned creating incentives for add-ons to fix leaks is that we found a completely different way to solve the problem. We ultimately managed to find a way to “clean up” after leaky add-ons in Firefox. For a long time we did not think that this was feasible without breaking lots of add-ons, but we kept experimenting with it anyways. Eventually we were able to implement a technique that reclaimed memory without adversely affecting most add-ons. We leveraged the boundaries between compartments to \"cut\" references from chrome compartments to content compartments when a the page is navigated or the tab is closed. This leaves an object floating around in the chrome compartment that no longer references anything. We originally thought that this would be a problem when code tried to use these objects, but we found that most times these objects are not used later. In effect add-ons were accidentally and pointlessly caching things from webpages, and cleaning up after them automatically had little downside. We had been looking for a social solution to a technical problem.",
+          "zh": "放弃激励修复扩展泄漏的另一个原因，是我们找到了完全不同的解决途径。我们最终找到办法，让 Firefox 在泄漏扩展之后自行“清理”。很长时间里，我们不认为在不破坏大量扩展的情况下可以做到这一点，但仍继续尝试。终于，我们得以实施一种回收内存而不对大多数扩展造成负面影响的技术。我们利用隔离区之间的边界，在页面导航或标签页关闭时，切断从 chrome 隔离区通往 content 隔离区的引用。这会在 chrome 隔离区中留下一个不再指向任何东西的对象。我们原本以为，当代码尝试使用这些对象时会出问题，却发现这些对象多数情况下以后根本不会被使用。实际上，扩展只是不小心、毫无必要地缓存了网页中的东西，自动为其清理几乎没有坏处。我们此前一直在为一个技术问题寻找社会层面的解决方法。"
+        },
+        {
+          "original": "## Eternal Persistence is the Price of Excellence",
+          "zh": "## 精益求精需要持续坚持"
+        },
+        {
+          "original": "The MemShrink project has made considerable progress on Firefox’s memory issues, but much work still remains to be done. Most of the easy problems have been fixed by this point–what remains requires a substantial quantity of engineering effort. We have plans to continue to reduce our JS heap fragmentation with a moving garbage collector that can consolidate the heap. We are reworking the way we handle images to be more memory efficient. Unlike many of the completed changes, these require extensive refactoring of complex subsystems.",
+          "zh": "MemShrink 项目在 Firefox 的内存问题上取得了相当大的进展，但仍有许多工作待完成。此时大多数简单问题已经解决，剩下的需要投入大量工程工作。我们计划使用可移动的垃圾收集器整合堆，以进一步减少 JS 堆碎片化。我们也在重做图像处理方式，使它更节省内存。与许多已完成的修改不同，这些工作要求对复杂子系统进行大幅重构。"
+        },
+        {
+          "original": "Equally important is that we do not regress the improvements we have already made. Mozilla has had a strong culture of regression testing since 2006. As we made progress on slimming down Firefox’s memory usage, our desire for a regression testing system for memory usage increased. Testing performance is harder than testing features. The hardest part of building this system was coming up with a realistic workload for the browser. Existing memory tests for browsers fail pretty spectacularly on realism. MemBuster, for instance, loads a number of wikis and blogs into a new browser window every time in rapid succession. Most users use tabs these days instead of new windows, and browse things more complex than wikis and blogs. Other benchmarks load all the pages into the same tab which is also completely unrealistic for a modern web browser. We devised a workload that we believe is reasonably realistic. It loads 100 pages into a fixed set of 30 tabs with delays between loads to approximate a user reading the page. The pages used are those from Mozilla’s existing *Tp5* pageset. Tp5 is a set of pages from the Alexa Top 100 that are used to test pageload performance in our existing performance testing infrastructure. This workload has proven to be useful for our testing purposes.",
+          "zh": "同样重要的是，不能让已经取得的改善出现回退。Mozilla 从 2006 年起就有很强的回归测试文化。随着减少 Firefox 内存使用的工作不断推进，我们越来越希望有一套针对内存使用的回归测试系统。测试性能比测试功能更困难。构建该系统最困难的部分是设计符合现实的浏览器工作负载。已有浏览器内存测试在真实性方面表现相当糟糕。比如 MemBuster 每次都在新浏览器窗口中快速接连加载一些 wiki 和博客。如今多数用户使用标签页而非新窗口，而且浏览的东西比 wiki 和博客更复杂。其他基准则把所有页面加载进同一个标签页，这对于现代 Web 浏览器也完全不符合现实。我们设计了一套自认为相当真实的工作负载：在固定的 30 个标签页中加载 100 个页面，加载之间留有延迟，以模拟用户阅读页面。使用的页面来自 Mozilla 现有的 *Tp5* 页面集合。Tp5 由 Alexa 排名前 100 的网站中的一组网页构成，用于我们现有性能测试基础设施的页面加载性能测试。这套工作负载在我们的测试中被证明很有用。"
+        },
+        {
+          "original": "The other aspect of testing is figuring out what to measure. Our testing system measures memory consumption at three different points during the test run: before loading any pages, after loading all the pages, and after closing all tabs. At each point we also take measurements after 30 seconds of no activity and after forcing the garbage collector to run. These measurements help to see if any of the problems we have encountered in the past recur. For example, a significant difference between the +30 second measurement and the measurement after forcing garbage collection may indicate that our garbage collection heuristics are too conservative. A significant difference between the measurement taken before loading anything and the measurement taken after closing all tabs may indicate that we are leaking memory. We measure a number of quantities at all of these points including the resident set size, the “explicit” size (the amount of memory that has been asked for via `malloc()`, `mmap()`, etc.), and the amount of memory that falls into certain categories in `about:memory` such as heap-unclassified.",
+          "zh": "测试的另一方面是决定测量什么。我们的测试系统会在运行期间三个不同时间点测量内存：在加载任何页面前、加载所有页面后，以及关闭所有标签页后。在每个时间点，我们还会在 30 秒无活动后、以及强制垃圾收集器运行后分别测量。这些测量有助于发现我们以前遭遇的问题是否再次发生。例如，+30 秒的测量与强制垃圾回收后的测量存在显著差异，可能表明垃圾回收的启发式策略过于保守。加载任何页面之前与关闭所有标签页之后的测量存在显著差异，则可能表明我们存在内存泄漏。在所有这些时间点，我们测量多种指标，包括常驻集大小（resident set size）、“显式”大小（通过 `malloc()`、`mmap()` 等请求的内存量），以及 `about:memory` 中属于某些类别的内存量，例如未分类堆内存。"
+        },
+        {
+          "original": "Once we put this system together we set it up to run regularly on the latest development versions of Firefox. We also ran it on previous versions of Firefox back to roughly Firefox 4. The result is pseudo-continuous integration with a rich set of historical data. With some nice webdev work we ended up with `areweslimyet.com`, a public web based interface to all of the data gathered by our memory testing infrastructure. Since it was finished `areweslimyet.com` has detected several regressions caused by work on different parts of the browser.",
+          "zh": "构建好这套系统后，我们安排它定期在 Firefox 的最新开发版本上运行。我们还将它用于以前的 Firefox 版本，大致追溯至 Firefox 4。结果是一种类似持续集成、具有丰富历史数据集的系统。结合一些不错的 Web 开发工作，我们最终推出了 `areweslimyet.com`，一个公开的 Web 界面，用于展示内存测试基础设施收集的所有数据。自它完成以来，`areweslimyet.com` 已检测出一些由浏览器不同部分的开发工作造成的回归问题。"
+        },
+        {
+          "original": "## Community",
+          "zh": "## 社区"
+        },
+        {
+          "original": "A final contributing factor to the success of the MemShrink effort has been the support of the broader Mozilla community. While most (but certainly not all) of the engineers working on Firefox are employed by Mozilla these days, Mozilla’s vibrant volunteer community contributes support in the forms of testing, localization, QA, marketing, and more, without which the Mozilla project would grind to a halt. We intentionally structured MemShrink to receive community support and that has paid off considerably. The core MemShrink team consisted of a handful of paid engineers, but the support from the community that we received through bug reporting, testing, and add-on fixing has magnified our efforts.",
+          "zh": "为 MemShrink 工作的成功做出贡献的最后一个因素，是更广泛的 Mozilla 社区的支持。如今，绝大多数（但肯定不是全部）在 Firefox 上工作的工程师受雇于 Mozilla，但 Mozilla 充满活力的志愿者社区在测试、本地化、质量保证、市场推广等方面提供协助。没有它，Mozilla 项目就会停摆。我们有意将 MemShrink 组织为能够获得社区支持的项目，这带来了可观回报。MemShrink 核心团队由几名受薪工程师组成，但社区在提交缺陷报告、测试和修复扩展方面给予我们的支持，放大了我们的努力。"
+        },
+        {
+          "original": "Even within the Mozilla community, memory usage has long been a source of frustration. Some have experienced the problems first hand. Others have friends or family who have seen the problems. Those lucky enough to have avoided that have undoubtedly seen complaints about Firefox’s memory usage or comments asking “is the leak fixed yet?” on new releases that they worked hard on. Nobody enjoys having their hard work criticized, especially when it is for things that you do not work on. Addressing a long-standing problem that most community members can relate to was an excellent first step towards building support.",
+          "zh": "即便在 Mozilla 社区内部，内存占用长期以来也是让人沮丧的问题。有些人曾亲历这些问题，有些人的朋友或家人遇到过。那些幸运地没有遇到问题的人，也无疑看到过他们参与开发的新版本收到有关 Firefox 内存占用的抱怨，或见过“泄漏修好了吗？”的评论。没有人喜欢自己的辛苦工作遭到批评，尤其是因并非自己负责的事情。处理社区大多数成员都能感同身受的长期问题，是建立支持的极佳第一步。"
+        },
+        {
+          "original": "Saying we were going to fix things was not enough though. We had to show that we were serious about getting things done and we could make real progress on the problems. We held public weekly meetings to triage bug reports and discuss the projects we were working on. Nicholas also blogged a progress report for each meeting so that people who were not there could see what we were doing. Highlighting the improvements that were being made, the changes in bug counts, and the new bugs being filed clearly showed the effort we were putting into MemShrink. And the early improvements we were able to get from the low-hanging fruit went a long way to showing that we could tackle these problems.",
+          "zh": "仅仅宣称要修复问题是不够的。我们必须证明自己认真对待交付，也能在处理问题方面取得真实进展。我们每周举行公开会议，筛选缺陷报告并讨论正在进行的项目。Nicholas 还为每次会议发布进展博客，让未到场的人也能看见我们在做什么。突出展示正在实现的改进、缺陷数的变化以及新提交的缺陷，清楚地呈现了我们投入 MemShrink 的努力。我们早期通过解决较简单问题所取得的改进，也在证明我们有能力解决这些问题方面发挥了很大作用。"
+        },
+        {
+          "original": "The final piece was closing the feedback loop between the wider community and the developers working on MemShrink. The tools that we discussed earlier turned bugs that would have been closed as unreproducible and forgotten into reports that could be and were fixed. We also turned complaints, comments, and responses on our progress report blog posts into bug reports and tried to gather the necessary information to fix them. All bug reports were triaged and given a priority. We also put forth an effort to investigate all bug reports, even those that were determined to be unimportant to fix. That investigation made the reporter’s effort feel more valued, and also aimed to leave the bug in a state where someone with more time could come along and fix it later. Together these actions built a strong base of support in the community that provided us with great bug reports and invaluable testing help.",
+          "zh": "最后一环是让广大社区和负责 MemShrink 的开发人员之间形成闭环反馈。前面讨论的工具把原本会因无法复现而关闭、遭到遗忘的缺陷，变成可以修复且已经修复的缺陷报告。我们还把人们的抱怨、评论以及对进展博客的回应转化为缺陷报告，并试着收集修复所需的相关信息。所有缺陷报告都经过筛选并赋予优先级。我们还努力调查所有缺陷报告，甚至包括判断为不重要、无需修复的报告。这种调查使报告者感到自己的付出更受重视，也旨在让缺陷保持在一种状态，好让日后有更多时间的人能够继续处理并修复它。这些行动共同在社区中建立了坚实的支持基础，为我们提供了优秀的缺陷报告和无价的测试帮助。"
+        },
+        {
+          "original": "## Conclusions",
+          "zh": "## 结论"
+        },
+        {
+          "original": "Over the two years that the MemShrink project has been active we have made great improvements in Firefox's memory usage. The MemShrink team has turned memory usage from one of the most common user complaints to a selling point for the browser and significantly improved the user experience for many Firefox users.",
+          "zh": "在 MemShrink 项目开展的两年时间里，我们大幅改善了 Firefox 的内存使用。MemShrink 团队已把内存占用从用户最常见的投诉之一变成浏览器的一项卖点，并显著提升了许多 Firefox 用户的使用体验。"
+        },
+        {
+          "original": "I would like to thank Justin Lebar, Andrew McCreight, John Schoenick, Johnny Stenback, Jet Villegas, Timothy Nikkel for all of their work on MemShrink and the other engineers who have helped fix memory problems. Most of all I thank Nicholas Nethercote for getting MemShrink off the ground, working extensively on reducing Spidermonkey's memory usage, running the project for two years, and far too many other things to list. I would also like to thank Jet and Andrew for reviewing this chapter.",
+          "zh": "我要感谢 Justin Lebar、Andrew McCreight、John Schoenick、Johnny Stenback、Jet Villegas、Timothy Nikkel 在 MemShrink 上所做的一切，以及帮助修复内存问题的其他工程师。尤其感谢 Nicholas Nethercote 启动 MemShrink，在减少 Spidermonkey 的内存使用方面做了大量工作，领导项目两年，还有远远多得无法一一列举的其他贡献。我还要感谢 Jet 和 Andrew 审阅本章。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "affective-forecasting-knowing-what-to-want",
+    "title": "情感预测：我们真的知道自己想要什么吗？",
+    "original": "Affective Forecasting: Knowing What to Want",
+    "date": "2026-12-24T20:00:00+08:00",
+    "byline": "Timothy D. Wilson、Daniel T. Gilbert · Current Directions in Psychological Science 14(3)，2005 年 6 月 · 约 15–18 分钟",
+    "links": [
+      {
+        "label": "读原文（期刊出处，可能需订阅）",
+        "url": "https://journals.sagepub.com/doi/10.1111/j.0963-7214.2005.00355.x"
+      },
+      {
+        "label": "完整论文（佛罗里达大学存档 PDF）",
+        "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wilson-gilbert-cdips2005.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "决策",
+      "个人成长"
+    ],
+    "summary": "作者综述情感预测研究：人更容易判断未来事件的情绪方向，而难以预测强度与持续时间。聚焦偏差使人忽视其他同期事件，对意义建构和适应过程的低估则产生冲击偏差。宿舍分配研究中，两组学生预期幸福程度的差异很大，一年后的实际总体幸福感却接近。",
+    "caveat": "适应不意味着所有人都能迅速恢复或现实困难无关紧要；这篇 2005 年综述具体研究的结论不能不加区分地推广至重大人生选择。",
+    "quickread": "从冲击偏差、聚焦偏差及解释与适应的论述读起，再对照宿舍分配示例。",
+    "application": "购买新设备前分别记录对第一天和一个月后普通工作日的满足感预测；一个月后与实际体验比较，校准下次消费决策。"
+  },
+  {
+    "slug": "moral-saints",
+    "title": "道德圣人：做一个尽可能好的人，就是理想人生吗？",
+    "original": "Moral Saints",
+    "date": "2026-12-24T22:00:00+08:00",
+    "byline": "Susan Wolf · The Journal of Philosophy 79(8)，1982 年 8 月 · 约 40–50 分钟",
+    "links": [
+      {
+        "label": "读原文（期刊出处，可能需订阅）",
+        "url": "https://www.jstor.org/stable/2026228"
+      },
+      {
+        "label": "完整期刊论文 PDF",
+        "url": "https://r.jordan.im/download/philosophy/wolf1982.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "伦理学",
+      "人生意义"
+    ],
+    "summary": "Wolf 比较出于爱与出于责任追求道德完美的两类圣人，指出当所有兴趣都必须服从道德上的最大化目标时，艺术、幽默、专门才能与特定关系的独立价值可能受到挤压。她讨论功利主义与不同的康德伦理学解释，强调值得敬佩的道德理想并不必然构成最好的个人生活理想。",
+    "caveat": "作者并不否定道德成就，也承认圣人可以拥有兴趣。真正的问题是这些兴趣能否成为独立理由，以及面对他人的迫切需要时取舍的边界；她未提供统一规则。",
+    "quickread": "比较开篇的两种圣人模型、关于功利主义与康德伦理学的讨论，以及结尾两个评价视角的区分。",
+    "application": "保留一项本身值得从事的创作或关系活动，不要求它一定产出职业成果或指标；同时明确不能忽略的责任。"
+  }
+]
