@@ -1,0 +1,216 @@
+[
+  {
+    "slug": "the-quiet-alarm",
+    "title": "无聊：安静的警报",
+    "original": "The quiet alarm",
+    "date": "2026-12-25T10:00:00+08:00",
+    "byline": "Andreas Elpidorou · Aeon · 2015 年 7 月 30 日 · 约 8–10 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://aeon.co/essays/life-without-boredom-would-be-a-nightmare"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "生活方式",
+      "认知"
+    ],
+    "summary": "作者将无聊理解为一种令人不适却可能有用的心理信号：当前活动无法满足兴趣、目标或参与意愿，促使人寻找其他做法。无聊既可能提示改变的必要，也能推动行动，但不会自动指出正确方向。短暂的无聊与长期、跨情境的无聊倾向不同，后者与多种负面结果相关。",
+    "caveat": "这是关于无聊功能的哲学解释，不表示每一次无聊都准确指向错误的事情。困难的长期训练也会乏味；一味追求刺激可能使人偏离重要目标。",
+    "quickread": "留意作者如何区分无聊的信号作用与实际行动方向。",
+    "application": "下次想打开社交媒体时，区分自己需要休息、改变学习方法，还是在回避困难而重要的事情，再选择一个小调整。"
+  },
+  {
+    "slug": "design-docs-at-google",
+    "title": "Google 的技术设计文档：在写代码前，先做对决定",
+    "original": "Design Docs at Google",
+    "date": "2026-12-25T12:00:00+08:00",
+    "byline": "Malte Ubl · Industrial Empathy · 2020 年 7 月 · 约 11–13 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.industrialempathy.com/posts/design-docs-at-google/"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "产品管理",
+      "产品设计"
+    ],
+    "summary": "作者结合 Google 的工程实践，解释设计文档如何在实现前明确目标、非目标、设计方案以及备选方案的取舍。文档不仅用于讨论技术路径，也使隐私、安全、可观测性等问题进入早期评审。它是帮助团队协作思考和迭代设计的工具，而非僵化的审批模板。",
+    "caveat": "写作和评审本身有成本。对于范围明确、技术路径清晰的小改动，额外的设计文档可能得不偿失；大型技术组织的经验不必直接照搬。",
+    "quickread": "重点阅读目标与非目标、替代方案和评审部分。",
+    "application": "以跨设备进度同步为例，先用一页明确数据、非目标、冲突合并方案及验收条件，再开始实现。"
+  },
+  {
+    "slug": "the-icap-framework",
+    "title": "认知投入的 ICAP 框架：为什么动手学习不一定等于深度学习",
+    "original": "The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes",
+    "date": "2026-12-25T14:00:00+08:00",
+    "byline": "Michelene T. H. Chi、Ruth Wylie · Educational Psychologist · 2014 年 10 月 · 约 60–75 分钟",
+    "links": [
+      {
+        "label": "期刊原文",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/00461520.2014.965823"
+      },
+      {
+        "label": "公开全文 PDF（亚利桑那州立大学）",
+        "url": "https://education.asu.edu/sites/g/files/litvpz656/files/lcl/chiwylie2014icap_2.pdf"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1080/00461520.2014.965823"
+      }
+    ],
+    "topics": [
+      "教育",
+      "认知",
+      "个人成长"
+    ],
+    "summary": "研究者把可观察的认知投入分为四类：被动接收（Passive）、操作已有材料（Active）、生成材料之外的推论（Constructive）以及相互回应并共同建构理解（Interactive）。作者提出学习效果会随投入模式改变，并用笔记、概念图、自我解释研究检验。例如，自由生成概念图关系标签比选择预先给定的标签更有利于准确性和结构复杂度。",
+    "caveat": "外显行为只是认知过程的代理，不能直接证明内部理解；初学者的先验知识、任务质量和测验设计也会影响结果。框架假设并非普遍定律。",
+    "quickread": "阅读四种模式的定义，以及概念图、自我解释案例与适用限制。",
+    "application": "学习新概念时，先独立写出两个概念之间的关系及理由，再根据反馈找出一处误解并修正，而不是直接接受自动生成的图。"
+  },
+  {
+    "slug": "the-arithmetic-of-active-management",
+    "title": "主动投资的算术：为什么所有聪明人不可能同时跑赢市场",
+    "original": "The Arithmetic of Active Management",
+    "date": "2026-12-25T16:00:00+08:00",
+    "byline": "William F. Sharpe · Financial Analysts Journal · 1991 年 1–2 月 · 约 8–10 分钟",
+    "links": [
+      {
+        "label": "读原文（作者主页）",
+        "url": "https://web.stanford.edu/~wfsharpe/art/active/active.htm"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.2469/faj.v47.n1.7"
+      }
+    ],
+    "topics": [
+      "价值投资",
+      "经济规律",
+      "长期主义"
+    ],
+    "summary": "在一个明确划定的市场中，被动投资者按市场权重持有资产，其余即为主动投资者。全部资本共同构成市场，所以扣除成本前，主动资本的加权平均收益与市场平均收益相等；若主动管理承担更高费用，则其扣费后的整体收益更低。作者指出幸存者偏差、等权平均及基准口径不一致可能掩盖这个事实。",
+    "caveat": "这不意味着没有人能够跑赢市场，也不否认主动投资的价格发现作用。结论依赖统一市场、加权口径及成本假设，不能用于预测某位投资者的收益。",
+    "quickread": "阅读市场划分、成本扣除及经验研究偏差的论证。",
+    "application": "比较投资策略前，预先指定可投资基准、费用和统计口径，同时记录成功与失败的全部样本。"
+  },
+  {
+    "slug": "a-tale-of-four-fuzzers",
+    "title": "四种模糊测试的故事：测试真正要发现的是你理解中的错误",
+    "original": "A Tale Of Four Fuzzers",
+    "date": "2026-12-25T18:00:00+08:00",
+    "byline": "matklad · TigerBeetle 技术博客 · 2025 年 11 月 28 日 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://tigerbeetle.com/blog/2025-11-28-tale-of-four-fuzzers/"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "系统设计",
+      "AI"
+    ],
+    "summary": "作者以复制系统的自适应路由为例，展示不同类型的 fuzzing 如何检验不同假设。测试从枚举合法编码、针对边界制造近似合法与非法输入，扩展到使用理想模型提供已知最优参照、随机 API 调用次序下的不变量，以及贴近真实工作负载的性能实验。均匀随机生成一亿个编码也没有得到合法输入，因此需要有意识地设计样本分布。固定随机种子可支持故障复现。",
+    "caveat": "模糊测试的效果依赖生成器、参照模型和断言质量；开放式 AI 系统通常不存在唯一正确输出，不能直接照搬确定性系统的判定标准。",
+    "quickread": "留意五种实际测试以及作者怎样从初始错误假设改进生成器和判断标准。",
+    "application": "为 Agent 执行器建立可复跑样本：正常完成、空响应、工具超时和结果不完整却报成功；逐一写出预期状态与实际结果。"
+  },
+  {
+    "slug": "of-friendship-bacon",
+    "title": "论友谊",
+    "original": "Of Friendship",
+    "date": "2026-12-25T20:00:00+08:00",
+    "byline": "Francis Bacon（弗朗西斯·培根） · 《随笔集》 · 1625 年修订版 · 约 15–20 分钟",
+    "links": [
+      {
+        "label": "读原文（Wikisource）",
+        "url": "https://en.wikisource.org/wiki/The_Works_of_Francis_Bacon,_Volume_1/Essays/Of_Friendship"
+      },
+      {
+        "label": "Project Gutenberg 版本",
+        "url": "https://www.gutenberg.org/ebooks/575"
+      }
+    ],
+    "topics": [
+      "人生",
+      "人际关系",
+      "哲学"
+    ],
+    "summary": "培根将友谊的价值归纳为三方面：让情感有表达和分担的出口，使判断在交流中变得清晰，并在个人能力有限时得到行动上的帮助。他强调身处人群不等于拥有真正的友谊；朋友提供的独立意见可能比奉承或孤立思考更有益，尤其当表达过程本身能够帮助人梳理困惑。",
+    "caveat": "文中历史人物轶事和古代医学类比是修辞与时代背景，并非现代实证研究或医疗建议。朋友也可能有偏见，独处也有其价值。",
+    "quickread": "留意三种友谊的果实，以及对话如何帮助形成更清晰的判断。",
+    "application": "选择一个尚未解决的真实问题，与可信的朋友交谈，先清楚表达困惑，再听取对方独立意见，不要求其替自己作决定。",
+    "body": {
+      "language": "en",
+      "rights": "Francis Bacon（1561–1626）《Of Friendship》，1625 年修订版；作者逝世逾 100 年，原作公版。英文采用 Wikisource《The Works of Francis Bacon》第一卷公开转录（该页标注全球公版；网站转录按 CC BY-SA 4.0 提供）。本站中文译文按 CC BY-SA 4.0 署名、相同方式共享。文中古代医学方剂为历史比喻，并非医疗建议。",
+      "rights_url": "https://en.wikisource.org/wiki/The_Works_of_Francis_Bacon,_Volume_1/Essays/Of_Friendship",
+      "blocks": [
+        {
+          "original": "It had been hard for him that spake it to have put more truth and untruth together in few words than in that speech, \"Whosoever is delighted in solitude, is either a wild beast or a god:\" for it is most true, that a natural and secret hatred and aversation towards society, in any man, hath somewhat of the savage beast; but it is most untrue, that it should have any character at all of the divine nature, except it proceed, not out of a pleasure in solitude, but out of a love and desire to sequester a man's self for a higher conversation: such as is found to have been falsely and feignedly in some of the heathen; as Epimenides, the Candian; Numa, the Roman; Empedocles, the Sicilian; and Apollonius of Tyana; and truly and really in divers of the ancient hermits and holy fathers of the church. But little do men perceive what solitude is, and how far it extendeth; for a crowd is not company, and faces are but a gallery of pictures, and talk but a tinkling cymbal where there is no love. The Latin adage meeteth with it a little: \"magna civitas, magna solitudo;\" because in a great town friends are scattered, so that there is not that fellowship, for the most part, which is in less neighbourhoods: but we may go farther, and affirm most truly, that it is a mere and miserable solitude to want true friends, without which the world is but wilderness; and even in this sense also of solitude, whosoever in the frame of his nature and affections is unfit for friendship, he taketh it of the beast, and not from humanity.",
+          "zh": "那位说出“凡喜爱孤独的人，不是野兽便是神明”的人，恐怕再难用寥寥数语把如此多的真理与谬误放在一起了。一个人若天性中藏着对人群的憎恶与厌弃，确实有些野兽的性情；但若说这便有丝毫神性，却大错特错，除非他避开人群，不是贪恋独处的乐趣，而是出于爱慕与渴望，退隐自身，以求一种更高层次的交往。古代异教徒中，有些人是虚假地佯称如此，例如克里特的埃庇米尼得斯、罗马的努马、西西里的恩培多克勒和提亚纳的阿波罗尼乌斯；在古代诸隐修者和教会圣父中，却有人真正如此。可是，人们很少察觉孤独究竟是什么，又延伸到何等地步。倘若没有爱，人群并非陪伴，一张张面孔不过是一廊画像，交谈也不过是叮当作响的钹。拉丁谚语“大城乃大孤独”（magna civitas, magna solitudo）略有此意：在大城里，朋友散居各处，往往不如小聚落有那样的交谊。但我们还可以更进一步，断然说，没有真正的朋友就是彻底而凄苦的孤独；没有他们，世界不过是一片荒野。即使从这种意义上说孤独，一个人在性情与情感上若不适于友谊，这也是近于禽兽而非人性的地方。"
+        },
+        {
+          "original": "A principal fruit of friendship is the ease and discharge of the fulness and swellings of the heart, which passions of all kinds do cause and induce. We know diseases of stoppings and suffocations are the most dangerous in the body; and it is not much otherwise in the mind; you may take sarza to open the liver, steel to open the spleen, flower of sulphur for the lungs, castareum for the brain; but no receipt openeth the heart but a true friend, to whom you may impart griefs, joys, fears, hopes, suspicions, counsels, and whatsoever lieth upon the heart to oppress it, in a kind of civil shrift or confession.",
+          "zh": "友谊的一项主要果实，是舒缓并释放种种激情所引起的内心积郁和膨胀。我们知道，在身体的疾病中，阻塞和窒息最为危险；心灵的情形也大致如此。可以用菝葜疏肝，用铁剂通脾，用硫磺粉治肺，用海狸香治脑；但除了真正的朋友，没有什么方剂能敞开人的心。你可以向他倾诉悲伤、喜悦、恐惧、希望、疑虑、谋划，以及一切沉压心头的事情，仿佛作一场世俗的告解或忏悔。"
+        },
+        {
+          "original": "It is a strange thing to observe how high a rate great kings and monarchs do set upon this fruit of friendship whereof we speak: so great, as they purchase it many times at the hazard of their own safety and greatness: for princes, in regard of the distance of their fortune from that of their subjects and servants, cannot gather this fruit, except (to make themselves capable thereof) they raise some persons to be as it were companions, and almost equals to themselves, which many times sorteth to inconvenience. The modern languages give unto such persons the name of favourites, or privadoes, as if it were matter of grace, or conversation; but the Roman name attaineth the true use and cause thereof, naming them \"participes curarum;\" for it is that which tieth the knot: and we see plainly that this hath been done, not by weak and passionate princes only, but by the wisest and most politic that ever reigned, who have oftentimes joined to themselves some of their servants, whom both themselves have called friends, and allowed others likewise to call them in the same manner, using the word which is received between private men.",
+          "zh": "观察那些伟大的国王和君主如何珍视我们所说的这项友谊果实，实在令人惊奇：他们如此看重它，甚至常常不惜冒着损害自身安全和权势的危险去取得它。君主的地位与臣民、侍从相距甚远，若不把某些人抬高到几乎可与自己平起平坐、相伴相交的地位，便无法享有这项果实；而这么做往往又会带来麻烦。近世语言称这种人为宠臣或亲信（privadoes），仿佛这只是恩宠或亲近往来的问题；罗马人的称谓却点明了其中真正的用途和缘由，称之为“忧虑的分担者”（participes curarum），因为这正是将纽带系紧的东西。我们清楚地看到，这不仅是软弱而易动感情的君主的做法，也是有史以来最明智、最精于政治的君主的做法。他们常把自己的某些臣仆拉到身边，自己称他们为朋友，也允许旁人同样如此称呼，采用普通私人之间所使用的字眼。"
+        },
+        {
+          "original": "L. Sylla, when he commanded Rome, raised Pompey (after surnamed the Great) to that height, that Pompey vaunted himself for Sylla's overmatch; for when he had carried the consulship for a friend of his, against the pursuit of Sylla, and that Sylla did a little resent thereat, and began to speak great, Pompey turned upon him again, and in effect bade him be quiet; for that more men adored the sun rising than the sun setting. With Julius Cæsar, Decimus Brutus had obtained that interest, as he set him down in his testament for heir in remainder after his nephew; and this was the man that had power with him to draw him forth to his death: for when Cæsar would have discharged the senate, in regard of some ill presages, and specially a dream of Calpurnia, this man lifted him gently by the arm out of his chair, telling him he hoped he would not dismiss the senate till his wife had dreamed a better dream; and it seemeth his favour was so great, as Antonius, in a letter which is recited verbatim in one of Cicero's Philippics, calleth him \"venefica,\"—\"witch;\" as if he had enchanted Cæsar. Augustus raised Agrippa (though of mean birth) to that height, as, when he consulted with Mæcenas about the marriage of his daughter Julia, Mæcenas took the liberty to tell him, that he must either marry his daughter to Agrippa, or take away his life: there was no third way, he had made him so great. With Tiberius Cæsar, Sejanus had ascended to that height as they two were termed and reckoned as a pair of friends. Tiberius, in a letter to him, saith, \"hæc pro amicitiâ nostra non occultavi;\" and the whole senate dedicated an altar to Friendship, as to a goddess, in respect of the great dearness of friendship between them two. The like, or more, was between Septimius Severus and Plantianus; for he forced his eldest son to marry the daughter of Plantianus, and would often maintain Plantianus in doing affronts to his son: and did write also, in a letter to the senate, by these words: \"I love the man so well, as I wish he may over-live me.\" Now, if these princes had been as a Trajan, or a Marcus Aurelius, a man might have thought that this had proceeded of an abundant goodness of nature; but being men so wise, of such strength and severity of mind, and so extreme lovers of themselves, as all these were, it proveth most plainly, that they found their own felicity (though as great as ever happened to mortal men) but as an half piece, except they might have a friend to make it entire; and yet, which is more, they were princes that had wives, sons, nephews; and yet all these could not supply the comfort of friendship.",
+          "zh": "卢基乌斯·苏拉统治罗马时，把后来被称为“大帝”的庞培擢升到极高的地位，以至于庞培竟夸称自己胜过苏拉。庞培曾不顾苏拉的反对，替自己的一位朋友争得执政官之职。苏拉对此颇有怨气，开始说起威严的话；庞培却反过来责他，意思是请他安静些，因为崇拜初升太阳的人总比崇拜落日的人多。在尤利乌斯·凯撒身边，德西穆斯·布鲁图斯所获的信任之深，使凯撒在遗嘱里把他列为外甥之后的后备继承人；也正是此人有力量把凯撒引向死亡。凯撒因一些不祥预兆，尤其是卡尔普尼娅的梦，原想遣散元老院；布鲁图斯便轻轻扶着他的手臂，把他从椅子上拉起来，说希望他不要等到妻子做了一个更好的梦才遣散元老院。他所受的宠信似乎如此深，以至于安东尼在一封信中（西塞罗的一篇《反腓力辞》中逐字引用了它）称他为“venefica”，即“女巫”，仿佛他对凯撒施了魔法。奥古斯都把出身卑微的阿格里帕抬到如此崇高的地位，以至于当他与梅塞纳斯商议女儿尤利娅的婚事时，梅塞纳斯竟敢说：他非把女儿嫁给阿格里帕，便得取阿格里帕的性命，别无第三条路，因为他已将阿格里帕抬得太高。在提比略·凯撒那里，塞扬努斯的地位也高到了两人被称为并视为一对朋友的程度。提比略写信给他说：“出于我们的友谊，我并未隐瞒这些事”（hæc pro amicitiâ nostra non occultavi）；整个元老院甚至为友谊立坛，把它奉为女神，以纪念两人之间友谊的深厚。同样的情形，乃至更进一步，也发生在塞普蒂米乌斯·塞维鲁和普兰提阿努斯之间。塞维鲁强迫长子娶普兰提阿努斯的女儿，普兰提阿努斯冒犯自己的儿子时，他还常常维护普兰提阿努斯；他也曾在致元老院的信中写下这样的话：“我如此爱此人，以至希望他能比我活得更久。”倘若这些君主是图拉真或者马可·奥勒留那样的人，人们或许会以为这是天性仁厚所致；然而这几位都是如此明智，心志如此坚强严厉，又如此极端自爱的人，这便再清楚不过地证明：他们自己的幸福（纵然已达到凡人所能享有的极大程度）仍然只算半份，除非有一位朋友使其完整。还有一点更值得注意：这些君主都有妻子、儿子、外甥，而这些人仍不能替代友谊所给予的慰藉。"
+        },
+        {
+          "original": "It is not to be forgotten what Comineus observeth of his first master, Duke Charles the Hardy, namely, that he would communicate his secrets with none; and least of all, those secrets which troubled him most. Whereupon he goeth on, and saith that towards his latter time that closeness did impair and a little perish his understanding. Surely Comineus might have made the same judgment also, if it had pleased him, of his second master, Lewis the Eleventh, whose closeness was indeed his tormentor. The parable of Pythagoras is dark but true, \"Cor ne edito,\"—\"eat not the heart.\" Certainly, if a man would give it a hard phrase, those that want friends to open themselves unto are cannibals of their own hearts: but one thing is most admirable, (wherewith I will conclude this first fruit of friendship,) which is, that this communicating of a man's self to his friend works two contrary effects, for it redoubleth joys, and cutteth griefs in halfs; for there is no man that imparteth his joys to his friend, but he joyeth the more: and no man that imparteth his griefs to his friend, but he grieveth the less. So that it is, in truth, of operation upon a man's mind of like virtue as the alchymists use to attribute to their stone for man's body, that it worketh all contrary effects, but still to the good and benefit of nature: but yet, without praying in aid of alchymists, there is a manifest image of this in the ordinary course of nature; for, in bodies, union strengtheneth and cherisheth any natural action; and, on the other side, weakeneth and dulleth any violent impression; and even so it is of minds.",
+          "zh": "科米纳对自己第一位主君大胆查理公爵的观察也不应被遗忘：他不肯把秘密告诉任何人，最不愿透露的恰是最令自己烦恼的秘密。科米纳接着说，到公爵晚年，这种闭塞损害并渐渐败坏了他的理解力。如果科米纳愿意的话，他也尽可以对自己的第二位主君路易十一作出同样的判断，因为闭塞正是折磨路易的人。毕达哥拉斯的寓言晦涩却真实：“不可啮食自己的心”（Cor ne edito）。倘若用一句严厉的话形容，没有朋友可以敞开心扉的人，简直就是吞食自己的心的人。然而最令人赞叹的一件事（我也用它来结束关于友谊第一项果实的讨论），是把自己向朋友倾吐会产生两种相反的作用：它使喜悦加倍，使悲痛减半。没有人把喜悦与朋友分享之后不更加喜悦；也没有人把悲伤与朋友分享之后不减轻悲伤。其实，它作用于人的心，正有点像炼金术士赋予其哲人石的、作用于身体的魔力：能造成种种相反的效果，却无一不是为了自然的益处。不必求助于炼金术士，在自然的通常运行中也能看到这种现象的明显映象：在物体中，结合会加强并滋养自然的作用，却会削弱并缓和猛烈的冲击；心灵亦是如此。"
+        },
+        {
+          "original": "The second fruit of friendship is healthful and sovereign for the understanding, as the first is for the affections; for friendship maketh indeed a fair day in the affections from storm and tempests, but it maketh daylight in the understanding, out of darkness and confusion of thoughts: neither is this to be understood only of faithful counsel, which a man receiveth from his friend; but before you come to that, certain it is, that whosoever hath his mind fraught with many thoughts, his wits and understanding do clarify and break up, in the communicating and discoursing with another; he tosseth his thoughts more easily; he marshalleth them more orderly; he seeth how they look when they are turned into words: finally, he waxeth wiser than himself; and that more by an hour's discourse than by a day's meditation. It was well said by Themistocles to the King of Persia, \"That speech was like cloth of Arras, opened and put abroad; whereby the imagery doth appear in figure; whereas in thoughts they lie but as in packs.\" Neither is this second fruit of friendship, in opening the understanding, restrained only to such friends as are able to give a man counsel, (they indeed are best,) but even without that a man learneth of himself, and bringeth his own thoughts to light, and whetteth his wits as against a stone, which itself cuts not. In a word, a man were better relate himself to a statue or picture, than to suffer his thoughts to pass in smother.",
+          "zh": "友谊的第二项果实对于理解力是有益且无可替代的，正如第一项对于情感一样。友谊不仅能使情感从风暴与疾雨中迎来晴日，也能将理解力从黑暗与纷乱的思绪中带到日光下。这不仅指一个人从朋友那里得到的忠实劝告；在收到劝告之前，一个满怀思绪的人，在同别人交流和谈论的过程中，心智与理解力便会变得澄明开阔：他更容易翻检自己的想法，更有条理地将它们排列，能够看清它们化为言语之后呈现的模样；总之，他会比从前的自己更加明智，一小时的交谈可能胜过一整日的默想。地米斯托克利对波斯国王说得很好：“言语犹如展开铺陈的阿拉斯挂毯，使其中的图案显出形貌；而在思绪中，它们却像卷在一起的包裹。”友谊的第二项果实，即使理解力得到开启，也并不仅限于能提供劝告的朋友（他们固然是最好的）；即使没有劝告，人亦能从自己身上学到东西，使自己的思想得以显明，磨砺心智，就像磨刀石磨砺刀刃，虽然石头自己不能切割。简言之，一个人宁愿对一尊雕像或一幅画像讲述自己，也胜过任凭自己的思想在心中窒息。"
+        },
+        {
+          "original": "Add now, to make this second fruit of friendship complete, that other point which lieth more open, and falleth within vulgar observation: which is faithful counsel from a friend. Heraclitus saith well in one of his enigmas, \"Dry light is ever the best,\" and certain it is, that the light that a man receiveth by counsel from another, is drier and purer than that which cometh from his own understanding and judgment: which is ever infused and drenched in his affections and customs. So as there is as much difference between the counsel that a friend giveth, and that a man giveth himself, as there is between the counsel of a friend and of a flatterer; for there is no such flatterer as is a man's self, and there is no such remedy against flattery of a man's self as the liberty of a friend. Counsel is of two sorts; the one concerning manners, the other concerning business: for the first, the best preservative to keep the mind in health is the faithful admonition of a friend. The calling of a man's self to a strict account is a medicine sometimes too piercing and corrosive; reading good books of morality is a little flat and dead; observing our faults in others is sometimes improper for our case; but the best receipt (best I say to work and best to take) is the admonition of a friend. It is a strange thing to behold what gross errors and extreme absurdities many (especially of the greater sort) do commit for want of a friend to tell them of them, to the great damage both of their fame and fortune: for, as St. James saith, they are as men \"that looks sometimes into a glass, and presently forget their own shape and favour:\" as for business, a man may think, if he will, that two eyes see no more than one; or, that a gamester seeth always more than a looker-on; or, that a man in anger is as wise as he that hath said over the four and twenty letters; or, that a musket may be shot off as well upon the arm as upon a rest; and such other fond and high imaginations, to think himself all in all: but when all is done, the help of good counsel is that which setteth business straight: and if any man think that he will take counsel, but it shall be by pieces; asking counsel in one business of one man, and in another business of another man; it is well, (that is to say, better, perhaps, than if he asked none at all,) but he runneth two dangers; one, that he shall not be faithfully counselled; for it is a rare thing, except it be from a perfect and entire friend, to have counsel given, but such as shall be bowed and crooked to some ends which he hath that giveth it: the other, that he shall have counsel given, hurtful and unsafe, (though with good meaning,) and mixed partly of mischief, and partly of remedy; even as if you would call a physician, that is thought good for the cure of the disease you complain of, but is unacquainted with your body; and, therefore, may put you in a way for a present cure, but overthroweth your health in some other kind, and so cure the disease, and kill the patient: but a friend, that is wholly acquainted with a man's estate will beware, by furthering any present business, how he dasheth upon other inconvenience; and, therefore, rest not upon scattered counsels; they will rather distract and mislead, than settle and direct.",
+          "zh": "现在，为了使友谊的第二项果实完整，再加上另一个更加显明、普通人也容易观察到的方面，即朋友忠实的劝告。赫拉克利特有一句谜一般的话说得好：“干燥的光总是最好的。”一个人从别人劝告中获得的光，确实比从自己的理解与判断中获得的光更加干燥纯净；因为后者总是浸透着自己的情感与习惯。因此，朋友给人的劝告与人给自己的劝告之间的差别，就像朋友的劝告和谄媚者的劝告之间的差别；世上没有比自己更会奉承自己的人，也没有比朋友的坦率更能抵御自我奉承的良方。劝告有两类，一类关于品行，一类关于事务。就第一类说，维持心灵健康的最佳防护是朋友忠实的规劝。严格地责问自己，有时是过于刺痛、腐蚀性太强的药；读好的道德书，未免有些平淡而无生气；从别人身上观察自己的过失，有时不合乎自己的情形。但是最佳的方剂（我说的是最有效也最容易接受的）便是朋友的规劝。令人惊奇的是，许多人（尤其是显贵）只因为没有朋友指出他们的过失，便犯下何等粗大的错误，做出何等荒唐的事情，令自己的名誉与财产大受损害。正如圣雅各所说，他们就如有时照了镜子，立刻便忘了自己形貌的人。至于事务，一个人若愿意，大可以以为两只眼并不比一只眼看得多，或者牌局中的人总比旁观者看得清，或者正在发怒的人和念过一遍二十四个字母的人一样明智，或者火枪搁在臂上发射和搁在支架上一样妥当，如此种种愚昧而自大的幻想，都是以为自己无所不能。但说到底，良好的劝告才能把事务办妥。如果有人认为要听劝告，却只想零零碎碎地听，一件事向这个人请教，另一件事向那个人请教，这也还算不错（或许比全然不请教好），但他会冒两种危险。其一，他未必能得到忠实的劝告；除了从一个真正完整的朋友那里获得的劝告，旁人的建议很少不为了建议者自己的某些目的而被歪曲。其二，他所得的劝告可能有害而不安全（尽管本意是好的），其中混杂着祸害与补救。一如请来一位据说善治你所患疾病、却不了解你身体情形的医生，他或许能给你一个眼前的疗法，却在别处损害了你的健康，于是治好了病，却害死了病人。但是，熟知一个人整个处境的朋友，在推动眼前任何事务时，会留意如何不使他撞上其他麻烦。所以不要依赖零散的劝告；它们往往会使你分心、走错方向，而不能使你安定、指明方向。"
+        },
+        {
+          "original": "After these two noble fruits of friendship, (peace in the affections, and support of the judgment,) followeth the last fruit, which is, like the pomegranate, full of many kernels; I mean, aid and bearing a part in all actions and occasions. Here the best way to represent to life the manifold use of friendship, is to cast and see how many things there are which a man cannot do himself: and then it will appear that it was a sparing speech of the ancients, to say, \"that a friend is another himself; for that a friend is far more than himself.\" Men have their time, and die many times in desire of some things which they principally take to heart: the bestowing of a child, the finishing of a work, or the like. If a man have a true friend, he may rest almost secure that the care of those things will continue after him; so that a man hath, as it were, two lives in his desires. A man hath a body, and that body is confined to a place; but where friendship is, all offices of life are, as it were, granted to him and his deputy; for he may exercise them by his friend. How many things are there which a man cannot, with any face, or comeliness, say or do himself? A man can scarce allege his own merits with modesty, much less extol them: a man cannot sometimes brook to supplicate, or beg, and a number of the like: but all these things are graceful in a friend's mouth, which are blushing in a man's own. So again, a man's person hath many proper relations which he cannot put off. A man cannot speak to his son but as a father; to his wife but as a husband; to his enemy but upon terms: whereas a friend may speak as the case requires, and not as it sorteth with the person: but to enumerate these things were endless; I have given the rule, where a man cannot fitly play his own part, if he have not a friend, he may quit the stage.",
+          "zh": "在友谊这两项高贵的果实（情感的安宁和判断的支持）之后，便是最后一项果实，它好比石榴，饱含许多果粒；我指的是在一切行动与际遇中的帮助和分担。最生动地说明友谊多方面用处的办法，是细想有多少事情一个人无法独自做到。于是便可看出，古人说“朋友是另一个自己”，其实还说得太少，因为朋友远胜于另一个自己。人有寿数，常常带着对某些最挂心之事的愿望而离世，例如为孩子安排归宿、完成一部作品，诸如此类。若有一个真正的朋友，他便几乎可以安心，自己身后仍有人照料这些事情；因此，就其愿望而言，他仿佛拥有两次生命。一个人有一个身体，而身体受限于一处地方；但有友谊之处，人生的种种事务仿佛同时交给他本人和他的代理人，因为他可以借朋友去履行。有多少事情，一个人不能体面而得体地亲口说出或亲身去做！一个人几乎不能谦逊地陈述自己的功绩，更不必说赞扬它们；有时他不能忍受恳求或乞求，还有许多类似情形。但这些话由朋友说出口就显得得体，由自己说却令人赧然。此外，一个人具有许多自身特定的关系，无法随意摆脱。他不能不是以父亲的身份对儿子说话，不是以丈夫的身份对妻子说话，不能不带着某些限制对敌人说话；而朋友却能按照事情的实际需要而非当事人的身份说话。若把这些事情一一列举，便无穷无尽。我已经给出了原则：当一个人不能恰当地扮演自己的角色时，倘若他没有朋友，便可以退出舞台了。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-value-of-philosophy-russell",
+    "title": "哲学的价值",
+    "original": "The Value of Philosophy",
+    "date": "2026-12-25T22:00:00+08:00",
+    "byline": "Bertrand Russell（伯特兰·罗素） · 《哲学问题》第十五章 · 1912 年 · 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读原文（普渡大学公开 PDF）",
+        "url": "https://web.ics.purdue.edu/~drkelly/RussellValuePhilosophy1912.pdf"
+      },
+      {
+        "label": "Project Gutenberg 原文第十五章",
+        "url": "https://www.gutenberg.org/files/5827/5827-h/5827-h.htm#link2HCH0015"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "人生",
+      "独立思考"
+    ],
+    "summary": "罗素认为，哲学的价值不应局限于直接产生技术发明或物质回报。当某些问题能够得到较确定的解答，可能发展为独立学科，例如天文学和心理学。仍然开放的问题则促使我们发现被习惯掩盖的可能性。他强调不以个人利益为起点的哲学观察，允许世界不同于自己的愿望，这能够扩展思想和对他人的关切。",
+    "caveat": "开放式思考是否必然促进公正与自由，是作者的价值论证而非已经验证的因果规律。对于需要行动的问题，仍需在有限证据下作出决定。",
+    "quickread": "重点阅读关于哲学的不确定性、无偏见的沉思与精神生活价值的段落。",
+    "application": "找一个与眼前工作没有直接利益关系但真正好奇的问题，例如美感从何而来；先写出疑问和两种可能解释，不急于寻找现成答案。"
+  }
+]
+
