@@ -1,0 +1,607 @@
+[
+  {
+    "slug": "compassion-fade",
+    "title": "同情衰减：为什么需要帮助的人越多，我们反而可能越少行动？",
+    "original": "Compassion Fade: Affect and Charity Are Greatest for a Single Child in Need",
+    "date": "2026-12-26T10:00:00+08:00",
+    "byline": "Daniel Västfjäll、Paul Slovic、Marcus Mayorga、Ellen Peters · PLOS ONE · 2014 年 6 月 18 日 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（开放获取）",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "认知",
+      "决策"
+    ],
+    "summary": "研究者通过四组实验考察同情与捐赠如何随需要帮助的人数变化。在第一组研究的两个实验中，单个儿童比两个儿童激发更高的捐赠意愿或真实捐赠：假设捐赠平均 37.7 对 26.3 瑞典克朗，实际捐赠平均 24.5 对 21.5 瑞典克朗。后续实验观察到正向情感反应与捐赠的联系；将多个儿童呈现为一个家庭能够缓解效应。",
+    "caveat": "样本多为学生、实验捐款金额有限，情感中介分析不能证明唯一因果机制；不能推广为所有慈善和社会决策的规律。",
+    "quickread": "关注研究 1a、1b 的假设与实际捐赠对照，以及研究 3 的家庭呈现条件。",
+    "application": "评估一个用户痛点时，既记录具体用户的经历，也估算受影响范围、发生频率和严重程度，避免仅凭故事的感染力安排优先级。",
+    "body": {
+      "language": "en",
+      "rights": "© 2014 Daniel Västfjäll、Paul Slovic、Marcus Mayorga、Ellen Peters，PLOS ONE 9(6): e100115，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本站中文为 AI 辅助译文，保留作者、出处和 DOI；图表及完整参考文献以原文公开链接提供。",
+      "rights_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115",
+      "blocks": [
+        {
+          "original": "## Abstract",
+          "zh": "## 摘要"
+        },
+        {
+          "original": "Charitable giving in 2013 exceeded $300 billion, but why do we respond to some life-saving causes while ignoring others? In our first two studies, we demonstrated that valuation of lives is associated with affective feelings (self-reported and psychophysiological) and that a decline in compassion may begin with the second endangered life. In Study 3, this fading of compassion was reversed by describing multiple lives in a more unitary fashion. Study 4 extended our findings to loss-frame scenarios. Our capacity to feel sympathy for people in need appears limited, and this form of compassion fatigue can lead to apathy and inaction, consistent with what is seen repeatedly in response to many large-scale human and environmental catastrophes.",
+          "zh": "2013 年的慈善捐款超过 3000 亿美元，但为什么有些拯救生命的事业能够引起我们的回应，另一些却被忽视？在前两项研究中，我们表明，对生命的估值与情感体验（自我报告和心理生理测量）相关，并发现同情心的下降可能从第二个面临危险的生命开始。在研究 3 中，将多个人的生命描述为一个更统一的整体，逆转了这种同情衰减。研究 4 将我们的发现扩展到了损失框架的情境。我们对需要帮助的人产生同情的能力似乎有限，这种同情疲劳可能导致冷漠和不作为，与人们面对许多大规模人道主义和环境灾难时反复表现出的情况一致。"
+        },
+        {
+          "original": "## Introduction",
+          "zh": "## 引言"
+        },
+        {
+          "original": "In a rational world, as threats to life increase in scale, potential efforts to prevent harm should increase proportionally [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1). Decisions at organizational and political levels regarding the allocation of resources for humanitarian aid are characterized by how the need of others is perceived [\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2). Public policy decisions reflect public opinion on specific issues, and individual responses towards humanitarian crises are likely informing and guiding these decisions [\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3), [\\[4\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert1). The main tenet of the present research is that compassion and therefore societal concern often decrease rather than increase in the face of greater threats. The primary aim of the present article is to understand the psychological underpinnings of this perverse phenomenon. More specifically, we propose and test the hypothesis that the needs of others induce affective feelings, and that donors often experience the strongest feelings for a single identified person in need. As the number of needy persons increases, affective feelings and action may begin to diminish. Such “compassion fade” has implications for traditional theoretical models of valuation and, more broadly, for the welfare of society.",
+          "zh": "在一个理性的世界里，生命所受威胁的规模越大，防止伤害的潜在努力就应该按比例增加[\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1)。组织和政治层面对人道主义援助资源的分配决策，取决于人们如何感知他人的需要[\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2)。公共政策决策反映特定问题上的公众意见，而个人对人道主义危机的反应很可能为这些决策提供信息并指引方向[\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3)、[\\[4\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert1)。本研究的主要观点是：面对更大的威胁，同情心以及由此带来的社会关切往往不是增加，而是减少。本文的首要目标是理解这种反常现象背后的心理机制。更具体地说，我们提出并检验了这样一个假设：他人的需要会引发情感体验，而捐助者通常对单个身份明确的求助者产生最强烈的感受。随着需要帮助的人数增加，情感体验和行动可能开始减弱。这种“同情衰减”对传统估值理论模型乃至更广泛的社会福祉都具有启示意义。"
+        },
+        {
+          "original": "### Traditional Models for Valuing Human Lives",
+          "zh": "### 对人类生命估值的传统模型"
+        },
+        {
+          "original": "How do we value the potential or actual loss of lives? Egalitarian, normative models of life saving declare that every human life should be valued equally, yet psychological descriptive theories suggest that this is not the case [\\[4\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert1). For instance, prospect theory [\\[5\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman1), arguably the most important descriptive theoretical framework in the field of decision making, proposes that the carriers of value are positive or negative changes from a reference point. The valuation function is nonlinear, reflecting diminishing sensitivity to magnitude characteristic of many psychophysical relationships. In the positive domain, for example, a gain of two tends to be valued as less than twice that of a gain of one ([Figure 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g001)). Referring to [Figure 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g001), Kahneman [\\[6\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman2) observed that “If prospect theory had a flag, this image would be drawn on it” (p. 282). Applications of the theory have focused on gains and losses of money and human lives.",
+          "zh": "我们如何衡量潜在或实际的生命损失？平等主义的拯救生命规范模型主张，每个人的生命都应具有同等价值；然而，心理学的描述性理论表明事实并非如此[\\[4\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert1)。例如，前景理论[\\[5\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman1)（可以说是决策领域最重要的描述性理论框架）提出，价值的载体是相对于参考点的正向或负向变化。价值函数是非线性的，反映了许多心理物理关系所具有的特征：对数量的敏感性逐渐降低。例如，在收益领域，获得两个单位的价值往往不到获得一个单位价值的两倍（图 1）。卡尼曼[\\[6\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman2)谈及图 1 时指出：“如果前景理论有一面旗帜，这幅图就会画在旗帜上”（第 282 页）。这一理论主要应用于金钱和人类生命的收益与损失。"
+        },
+        {
+          "original": "Figure 1. Prospect theory’s value function for gains and losses.\n\n[https://doi.org/10.1371/journal.pone.0100115.g001](https://doi.org/10.1371/journal.pone.0100115.g001)",
+          "zh": "图 1. 前景理论关于收益与损失的价值函数。\n\n[原图](https://doi.org/10.1371/journal.pone.0100115.g001)"
+        },
+        {
+          "original": "Consistent with the psychophysical function in prospect theory, Fetherstonhaugh, Slovic, Johnson, and Friedrich [\\[7\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Fetherstonhaugh1) found that the value of a life diminished against the backdrop of a larger tragedy. For example, imagine that one person is at risk of dying and that you could save her life by a donation to a trusted humanitarian aid organization. Now imagine that 87 other persons are at risk of dying, and that you could help save this same person (now the 88th) by a similar donation to her. Would you give the same amount in both scenarios? Even though in both cases the recipient is the same person, donations likely will be greater in the first scenario than in the second [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1), [\\[8\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert2).",
+          "zh": "与前景理论中的心理物理价值函数一致，Fetherstonhaugh、Slovic、Johnson 和 Friedrich [\\[7\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Fetherstonhaugh1)发现，在更大的悲剧背景下，一个生命的价值会降低。例如，设想一个人面临死亡风险，而你可以通过向可信的人道主义援助组织捐款来拯救她。现在设想另有 87 人面临死亡风险，而你仍可以通过同样的捐款拯救这个人（现在是第 88 个人）。两种情况下你会捐出相同金额吗？尽管两种情况下的受助者都是同一个人，第一种情况下的捐款很可能高于第二种[\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1)、[\\[8\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert2)。"
+        },
+        {
+          "original": "We propose the need to modify the value function in contexts pertaining to the value of saving human lives as the number of lives at stake increases. Although we do find evidence supporting the monotonically increasing function with diminishing sensitivity depicted in [Figure 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g001), it may be that, in some contexts, a decrease in valuation better describes how we react to greater needs.",
+          "zh": "我们提出，在拯救生命的价值随着面临风险的人数增加而变化的情境中，有必要修改价值函数。虽然我们确实找到了支持图 1 所示敏感性递减但单调递增的函数的证据，但在某些情境中，估值下降可能更能描述人们对更大需求的反应。"
+        },
+        {
+          "original": "### Compassion Fade: A New Descriptive Model for Valuing Lives",
+          "zh": "### 同情衰减：一种衡量生命价值的新描述性模型"
+        },
+        {
+          "original": "Affective feelings such as empathy, sympathy, sadness, and compassion are often seen as essential for motivating helping [\\[9\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson1), [\\[10\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Penner1). Emerging evidence from neuroscience research also supports the notion that affective feelings are integral to charitable giving [\\[11\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Harbaugh1)–[\\[13\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Genevsky1). Slovic [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1) suggests a model in which mental images and attention are the precursors for affective feelings toward others in distress. Consistent with this model, Dickert and Slovic [\\[14\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert3) demonstrated that sympathy towards a child in need was greater when attention was focused directly on the child than when judgments were made from memory. Distractor children in the visual field also reduced sympathy toward the target child.",
+          "zh": "共情、同情、悲伤和怜悯等情感体验常被认为是激发助人行为的必要条件[\\[9\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson1)、[\\[10\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Penner1)。神经科学研究的新证据也支持情感体验是慈善捐助不可分割的一部分这一观点[\\[11\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Harbaugh1)–[\\[13\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Genevsky1)。Slovic [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1)提出了一个模型，其中，心理意象和注意力是对处于困境中的他人产生情感体验的先行因素。与该模型一致，Dickert 和 Slovic [\\[14\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert3)证明，当注意力直接聚焦在需要帮助的儿童身上时，人们对该儿童的同情心比依靠记忆作出判断时更强。视野中出现作为干扰的其他儿童也会减少人们对目标儿童的同情心。"
+        },
+        {
+          "original": "We propose that decisions about saving lives depend heavily on affect. Affect, as defined here, is a feeling (not necessarily conscious) that something is good or bad. Affective responses occur rapidly and automatically. We, and others, have earlier suggested that affect has several functions [\\[15\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Peters1). One of them is to motivate behavior [\\[16\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-LeDoux1), [\\[17\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Zajonc1), including decision making [\\[18\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Damasio1), [\\[19\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Loewenstein1). Another is to add meaning to information [\\[20\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Cabanac1). Without affect, information lacks meaning and will not be used in judgment and decision making [\\[21\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Loewenstein2), [\\[22\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic4). Affect plays a central role in dual-process theories of thinking, which distinguish between experiential modes of thought and deliberative modes (sometimes labeled System 1/fast thinking and System 2//slow thinking, respectively; [6; for a discussion about different dual processes models in decision making see 23–25]). One of the characteristics of experiential thinking is its affective basis. Although deliberation is certainly important in many decision-making circumstances, reliance on affect and emotion as sources of information tends to be a quicker, easier, and more efficient way to navigate in a complex, uncertain and sometimes dangerous world [\\[6\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman2).",
+          "zh": "我们认为，关于拯救生命的决策在很大程度上取决于情感。这里对情感的定义是对某个事物好坏的感受，不一定是有意识的。情感反应快速而自动地发生。过去，我们和其他研究者提出情感具有多种功能[\\[15\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Peters1)。其中之一是激发行为[\\[16\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-LeDoux1)、[\\[17\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Zajonc1)，包括决策[\\[18\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Damasio1)、[\\[19\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Loewenstein1)；另一种是赋予信息意义[\\[20\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Cabanac1)。没有情感，信息就缺乏意义，不会被用于判断和决策[\\[21\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Loewenstein2)、[\\[22\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic4)。在思维的双加工理论中，情感发挥着核心作用。该理论区分经验性思维方式和审慎性思维方式（有时分别称为系统 1／快思考和系统 2／慢思考；[\\[6\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman2)；有关决策中不同双加工模型的讨论，见文献 23–25）。经验性思维的特征之一是以情感为基础。尽管审慎思考在许多决策情境中确实重要，但在复杂、不确定且有时危险的世界中，依靠情感和情绪作为信息来源，通常是更快捷、更容易、更高效的应对方式[\\[6\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman2)。"
+        },
+        {
+          "original": "In his Nobel Prize Address, Kahneman notes that the operating characteristics of System 1 are similar to those of human perceptual processes [\\[26\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman3). He points out that one of the functions of System 2 is to monitor the quality of the intuitive impressions formed by System 1. Kahneman and Frederick [\\[27\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman4) suggest that this monitoring is typically rather lax and allows many intuitive judgments to be expressed in behavior, including some that are erroneous.",
+          "zh": "卡尼曼在诺贝尔奖演讲中指出，系统 1 的运行特征与人类的知觉过程相似[\\[26\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman3)。他指出，系统 2 的一个功能是监控系统 1 形成的直觉印象的质量。卡尼曼与 Frederick [\\[27\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman4)认为，这种监控通常相当宽松，使得许多直觉判断能够表现为行为，其中包括一些错误判断。"
+        },
+        {
+          "original": "Importantly, System 1 appears to be limited in its capacity to deal with quantities. System 1 tends to be an on-off system driven, to a large extent, by images [\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2). It is relatively insensitive to scope [\\[28\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Rottenstreich1), [\\[29\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee1). For instance, Hsee and Rottenstreich [\\[29\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee1) found that donations to help one versus four pandas were not significantly different when photos of the animals were shown to participants. Given that we assign affect a primary role in motivating actions, this dissociation between affect and abstract numbers is a problem for how we value the saving of human lives.",
+          "zh": "重要的是，系统 1 处理数量的能力似乎有限。系统 1 往往是由意象在很大程度上驱动的开关式系统[\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2)。它对规模相对不敏感[\\[28\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Rottenstreich1)、[\\[29\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee1)。例如，Hsee 和 Rottenstreich [\\[29\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee1)发现，当研究者向参与者展示动物照片时，帮助一只与四只大熊猫的捐款额没有显著差异。鉴于我们赋予情感在激发行动中的首要地位，这种情感与抽象数字之间的分离对我们如何衡量拯救人类生命的价值构成了挑战。"
+        },
+        {
+          "original": "Initial evidence for this comes from research showing that compassion shown towards victims decreases as the number of individuals in need of aid increases [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1), identifiability of the victims decreases [\\[31\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Small1), and the proportion of victims helped declines [\\[7\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Fetherstonhaugh1). Such fading of compassion has the potential to significantly hamper individual-level and collective (e.g., political) responses to pressing large-scale crises, such as genocide or mass starvation [\\[5\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman1) or severe environmental degradation [\\[32\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Markowitz1).",
+          "zh": "初步证据来自以下研究：随着需要援助的人数增加[\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)、受害者的身份可识别性降低[\\[31\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Small1)以及受到帮助的受害者比例下降[\\[7\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Fetherstonhaugh1)，人们对受害者表现出的同情也随之减少。这种同情衰减可能严重妨碍个人层面和集体层面（例如政治层面）对紧迫的大规模危机作出回应，例如种族灭绝、大规模饥荒[\\[5\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman1)或严重的环境退化[\\[32\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Markowitz1)。"
+        },
+        {
+          "original": "### Singularity Effects in Charitable Giving",
+          "zh": "### 慈善捐赠中的单一性效应"
+        },
+        {
+          "original": "In this article, we examine how affective feelings driven by attention may underlie findings that, when it comes to eliciting compassion, a single individual with a face and a name typically evokes a stronger response than a group. Numerous studies have demonstrated the identifiable victim effect, which is also quite evident outside the laboratory. People are much more willing to aid one identified individual than to help numerous unidentified or statistical victims [\\[33\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Schelling1)–[\\[35\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Jenni1). Why is this the case? Research by Hamilton and Sherman [\\[36\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hamilton1) and Thompson, Hamilton, and Rust [\\[37\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Thompson1) demonstrates that a single individual, unlike a group, is viewed as a psychologically coherent unit. This leads to more extensive processing of information and stronger impressions about individuals than about groups. Consistent with this, Kogut and Ritov [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1) found that people tend to report feeling more distress and compassion when considering a single identified victim than when considering a group of victims, even if identified (e.g., a singularity effect).",
+          "zh": "在本文中，我们考察由注意力驱动的情感体验如何解释以下发现：在引发同情心方面，有面孔和姓名的单个个体通常比一个群体引起更强烈的反应。许多研究都证明了身份可识别受害者效应，这种效应在实验室之外也十分明显。相比帮助众多身份不明或仅以统计数字呈现的受害者，人们更愿意援助单个身份明确的个体[\\[33\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Schelling1)–[\\[35\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Jenni1)。为什么会这样？Hamilton 和 Sherman [\\[36\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hamilton1)以及 Thompson、Hamilton 和 Rust [\\[37\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Thompson1)的研究表明，与群体不同，单个人被视为心理上连贯的单位。与群体相比，这会导致对个人进行更广泛的信息加工并形成更强烈的印象。与此一致，Kogut 和 Ritov [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)发现，相较于考虑一群受害者（即使他们的身份也明确），人们在考虑单个身份明确的受害者时，往往报告更强烈的痛苦和同情感（即单一性效应）。"
+        },
+        {
+          "original": "Specifically, Kogut and Ritov asked participants to contribute to a costly life-saving treatment needed by a sick child or a group of eight sick children. The target amount needed to save the child (children) was the same in both conditions. All contributions were actually donated to children in need of cancer treatment. In addition, participants rated their feelings of distress (feeling worried, upset, and sad) towards the sick child (children). The sum of contributions to the single individuals far exceeded contributions to the group even though the group was comprised of some of these same individuals. Ratings of distress were also higher in the individual condition. The authors concluded that the greater donations to the single victim most likely stemmed from the stronger affective feelings evoked by such victims.",
+          "zh": "具体来说，Kogut 和 Ritov 要求参与者为一个患病儿童或八个患病儿童所需要的昂贵救命治疗捐款。在两种条件下，拯救这个或这些儿童所需的目标金额相同。所有捐款确实被捐给了需要癌症治疗的儿童。此外，参与者还评价他们对患病儿童的痛苦感受（担忧、难过和悲伤）。对单个个体的捐助总额远高于对群体的捐助，虽然该群体由同一批个体中的一些人组成。在单个个体条件下，痛苦评分也更高。作者得出结论，对单个受害者捐款更多，很可能源于他们所引发的更强烈的情感体验。"
+        },
+        {
+          "original": "### Overview of the Present Studies",
+          "zh": "### 本研究概览"
+        },
+        {
+          "original": "We use the term “compassion fade” to denote decreases in 1) behavior, and 2) affect when the number of needy individuals increase. “Compassion” is thus used to both capture the subjective and behavioral components of this phenomena. The term compassion is often used synonymously with terms such as empathy, sympathy and empathic concern in the literature [\\[9\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson1), [\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2). However, compassion and sympathy are typically other-oriented, whereas empathy is denoting sharing of affective experiences [\\[39\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer1). Consistent with some previous research, we treat compassion as a primarily positive valenced feeling state [\\[40\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Condon1) that is outer-focused and motivates prosocial action [\\[41\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer2) through activation of approach behaviors [\\[42\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Goetz1). However, increases in the number of needy individuals, as well as personalized perceptions of single individuals, also increase personal distress and other negative self-focused emotions [\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2), [\\[39\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer1), [\\[43\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Majdandi1) which could activate withdrawal behaviors as well as approach behaviors [\\[44\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Ugazio1). In this study, we characterize compassion fade as loss of positive affect and diminished approach behaviors, consistent with recent theorizing [\\[41\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer2) and empirical results from both self-reports and brain imaging [\\[13\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Genevsky1). We expect positive affect to be strongest for a single identified individual. Further, positive affective is expected to decrease as the number of needy individuals increase. This relative decrease in positive affect is expected to (de-)motivate behavior (or weaken approach behaviors). Thus, “compassion fade,” as used here, denotes decreases in positive affect that lead to decreases in donations, as the number of individuals in need increase.",
+          "zh": "我们使用“同情衰减”一词来指需要帮助的人数增加时，1）行为以及 2）情感的减少。因此，我们用“同情”同时涵盖这一现象的主观与行为成分。文献中，同情（compassion）常与共情（empathy）、同情感（sympathy）和共情关切（empathic concern）等术语作为同义词使用[\\[9\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson1)、[\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2)。然而，同情与同情感通常以他人为中心，而共情指的是分享他人的情感体验[\\[39\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer1)。与此前部分研究一致，我们将同情视为一种主要带有积极效价的情感状态[\\[40\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Condon1)，它关注外部对象，并通过激发趋近行为[\\[42\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Goetz1)来促进亲社会行动[\\[41\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer2)。然而，需要帮助的人数增加，以及对单个个体的个性化感知，也会增加个人痛苦和其他以自我为中心的负面情绪[\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2)、[\\[39\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer1)、[\\[43\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Majdandi1)；这些情绪除了趋近行为，也可能激发退缩行为[\\[44\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Ugazio1)。在本研究中，我们将同情衰减表征为积极情感的丧失和趋近行为的减弱，这与近期理论研究[\\[41\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer2)及自我报告和脑成像的实证结果[\\[13\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Genevsky1)一致。我们预期，单个身份明确的个体会引发最强的积极情感。此外，随着需要帮助的人数增加，积极情感预计会降低。这种积极情感的相对减少预计会削弱行为动机（或减弱趋近行为）。因此，本文所使用的“同情衰减”是指随着需要帮助的人数增加，积极情感的下降进而造成捐款的减少。"
+        },
+        {
+          "original": "In Studies 1–3, we examine the hypothesis that compassion fade may begin as early as with the second endangered life. We hypothesize that, as their numbers increase, less attention will be directed towards those in need and less feeling of attachment [\\[45\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Burson1) and sympathy [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1) will be experienced. As a consequence, we expect lower levels of positive affect towards the children (as indexed by self-reports [Studies 1a and 1b] and psychophysiological measures [Study 2]) and smaller donations as the number of children increases. In Study 3, we predict that positive affect and donations to a group of children would be increased by representing them as a single entity, rather than as multiple individuals. Finally, in Study 4, we examine compassion fade in the context of potential losses of life as opposed to life-saving opportunities.",
+          "zh": "在研究 1 至 3 中，我们检验同情衰减可能早在第二个面临危险的生命出现时就开始的假设。我们假设，随着人数增加，人们投向需要帮助者的注意力会减少，依恋感[\\[45\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Burson1)与同情感[\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)也会减弱。因此，我们预计，随着需要帮助的儿童人数增加，指向儿童的积极情感水平会降低（由自我报告［研究 1a 和 1b］以及心理生理测量［研究 2］来评估），捐款也会减少。在研究 3 中，我们预测，与将一组儿童呈现为多个个体相比，将他们呈现为单一实体会增加积极情感和捐款。最后，在研究 4 中，我们在潜在生命损失而非生命拯救机会的背景下考察同情衰减。"
+        },
+        {
+          "original": "#### Ethics statement.",
+          "zh": "#### 伦理声明"
+        },
+        {
+          "original": "Experiments were conducted in accordance with the ethical standards laid down in the 1964 Declaration of Helsinki. Studies were approved by the local ethics committees where the data was collected (Västra Götalands regional ethics board, Studies 1–3, and IRB University of Oregon, Study 4). Participants were compensated for their participation and gave their informed consent prior to inclusion in the studies. In all studies, participants received information about the study prior to participating. After completing their task, participants were thoroughly debriefed.",
+          "zh": "实验按照 1964 年《赫尔辛基宣言》规定的伦理标准进行。研究获得了数据收集地的当地伦理委员会批准（研究 1 至 3 由西约塔兰地区伦理委员会批准，研究 4 由俄勒冈大学机构审查委员会批准）。参与者获得了参与报酬，并在被纳入研究前提供知情同意。在所有研究中，参与者在参加前均获得了研究相关信息；完成任务后，研究人员向参与者充分说明了实验情况。"
+        },
+        {
+          "original": "### Studies 1a and 1b: Initial Demonstrations of Compassion Fade",
+          "zh": "### 研究 1a 与 1b：同情衰减的初步验证"
+        },
+        {
+          "original": "In Studies 1a and 1b, we conducted initial tests of compassion fade by comparing ratings of self-reported affect and donations (hypothetical and real) for either a single needy child or two needy children (between-subjects design). Consistent with previous research on the singularity effect [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1) the children were identified with a photograph, name, and age.",
+          "zh": "在研究 1a 和 1b 中，我们通过比较针对一个或两个需要帮助的儿童的自我报告情感评分和捐款（假设性与真实捐款），初步检验同情衰减（组间设计）。与此前单一性效应研究[\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)一致，儿童通过照片、姓名及年龄加以识别。"
+        },
+        {
+          "original": "Based on the hypothesis that compassion fade may begin with the second child, we predicted that self-reported affect and donations would be higher for a single child than for two children. Statistical tests (planned contrasts using independent t-tests) comparing mean self-reported affect and donations between conditions were conducted to test this hypothesis. In addition, correlational and mediational analyses were conducted to examine the role of affect in motivating donation behaviors.",
+          "zh": "基于同情衰减可能从第二个儿童出现时就开始的假设，我们预测，针对一个儿童的自我报告情感及捐款会高于两个儿童的条件。为检验这一假设，我们通过统计检验（采用独立样本 t 检验进行计划对比）比较不同条件下的平均自我报告情感和捐款。此外还进行相关分析与中介分析，考察情感在激励捐款行为中的作用。"
+        },
+        {
+          "original": "### Study 1a: Hypothetical Donations",
+          "zh": "### 研究 1a：假设性捐款"
+        },
+        {
+          "original": "#### Method.",
+          "zh": "#### 方法"
+        },
+        {
+          "original": "Two hundred and eight undergraduates in a Swedish university (106 males) with a mean age of 26.8 (SD 6.4) were presented with one of three scenarios. The two single-child conditions included a description and picture of either a seven-year-old girl, Rokia (n = 67) or a nine-year-old boy, Moussa (n = 69). Participants were instructed that:",
+          "zh": "瑞典一所大学的 208 名本科生（106 名男性，平均年龄 26.8 岁，标准差 6.4）被呈现三个情境中的一个。两个单个儿童条件分别包含一名 7 岁女孩 Rokia（n = 67）或一名 9 岁男孩 Moussa（n = 69）的描述和照片。参与者收到如下说明："
+        },
+        {
+          "original": "> Any money that you donate will go to Rokia [Moussa]. Rokia [Moussa] is desperately poor, and faces a threat of severe hunger or even starvation. Her [His] life will be changed for the better as a result of your financial gift. With your support, and the support of other caring sponsors, Save the Children will work with Rokia’s [Moussa’s] family and other members of the community to help feed her [him] and provide her [him] with education, as well as basic medical care and hygiene education.",
+          "zh": "> 你捐出的任何款项都将用于帮助 Rokia［Moussa］。Rokia［Moussa］极度贫困，面临严重饥饿甚至饿死的威胁。你的捐款将使她［他］的生活得到改善。在你和其他富有爱心的资助者的支持下，救助儿童会（Save the Children）将与 Rokia［Moussa］的家庭和社区其他成员合作，帮助她［他］获得食物和教育，以及基本医疗保健和卫生教育。"
+        },
+        {
+          "original": "In the two-children condition (n = 72), participants received a similar description but with pictures and stories of both Rokia and Moussa. Participants were instructed that their donations would go to Rokia and Moussa. Prior to the task, participants received information about the study and gave written consent to participate.",
+          "zh": "在两个儿童条件（n = 72）下，参与者收到类似的描述，但同时包含 Rokia 和 Moussa 的照片与故事。参与者被告知，他们的捐款将用于帮助 Rokia 和 Moussa。任务开始前，参与者获得研究信息，并提供了参加研究的书面同意。"
+        },
+        {
+          "original": "Three measures were used: 1) Willingness to donate. Participants could circle any number between 0 and 70 Swedish crowns (SEK) in 10-crown increments. 2) Affect. Feelings about donating were rated on a scale ranging from slightly negative (–1) to positive (5). 3) Probability that the donation would make a real difference (1 to 5 scale anchored by not at all likely to very likely).",
+          "zh": "使用三个测量指标：1）捐款意愿。参与者可在 0 至 70 瑞典克朗（SEK）之间，以 10 克朗为间隔圈选任一数值。2）情感。对捐款感受的评分范围为轻微消极（−1）到积极（5）。3）捐款产生实际作用的可能性（1 至 5，端点分别为完全不可能到非常可能）。"
+        },
+        {
+          "original": "#### Results and discussion.",
+          "zh": "#### 结果与讨论"
+        },
+        {
+          "original": "Contrasts comparing donation amounts showed that donations were significantly higher for the single conditions (M = 37.7 SEK) than for the two-children condition (M = 26.3 SEK), t(205) = 5.88, p<.001. Affect ratings were more positive in the single conditions (M = 3.7, vs M = 3.3; t(205) = 2.87, p<.01). The perceived probability of the donation making a real difference was higher in the single-child conditions (M = 4.4) than in the two-children conditions (M = 4.1); t(205) = 4.50, p<.001. A mediation analysis [\\[46\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Baron1) showed that the effect of condition on donations was no longer significant (b = 0.09, ns) when affect (b = 0.47, p<.05) was entered as a mediator, (F(4, 201) = 9.98, p<0.01; Sobel Z = 3.0, p<.05). However, additional analyses showed that perceived probability did not mediate the effect of condition on donations (Sobel Z <1.0, p>.05).",
+          "zh": "对捐款金额进行的对比表明，单个儿童条件下的捐款（M = 37.7 SEK）显著高于两个儿童条件（M = 26.3 SEK），t(205) = 5.88，p < .001。单个儿童条件下的情感评分也更积极（M = 3.7，相比 M = 3.3；t(205) = 2.87，p < .01）。单个儿童条件下，参与者认为捐款产生实际作用的可能性（M = 4.4）高于两个儿童条件（M = 4.1）；t(205) = 4.50，p < .001。中介分析[\\[46\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Baron1)表明，当把情感（b = 0.47，p < .05）作为中介变量纳入时，实验条件对捐款的影响不再显著（b = 0.09，ns；F(4, 201) = 9.98，p < 0.01；Sobel Z = 3.0，p < .05）。然而，进一步分析表明，感知到的可能性并未中介实验条件对捐款的影响（Sobel Z < 1.0，p > .05）。"
+        },
+        {
+          "original": "### Study 1b: Real Donations",
+          "zh": "### 研究 1b：真实捐款"
+        },
+        {
+          "original": "#### Participants and procedure.",
+          "zh": "#### 参与者与程序"
+        },
+        {
+          "original": "One hundred sixty-eight undergraduates in a Swedish university (66 males) with a mean age of 26.4 (SD 6.2) first completed an unrelated survey for which they received 70 SEK (seven 10 SEK coins), a blank envelope, a questionnaire, and a charity request letter. The experimenter instructed participants to first read the charity request letter carefully and place their donations (if any) in the envelope. Participants then were asked to complete the questionnaire and to return both the letter and questionnaire sealed in the envelope. The letter informed participants of the opportunity to donate any of their just-earned 70 SEK to the organization Save the Children. Following the donation decision, participants rated their feelings about donating to the child/children, ranging from slightly negative (–1) to very positive (+5).",
+          "zh": "瑞典一所大学的 168 名本科生（66 名男性，平均年龄 26.4 岁，标准差 6.2）首先完成一项无关的调查，为此获得 70 瑞典克朗（七枚 10 克朗硬币）、一个空信封、一份问卷及一封慈善捐款请求信。实验人员要求参与者首先仔细阅读捐款请求信，并将捐款（如有）放入信封。随后，参与者被要求完成问卷，并将信件和问卷一同封入信封交回。信件告知参与者，他们可以把刚刚获得的 70 克朗中的任意金额捐给救助儿童会（Save the Children）。在作出捐款决定后，参与者对自己向儿童捐款的感受进行评分，范围为轻微消极（−1）到非常积极（+5）。"
+        },
+        {
+          "original": "As in Study 1b, participants were presented with one of three conditions. In the single-child conditions, they were given a description and picture of either a seven-year-old girl, Rokia (n = 47) or a nine-year-old boy, Moussa (n = 51). In the two-children condition (n = 70), participants received a similar description but with pictures and stories of both Rokia and Moussa presented simultaneously on the same page. Participants were instructed that their donations would go to Rokia and Moussa.",
+          "zh": "与研究 1b 一样，参与者被呈现三个条件中的一个（此处沿用原文的研究编号）。在单个儿童条件下，他们收到一名 7 岁女孩 Rokia（n = 47）或一名 9 岁男孩 Moussa（n = 51）的描述和照片。在两个儿童条件（n = 70）下，参与者收到类似的描述，但两名儿童的照片及故事同时呈现在同一页。参与者被告知，他们的捐款将用于帮助 Rokia 和 Moussa。"
+        },
+        {
+          "original": "#### Results and discussion.",
+          "zh": "#### 结果与讨论"
+        },
+        {
+          "original": "Planned contrasts showed that donations (t(166) = 1.67, p<.05) and ratings of affect (t(166) = 2.81, p<.01) were higher in the one-child (M = 24.5 SEK for donations, and M = 3.5 for affect ratings) conditions than in the two-children condition (M = 21.5 SEK for donations, and M = 3.0 for affect ratings; see [Figure 2A and B](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g002)). A mediation analysis [\\[20\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Cabanac1) showed that the effect of condition on donations was no longer significant (b = 0.16, ns) when affect (b = 0.35, p<.01) was entered as a mediator, (F(4, 162) = 7.54, p<.001; Sobel Z = 2.1, p<.05). Studies 1a and 1b thus showed that self-reported affective feelings and donations to victims may start to decline as early as N = 2. Across Studies 1a and 1b, self-reported positive affect and donations were higher in the single-child conditions compared to the two-children conditions. Further, the difference in positive affect, rather than perceived probability that the donation would help, mediated the effect of condition on donation amounts. Thus, Studies 1a and 1b are consistent with affect as a main driver of compassion fade.",
+          "zh": "计划对比表明，单个儿童条件下的捐款（平均 24.5 SEK；t(166) = 1.67，p < .05）和情感评分（平均 3.5；t(166) = 2.81，p < .01）高于两个儿童条件（平均捐款 21.5 SEK、情感评分 3.0；见[图 2A 和 2B](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g002)）。中介分析[\\[20\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Cabanac1)表明，当情感（b = 0.35，p < .01）作为中介变量纳入后，实验条件对捐款的影响不再显著（b = 0.16，ns；F(4, 162) = 7.54，p < .001；Sobel Z = 2.1，p < .05）。因此，研究 1a 和 1b 表明，自我报告的情感体验以及给受害者的捐款可能早在 N = 2 时就开始下降。在研究 1a 和 1b 中，单个儿童条件下的自我报告积极情感和捐款都比两个儿童条件高。此外，中介实验条件对捐款金额影响的是积极情感的差异，而不是参与者认为捐助可能有效的程度。因此，研究 1a 和 1b 的结果与情感是同情衰减主要驱动因素的观点一致。"
+        },
+        {
+          "original": "Figure 2. Real donations, self-report, and psychophysiological measures of affect for 1, 2, and 8 children.\n\nIn Study 1, average donations (in SEK) decreased with increasing number of victims (A) and positive affect was stronger for the single victim (B). In Study 2, donations decreased with more victims (C) and positive affect (facial EMG measurement) decreased with an increasing number of victims (D). ZM activity for one child was significantly greater than for two children (p<0.05).\n\n[https://doi.org/10.1371/journal.pone.0100115.g002](https://doi.org/10.1371/journal.pone.0100115.g002)",
+          "zh": "图 2. 针对 1、2 和 8 名儿童的真实捐款、自我报告以及心理生理情感测量。\n\n在研究 1 中，平均捐款（以瑞典克朗计）随受害者人数增加而减少（A），单个受害者引发的积极情感更强（B）。在研究 2 中，捐款随受害者人数增加而减少（C），积极情感（面部肌电测量）也随受害者人数增加而减弱（D）。一名儿童条件下的颧大肌活动显著高于两名儿童条件（p < 0.05）。\n\n[原图](https://doi.org/10.1371/journal.pone.0100115.g002)"
+        },
+        {
+          "original": "### Study 2: Physiological Indicators of Compassion Fade",
+          "zh": "### 研究 2：同情衰减的生理指标"
+        },
+        {
+          "original": "Study 2 aimed to replicate and extend the findings of Studies 1a and 1b. Participants were asked to donate to either one, two, or eight victims. Whereas affective feelings in Study 1 and in previous research on the identifiable victim and singularity effects have been measured using self-reports only, Study 2 incorporated physiological measures of positive affect. Specifically, activity in the facial Zygomaticus Major (ZM) was measured while participants viewed children in need and decided whether to donate or not. The ZM muscles are responsible for drawing back or tightening the cheek in smiling. Activity of the ZM muscles has been associated with self-reported pleasant emotions [\\[47\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreassi1) and is expected with reactions to the children (feelings of compassion) or the anticipated warm glow of helping [\\[48\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreoni1), [\\[49\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Bradley1). We hypothesized that participants would experience stronger affect and donate more for the single child. To examine this hypothesis, we compared mean activity in ZM muscles (facial EMG) and donation amounts between the single-child, two-children, and eight-children conditions using within-subjects analysis of variance (ANOVAs). Further, correlational and mediational analyses were conducted to examine whether ZM muscle activity mediated the effect of condition on donations.",
+          "zh": "研究 2 旨在重复并扩展研究 1a 和 1b 的发现。参与者被要求向一名、两名或八名受害者捐款。研究 1 以及此前关于身份可识别受害者和单一性效应的研究仅通过自我报告测量情感体验，而研究 2 纳入了积极情感的生理测量。具体而言，参与者观看需要帮助的儿童并决定是否捐款时，研究者测量其面部颧大肌（Zygomaticus Major，ZM）的活动。颧大肌负责微笑时向后牵拉或收紧脸颊。颧大肌活动与自我报告的愉快情绪相关[\\[47\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreassi1)，预计会伴随对儿童的反应（同情感受）或预期帮助他人产生的温暖愉悦感[\\[48\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreoni1)、[\\[49\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Bradley1)。我们假设，参与者对单个儿童会体验更强烈的情感并捐出更多款项。为检验这一假设，我们使用被试内方差分析（ANOVA），比较单个儿童、两个儿童和八个儿童条件下的平均颧大肌活动（面部肌电，EMG）及捐款金额。此外，还进行了相关分析和中介分析，考察颧大肌活动是否中介实验条件对捐款的影响。"
+        },
+        {
+          "original": "#### Participants and methods.",
+          "zh": "#### 参与者与方法"
+        },
+        {
+          "original": "One hundred seven undergraduates in a Swedish university (42 females) with a mean age of 29 years (SD = 4.4) completed the experiment.",
+          "zh": "瑞典一所大学的 107 名本科生（42 名女性，平均年龄 29 岁，标准差 4.4）完成了实验。"
+        },
+        {
+          "original": "A within-groups design was used whereby participants were asked to donate money to one, two, or eight identified children. The identified children were described with photographs, names, and background information. A randomized-block design was used such that participants saw eight separate presentations in each block (one, two, or eight children per presentation) presented sequentially (e.g., in the two-child block, participants were presented with eight different presentations each depicting two children). Within each block, the order of the stimuli was randomized. A Latin-square design was used to counterbalance the order between blocks. At the beginning of each block, participants were endowed with 70 SEK and were told they would be asked, at the end of the session, to donate money from this allocation based on one of their donation responses, selected randomly. The 70 SEK were given as seven 10 SEK coins and participants were instructed to place the amount they desired to donate for the selected trial in an envelope. Physiological measures of ZM activity were obtained for each stimulus shown in a block. In addition to ZM activity, measures of activity in the Corrugator Supercilii (CS) were also collected. CS activity has been linked to self-reported negative affect [\\[47\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreassi1) and was included to obtain physiological markers of both positive affect (ZM activity) and negative affect (CS activity). However, based on Studies 1a and 1b showing that positive affect declined as the number of children in need increased, we primarily expected that ZM activity would differ between conditions. All physiological data were individually z-scored across subjects and, within a block, mean activity across the eight stimuli presented was used for final analysis.",
+          "zh": "研究采用组内设计，要求参与者向一名、两名或八名身份明确的儿童捐款。这些儿童通过照片、姓名和背景信息进行描述。研究采用随机区组设计，使参与者在每个区组中依次观看八次不同的呈现（每次呈现包含一名、两名或八名儿童；例如在两个儿童的区组中，参与者看到八次不同的呈现，每次描绘两名儿童）。在每个区组内，刺激呈现的顺序随机排列。使用拉丁方设计平衡不同区组之间的呈现顺序。每个区组开始时，参与者被给予 70 瑞典克朗，并被告知在实验环节结束时，研究人员会随机选择他们的一次捐款回答，要求他们根据该回答从这笔钱中捐款。70 克朗以七枚 10 克朗硬币的形式提供，参与者被要求将选中试次所愿意捐出的金额放进信封。对每个区组中呈现的每种刺激，都测量颧大肌活动的生理指标。除颧大肌活动外，还收集皱眉肌（Corrugator Supercilii，CS）的活动数据。皱眉肌活动与自我报告的消极情感相关[\\[47\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreassi1)，纳入这项测量是为了同时获得积极情感（ZM 活动）与消极情感（CS 活动）的生理标记。然而，根据研究 1a 和 1b 的发现，需要帮助的儿童人数增加时积极情感下降，我们主要预期颧大肌活动在不同条件之间存在差异。所有生理数据分别在被试之间进行 z 分数标准化，并在各区组内采用八次刺激期间活动的平均值进行最后分析。"
+        },
+        {
+          "original": "Facial EMG recordings were first individually inspected for possible artifacts and were band-pass filtered from 10 to 400 Hz [\\[47\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreassi1). Change scores were calculated separately for each EMG signal by subtracting the average response for each one-second interval for the eight seconds following picture onset from the mean activity during the one second preceding picture onset (baseline). The average of the change scores from zero to eight seconds following picture onset was used in the subsequent analysis. There were order effects of presentation of the blocks such that donations and affect were higher for early donations (first or second presentation). However, no systematic interactions with condition were found.",
+          "zh": "首先逐一检查面部肌电记录中可能存在的伪迹，并采用 10 至 400 Hz 的带通滤波[\\[47\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Andreassi1)。对每种肌电信号分别计算变化分数：从图片出现前一秒的平均活动（基线）中，减去图片出现后八秒内每一秒间隔的平均反应。后续分析采用从图片出现后零至八秒的变化分数平均值。区组呈现存在顺序效应，即较早的捐款（第一次或第二次呈现）对应的捐款和情感更高。然而，没有发现与实验条件存在系统性的交互作用。"
+        },
+        {
+          "original": "#### Results and discussion.",
+          "zh": "#### 结果与讨论"
+        },
+        {
+          "original": "As in Study 1, donations decreased with an increasing number of victims (M1 child = 24.9; M2 children = 23.4, M8 children = 21.3; linear trend analysis F(1,103) = 12.01, p<.001; see [Figure 2C](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g002)). ZM activity (positive affect) was highest for one victim and decreased linearly with increasing number of victims (M1 child = .41; M2 children = .12, M8 children = .09, F(1,103) = 8.90, p<.001 (see [Figure 2D](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g002)). CS activity (negative affect) slightly increased at eight victims (M1 child = .58; M2 children = .47, M8 children = .89) but this linear trend effect was not significant (F <1). To further examine the relationship between physiological indicators of affect and donations, we correlated ZM activity and donation amount within each condition. The correlation was strongest in the single-child condition (r = 0.44, p<.001), followed by the two-children condition (r = 0.26, p<.01), and the eight-children condition (r = 0.16, ns). A bootstrapped mediation analysis [\\[34\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Small2) tested whether donations were mediated by positive affect. It showed that the effect of condition on donations was no longer significant (b = 0.09, ns) when ZM activity (b = 0.48, p<.01) was entered as a mediator, Sobel z = 3.2, p<.001). An analysis with CS activity showed no mediation (Sobel z <1.0, p>.05).",
+          "zh": "与研究 1 相同，捐款随受害者人数的增加而减少（一名儿童 M = 24.9，两名儿童 M = 23.4，八名儿童 M = 21.3；线性趋势分析 F(1,103) = 12.01，p < .001，见[图 2C](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g002)）。一名受害者条件下颧大肌活动（积极情感）最高，且随受害者人数增加而线性下降（一名儿童 M = .41，两名儿童 M = .12，八名儿童 M = .09；F(1,103) = 8.90，p < .001，见[图 2D](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g002)）。八名受害者条件下皱眉肌活动（消极情感）略有增加（一名儿童 M = .58，两名儿童 M = .47，八名儿童 M = .89），但这种线性趋势效应不显著（F < 1）。为进一步考察情感生理指标与捐款的关系，我们分析每种条件下颧大肌活动与捐款金额的相关性。相关性在单个儿童条件下最强（r = 0.44，p < .001），其次是两个儿童条件（r = 0.26，p < .01），最后是八个儿童条件（r = 0.16，ns）。采用自助重抽样（bootstrap）中介分析[\\[34\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Small2)，检验捐款是否由积极情感中介。结果表明，当颧大肌活动（b = 0.48，p < .01）作为中介纳入后，实验条件对捐款的效应不再显著（b = 0.09，ns；Sobel z = 3.2，p < .001）。以皱眉肌活动进行的分析未发现中介作用（Sobel z < 1.0，p > .05）。"
+        },
+        {
+          "original": "This is the first study to show that a physiological marker of positive affect, EMG activity in ZM, can differentiate between the number of children in need. This finding replicates and extends previous research on the singularity effect [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1) by showing that positive affect decreases with increasing number of children in need. Previous research suggested that affect plays a role in the singularity effect, but did not establish how differently valenced emotions influence behavior, and in which direction. Studies 1a, 1b, and 2 together provide evidence that a single child elicits greater positive affect and donations. The loss of positive emotion with an increasing number of children appears to be reducing donations.",
+          "zh": "这是首项表明积极情感的生理标记，即颧大肌的肌电活动，能够区分需要帮助的儿童人数的研究。这一发现重复并拓展了此前有关单一性效应的研究[\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)，表明积极情感随着需要帮助的儿童人数增加而减少。以往研究提出情感在单一性效应中发挥作用，但没有确定不同效价的情绪如何影响行为及其影响方向。研究 1a、1b 和 2 共同提供证据表明，单个儿童能引起更多的积极情感与捐款。需要帮助的儿童人数增加时积极情感的丧失，似乎造成了捐款减少。"
+        },
+        {
+          "original": "In Study 3 we examined whether describing many children as a single group would reduce compassion fade and maintain donations for the many at the level of the single individual.",
+          "zh": "在研究 3 中，我们考察将许多儿童描述为单一群体，能否减轻同情衰减并使对多人的捐款保持在单人水平。"
+        },
+        {
+          "original": "### Study 3: Reversing Compassion Fade Through Entitativity",
+          "zh": "### 研究 3：通过实体性逆转同情衰减"
+        },
+        {
+          "original": "Single, identified individuals receive more help than do a collective of many needy individuals [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1), [\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2), [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1). But can the collective be individualized as a unitary entity–for example, a family, a village, a school, or even a country–in a way that induces the high level of support that goes to an individual person?",
+          "zh": "单个身份明确的个体比许多需要帮助的个体组成的集体获得更多帮助[\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1)、[\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2)、[\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)。但能否将一个集体个体化为单一实体，例如一个家庭、一个村庄、一所学校甚至一个国家，从而使其得到单个人获得的高水平支持？"
+        },
+        {
+          "original": "As noted above, Hamilton and Sherman’s work [\\[36\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hamilton1) on entitativity suggests that individuals and groups are processed differently. More specifically, perceivers attempt to form in-depth, organized, and coherent impressions of individual targets while groups are processed more superficially. Further, greater attention to the individual relative to the group may tend to result in stronger affective reactions to the individual.",
+          "zh": "如前所述，Hamilton 和 Sherman [\\[36\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hamilton1)关于实体性（entitativity）的研究表明，人们对个体和群体的信息加工方式不同。更具体地说，感知者试图针对个体目标形成深入、有组织且连贯的印象，而对群体的信息加工更加表面化。此外，与群体相比，对个体的更多注意力可能导致对个体更强烈的情感反应。"
+        },
+        {
+          "original": "A recent study by Smith, Faro, and Burson [\\[50\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Smith1) manipulated entitativity in a charitable giving context by comparing how “unitization” of unrelated individuals could increase donations. They compared six unrelated children in need of aid to the same six described as siblings and found that the latter elicited far greater donations.",
+          "zh": "Smith、Faro 和 Burson [\\[50\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Smith1)近期开展的一项研究在慈善捐助情境下对实体性进行了操纵，考察将无关个体作为一个单位（unitization）如何增加捐款。他们比较了六名彼此无关、需要援助的儿童与被描述为兄弟姐妹的同样六名儿童，发现后者获得的捐款远高于前者。"
+        },
+        {
+          "original": "In Study 3 we aimed to replicate and extend this finding using a version of our compassion-fade paradigm. If a unitization manipulation would increase donations and positive affect for the type of small groups of needy children we present here, this would suggest that entitativity is central for compassion fade. Further, if unitization manipulations are effective, this may be a way to combat compassion fade.",
+          "zh": "在研究 3 中，我们旨在使用一种同情衰减实验范式重复并扩展这一发现。如果将个体统一为一个单位的实验操纵能够增加本文呈现的这种小规模求助儿童群体获得的捐款以及参与者的积极情感，则表明实体性在同情衰减中具有核心作用。此外，如果这种操纵有效，它可能成为对抗同情衰减的一种方法。"
+        },
+        {
+          "original": "In a between-subjects design, participants were asked to indicate how much they would be willing to donate either to a single victim, two unrelated victims, eight unrelated victims, a family of two children, or a family of eight children. We compared mean donations and self-reported affect between conditions using ANOVAs and planned contrasts. We expected that the decline in response observed in our previous studies would be reversed or mitigated by the entitativity manipulations. More specifically, we expected that mean donations and positive affect would be higher in conditions where the children were portrayed as (related) group (high entitativity) compared to when the same children were described as unrelated individuals.",
+          "zh": "在组间设计中，参与者被要求指出他们愿意向单个受害者、两名彼此无关的受害者、八名彼此无关的受害者、一个有两名儿童的家庭或一个有八名儿童的家庭捐出多少款项。我们通过方差分析与计划对比，比较不同条件下的平均捐款和自我报告情感。我们预期，此前研究观察到的反应下降会在实体性操纵下逆转或减轻。更具体地说，与将相同儿童描述为彼此无关的个体相比，将儿童描述为一个（有亲属关系的）群体（高实体性）的条件下，平均捐款和积极情感会更高。"
+        },
+        {
+          "original": "#### Method.",
+          "zh": "#### 方法"
+        },
+        {
+          "original": "Students in a Swedish university (N = 131, 82 females, mean age 24.5, SD 5.1) participated in the study. A between-subjects design was used where participants were randomly allocated to one of five conditions: 1) a single child, 2) two unrelated children, 3) eight unrelated children, 4) two related children, and 5) eight related children. In the single-child condition, participants were given a photograph and a name and instructed that: “you can help [name] with your donation.” In the two-unrelated-children condition, participants were also given photographs and names, but each child was depicted in a separate picture. Participants were instructed that: “you can help [name] and [name] with your donation.” A similar procedure was used for the eight-unrelated-children condition. In the related-children conditions, participants were shown the same children, all together in the same photograph, and were instructed that “you can help the family consisting of [name] and [name] and… with your donation.” Participants were asked to indicate how much they would be willing to contribute to the cause (a hypothetical donation) followed (on a separate page) by ratings of perceived need “How much does/do the child/ren need your help?” rated on a 1 (not at all) to 5 (very much) scale, as well as by ratings of positive and negative affect (“How positive/negative do you feel about helping the child/ren?” on a 0 (not at all) to 5 (very much) scale).",
+          "zh": "瑞典一所大学的学生（N = 131，82 名女性，平均年龄 24.5 岁，标准差 5.1）参与了研究。研究采用组间设计，参与者被随机分入以下五个条件之一：1）一名儿童，2）两名彼此无关的儿童，3）八名彼此无关的儿童，4）两名有亲属关系的儿童，5）八名有亲属关系的儿童。在单个儿童条件下，参与者收到照片和姓名，并被告知：“你的捐款可以帮助［姓名］。”在两名彼此无关的儿童条件下，参与者也收到照片和姓名，但每名儿童都出现在单独的照片中。参与者被告知：“你的捐款可以帮助［姓名］和［姓名］。”八名彼此无关的儿童条件采用类似程序。在有亲属关系的儿童条件下，参与者看到同样的儿童全部出现在同一张照片中，并被告知：“你的捐款可以帮助由［姓名］、［姓名］等组成的这个家庭。”参与者被要求指出愿意为这一事业捐出多少款项（假设性捐款），然后在另一页上评价他们感知到的需要程度（“这名／这些儿童有多需要你的帮助？”在 1［完全不需要］至 5［非常需要］的量表上评分），并对积极及消极情感评分（“对于帮助这名／这些儿童，你的感受有多积极／消极？”在 0［完全没有］至 5［非常强烈］的量表上评分）。"
+        },
+        {
+          "original": "#### Results and discussion.",
+          "zh": "#### 结果与讨论"
+        },
+        {
+          "original": "Consistent with our previous results, donations decreased linearly with an increasing number of unrelated victims ([Table 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-t001); linear trend F(4,126) = 4.25, p<.01). Similarly, positive affect decreased with an increasing number of unrelated victims (F(4, 126) = 2.22, p<.05). More importantly, both the critical contrasts between two unrelated/two related children (t(54) = 1.88, p<.05) and eight unrelated/eight related children (t(51) = 2.6, p<.05) were significant for donations. As can be seen in [Table 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-t001), donations increased when the same number of children were described as a coherent unit–a family. A main effect of related versus unrelated condition on need ratings was observed (F(4, 130) = 2.93, p<.05), but only the eight-children contrast was significant (t(51) = 2.3, p<.05) with higher need ratings for the related condition. Similarly, both positive (t(49) = 2.1, p<.05) and negative affect (t(49) = 3.3, p<.01) were higher in the eight-related-children condition than in the eight-unrelated-children condition. No other comparisons were significant.",
+          "zh": "与此前结果一致，捐款随着彼此无关的受害者人数增加而线性下降（[表 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-t001)；线性趋势 F(4,126) = 4.25，p < .01）。同样，积极情感随彼此无关的受害者人数增加而下降（F(4,126) = 2.22，p < .05）。更重要的是，两名无关／两名有亲属关系的儿童（t(54) = 1.88，p < .05）及八名无关／八名有亲属关系的儿童（t(51) = 2.6，p < .05）之间，两项关键捐款对比均显著。如[表 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-t001)所示，当相同数量的儿童被描述为一个连贯的单位，即一个家庭时，捐款增加。有亲属关系与无亲属关系的条件对需要程度评分产生了主效应（F(4,130) = 2.93，p < .05），但仅八名儿童的对比显著（t(51) = 2.3，p < .05），有亲属关系条件的需要程度评分更高。同样，八名有亲属关系的儿童条件下的积极情感（t(49) = 2.1，p < .05）及消极情感（t(49) = 3.3，p < .01）都高于八名彼此无关的儿童条件。其他比较均不显著。"
+        },
+        {
+          "original": "Table 1. Mean WTC, Need, and Positive Affect (PA) and Negative Affect (NA) (Study 3).\n\n[https://doi.org/10.1371/journal.pone.0100115.t001](https://doi.org/10.1371/journal.pone.0100115.t001)",
+          "zh": "表 1. 平均捐款意愿（WTC）、需要程度、积极情感（PA）与消极情感（NA）（研究 3）。\n\n[原表](https://doi.org/10.1371/journal.pone.0100115.t001)"
+        },
+        {
+          "original": "Study 3 thus provided further support for the notion that a single individual is processed differently than a group of individuals. First, we replicated the finding that, as the number of children increases, donations and positive affect decrease. Second, by using entitativity manipulations whereby several children were perceptually (appearing in the same photograph) and psychologically (described as “a family”) grouped into a single unit, we were able to show that donations and affect were comparable to that of a single individual. These findings support the notion that compassion fade is an affective phenomenon where feelings are greatest for single individuals, or groups perceived as individual units. These findings not only extend our understanding of the psychology underlying compassion fade, but also suggest ways to combat loss of feeling as need increases. Thus far, we have examined compassion fade in a positive frame–life saving. In Study 4, we will examine whether compassion fade extends to frames involving losses of life.",
+          "zh": "因此，研究 3 进一步支持了人们对单个个体与一群个体进行不同信息加工的观点。首先，我们重复了随着儿童人数增加、捐款和积极情感减少的发现。其次，通过实体性操纵，将多名儿童在知觉上（出现在同一张照片中）和心理上（被描述为“一个家庭”）归为一个单一单位，我们能够表明，其捐款和情感与单个个体的水平相当。这些发现支持一种观点：同情衰减是一种情感现象，对单个个体或被感知为单一单位的群体的感受最强。这些发现不仅扩展了我们对同情衰减背后心理机制的理解，还为对抗需求增加时情感的丧失提供了方法。迄今为止，我们在积极框架，即拯救生命的情境下考察了同情衰减。在研究 4 中，我们将考察同情衰减是否延伸至涉及生命损失的框架。"
+        },
+        {
+          "original": "### Study 4: Singularity Effect and Compassion Fade in Loss Frames",
+          "zh": "### 研究 4：损失框架中的单一性效应与同情衰减"
+        },
+        {
+          "original": "The studies here, and in previous research, have shown that people will go to great lengths to save a single identified victim [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1), [\\[29\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee1). Much of the current research on identifiable victim effects or singularity has been examined in the context of positive frames, via providing aid through donations or charitable behavior. In Study 4 we consider compassion fade in loss frames, in the context of mitigating possible deaths. We hypothesize that it should also be the case that people will be most averse to the death of a single identified victim. Study 4 used hypothetical crisis scenarios to test the sensitivity to potential losses of life.",
+          "zh": "本研究和此前研究表明，人们会竭尽全力拯救单个身份明确的受害者[\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1)、[\\[29\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee1)。关于身份可识别受害者效应或单一性效应的许多当代研究，都在积极框架下，通过捐款或慈善行为提供援助来考察这一现象。在研究 4 中，我们在减少潜在死亡的背景下考虑损失框架中的同情衰减。我们假设，人们也应当最不愿意接受单个身份明确受害者的死亡。研究 4 采用假设性危机情境，检验人们对潜在生命损失的敏感性。"
+        },
+        {
+          "original": "#### Method.",
+          "zh": "#### 方法"
+        },
+        {
+          "original": "Students at the University of Oregon (N = 559) completed a short survey for class credit. Although demographic information was not collected, similar university samples have consisted of approximately 60% females with a mean age of 19.5 (SD 2.2). Participants were asked to consider the following scenario:",
+          "zh": "俄勒冈大学的学生（N = 559）完成了一份简短调查，作为课程学分。尽管未收集人口统计信息，但类似的大学生样本中约 60% 为女性，平均年龄 19.5 岁（标准差 2.2）。参与者被要求考虑以下情境："
+        },
+        {
+          "original": "> Imagine you are a member of a civil defense committee that is considering contingency plans in the event of various emergencies. One emergency under discussion is the following:",
+          "zh": "> 假设你是民防委员会的一名成员，负责考虑各种紧急情况发生时的应急计划。正在讨论的一种紧急情况如下："
+        },
+        {
+          "original": "> A train carrying a very toxic chemical derails and the storage tanks begin to leak. The threat of explosion and lethal discharge of poisonous gas is imminent.",
+          "zh": "> 一列运载剧毒化学品的列车脱轨，储罐开始泄漏。爆炸及致命毒气释放的威胁迫在眉睫。"
+        },
+        {
+          "original": "> Two possible actions are being considered. Read them and indicate your preference and opinion of each.",
+          "zh": "> 目前正在考虑两种可能的行动方案。请阅读并指出你对每种方案的偏好及看法。"
+        },
+        {
+          "original": "> Option A: would contain the threat but carries a.5 probability of losing 60 lives and a.5 probability of losing 40 lives",
+          "zh": "> 方案 A：可以控制威胁，但有 0.5 的概率损失 60 条生命，0.5 的概率损失 40 条生命。"
+        },
+        {
+          "original": "> Option B: would contain the threat but carries a.5 probability of losing 150 lives and a.5 probability of losing 0 lives [This option varied by condition.]",
+          "zh": "> 方案 B：可以控制威胁，但有 0.5 的概率损失 150 条生命，0.5 的概率损失 0 条生命［此方案随条件而变化］。"
+        },
+        {
+          "original": "> Which option do you prefer?",
+          "zh": "> 你更倾向于哪种方案？"
+        },
+        {
+          "original": "We used a between-subjects design in which subjects were assigned one of the following four choices for option B (option A remained the same for all conditions and always offered a smaller expected loss of life than Option B).",
+          "zh": "我们使用组间设计，将受试者分配至以下四种方案 B 条件之一（方案 A 在所有条件中保持相同，而且始终具有比方案 B 更低的预期生命损失）。"
+        },
+        {
+          "original": "Condition 1).5 probability of losing 150 lives and a.5 probability of losing 0 lives.",
+          "zh": "条件 1）有 0.5 的概率损失 150 条生命，有 0.5 的概率损失 0 条生命。"
+        },
+        {
+          "original": "Condition 2).5 probability of losing 150 lives and a.5 probability of losing 1 life (John Davis, a chemical engineer that would play a crucial but dangerous role in the cleanup).",
+          "zh": "条件 2）有 0.5 的概率损失 150 条生命，有 0.5 的概率损失 1 条生命（John Davis，一位将在清理工作中发挥关键但危险作用的化学工程师）。"
+        },
+        {
+          "original": "Condition 3).5 probability of losing 150 lives and a.5 probability of losing 2 lives (John Davis and Richard Carey, chemical engineers that would play a crucial but dangerous role in the cleanup).",
+          "zh": "条件 3）有 0.5 的概率损失 150 条生命，有 0.5 的概率损失 2 条生命（John Davis 与 Richard Carey，两位将在清理工作中发挥关键但危险作用的化学工程师）。"
+        },
+        {
+          "original": "Condition 4).5 probability of losing 150 lives and a.5 probability of losing 3 lives (John Davis, Richard Carey, and Josh Burns, chemical engineers that would play a crucial but dangerous role in the cleanup).",
+          "zh": "条件 4）有 0.5 的概率损失 150 条生命，有 0.5 的概率损失 3 条生命（John Davis、Richard Carey 与 Josh Burns，三位将在清理工作中发挥关键但危险作用的化学工程师）。"
+        },
+        {
+          "original": "Fictitious names and stock portraits were used to identify the possible victims in option B. Participants chose either option A or option B, rated their strength of preference for their chosen option, and gave a brief explanation for their choice. Strength of preference was given on a five-point scale, ranging from No preference to Very strongly prefer. Option A remained the same for all conditions and always offered a smaller expected loss of life than Option B. After indicating their choice, participants gave a brief reason for it.",
+          "zh": "研究使用虚构姓名和图库肖像来确定方案 B 中潜在受害者的身份。参与者选择方案 A 或方案 B，对其选择的偏好强度评分，并简要解释选择。偏好强度以五点量表呈现，范围由无偏好到非常强烈地偏好。所有条件下方案 A 都保持不变，其预期生命损失始终小于方案 B。参与者作出选择后，给出了简短理由。"
+        },
+        {
+          "original": "#### Results and discussion.",
+          "zh": "#### 结果与讨论"
+        },
+        {
+          "original": "[Figure 3](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g003) shows the percentage of participants choosing Option A or Option B for each condition. An omnibus effect of condition was found for the percentage of choices (X2 (1, N = 559) = 8.03, p<.05). The percentage of people choosing A or B was close to 50% in the zero-identified-victim Condition 1. Based on the self-reported explanations of choice, many respondents were enticed by the possibility of zero deaths, despite the high risk of 150 deaths. Consistent with the singularity effect, adding one identified victim to option B created a strong shift in choices and preferences. Option B was chosen significantly less often (X2 (1, N = 280) = 5.33, p<.05) and was considered significantly less preferable (t(113) = 4.39, p<.001) in the single-victim condition, compared to the zero-loss-of-life condition, despite the fact that the difference in negative expected value was negligible between the two options (–75.5 lives compared to –75).",
+          "zh": "[图 3](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g003)显示了各条件下选择方案 A 或方案 B 的参与者比例。发现实验条件对选择比例存在总体效应（χ²(1, N = 559) = 8.03，p < .05）。在条件 1，即身份明确的受害者数量为零的情况下，选择 A 或 B 的人数比例均接近 50%。根据参与者自己报告的选择理由，尽管存在损失 150 条生命的高风险，许多受访者依然被零死亡的可能性所吸引。与单一性效应一致，在方案 B 中加入一名身份明确的受害者，就导致选择和偏好发生很大变化。与零生命损失条件相比，单个受害者条件下方案 B 被选择的比例显著降低（χ²(1, N = 280) = 5.33，p < .05），被认为更不值得偏好（t(113) = 4.39，p < .001），尽管两种方案的负期望值之差可以忽略不计（−75.5 条生命与 −75 条生命）。"
+        },
+        {
+          "original": "Figure 3. Preferences shifted when identified victims were presented in loss-of-life gambles.\n\n[https://doi.org/10.1371/journal.pone.0100115.g003](https://doi.org/10.1371/journal.pone.0100115.g003)",
+          "zh": "图 3. 在涉及生命损失的风险选择中，呈现身份明确的受害者时，参与者的偏好发生了变化。\n\n[原图](https://doi.org/10.1371/journal.pone.0100115.g003)"
+        },
+        {
+          "original": "Increasing the number of identified victims from 1 to 2 slightly decreased the percentage of respondents who chose option B (34% to 33%), but significantly increased strength of preference ratings for option B (t(92) = –2.35, p<.05). Increasing the number of identified victims from two to three increased the proportion of times Option B was chosen (33% to 40%) and further increased strength of preference ratings for option B, although these differences did not reach statistical significance.",
+          "zh": "身份明确的受害者人数从 1 增至 2，使选择方案 B 的受访者比例略微下降（从 34% 至 33%），但显著提高了对方案 B 的偏好强度评分（t(92) = −2.35，p < .05）。将身份明确的受害者人数从两名增至三名，方案 B 被选择的比例提高（从 33% 至 40%），且对方案 B 的偏好强度评分进一步提高，不过这些差异没有达到统计显著水平。"
+        },
+        {
+          "original": "Preferences for options A and B were then recoded into a single continuous scale (Option A: No preference = 0, Slightly prefer = –1, Prefer = –2, Strongly prefer = –3, Very strongly prefer = –4; Option B: No preference = 0, Slightly prefer = 1, Prefer = 2, Strongly prefer = 3, Very strongly prefer = 4). A main effect of condition was found (F(3,546) = 4.39, p<.01) as well as negative quadratic trend in preference across conditions (F(1,546) = 6.41, p<.05). The negative quadratic trend complements the choice data, indicating a large drop in preference for option B from zero identified victims to one, but flattening (and slightly increasing) as the number of identified victims increases.",
+          "zh": "随后将对方案 A 和 B 的偏好重新编码为单一的连续量表（方案 A：无偏好 = 0，略微偏好 = −1，偏好 = −2，强烈偏好 = −3，非常强烈地偏好 = −4；方案 B：无偏好 = 0，略微偏好 = 1，偏好 = 2，强烈偏好 = 3，非常强烈地偏好 = 4）。发现实验条件存在主效应（F(3,546) = 4.39，p < .01），同时不同条件间的偏好呈现负向二次趋势（F(1,546) = 6.41，p < .05）。负向二次趋势补充了选择数据，表明当身份明确的受害者从零人增至一人时，对方案 B 的偏好大幅下降，但随着身份明确的受害者人数进一步增加，偏好趋势变平（甚至略微回升）。"
+        },
+        {
+          "original": "These results mirror the donation findings, but in the context of loss frames. Participants were much less likely to risk the death of a single identified victim than when no identified victim was present, even though the alternative posed the loss of at least 40 lives! Participants were slightly more likely to risk the death of three identified victims than one identified victim. The results are consistent with both a psychophysical function for loss frames and a possible decline or fading of compassion as the number of identified victims at risk increased. Perhaps if the number of identified victims continued to increase, the percentage of people choosing to risk the identified victims’ lives might also increase and eventually be identical to the zero-victim condition.",
+          "zh": "这些结果反映了捐款实验中的发现，不过发生在损失框架下。当存在一名身份明确的受害者时，参与者冒其死亡风险的意愿远低于没有身份明确受害者的情况，即使另一方案至少会损失 40 条生命！与一名身份明确的受害者相比，参与者更愿意略微多冒三名身份明确受害者死亡的风险。这些结果与损失框架的心理物理函数、以及随着处于风险中的身份明确受害者人数增加可能出现的同情下降或衰减均一致。也许如果身份明确的受害者继续增加，选择冒身份明确受害者生命风险的人数比例也会进一步增加，最终与零受害者条件相同。"
+        },
+        {
+          "original": "## General Discussion and Conclusions",
+          "zh": "## 总体讨论与结论"
+        },
+        {
+          "original": "The results from four studies show that affective feelings about charitable causes were strongest for a single endangered person and began to decline as the number in danger grew larger. In support of compassion fade, both self-report and physiological measures of affect showed that positive affect declined substantially when the group size was two or more. This decrease in positive affect was related to lower donations. A decrease in positive affect with increasing numbers at risk is consistent with research in social psychology showing differential processing of individuals and groups [\\[36\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hamilton1), research on decline in object attachment when the number of objects increases [\\[37\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Thompson1), [\\[45\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Burson1), and research on decline of attention and sympathy as more people enter the visual field [\\[14\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert3).",
+          "zh": "四项研究的结果表明，人们对慈善事业的情感体验在仅有一名处于危险中的人时最强，并随着处于危险中的人数增加而开始下降。自我报告与生理测量都显示，当群体规模为两人或以上时，积极情感显著减弱，这为同情衰减提供了支持。积极情感的减弱与较低的捐款相关。随着处于风险中的人数增加，积极情感随之减弱，这与社会心理学关于个体和群体的信息加工差异的研究[\\[36\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hamilton1)、关于对象数量增加时依恋感减弱的研究[\\[37\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Thompson1)、[\\[45\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Burson1)，以及更多人进入视野时注意力和同情感下降的研究[\\[14\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert3)一致。"
+        },
+        {
+          "original": "Previous studies [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1) have demonstrated the singularity effect showing that a single individual in need (compared to a larger group) elicits more compassion and donations. Our first three studies replicated and extended these findings by showing that the singularity effect already begins to break down as we move from one to two persons in need. This finding hints at a disturbing psychological tendency. Our capacity to feel positive affect for people in need may be limited. When lives are at stake, feelings necessary to motivate lifesaving action may peak at N = 1 person. Attention, feelings, and response may begin to decline or fade at N = 2, eventually collapsing at some higher value of N that is perceived as merely “a statistic.” (See [Figure 4](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g004)).",
+          "zh": "此前的研究[\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)证明了单一性效应，即与更大的群体相比，单个需要帮助的个体引发更多同情与捐款。我们的前三项研究重复并拓展了这些发现，表明当需要帮助的人从一人增至两人时，单一性效应就已经开始减弱。这一发现暗示了一种令人不安的心理倾向。我们对需要帮助的人产生积极情感的能力可能有限。当生命受到威胁时，激发救生行动所必需的情感可能在 N = 1 人时达到顶峰。注意力、情感与反应可能在 N = 2 时开始下降或衰减，最终在人们仅将群体视为“一个统计数字”的某个更高 N 值时崩溃（见[图 4](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g004)）。"
+        },
+        {
+          "original": "Figure 4. A model depicting psychic numbing–compassion fade–when valuing the saving of lives.\n\n[https://doi.org/10.1371/journal.pone.0100115.g004](https://doi.org/10.1371/journal.pone.0100115.g004)",
+          "zh": "图 4. 描绘人们衡量拯救生命的价值时心理麻木（即同情衰减）的模型。\n\n[原图](https://doi.org/10.1371/journal.pone.0100115.g004)"
+        },
+        {
+          "original": "There are several ways to account for compassion fade. Our results suggest that people begin to lose affective attachment as the number in need increases. We argue that it may be natural and relatively easy to empathize and feel compassion with a single identified individual, but that it is difficult to “scale up” this emotion when we need to consider more than one individual. In fact, as the number in need increases, we may find it more difficult to empathize, but at the same time feel more negative emotion. Cameron and Payne [\\[51\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Cameron1) showed that as the number of lives in need of help increases, people experience negative affect and attempt to regulate these negative feelings by turning their attention away from the problem. A similar prediction can be derived from Batson’s empathic concern/personal distress framework – as the number of individuals in need increase the more personal distress is experienced [\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2). Stronger egocentric motivations (i.e. desire to feel better) with increased personal distress may lead to motivated affect regulation and decreased giving [\\[52\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Manucia1).",
+          "zh": "可以从多方面解释同情衰减。我们的结果表明，随着需要帮助的人数增加，人们开始失去情感依恋。我们认为，与单个身份明确的人共情并对其产生同情可能是自然且相对容易的，但当需要考虑超过一个人时，就很难将这种情感“扩大规模”。事实上，随着需要帮助的人数增加，我们可能发现更难产生共情，同时却感受到更多消极情绪。Cameron 和 Payne [\\[51\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Cameron1)表明，随着需要帮助的生命数量增加，人们会体验消极情感，并试图通过将注意力从问题上移开来调节这些感受。Batson 的共情关切／个人痛苦框架也可以导出类似预测：需要帮助的人越多，个人体验的痛苦就越多[\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2)。随着个人痛苦增加，更强的自我中心动机（即希望自己感觉好一些）可能导致有动机的情感调节，并减少捐助[\\[52\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Manucia1)。"
+        },
+        {
+          "original": "The findings in this paper are partly compatible with these explanations for compassion fade. More specifically, we found in both in Studies 1 and 2 that physiological and self-reported measures of negative affect did not decrease but instead tended to increase as the number of children in need increased. However, negative affect was not predictive of donation behavior in either study. Instead, and counter to what may be expected from motivated down-regulation of negative affect, we found that the single individual elicits positive affect that decreases as the number of children in need increase. This decrease in positive affect was predictive of reduced donations. Motivated emotion regulation cannot easily account for this finding. Instead, our data suggest that losses of attention and positive emotion are critical mechanisms underlying compassion fade. This finding also runs counter to a possibility raised by the empathic concern/personal distress framework - that a single identified victim elicits the highest distress and therefore should be associated with the lowest levels of giving [\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2). Consistent with our psychophysiological findings implicating loss of positive affect, recent brain-imaging research has shown that identifiability effects (giving more to single identified compared with unidentified victims) are uniquely predicted by changes in reward circuitry in the nucleus accumbens [\\[13\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Genevsky1)). Our findings suggest that valanced affect is a driver of compassion fade. It is however possible that different distinct emotional states associated with different approach-avoidance motivations may override, attenuate, or amplify compassion fade [\\[43\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Majdandi1), [\\[44\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Ugazio1). Future research should address this issue more closely.",
+          "zh": "本文的发现部分符合这些关于同情衰减的解释。更具体地说，在研究 1 和 2 中，我们发现随着需要帮助的儿童人数增加，消极情感的生理与自我报告指标并未下降，反而趋于上升。然而，在两项研究中，消极情感均无法预测捐款行为。相反，与人们对消极情感进行动机性下调所产生的预期不同，我们发现单个个体引发积极情感，且随着需要帮助的儿童人数增加，这种积极情感会减少。积极情感的下降能够预测捐款减少。有动机的情绪调节很难解释这一发现。我们的数据反而表明，注意力和积极情绪的丧失是同情衰减背后的关键机制。此发现也与共情关切／个人痛苦框架提出的一种可能性相矛盾，即单个身份明确的受害者引发最高程度的痛苦，因此应当与最低水平的捐助相关[\\[38\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Batson2)。与我们的心理生理研究指向积极情感丧失的结果一致，近期脑成像研究表明，身份可识别性效应（向单个身份明确的受害者捐款多于身份不明确的受害者）只能由伏隔核中奖赏回路的变化预测[\\[13\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Genevsky1)。我们的发现表明，具有正负效价的情感是同情衰减的驱动因素。不过，不同的独特情绪状态，以及与其相关的不同趋近／回避动机，也可能抵消、减弱或放大同情衰减[\\[43\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Majdandi1)、[\\[44\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Ugazio1)。未来研究应更深入地探讨这一问题。"
+        },
+        {
+          "original": "The natural and easy way to deal with moral issues is to rely on our intuitions. “How important is this person’s or this group’s need for assistance? Well, how important does it feel?” We can also apply reasoned deliberation to guide us but, as Haidt [\\[53\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Haidt1), Greene [\\[54\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Greene1), Sunstein [\\[54\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Greene1) has demonstrated (see [\\[55\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Sunstein1) for alternative conceptualizations), moral intuition usually comes first and dominates moral judgment unless we make an effort to critique and, if necessary, override our intuitive affective feelings. Left to its own devices, moral intuition will likely favor individual victims and under-react to large-scale crises [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1). Our sizable capacity to care for others may not be engaged unless we find ways to overcome compassion fade. In Study 3, we showed that describing several children as a single unit raised the level of donations and affect to the level of the single individual (see also [\\[50\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Smith1)). This approach may therefore be fruitful in raising the level of help given to the many in need.",
+          "zh": "处理道德问题的自然且容易的方式是依靠我们的直觉。“这个人或这个群体需要帮助的程度有多重要？那么，感觉上有多重要呢？”我们也可以运用理性思考来指导自己，但正如 Haidt [\\[53\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Haidt1)、Greene [\\[54\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Greene1)、Sunstein [\\[54\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Greene1)所证明的（其他概念理解见[\\[55\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Sunstein1)），除非我们努力审视自己的直觉性情感，并在必要时超越它们，否则道德直觉通常首先出现，并主导道德判断。任由道德直觉发挥作用，很可能使人们偏向单个受害者，对大规模危机反应不足[\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1)。除非我们找到克服同情衰减的方法，否则我们相当可观的关怀他人的能力可能得不到发挥。在研究 3 中，我们表明，将几名儿童描述为单一单位，会使捐款和情感提升至单个个体的水平（另见[\\[50\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Smith1)）。因此，这种方式可能有助于提高对众多需要帮助者的援助水平。"
+        },
+        {
+          "original": "Unfortunately, we are not always in a position of saving lives. In many real-world situations, decisions must be made to mitigate death [\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1). For example, war strategists must make tactical decisions in the face of collateral deaths of many innocent lives; emergency response teams frequently encounter tragic situations in which not all victims can be saved [\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2). We must consider that decision makers may be vulnerable to the same biases of singularity in loss-of-life scenarios as found in life-saving scenarios. Study 4 showed that, when choosing hypothetical contingency plans to mitigate deaths, people are averse to an option that risks the death of a single identified victim. When participants were asked to explain their choice, one subject stated, “One specific death made it seem all too real.” Similar to our donation study findings, the loss of an identified victim creates an affect-rich scenario. But those feelings are spread more and more thinly as the number of victims increases.",
+          "zh": "遗憾的是，我们并非总是有能力拯救生命。在许多现实情境中，人们必须作出尽量减少死亡的决策[\\[1\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic1)。例如，军事战略人员必须在许多无辜生命面临附带伤亡的情况下作出战术决策；应急响应团队也经常面对无法拯救所有受害者的悲惨处境[\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2)。我们必须考虑到，决策者在损失生命的情境中可能与拯救生命情境中的人群一样，容易受到单一性偏差的影响。研究 4 表明，在选择减轻死亡风险的假设性应急计划时，人们厌恶存在单个身份明确受害者死亡风险的方案。当被要求解释自己的选择时，一名受试者表示：“某一个具体的人的死亡让这件事显得过于真实。”与我们的捐款研究结果相似，一名身份明确受害者的死亡构成了情感丰富的情境。然而，随着受害者人数增加，这些情感越来越稀薄。"
+        },
+        {
+          "original": "There are, of course, examples of sizable contributions of aid to the thousands of victims of a natural disaster that seem to run counter to compassion fade. Examination of these events show they differ in a number of ways from the life-saving cases studied here. First, they represent acute events, with a relatively clear time course, after which much of the aid is given to enable recovery. Second, these acute catastrophes are accompanied by massive, comprehensive, and vivid media coverage, including dramatic personal stories of identified victims [\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2). Donors can understand the distress experienced by the victims and empathize with them [\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3). This differs greatly from the scenarios studied here, involving typically invisible crises of individuals afflicted with chronic conditions of poverty such as hunger, malnutrition, and disease. Natural disasters play out over a long enough period of time for slow thinking to comprehend the seriousness of the suffering and devastation they cause [\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3). Our donors, in contrast, are given only a brief moment to make their decisions. Finally, as large as the donations seem to be (e.g., more than $4 billion after Hurricane Katrina), they pale in comparison to the economic costs (more than $250 billion for Katrina), not to mention the human costs. As the ongoing emergency fades, efforts to prevent or mitigate future disasters meet the same psychic numbness we document here.",
+          "zh": "当然，也有自然灾害的数千名受害者获得巨额援助的例子，似乎与同情衰减相矛盾。考察这些事件表明，它们与本文所研究的拯救生命的案例存在多方面差异。首先，这些是突发事件，有相对明确的时间进程，此后大部分援助用于支持恢复。其次，这些突发灾难伴随着大规模、全面而生动的媒体报道，其中包括身份明确受害者的引人注目的个人故事[\\[2\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic2)。捐助者能够理解受害者经历的困境，并与之共情[\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3)。这与本文研究的情境差异很大，后者涉及生活在饥饿、营养不良和疾病等长期贫困条件下的个体所面对的通常不为人知的危机。自然灾害绵延的时间足以使慢思考理解灾难所造成的痛苦和破坏的严重程度[\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3)。相反，我们的捐助者只有短暂的时间作出决定。最后，尽管捐款额看起来很大（例如卡特里娜飓风后超过 40 亿美元），但与经济成本（卡特里娜飓风超过 2500 亿美元）相比仍相形见绌，更不用说人类代价了。当持续的紧急状态消退时，预防或减轻未来灾害的努力会遇到我们在本文记录的同样的心理麻木。"
+        },
+        {
+          "original": "### Implications for Theory and Applications",
+          "zh": "### 对理论和应用的启示"
+        },
+        {
+          "original": "At a theoretical level, these results suggest that important descriptive decision-making accounts such as prospect theory may not always adequately describe how people value human lives [\\[4\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert1), [\\[5\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman1). We propose that, for life-saving decisions, both the gain (Studies 1–3) and loss domain (Study 4) of the value function may not only be characterized by a decreased sensitivity as magnitude increases (the psychophysical function in [Figure 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g001)), but may sometimes even show a decline in value ([Figure 5](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g005)). [Figure 5](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g005) hypothesizes a decreased sensitivity and at some point decreasing value in both the loss and gain domains (an inverted U-shape in the gain domain; U-shaped for losses) reflecting eventual loss of value (following initial decrease in sensitivity).",
+          "zh": "在理论层面，这些结果表明，前景理论等重要的描述性决策理论可能并非总能充分描述人们如何衡量人类生命的价值[\\[4\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Dickert1)、[\\[5\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman1)。我们提出，对于拯救生命的决策，价值函数的收益领域（研究 1 至 3）与损失领域（研究 4）不仅可能具有随数量增加敏感性下降的特征（[图 1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g001)中的心理物理函数），而且有时甚至可能表现出价值下降（[图 5](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g005)）。[图 5](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone-0100115-g005)假设在收益与损失领域均存在敏感性下降，以及达到某一点后价值下降的情况（收益领域呈倒 U 形，损失领域呈 U 形），反映了敏感性初步降低后最终出现的价值丧失。"
+        },
+        {
+          "original": "Figure 5. A modified value function.\n\n[https://doi.org/10.1371/journal.pone.0100115.g005](https://doi.org/10.1371/journal.pone.0100115.g005)",
+          "zh": "图 5. 修正后的价值函数。\n\n[原图](https://doi.org/10.1371/journal.pone.0100115.g005)"
+        },
+        {
+          "original": "There is considerable evidence outside the field of judgment and decision making for a value function following such an inverted U-shape function in the gain domain. While it is difficult to find evidence of the negative utility of increases in monetary wealth, other forms of basic economic behavior can follow a declining function even to the point of collapse. For example, food consumption often follows this trajectory where the value of initial food intake is very high. After attaining some level of satiation (a psychophysical function consistent with prospect theory), further food intake may no longer be attractive (i.e. the value is changing). Importantly, at some point (a threshold that may vary with individuals and over time and contexts) the value of further intake is going to start to decline (i.e. a negative value), perhaps precipitously [\\[55\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Sunstein1), [\\[58\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Smith2). We believe that such a model can describe how we value magnitudes more generally in at least some domains, including valuation of lives. While the diminishing sensitivity to magnitude in prospect theory may be explained (at least in part) by diminishing sensitivity to abstract numbers ([\\[59\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Schley1), the further collapse in domains such as valuation of lives may be determined by decreased positive affect to those additional lives.",
+          "zh": "在判断与决策领域之外，有大量证据支持在收益领域具有倒 U 形的价值函数。虽然很难找到货币财富增加产生负效用的证据，但其他基本经济行为的函数可能下降，甚至到达崩溃的程度。例如，食物消费往往遵循这一轨迹：最初摄入食物的价值很高。达到某种饱食程度之后（与前景理论一致的心理物理函数），进一步摄入食物可能不再具有吸引力（即价值发生变化）。重要的是，到某一点（一个可能因个体、时间和情境而异的阈值），继续摄入的价值开始下降（即出现负价值），而且可能急剧下降[\\[55\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Sunstein1)、[\\[58\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Smith2)。我们相信，这样一种模型至少在某些领域能够更普遍地描述我们对数量的价值判断，包括对生命的估值。前景理论中对数量的敏感性下降，至少在一定程度上可以由对抽象数字的敏感性降低解释[\\[59\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Schley1)；而在生命估值等领域，价值的进一步崩溃可能取决于对那些额外生命的积极情感下降。"
+        },
+        {
+          "original": "How can this tendency to underreact be overcome? Recent research suggests that the singularity effect may be used to boost giving. Hsee et al. [\\[60\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee2) found that merely asking donors to indicate a hypothetical amount for helping one needy person, before asking donors to decide how much to donate for all of those in need, increased donations for the group.",
+          "zh": "如何克服这种反应不足的倾向？近期研究表明，单一性效应可以用于促进捐赠。Hsee 等人[\\[60\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Hsee2)发现，仅仅让捐助者在决定向所有需要帮助的人捐出多少款项之前，先指出会向一名需要帮助的人捐出的假设金额，就增加了针对群体的捐款。"
+        },
+        {
+          "original": "Ultimately, thoughtful deliberation, what Kahneman [\\[6\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman2) calls slow thinking, may be necessary to alert us to an undesired disconnect between the high value we place on individual lives and our neglect of populations at risk [\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1), [\\[61\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Bloom1), [\\[62\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer3). Perhaps this deliberative perspective will impress upon us the need to create institutional mechanisms that doggedly pursue the hard measures needed to combat mass tragedies when our attention strays and our numbed feelings lull us into complacency [\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3), [\\[63\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic5).",
+          "zh": "最终，深思熟虑，也就是卡尼曼[\\[6\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kahneman2)所称的慢思考，可能是让我们意识到一个不希望出现的脱节所必需的：我们赋予个体生命很高的价值，却忽视处于风险中的群体[\\[30\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Kogut1)、[\\[61\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Bloom1)、[\\[62\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Singer3)。或许这种深思熟虑的视角能让我们认识到建立制度性机制的必要性：当我们的注意力转移、麻木的感受使我们陷入自满时，这种机制仍能坚持不懈地推动应对大规模悲剧所需的艰难措施[\\[3\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic3)、[\\[63\\]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#pone.0100115-Slovic5)。"
+        },
+        {
+          "original": "## Acknowledgments",
+          "zh": "## 致谢"
+        },
+        {
+          "original": "The authors wish to thank Leisha Wharfield, Jennifer Kristiansen, and Valerie Dayhuff for their assistance in preparing this manuscript.",
+          "zh": "作者感谢 Leisha Wharfield、Jennifer Kristiansen 和 Valerie Dayhuff 在准备本文过程中提供的帮助。"
+        },
+        {
+          "original": "Address correspondence to Daniel Vastfjall, Decision Research, Suite 200, 1201 Oak Street, 97401 Eugene, Oregon. Email: [daniel.vastfjall@liu.se](mailto:daniel.vastfjall@liu.se).",
+          "zh": "请将通信寄至 Daniel Vastfjall，Decision Research，Suite 200, 1201 Oak Street, 97401 Eugene, Oregon。电子邮件：[daniel.vastfjall@liu.se](mailto:daniel.vastfjall@liu.se)。"
+        },
+        {
+          "original": "## Author Contributions",
+          "zh": "## 作者贡献"
+        },
+        {
+          "original": "Conceived and designed the experiments: DV PS EP. Performed the experiments: DV PS MM. Analyzed the data: DV PS MM. Wrote the paper: DV PS MM.",
+          "zh": "构想并设计实验：DV、PS、EP。实施实验：DV、PS、MM。分析数据：DV、PS、MM。撰写论文：DV、PS、MM。"
+        },
+        {
+          "original": "## References\n\n[Full reference list in the original publication](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#references)",
+          "zh": "## 参考文献\n\n[查看原文完整参考文献列表](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100115#references)"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "engineer-manager-pendulum",
+    "title": "工程师与管理者之间的钟摆",
+    "original": "The Engineer/Manager Pendulum",
+    "date": "2026-12-26T12:00:00+08:00",
+    "byline": "Charity Majors · 个人博客 · 2017 年 5 月 11 日 · 约 8–10 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://charity.wtf/p/the-engineer-manager-pendulum"
+      }
+    ],
+    "topics": [
+      "职业发展",
+      "软件开发",
+      "产品管理"
+    ],
+    "summary": "作者根据自己多次在工程与管理岗位之间切换的经历，提出职业发展不必是走向管理的单行道。工程工作需要持续专注，管理工作需要回应团队并承担协调责任；两类角色的注意力结构不同。管理经验有助于技术负责人理解商业目标和团队协作，而一线工程经验能帮助管理者保持技术判断力。",
+    "caveat": "这是作者的实践观点而非系统性研究；早期创业公司的角色切换经验不必推广到所有组织，两三年也不是普遍有效的周期。",
+    "quickread": "关注管理与技术负责人两节对角色职责的区别。",
+    "application": "在跨职能工作中安排一段不受协调任务打扰的工程时间，亲自复现问题并写出可重复验证的通过标准。"
+  },
+  {
+    "slug": "seductive-allure-neuroscience-explanations",
+    "title": "神经科学解释的诱惑：为什么专业术语会让错误解释显得可信？",
+    "original": "The Seductive Allure of Neuroscience Explanations",
+    "date": "2026-12-26T14:00:00+08:00",
+    "byline": "Deena Skolnick Weisberg、Frank C. Keil、Joshua Goodstein、Elizabeth Rawson、Jeremy R. Gray · Journal of Cognitive Neuroscience · 2008 年 3 月 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "期刊原文（DOI）",
+        "url": "https://doi.org/10.1162/jocn.2008.20040"
+      },
+      {
+        "label": "公开全文 PDF（耶鲁大学）",
+        "url": "https://cogdevlab.yale.edu/sites/default/files/files/Weisbergetal2008.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "认知",
+      "独立思考"
+    ],
+    "summary": "研究者让初学者、神经科学课程学生及相关领域研究人员评估充分或薄弱的心理学解释，并改变是否加入与论证无关的神经科学信息。81 名初学者对薄弱解释的平均满意度由 −0.73 上升至 +0.16；22 名学生完成课程后未见显著减弱。48 名具有专业经验的受试者则没有同样的正向偏好。",
+    "caveat": "满意度不等于真实决策质量；有限样本不能证明泛化到所有专业领域或术语，机制也未被完全确定。",
+    "quickread": "阅读三个实验的对照设计与图 1 至图 3。",
+    "application": "评估技术方案时先去除术语，检查剩余的因果解释、可验证证据与具体机制，而非用名称代替论证。"
+  },
+  {
+    "slug": "economics-of-information-stigler",
+    "title": "信息经济学：为什么知道得更多，不一定更划算？",
+    "original": "The Economics of Information",
+    "date": "2026-12-26T16:00:00+08:00",
+    "byline": "George J. Stigler · Journal of Political Economy · 1961 年 6 月 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "期刊原文（需订阅）",
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/258464"
+      },
+      {
+        "label": "公开全文 PDF（华威大学教师课程资料）",
+        "url": "https://christine-braun.github.io/Papers/Stigler1961.pdf"
+      }
+    ],
+    "topics": [
+      "经济规律",
+      "决策",
+      "商业思维"
+    ],
+    "summary": "斯蒂格勒将信息搜索视为一种有成本、有收益的投资。如果市场上两种报价 2 美元、3 美元各占一半，随机独立询价一、二、三次时的预期最低价分别为 2.50、2.25、2.125 美元，呈现边际收益递减。最优搜索量取决于预期节省与搜索成本；反复购买、价格关联、信息过时、信誉与广告会影响收益。",
+    "caveat": "模型主要讨论同质商品的价格，未充分处理质量、虚假评价或个性化定价；实际市场需要额外证据。",
+    "quickread": "第 I 节搜索模型、表 2 与第 III 节关于信息成本的结论。",
+    "application": "比较工具或服务前先设定最低可接受标准和停止条件，仅在新信息可能实质改变决策时延长调研。"
+  },
+  {
+    "slug": "making-retries-safe-idempotent-apis",
+    "title": "用幂等 API 实现安全重试：没有收到响应，不等于没有执行",
+    "original": "Making retries safe with idempotent APIs",
+    "date": "2026-12-26T18:00:00+08:00",
+    "byline": "Malcolm Featonby · Amazon Builders’ Library · 2021 年 1 月 · 约 15–20 分钟",
+    "links": [
+      {
+        "label": "读原文（AWS 官方 PDF）",
+        "url": "https://d1.awsstatic.com/builderslibrary/pdfs/making-retries-safe-with-idempotent-apis-malcolm-featonby.pdf"
+      },
+      {
+        "label": "官方网页",
+        "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/"
+      }
+    ],
+    "topics": [
+      "软件开发",
+      "AI",
+      "系统设计"
+    ],
+    "summary": "请求超时并不说明操作没有成功。作者以 AWS 资源创建为例，解释如何使用调用者提供的唯一请求标识识别同一意图的重试，让标识记录与实际变更保持原子性，并返回语义等价的响应。若同一标识携带不同参数，应明确拒绝；迟到的重试需要考虑有限的记录保留期。",
+    "caveat": "更严格的幂等承诺增加实现和存储成本；无法控制的下游副作用不能仅靠本地标识解决。",
+    "quickread": "阅读请求标识、语义等价及迟到请求三节。",
+    "application": "模拟创建记录已成功但响应丢失的情况，重复提交同一请求，检查最终只出现一条记录；没有幂等保证时先核对实际执行结果。"
+  },
+  {
+    "slug": "ikea-effect-when-labor-leads-to-love",
+    "title": "宜家效应：为什么我们更珍视亲手完成的东西？",
+    "original": "The IKEA Effect: When Labor Leads to Love",
+    "date": "2026-12-26T20:00:00+08:00",
+    "byline": "Michael I. Norton、Daniel Mochon、Dan Ariely · Journal of Consumer Psychology · 2012 年 7 月 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "期刊原文（DOI）",
+        "url": "https://doi.org/10.1016/j.jcps.2011.08.002"
+      },
+      {
+        "label": "公开全文 PDF（哈佛商学院）",
+        "url": "https://www.hbs.edu/ris/Publication%20Files/norton%20mochon%20ariely_6f7b1134-06ef-4940-a2a5-ba1b3be7e47e.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "产品设计",
+      "生活方式"
+    ],
+    "summary": "四个实验通过收纳盒、折纸及乐高考察参与劳动对主观价值的影响。在 52 人的收纳盒实验中，亲手组装者平均愿意支付 0.78 美元，直接获得成品者为 0.48 美元。折纸者往往高估自己作品的市场价值；拆散乐高作品或阻止收纳盒组装完成则减弱溢价效应。",
+    "caveat": "小额商品的实验室估值不能直接推及长期工作或软件；胜任感、依附与其他心理机制有待区分。",
+    "quickread": "对照实验 1A、2 和 3，关注成功完成是否是效应的重要条件。",
+    "application": "设计创作工具时区分体现用户主体性的劳动与无意义的步骤，通过用户完成作品前后的实际体验验证设计。"
+  },
+  {
+    "slug": "the-absurd-thomas-nagel",
+    "title": "荒诞：认真生活，是否必须先找到终极意义？",
+    "original": "The Absurd",
+    "date": "2026-12-26T22:00:00+08:00",
+    "byline": "Thomas Nagel · The Journal of Philosophy · 1971 年 10 月 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "期刊原文（JSTOR）",
+        "url": "https://www.jstor.org/stable/2024942"
+      },
+      {
+        "label": "公开全文 PDF（肯塔基大学哲学系）",
+        "url": "https://philosophy.as.uky.edu/sites/default/files/The%20Absurd%20-%20Thomas%20Nagel.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "人生意义",
+      "独立思考"
+    ],
+    "summary": "内格尔不认为人的短暂或渺小足以证明生活的荒诞。他将荒诞理解为认真投入生活与能够从外部视角反思自身目标的两种能力之间的张力。日常行动的理由可以在生活内部成立，无须无限追溯；宏大的事业也不例外。作者提出保留审视自己的能力，同时继续认真生活。",
+    "caveat": "这是哲学论证而非心理学实验；它指出对价值前提的反思能力，但不等于证明所有价值都没有客观基础。",
+    "quickread": "留意第 I 节对常见论证的反驳，以及第 II、III 节对两种视角的分析。",
+    "application": "为读书、写作、散步留出一段不要求可量化产出的时间，感受活动本身的价值。"
+  }
+]
