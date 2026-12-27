@@ -1,0 +1,331 @@
+[
+  {
+    "slug": "chamberlin-multiple-working-hypotheses",
+    "title": "多重工作假设法：不要爱上自己的第一个解释",
+    "original": "The Method of Multiple Working Hypotheses",
+    "date": "2026-12-27T10:00:00+08:00",
+    "byline": "T. C. Chamberlin · Science · 1890 年 2 月 7 日 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "原刊（Science，需访问权限）",
+        "url": "https://doi.org/10.1126/science.ns-15.366.92"
+      },
+      {
+        "label": "完整原刊扫描 PDF（公开可读）",
+        "url": "https://www.richardswanson.com/textbookresources/wp-content/uploads/2013/08/TBAD-r5a-Chamberlain-1890.pdf"
+      }
+    ],
+    "topics": [
+      "认知",
+      "研究方法",
+      "决策"
+    ],
+    "summary": "Chamberlin 比较了主导理论、单一工作假设与多重工作假设三种调查方法。前两者容易使研究者依恋早期解释，进而选择符合结论的证据。第三种方法要求同时考虑数个合理解释，并让各自的预测指导调查。以北美五大湖的形成作为历史示例，作者指出不同地质过程可能共同起作用，识别一个真实因素并不等于解释完全部现象。方法也适用于教育、商业判断和理解他人。",
+    "caveat": "这是方法论论证而非现代对照实验，地质例子反映当时认识。作者也承认，在实际行动中频繁因微小信号改变方向，可能比坚持次优方案更低效。",
+    "quickread": "先读三种研究方法的比较，再读多因解释与应用于日常判断的段落。",
+    "application": "排查产品加载慢的问题时，先列出网络、计算和渲染三个竞争性假设，分别设计能够区分它们的测量，再决定优化方向。",
+    "body": {
+      "language": "en",
+      "rights": "美国公版（Science 初版，1890 年 2 月 7 日，第 15 卷第 366 期，第 92–96 页；Cornell University Library 2026 年版权期限表确认美国 1931 年前发表的作品已进入公有领域；JSTOR 该期条目亦标记公版。作者 1928 年逝世。仅转录初版文章与原刊脚注，自行翻译，不包括现代重印编辑内容）。",
+      "rights_url": "https://guides.library.cornell.edu/copyright/publicdomain",
+      "blocks": [
+        {
+          "original": "As methods of study constitute the leading theme of our session, I have chosen as a subject in measurable consonance the method of multiple working hypotheses in its application to investigation, instruction, and citizenship.",
+          "zh": "由于研究方法构成了这次会议的主要主题，我选择一个与之颇为契合的题目：多重工作假设法及其在调查研究、教学和公民生活中的应用。"
+        },
+        {
+          "original": "There are two fundamental classes of study. The one consists in attempting to follow by close imitation the processes of previous thinkers, or to acquire by memorizing the results of their investigations. It is merely secondary, imitative, or acquisitive study. The other class is primary or creative study. In it the effort is to think independently, or at least individually, in the endeavor to discover new truth, or to make new combinations of truth, or at least to develop an individualized aggregation of truth. The endeavor is to think for one's self, whether the thinking lies wholly in the fields of previous thought or not. It is not necessary to this habit of study that the subject-material should be new; but the process of thought and its results must be individual and independent, not the mere following of previous lines of thought ending in predetermined results. The demonstration of a problem in Euclid precisely as laid down is an illustration of the former; the demonstration of the same proposition by a method of one's own or in a manner distinctively individual is an illustration of the latter; both lying entirely within the realm of the known and the old.",
+          "zh": "学习有两种基本类型。第一种是试图通过密切模仿来遵循前人的思考过程，或者通过记忆掌握他们的研究成果。这只是第二手的、模仿性或获取性的学习。另一种是第一手的或创造性的学习。在这种学习中，我们努力独立地，或者至少以个人的方式思考，期望发现新的真理，或使既有真理产生新的组合，至少形成属于自己的真理集合。无论思考是否完全处于前人的思想领域之内，其努力都在于自己思考。要养成这种学习习惯，研究对象不必是新的；但思维过程及其结果必须具有个人性和独立性，而非只是遵循以前的思路，最终得到预定的结果。完全按照欧几里得所列的方法证明一道题，是前一种学习的例子；用自己的方法，或以具有鲜明个人特点的方式证明同一个命题，是后一种学习的例子。两者都完全处于已知的、旧有的领域之内。"
+        },
+        {
+          "original": "Creative study, however, finds its largest application in those subjects in which, while much is known, more remains to be known. Such are the fields which we, as naturalists, cultivate; and we are gathered for the purpose of developing improved methods lying largely in the creative phase of study, though not wholly so.",
+          "zh": "然而，创造性学习最能发挥作用的，是那些虽然已经知道很多，却仍有更多有待认识的领域。我们博物学家所耕耘的正是这样的领域。我们聚集在此，是为了发展改进的方法，这些方法大多属于学习的创造性阶段，虽然并不完全如此。"
+        },
+        {
+          "original": "Intellectual methods have taken three phases in the history of progress thus far. What may be the evolutions of the future it may not be prudent to forecast. Naturally the methods we now urge seem the highest attainable. These three methods may be designated, first, the method of the ruling theory; second, the method of the working hypothesis; and, third, the method of multiple working hypotheses.",
+          "zh": "到目前为止，在思想进步的历史中，研究方法经历了三个阶段。将来会如何演变，或许不宜预言。我们现在倡导的方法自然在我们看来已是可达到的最高水平。这三种方法可以分别称为：第一，主导理论法；第二，工作假设法；第三，多重工作假设法。"
+        },
+        {
+          "original": "In the earlier days of intellectual development the sphere of knowledge was limited, and was more nearly within the compass of a single individual; and those who assumed to be wise men, or aspired to be thought so, felt the need of knowing, or at least seeming to know, all that was known as a justification of their claims. So, also, there grew up an expectancy on the part of the multitude that the wise and the learned would explain whatever new thing presented itself. Thus pride and ambition on the one hand, and expectancy on the other, developed the putative wise man whose knowledge boxed the compass, and whose acumen found an explanation for every new puzzle which presented itself. This disposition has propagated itself, and has come down to our time as an intellectual predilection, though the compassing of the entire horizon of knowledge has long since been an abandoned affectation. As in the earlier days, so still, it is the habit of some to hastily conjure up an explanation for every new phenomenon that presents itself. Interpretation rushes to the forefront as the chief obligation pressing upon the putative wise man. Laudable as the effort at explanation is in itself, it is to be condemned when it runs before a serious inquiry into the phenomenon itself. A dominant disposition to find out what is, should precede and crowd aside the question, commendable at a later stage, \"How came this so?\" First full facts, then interpretations.",
+          "zh": "在智识发展的早期，知识范围有限，更接近单个人所能够掌握的范围。那些自认为智者、或希望被视为智者的人，觉得必须知道，或者至少表现得好像知道，所有已知的东西，才能证明他们的主张。同样，大众也逐渐期待智者和学者解释任何新出现的事物。于是，一方面是骄傲与野心，另一方面是社会期待，两者孕育了所谓的智者：他的知识似乎无所不包，他的敏锐似乎能够解释每个新出现的谜题。这种倾向一代代延续下来，直到我们这个时代仍是一种智识偏好，尽管声称能够掌握知识的全部领域早已是不再流行的矫饰。如今与早期一样，仍有人习惯于匆忙为每个出现的新现象凭空想出解释。解释一下子被推到了最前面，成了所谓智者最迫切的义务。寻求解释本身固然值得赞许，但如果它走在对现象本身的认真调查之前，则应受到批评。占主导地位的意愿应是查明事实是什么，这应先于并暂时搁置那个在后续阶段才值得提出的问题：事情为什么会这样？先掌握充分的事实，再作解释。"
+        },
+        {
+          "original": "The habit of precipitate explanation leads rapidly on to the development of tentative theories. The explanation offered for a given phenomenon is naturally, under the impulse of self-consistency, offered for like phenomena as they present themselves, and there is soon developed a general theory explanatory of a large class of phenomena similar to the original one. This general theory may not be supported by any further considerations than those which were involved in the first hasty inspection. For a time, it is likely to be held in a tentative way with a measure of candor. With this tentative spirit and measurable candor, the mind satisfies its moral sense, and deceives itself with the thought that it is proceeding cautiously and impartially toward the goal of ultimate truth. It fails to recognize that no amount of provisional holding of a theory, so long as the view is limited and the investigation partial, justifies an ultimate conviction. It is not the slowness with which conclusions are arrived at that should give satisfaction to the moral sense, but the thoroughness, the completeness, the all-sidedness, the impartiality, of the investigation.",
+          "zh": "仓促解释的习惯很快就会导致暂定理论的形成。在追求自洽的驱动下，人自然会将对特定现象提出的解释用于随后出现的类似现象，不久便形成一种能够解释与原现象相似的大类现象的一般理论。这个一般理论可能并没有得到比最初匆匆观察时更多的考虑作为支撑。它在一段时间里可能仍以暂定的形式被接受，并保有一定的坦诚。凭借这种暂定的态度和若干坦诚，人的道德感得到了满足，也欺骗自己，以为自己正在谨慎、公正地迈向终极真理。他没有意识到，只要视野仍有限、调查仍片面，无论以暂定方式持有理论多久，都不足以证成最终确信。真正应该让道德感得到满足的，不是得出结论的速度有多慢，而是调查有多彻底、完整、全面和公正。"
+        },
+        {
+          "original": "It is in this tentative stage that the affections enter with their blinding influence. Love was long since represented as blind, and what is true in the personal realm is measurably true in the intellectual realm. Important as the intellectual affections are as stimuli and as rewards, they are nevertheless dangerous factors, which menace the integrity of the intellectual processes. The moment one has offered an original explanation for a phenomenon which seems satisfactory, that moment affection for his intellectual child springs into existence; and as the explanation grows into a definite theory, his parental affections cluster about his intellectual offspring, and it grows more and more dear to him, so that, while he holds it seemingly tentative, it is still lovingly tentative, and not impartially tentative. So soon as this parental affection takes possession of the mind, there is a rapid passage to the adoption of the theory. There is an unconscious selection and magnifying of phenomena that fall into harmony with the theory and support it, and an unconscious neglect of those that fail of coincidence. The mind lingers with pleasure upon the facts that fall happily into the embrace of the theory, and feels a natural coldness toward those that seem refractory. Instinctively there is a special searching-out of phenomena that support it, for the mind is led by its desires. There springs up, also, an unconscious pressing of the theory to make it fit the facts, and a pressing of the facts to make them fit the theory. When these biasing tendencies set in, the mind rapidly degenerates into the partiality of paternalism. The search for facts, the observation of phenomena and their interpretation, are all dominated by affection for the favored theory until it appears to its author or its advocate to have been overwhelmingly established. The theory then rapidly rises to the ruling position, and investigation, observation, and interpretation are controlled and directed by it. From an unduly favored child, it readily becomes master, and leads its author whithersoever it will. The subsequent history of that mind in respect to that theme is but the progressive dominance of a ruling idea.",
+          "zh": "就在这个暂定阶段，感情带着使人盲目的影响进入了思维过程。人们早就说爱情是盲目的；个人生活中的这一事实，在相当程度上同样适用于智识领域。对思想成果的感情作为动力和奖赏固然重要，却也是威胁思维过程完整性的危险因素。一个人一旦对某个现象提出看似令人满意的原创解释，对自己这项思想成果的喜爱就随之产生。随着解释发展成明确的理论，像父母对子女一般的感情汇聚到这项智识成果上，他也越来越珍爱它。因此，他虽然看起来仍将它视作暂定的，却是在怀着喜爱而非保持公正的情况下暂定地持有它。这样的亲情一旦占据心智，就会迅速过渡到接受这一理论。人会无意识地挑选并放大那些与理论一致、支持它的现象，同时无意识地忽略不相吻合的现象。心智愉快地停留在那些恰好被理论涵盖的事实上，对似乎抗拒这一理论的事实自然产生冷淡。它本能地专门寻找支持理论的现象，因为它受到自身欲望的引导。同时，人还会无意识地强行调整理论使它符合事实，或强行调整事实使它符合理论。一旦这些造成偏见的趋势开始出现，心智便迅速退化为父母对子女般的偏爱。寻找事实、观察现象和解释现象，全都受到对受宠理论的喜爱所支配，直到这一理论在作者或拥护者看来已经获得压倒性的证明。随后，理论迅速上升到主导地位，调查、观察和解释都由它控制和引导。它从一个被过度宠爱的孩子轻易变成主人，随心所欲地引导它的作者。从此，这个人关于该主题的思想历程，不过是一种主导观念逐步加强其统治的过程。"
+        },
+        {
+          "original": "Briefly summed up, the evolution is this: a premature explanation passes into a tentative theory, then into an adopted theory, and then into a ruling theory.",
+          "zh": "简言之，演变过程如下：过早的解释变成暂定理论，继而变成已获接受的理论，最后变成主导理论。"
+        },
+        {
+          "original": "When the last stage has been reached, unless the theory happens, perchance, to be the true one, all hope of the best results is gone. To be sure, truth may be brought forth by an investigator dominated by a false ruling idea. His very errors may indeed stimulate investigation on the part of others. But the condition is an unfortunate one. Dust and chaff are mingled with the grain in what should be a winnowing process.",
+          "zh": "一旦到达最后阶段，除非这个理论碰巧是真的，否则获得最佳结果的一切希望都消失了。当然，受错误主导观念控制的研究者也可能发现真理。他的错误本身甚至可能激发别人的研究。但这仍是一种不幸的状态。在本应扬去杂质的过程中，灰尘和糠秕却与谷粒混在一起。"
+        },
+        {
+          "original": "As previously implied, the method of the ruling theory occupied a chief place during the infancy of investigation. It is an expression of the natural infantile tendencies of the mind, though in this case applied to its higher activities, for in the earlier stages of development the feelings are relatively greater than in later stages.",
+          "zh": "正如前文所暗示的，主导理论法在调查研究的幼年时期占据主要地位。它是心智天然的幼年倾向的一种表现，只是在这里被应用于其高级活动；因为在发展的早期阶段，感情的相对作用比晚期阶段更大。"
+        },
+        {
+          "original": "Unfortunately it did not wholly pass away with the infancy of investigation, but has lingered along in individual instances to the present day, and finds illustration in universally learned men and pseudo-scientists of our time.",
+          "zh": "遗憾的是，它并没有随着调查研究的幼年期而完全消失，而是在个别情况中一直延续至今天，并在我们时代那些号称无所不知的博学者和伪科学家身上得到体现。"
+        },
+        {
+          "original": "The defects of the method are obvious, and its errors great. If I were to name the central psychological fault, I should say that it was the admission of intellectual affection to the place that should be dominated by impartial intellectual rectitude.",
+          "zh": "这种方法的缺点显而易见，错误也十分严重。如果要指出核心的心理缺陷，我会说，那就是让对思想成果的感情占据了原本应由公正的智识操守主导的位置。"
+        },
+        {
+          "original": "So long as intellectual interest dealt chiefly with the intangible, so long it was possible for this habit of thought to survive, and to maintain its dominance, because the phenomena themselves, being largely subjective, were plastic in the hands of the ruling idea; but so soon as investigation turned itself earnestly to an inquiry into natural phenomena, whose manifestations are tangible, whose properties are rigid, whose laws are rigorous, the defects of the method became manifest, and an effort at reformation ensued. The first great endeavor was repressive. The advocates of reform insisted that theorizing should be restrained, and efforts directed to the simple determination of facts. The effort was to make scientific study factitious instead of causal. Because theorizing in narrow lines had led to manifest evils, theorizing was to be condemned. The reformation urged was not the proper control and utilization of theoretical effort, but its suppression. We do not need to go backward more than twenty years to find ourselves in the midst of this attempted reformation. Its weakness lay in its narrowness and its restrictiveness. There is no nobler aspiration of the human intellect than desire to compass the cause of things. The disposition to find explanations and to develop theories is laudable in itself. It is only its ill use that is reprehensible. The vitality of study quickly disappears when the object sought is a mere collocation of dead unmeaning facts.",
+          "zh": "只要智识兴趣主要处理那些无形的事物，这种思维习惯就有可能继续存在并保持其主导地位，因为现象本身大多是主观的，在主导观念手中容易被塑造。然而，一旦调查真正转向自然现象的探究，其表现是有形的，性质是固定的，规律是严密的，这种方法的缺陷便显现出来，随之而来的是改进的尝试。最初一项重大的努力是压制性的。改革的倡导者坚持，应当节制理论推演，把努力集中在单纯确定事实之上。这种努力试图让科学研究只求事实，而不求原因。因为狭隘的理论推演造成了显然的弊病，他们便主张谴责理论推演本身。他们所倡导的改革不是妥善控制和利用构建理论的努力，而是压制它。我们不必回溯超过二十年，就能置身于这一改革尝试之中。它的弱点在于狭隘和限制过多。人类智识最崇高的追求，莫过于力图掌握事物的原因。寻求解释和发展理论的倾向本身值得称道，只有滥用才应受到责备。当追求的对象只是一堆没有生命、没有意义的事实时，研究的活力很快便会消失。"
+        },
+        {
+          "original": "The inefficiency of this simply repressive reformation becoming apparent, improvement was sought in the method of the working hypothesis. This is affirmed to be the scientific method of the day, but to this I take exception. The working hypothesis differs from the ruling theory in that it is used as a means of determining facts, and has for its chief function the suggestion of lines of inquiry; the inquiry being made, not for the sake of the hypothesis, but for the sake of facts. Under the method of the ruling theory, the stimulus was directed to the finding of facts for the support of the theory. Under the working hypothesis, the facts are sought for the purpose of ultimate induction and demonstration, the hypothesis being but a means for the more ready development of facts and of their relations, and the arrangement and preservation of material for the final induction.",
+          "zh": "当这种纯粹压制性的改革被发现缺乏成效后，人们转而在工作假设法中寻求改进。有人断言，这是我们时代的科学方法，但我不同意这一断言。工作假设不同于主导理论，因为它被用作确定事实的手段，其主要功能是提示调查方向；调查不是为了假设本身，而是为了事实。在主导理论法下，研究的动力主要指向寻找支持理论的事实。在工作假设法下，人们寻找事实是为了最终归纳与论证；假设只是一个手段，使人能够更容易地揭示事实及其相互关系，并为最终归纳整理和保存材料。"
+        },
+        {
+          "original": "It will be observed that the distinction is not a sharp one, and that a working hypothesis may with the utmost ease degenerate into a ruling theory. Affection may as easily cling about an hypothesis as about a theory, and the demonstration of the one may become a ruling passion as much as of the other.",
+          "zh": "可以看到，两者之间的区别并不鲜明，一个工作假设很容易退化为主导理论。人对假设的依恋可以与对理论的依恋一样强烈，而证明前者的愿望也可以像证明后者那样成为支配性的激情。"
+        },
+        {
+          "original": "Conscientiously followed, the method of the working hypothesis is a marked improvement upon the method of the ruling theory; but it has its defects,—defects which are perhaps best expressed by the ease with which the hypothesis becomes a controlling idea. To guard against this, the method of multiple working hypotheses is urged. It differs from the former method in the multiple character of its genetic conceptions and of its tentative interpretations. It is directed against the radical defect of the two other methods; namely, the partiality of intellectual parentage. The effort is to bring up into view every rational explanation of new phenomena, and to develop every tenable hypothesis respecting their cause and history. The investigator thus becomes the parent of a family of hypotheses; and, by his parental relation to all, he is forbidden to fasten his affections unduly upon any one. In the nature of the case, the danger that springs from affection is counteracted, and therein is a radical difference between this method and the two preceding. The investigator at the outset puts himself in cordial sympathy and in parental relations (of adoption, if not of authorship) with every hypothesis that is at all applicable to the case under investigation. Having thus neutralized the partialities of his emotional nature, he proceeds with a certain natural and enforced erectness of mental attitude to the investigation, knowing well that some of his intellectual children will die before maturity, yet feeling that several of them may survive the results of final investigation, since it is often the outcome of inquiry that several causes are found to be involved instead of a single one. In following a single hypothesis, the mind is presumably led to a single explanatory conception. But an adequate explanation often involves the co-ordination of several agencies, which enter into the combined result in varying proportions. The true explanation is therefore necessarily complex. Such complex explanations of phenomena are specially encouraged by the method of multiple hypotheses, and constitute one of its chief merits. We are so prone to attribute a phenomenon to a single cause, that, when we find an agency present, we are liable to rest satisfied therewith, and fail to recognize that it is but one factor, and perchance a minor factor, in the accomplishment of the total result. Take for illustration the mooted question of the origin of the Great Lake basins. We have this, that, and the other hypothesis urged by different students as the cause of these great excavations; and all of these are urged with force and with fact, urged justly to a certain degree. It is practically demonstrable that these basins were river-valleys antecedent to the glacial incursion, and that they owe their origin in part to the pre-existence of those valleys and to the blocking-up of their outlets. And so this view of their origin is urged with a certain truthfulness. So, again, it is demonstrable that they were occupied by great lobes of ice, which excavated them to a marked degree, and therefore the theory of glacial excavation finds support in fact. I think it is furthermore demonstrable that the earth's crust beneath these basins was flexed downward, and that they owe a part of their origin to crust deformation. But to my judgment neither the one nor the other, nor the third, constitutes an adequate explanation of the phenomena. All these must be taken together, and possibly they must be supplemented by other agencies. The problem, therefore, is the determination not only of the participation, but of the measure and the extent, of each of these agencies in the production of the complex result. This is not likely to be accomplished by one whose working hypothesis is pre-glacial erosion, or glacial erosion, or crust deformation, but by one whose staff of working hypotheses embraces all of these and any other agency which can be rationally conceived to have taken part in the phenomena.",
+          "zh": "认真采用工作假设法，与主导理论法相比，是一项显著的改进；但它也有缺陷，或许最能说明这些缺陷的，正是假设变成控制性观念的那种轻易程度。为防止这种情况，我们倡导多重工作假设法。它不同于前一种方法之处，在于它对成因的构想和暂定解释都具有多重性。它针对另外两种方法的根本缺陷：对自己思想成果的偏爱。其努力方向是，把新现象的每一种合理解释都纳入视野，并充分发展关于其原因和历史的每一个站得住脚的假设。这样，研究者就成了整个假设家族的父母；由于他与所有假设都拥有亲子般的关系，他不能将自己的感情过度投注于任何一个。由感情产生的危险便因事情本身的性质而受到抵消，这正是这种方法与前两种方法的根本区别。研究者从一开始便对所有适用于该研究的假设怀有真诚的认同和亲子般的关系，即使不是亲生的，也是收养的。这样抵消了自己情感中的偏袒之后，他就以某种既自然又受到约束的端正心态开始调查。他很清楚，自己的有些智识子女在成熟之前就会消亡，但也认为其中几个或许能经受住最终调查的考验，因为研究经常发现参与其中的并非单一原因，而是多个原因。追随单一假设时，心智大概会被引向单一的解释。但是充分的解释往往需要协调多个因素，它们以不同比重共同促成最终结果。因此，真实的解释必然是复杂的。多重假设法尤其鼓励这种对现象的复杂解释，这构成它的一项主要优点。我们太容易把现象归结为一个原因，以至于一旦发现存在某个因素，就容易满足于此，而没有意识到它只是促成总体结果的一个因素，有时甚至只是一个较小的因素。以争论已久的北美五大湖湖盆的起源问题为例。不同研究者提出了各种假设，认为这些巨大凹地由某种原因形成；这些观点都有论证和事实的支撑，在一定程度上都有道理。实际上可以证明，这些湖盆曾是冰川入侵前的河谷，其起源部分归功于这些河谷的先期存在以及河谷出口被堵塞。因此，关于其起源的这一观点确实具有一定真实性。同样也可以证明，巨大的冰舌曾占据这些盆地，对其产生显著的挖蚀作用，因此冰川侵蚀理论具有事实支撑。我认为还可以证明，这些盆地下方的地壳曾向下弯曲，其起源部分源于地壳变形。但在我看来，第一种、第二种、第三种单独都不足以解释这些现象。必须综合考虑这几种因素，甚至可能还需要补充其他因素。因而，问题不仅在于确定各因素是否参与了这种复杂结果的形成，还要确定每项因素的作用大小及范围。要完成这一任务，恐怕不能依靠仅以冰川前侵蚀、冰川侵蚀或地壳变形为工作假设的人，而要依靠这样的人：他的工作假设集合包含上述全部因素，以及其他任何可以合理设想曾参与形成这些现象的因素。"
+        },
+        {
+          "original": "A special merit of the method is, that by its very nature it promotes thoroughness. The value of a working hypothesis lies largely in its suggestiveness of lines of inquiry that might otherwise be overlooked. Facts that are trivial in themselves are brought into significance by their bearings upon the hypothesis, and by their causal indications. As an illustration, it is only necessary to cite the phenomenal influence which the Darwinian hypothesis has exerted upon the investigations of the past two decades. But a single working hypothesis may lead investigation along a given line to the neglect of others equally important; and thus, while inquiry is promoted in certain quarters, the investigation lacks in completeness. But if all rational hypotheses relating to a subject are worked co-equally, thoroughness is the presumptive result, in the very nature of the case.",
+          "zh": "这种方法的一项特别优点在于，它凭借自身的性质促进研究的彻底性。一个工作假设的价值，很大程度上体现于它能够提示那些否则可能被忽视的调查方向。一些本身微不足道的事实，如果与某项假设有关或能指示因果关系，就会变得意义重大。作为例子，只要提到达尔文假说在过去二十年间对研究施加的非凡影响就足够了。然而，单一的工作假设可能引导调查沿某一个方向发展，却忽略同等重要的其他方向；因而，尽管研究在某些领域获得推进，整体的调查仍缺乏完整性。但是，如果对某个主题的所有合理假设都给予同等的研究，那么彻底性便是这项工作按其本质理应产生的结果。"
+        },
+        {
+          "original": "In the use of the multiple method, the re-action of one hypothesis upon another tends to amplify the recognized scope of each, and their mutual conflicts whet the discriminative edge of each. The analytic process, the development and demonstration of criteria, and the sharpening of discrimination, receive powerful impulse from the co-ordinate working of several hypotheses.",
+          "zh": "应用多重假设法时，一个假设对另一个假设的反作用倾向于扩大我们所认识到的各自范围，而它们之间的冲突则使彼此的辨别能力更加敏锐。分析的过程、判据的发展与论证，以及辨别能力的增强，都能从多个假设的协调运用中获得强大推动力。"
+        },
+        {
+          "original": "Fertility in processes is also the natural outcome of the method. Each hypothesis suggests its own criteria, its own means of proof, its own methods of developing the truth; and if a group of hypotheses encompass the subject on all sides, the total outcome of means and of methods is full and rich.",
+          "zh": "研究过程的丰富性也是这种方法的自然结果。每一个假设都会提示其自己的判据、证明手段、揭示真理的方法；如果一组假设从各个方面涵盖了研究对象，那么这些手段与方法的总体成果便是充分而丰富的。"
+        },
+        {
+          "original": "The use of the method leads to certain peculiar habits of mind which deserve passing notice, since as a factor of education its disciplinary value is one of importance. When faithfully pursued for a period of years, it develops a habit of thought analogous to the method itself, which may be designated a habit of parallel or complex thought. Instead of a simple succession of thoughts in linear order, the procedure is complex, and the mind appears to become possessed of the power of simultaneous vision from different standpoints. Phenomena appear to become capable of being viewed analytically and synthetically at once. It is not altogether unlike the study of a landscape, from which there comes into the mind myriads of lines of intelligence, which are received and co-ordinated simultaneously, producing a complex impression which is recorded and studied directly in its complexity. My description of this process is confessedly inadequate, and the affirmation of it as a fact would doubtless challenge dispute at the hands of psychologists of the old school; but I address myself to naturalists who I think can respond to its verity from their own experience.",
+          "zh": "采用这种方法会形成一些独特的思维习惯，值得顺便一提，因为作为教育的一项因素，它在思维训练方面的价值很重要。如果多年坚持这一方法，就会养成与方法本身相似的思维习惯，可以称为并行思维或复杂思维的习惯。思考不再只是简单地依照直线顺序依次展开；其过程是复杂的，心智似乎获得了同时从不同角度观察的能力。人似乎能够同时以分析和综合的方式看待现象。这与观察一幅风景并非完全不同：无数条信息线索进入心智，被同时接收并协调，产生一个复杂的印象；这个印象便以它的复杂形态直接被记录和研究。我承认，自己对这一过程的描述并不充分；如果把它断言为事实，无疑会招致老派心理学家的争议。但我这里是在对博物学家说话，我认为他们能够根据自己的经验体会其真实性。"
+        },
+        {
+          "original": "The method has, however, its disadvantages. No good thing is without its drawbacks; and this very habit of mind, while an invaluable acquisition for purposes of investigation, introduces difficulties in expression. It is obvious, upon consideration, that this method of thought is impossible of verbal expression. We cannot put into words more than a single line of thought at the same time; and even in that the order of expression must be conformed to the idiosyncrasies of the language, and the rate must be relatively slow. When the habit of complex thought is not highly developed, there is usually a leading line to which others are subordinate, and the difficulty of expression does not rise to serious proportions; but when the method of simultaneous vision along different lines is developed so that the thoughts running in different channels are nearly equivalent, there is an obvious embarrassment in selection and a disinclination to make the attempt. Furthermore, the impossibility of expressing the mental operation in words leads to their disuse in the silent processes of thought, and hence words and thoughts lose that close association which they are accustomed to maintain with those whose silent as well as spoken thoughts run in linear verbal courses. There is therefore a certain predisposition on the part of the practitioner of this method to taciturnity.",
+          "zh": "然而，这种方法也有缺点。没有什么好事物毫无弊端；这种思维习惯对于调查研究虽然是一种无价的收获，却带来了表达上的困难。稍加考虑就会显而易见：这种思维方式不可能通过言语完整表达。我们无法在同一时刻把超过一条的思路线索化为文字；即便这样，表达的顺序也必须符合语言的特殊性质，速度相对较慢。当复杂思维的习惯尚未高度发展时，通常会有一条主线，其余线索从属于它，表达困难还不会达到严重程度；但如果沿着不同线索同时观察的方法高度发展，使各个通道中运行的思想几乎同等重要，选择表达哪一条线索便会令人明显为难，也使人不愿尝试。此外，既然无法用文字表达这种心理活动，人便在无声的思考过程中逐渐不用文字了。于是，文字与思想之间失去了那种对于在无声思考和口头思考中都采用线性语言过程的人来说通常存在的紧密联系。因此，采用这种方法的人便有某种倾向，变得寡言少语。"
+        },
+        {
+          "original": "We encounter an analogous difficulty in the use of the method with young students. It is far easier, and I think in general more interesting, for them to argue a theory or accept a simple interpretation than to recognize and evaluate the several factors which the true elucidation may require. To illustrate: it is more to their taste to be taught that the Great Lake basins were scooped out by glaciers than to be urged to conceive of three or more great agencies working successively or simultaneously, and to estimate how much was accomplished by each of these agencies. The complex and the quantitative do not fascinate the young student as they do the veteran investigator.",
+          "zh": "将这一方法用于年轻学生，也会遇到类似的困难。对他们而言，论证一种理论或接受一种简单解释，要比认识和评估真实解释可能需要考虑的若干因素容易得多，我想一般也更有趣。举例来说，与要求他们设想三个或更多的重要作用因素先后或同时发挥作用，并估计各个因素造成了多少结果相比，他们更喜欢听老师说，五大湖的湖盆是冰川挖出来的。复杂性和定量问题对于年轻学生的吸引力，不像它们对于资深研究者那样强。"
+        },
+        {
+          "original": "It has not been our custom to think of the method of working hypotheses as applicable to instruction or to the practical affairs of life. We have usually regarded it as but a method of science. But I believe its application to practical affairs has a value co-ordinate with the importance of the affairs themselves. I refer especially to those inquiries and inspections that precede the coming-out of an enterprise rather than to its actual execution. The methods that are superior in scientific investigation should likewise be superior in those investigations that are the necessary antecedents to an intelligent conduct of affairs. But I can dwell only briefly on this phase of the subject.",
+          "zh": "我们过去不习惯把工作假设法视为可应用于教学或实际生活的方法，而往往只将它当作科学方法。但我相信，把它应用于实际事务的价值，与这些事务本身的重要性相称。这里尤其指事业开展之前进行的调查和考察，而不是实际执行的过程。在科学调查中更优越的方法，应该同样适用于那些明智处理事务所必需的前置调查。不过，我只能简要谈谈这个方面。"
+        },
+        {
+          "original": "In education, as in investigation, it has been much the practice to work a theory. The search for instructional methods has often proceeded on the presumption that there is a definite patent process through which all students might be put and come out with results of maximum excellence; and hence pedagogical inquiry in the past has very largely concerned itself with the inquiry, \"What is the best method?\" rather than with the inquiry, \"What are the special values of different methods, and what are their several advantageous applicabilities in the varied work of instruction?\" The past doctrine has been largely the doctrine of pedagogical uniformitarianism. But the faculties and functions of the mind are almost, if not quite, as varied as the properties and functions of matter; and it is perhaps not less absurd to assume that any specific method of instructional procedure is more effective than all others, under any and all circumstances, than to assume that one principle of interpretation is equally applicable to all the phenomena of nature. As there is an endless variety of mental processes and combinations and an indefinite number of orders of procedure, the advantage of different methods under different conditions is almost axiomatic. This being granted, there is presented to the teacher the problem of selection and of adaptation to meet the needs of any specific issue that may present itself. It is important, therefore, that the teacher shall have in mind a full array of possible conditions and states of mind which may be presented, in order that, when any one of these shall become an actual case, he may recognize it, and be ready for the emergency.",
+          "zh": "在教育中，与在研究中一样，人们常常围绕一种理论来开展工作。探索教学方法时，人们经常依据这样的假定：存在一个确定的、独门的程序，所有学生只要经过这一程序，就能达到最优结果。因此，过去的教育研究在很大程度上都围绕着这样的问题：什么是最好的方法？而不是问：不同方法各有什么特别的价值？它们分别在哪些不同的教学任务中具有应用优势？过去的学说大体上是一种教育中的整齐划一论。然而，心智的能力与功能，即便没有像物质的性质和功能那样多种多样，也几乎一样丰富。假设某一种特定的教学程序在任何情况下都比所有其他程序更有效，或许并不比假设一条解释原则同样适用于自然界中的一切现象更不荒谬。既然心理过程与组合方式无穷无尽，过程的排列次序也数不胜数，那么不同方法在不同条件下具有不同优势，几乎是公理性的。承认这一点后，教师面对的就是如何选择和调整方法，以满足可能出现的任何具体问题的需要。因此，教师应当把可能出现的各种情况和心理状态都纳入考虑，以便当其中任何一种实际出现时，他能够认出它，并准备应对。"
+        },
+        {
+          "original": "Just as the investigator armed with many working hypotheses is more likely to see the true nature and significance of phenomena when they present themselves, so the instructor equipped with a full panoply of hypotheses ready for application more readily recognizes the actuality of the situation, more accurately measures its significance, and more appropriately applies the methods which the case calls for.",
+          "zh": "正如拥有许多工作假设的研究者在现象出现时，更能看到其真实性质及意义，拥有齐备的、随时可以应用的假设的教师，也能更容易认清实际情况，更准确地衡量其意义，更恰当地应用该情形所需要的方法。"
+        },
+        {
+          "original": "The application of the method of multiple hypotheses to the varied affairs of life is almost as protean as the phases of that life itself, but certain general aspects may be taken as typical of the whole. What I have just said respecting the application of the method to instruction may apply, with a simple change of terms, to almost any other endeavor which we are called upon to undertake. We enter upon an enterprise in most cases without full knowledge of all the factors that will enter into it, or all of the possible phases which it may develop. It is therefore of the utmost importance to be prepared to rightly comprehend the nature, bearings, and influence of such unforeseen elements when they shall definitely present themselves as actualities. If our vision is narrowed by a preconceived theory as to what will happen, we are almost certain to misinterpret the facts and to misjudge the issue. If, on the other hand, we have in mind hypothetical forecasts of the various contingencies that may arise, we shall be the more likely to recognize the true facts when they do present themselves. Instead of being biased by the anticipation of a given phase, the mind is rendered open and alert by the anticipation of any one of many phases, and is free not only, but is predisposed, to recognize correctly the one which does appear. The method has a further good effect. The mind, having anticipated the possible phases which may arise, has prepared itself for action under any one that may come up, and it is therefore ready-armed, and is predisposed to act in the line appropriate to the event. It has not set itself rigidly in a fixed purpose, which it is predisposed to follow without regard to contingencies. It has not nailed down the helm and predetermined to run a specific course, whether rocks lie in the path or not; but, with the helm in hand, it is ready to veer the ship according as danger or advantage discovers itself.",
+          "zh": "多重假设法在生活各种事务中的应用，几乎和生活的各个层面一样变化无穷，但可以选取某些一般性的方面作为整体的典型。刚才我关于这种方法应用于教学所说的话，只要稍微改变措辞，几乎就能适用于我们需要承担的任何其他事业。多数情况下，我们开始一项事业时，并不完全了解将会参与其中的所有因素，或它可能呈现的所有阶段。因此，当这些未预料到的因素明确地作为现实出现时，准备好正确理解其性质、关系和影响至关重要。如果我们的视野受预先形成的理论所限制，只看到我们认为将会发生的事情，那么几乎肯定会曲解事实、误判问题。反过来，如果我们心中有对各种可能发生的情形的假设性预测，便更有可能在真实事实出现时认出它们。心智不再因预期某一种情形而产生偏见，而是在对许多种可能情形的预期中变得开放、警觉；不仅能够自由地，而且倾向于准确地识别实际出现的那一种。这种方法还有进一步的好处。由于心智预先考虑了可能出现的情形，它已经做好了针对任何一种出现的情形采取行动的准备，因此预先配备了手段，倾向于沿着适合该事件的方向行动。它没有僵硬地把自己固定在某个不顾偶发情况也要追求的目标上；它没有把舵钉死、无论航道是否存在礁石都预先确定一条特定航线，而是把舵握在手里，准备根据出现的危险或有利条件改变船的航向。"
+        },
+        {
+          "original": "It is true, there are often advantages in pursuing a fixed predetermined course without regard to obstacles or adverse conditions. Simple dogged resolution is sometimes the salvation of an enterprise; but, while glorious successes have been thus snatched from the very brink of disaster, overwhelming calamity has in other cases followed upon this course, when a reasonable regard for the unanticipated elements would have led to success. So there is to be set over against the great achievements that follow on dogged adherence great disasters which are equally its result.",
+          "zh": "诚然，不顾障碍或不利条件，沿着一条预先确定的路线前进，往往有其优势。单纯顽强的决心有时是拯救一项事业的关键；有人因此从灾难边缘夺取辉煌成功，但其他情况下，沿着这一道路却导致了压倒性的灾难，而如果合理考虑先前未能预料的因素，本可以走向成功。因此，我们必须将因顽强坚持而取得的伟大成就，与同样由这种坚持导致的巨大灾难作对照。"
+        },
+        {
+          "original": "The tendency of the mind, accustomed to work through multiple hypotheses, is to sway to one line of policy or another, according as the balance of evidence shall incline. This is the soul and essence of the method. It is in general the true method. Nevertheless there is a danger that this yielding to evidence may degenerate into unwarranted vacillation. It is not always possible for the mind to balance evidence with exact equipoise, and to determine, in the midst of the execution of an enterprise, what is the measure of probability on the one side or the other; and as difficulties present themselves, there is a danger of being biased by them and of swerving from the course that was really the true one. Certain limitations are therefore to be placed upon the application of the method, for it must be remembered that a poorer line of policy consistently adhered to may bring better results than a vacillation between better policies.",
+          "zh": "习惯于运用多重假设的心智，会随着证据权衡的结果倾向于某一行动方针或另一方针。这是这种方法的灵魂和本质。总体而言，这是正确的方法。然而，顺应证据也有退化为无正当理由的摇摆不定的危险。心智并非总能准确而平衡地权衡证据，也并非总能在执行事业的过程中确定不同选择的可能性分别有多大。当困难出现时，人有可能受其影响而产生偏见，从真正正确的道路上偏离。因此，这种方法的应用必须受到一定限制；因为我们必须记住，始终坚持一条较差的行动方针，可能比在更好的方针之间不停摇摆取得更好的结果。"
+        },
+        {
+          "original": "There is another and closely allied danger in the application of the method. In its highest development it presumes a mind supremely sensitive to every grain of evidence. Like a pair of delicately poised scales, every added particle on the one side or the other produces its effect in oscillation. But such a pair of scales may be altogether too sensitive to be of practical value in the rough affairs of life. The balances of the exact chemist are too delicate for the weighing-out of coarse commodities. Despatch may be more important than accuracy. So it is possible for the mind to be too much concerned with the nice balancings of evidence, and to oscillate too much and too long in the endeavor to reach exact results. It may be better, in the gross affairs of life, to be less precise and more prompt. Quick decisions, though they may contain a grain of error, are oftentimes better than precise decisions at the expense of time.",
+          "zh": "应用这种方法还存在另一种密切相关的危险。在它发展到最高程度时，预设的是一个对每一粒证据都极度敏感的心智。这就像一架灵敏平衡的天平，无论哪一边增加一点微粒，都会引起摆动。但是，这样的天平对实际生活中粗糙的事务而言，可能过于灵敏，失去了实用价值。严谨化学家的天平太精细，不适合称量粗重的商品。迅速可能比准确更重要。因此，心智也可能过分在意对证据的细致平衡，在力图得出精确结果时，摆动得太多、太久。在日常的粗略事务中，减少一些精确性、提高一些速度，可能更好。快速的决策虽可能包含一点错误，但往往比以时间为代价的精确决策更好。"
+        },
+        {
+          "original": "The method has a special beneficent application to our social and civic relations. Into these relations there enter, as great factors, our judgment of others, our discernment of the nature of their acts, and our interpretation of their motives and purposes. The method of multiple hypotheses, in its application here, stands in decided contrast to the method of the ruling theory or of the simple working hypothesis. The primitive habit is to interpret the acts of others on the basis of a theory. Childhood's unconscious theory is that the good are good, and the bad are bad. From the good the child expects nothing but good; from the bad, nothing but bad. To expect a good act from the bad, or a bad act from the good, is radically at variance with childhood's mental methods. Unfortunately in our social and civic affairs too many of our fellow-citizens have never outgrown the ruling theory of their childhood.",
+          "zh": "这种方法对于我们的社会与公民关系有特别有益的应用。我们如何评判别人，如何辨别他们行为的性质，如何解释他们的动机和目的，都是这些关系中的重要因素。应用于此时，多重假设法与主导理论法或单一工作假设法形成鲜明对照。原始的习惯是根据一种理论解释他人的行为。孩童无意识中的理论是：好人是好的，坏人是坏的。对好人，孩子只期待好事；对坏人，只期待坏事。期待坏人做一件好事或好人做一件坏事，与孩童的思维方法根本不符。不幸的是，在我们的社会和公民事务中，太多同胞始终没有摆脱童年时代的主导理论。"
+        },
+        {
+          "original": "Many have advanced a step farther, and employ a method analogous to that of the working hypothesis. A certain presumption is made to attach to the acts of their fellow-beings, and that which they see is seen in the light of that presumption, and that which they construe is construed in the light of that presumption. They do not go to the lengths of childhood's method by assuming positively that the good are wholly good, and the bad wholly bad; but there is a strong presumption in their minds that he concerning whom they have an ill opinion will act from corresponding motives. It requires positive evidence to overthrow the influence of the working hypothesis.",
+          "zh": "许多人已经向前迈了一步，采用类似工作假设的方法。他们对同类的行为附加一种预设；他们在这个预设之下看待所看到的事物，也在这个预设之下解释所解释的事物。他们没有走到童年方法的极端，断定好人完全是好的、坏人完全是坏的；但是，他们的心中仍有一种强烈的预设，认为他们评价不好的人会出于与这种评价相应的动机行事。要推翻这种工作假设的影响，就需要明确的证据。"
+        },
+        {
+          "original": "The method of multiple hypotheses assumes broadly that the acts of a fellow-being may be diverse in their nature, their motives, their purposes, and hence in their whole moral character; that they may be good though the dominant character be bad; that they may be bad though the dominant character be good; that they may be partly good and partly bad, as is the fact in the greater number of the complex activities of a human being. Under the method of multiple hypotheses, it is the first effort of the mind to see truly what the act is, unbeclouded by the presumption that this or that has been done because it accords with our ruling theory or our working hypothesis. Assuming that acts of similar general aspect may readily take any one of several different phases, the mind is freer to see accurately what has actually been done. So, again, in our interpretations of motives and purposes, the method assumes that these may have been any one of many, and the first duty is to ascertain which of possible motives and purposes actually prompted this individual action. Going with this effort there is a predisposition to balance all evidence fairly, and to accept that interpretation to which the weight of evidence inclines, not that which simply fits our working hypothesis or our dominant theory. The outcome, therefore, is better and truer observation and juster and more righteous interpretation.",
+          "zh": "多重假设法宽泛地假定，同类的行为可能有不同的性质、动机和目的，从而具有不同的整体道德性质；即使一个人的主要品性不好，他的某个行为仍可能是好的；即使主要品性好，他的某个行为仍可能是坏的；行为也可能部分好、部分坏，人类许多复杂的活动实际上就是如此。在多重假设法下，心智的首要努力是如实看清行为究竟是什么，而不受这样一种预设的遮蔽：因为某件事符合我们的主导理论或工作假设，所以它一定是那样做的。当我们承认表面大致相似的行为可能属于若干种不同情形中的任何一种时，心智便能更自由、准确地看清实际发生的事情。同样，在解释动机和目的时，这种方法假定它们可能是许多种可能中的任何一种，而首要责任是查明究竟哪一种可能的动机和目的实际促使了这个具体行为。伴随着这一努力的是一种倾向，即公正地权衡全部证据，接受证据的分量所支持的解释，而不是仅仅符合我们工作假设或主导理论的解释。结果便是更好、更真实的观察，以及更公正、更正当的解释。"
+        },
+        {
+          "original": "There is a third result of great importance. The imperfections of our knowledge are more likely to be detected, for there will be less confidence in its completeness in proportion as there is a broad comprehension of the possibilities of varied action, under similar circumstances and with similar appearances. So, also, the imperfections of evidence as to the motives and purposes inspiring the action will become more discernible in proportion to the fulness of our conception of what the evidence should be to distinguish between action from the one or the other of possible motives. The necessary result will be a less disposition to reach conclusions upon imperfect grounds. So, also, there will be a less inclination to misapply evidence; for, several constructions being definitely in mind, the indices of the one motive are less liable to be mistaken for the indices of another.",
+          "zh": "还有第三项非常重要的结果：我们更有可能发现自己知识中的不足，因为我们越广泛地理解在类似情况和相似表象下可能出现的各种不同的行为，就越不会自信地认为自己的知识已经完整。同样，我们越充分地理解需要何种证据才能区分由不同可能动机引发的行为，就越容易辨识关于行为所源于的动机与目的的证据中的缺陷。必然的结果是，我们不大愿意在不充分的依据上得出结论。同时，也会减少误用证据的倾向；因为几种解释已明确地存在于心中，一种动机的迹象就不太容易被误认为另一种动机的迹象。"
+        },
+        {
+          "original": "The total outcome is greater care in ascertaining the facts, and greater discrimination and caution in drawing conclusions. I am confident, therefore, that the general application of this method to the affairs of social and civic life would go far to remove those misunderstandings, misjudgments, and misrepresentations which constitute so pervasive an evil in our social and our political atmospheres, the source of immeasurable suffering to the best and most sensitive souls. The misobservations, the misstatements, the misinterpretations, of life may cause less gross suffering than some other evils; but they, being more universal and more subtle, pain. The remedy lies, indeed, partly in charity, but more largely in correct intellectual habits, in a predominant, ever-present disposition to see things as they are, and to judge them in the full light of an unbiased weighing of evidence applied to all possible constructions, accompanied by a withholding of judgment when the evidence is insufficient to justify conclusions.",
+          "zh": "最终的总体结果是，我们在确定事实时更加谨慎，在得出结论时拥有更强的辨别能力，也更加审慎。因此，我相信，如果这种方法被普遍应用于社会与公民生活的事务中，就将在很大程度上消除那些误解、错误判断与歪曲陈述。它们在我们的社会和政治氛围中构成极其普遍的弊病，并为最善良、最敏感的心灵带来不可估量的痛苦。生活中的错误观察、错误陈述和错误解释，所造成的粗重痛苦或许比某些其他弊病少，但由于这些现象更加普遍、更加微妙，它们同样会造成伤痛。当然，补救办法部分在于宽厚，但更在于正确的智识习惯：始终占主导地位地倾向于如实看待事情，在对所有可能解释的证据进行无偏权衡的充分光照下作出判断，并在证据不足以证成结论的时候暂缓判断。"
+        },
+        {
+          "original": "I believe that one of the greatest moral reforms that lies immediately before us consists in the general introduction into social and civic life of that habit of mental procedure which is known in investigation as the method of multiple working hypotheses.",
+          "zh": "我认为，在我们面前的最伟大的道德改革之一，是把调查研究中被称为多重工作假设法的那种心智运作习惯，普遍引入社会与公民生活。"
+        },
+        {
+          "original": "*Original footnote:* Paper read before the Society of Western Naturalists, by President T. C. Chamberlin, Oct. 25, 1889.",
+          "zh": "*原刊脚注：* 1889 年 10 月 25 日，T. C. Chamberlin 会长在西部博物学家学会宣读本文。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-webs-grain",
+    "title": "Web 的纹理：不要把网页当成一张固定尺寸的画布",
+    "original": "The Web’s Grain",
+    "date": "2026-12-27T12:00:00+08:00",
+    "byline": "Frank Chimero · 个人博客 · 2015 年 2 月 18 日 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "作者原文（完整图文）",
+        "url": "https://frankchimero.com/blog/2015/the-webs-grain/"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "软件开发",
+      "生活方式"
+    ],
+    "summary": "Chimero 从网页作为媒介的固有特性出发，批评把网页当作固定画布的思路。视口变宽时文字往往因换行减少而变矮，固定比例的图片却变高。作者借 David Hockney 的摄影拼贴说明，可以从内容及元素之间的关系出发，让布局适应可用空间，而非强制复制同一构图。他也将讨论延伸到便利与使用者自主性的关系。",
+    "caveat": "现代布局工具更灵活，却不会自动确定内容优先级或保证可读性。便利与自主性也并非必然互斥。",
+    "quickread": "关注摄影拼贴的示例以及图片、文字随容器变化的对比。",
+    "application": "为学习页面确定内容、输入与反馈的优先级，分别测试窄屏、宽屏和移动键盘弹出时的组合，而非复刻桌面布局。"
+  },
+  {
+    "slug": "when-intentions-go-public",
+    "title": "公开目标之后，为什么反而可能更少行动？",
+    "original": "When Intentions Go Public: Does Social Reality Widen the Intention-Behavior Gap?",
+    "date": "2026-12-27T14:00:00+08:00",
+    "byline": "Peter M. Gollwitzer、Paschal Sheeran、Verena Michalski、Andrea E. Seifert · Psychological Science · 2009 年 5 月 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "期刊原文（访问受限）",
+        "url": "https://doi.org/10.1111/j.1467-9280.2009.02336.x"
+      },
+      {
+        "label": "纽约大学公开完整 PDF",
+        "url": "https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/c/6235/files/2019/02/gollwitzer-et-al-2009-when-intentions-go-public.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "个人成长",
+      "决策"
+    ],
+    "summary": "研究聚焦与理想身份相关的行动意图。实验一中，49 名心理学学生的计划被研究者注意与否，分别对应一周内平均自报执行 1.92 天与 2.70 天。实验二纳入分析的 30 名法学学生中，对应的实际解题时间为 41.52 与 45.65 分钟。后续实验提示这一现象可能主要出现在身份承诺较强者身上。作者以自我完善理论解释：获得社会承认或可暂时产生接近理想身份的感受。",
+    "caveat": "样本较小，主要为德国大学生，观察期较短；不能推断公开承诺一律降低执行率。针对性的问责机制和如果—那么计划并未在四项实验中验证。",
+    "quickread": "对照四项实验的设计与指标，区分实际行为与自我报告。",
+    "application": "将身份宣言替换为可验收的成果，例如独立运行一组测试、记录结果并解释失败原因。"
+  },
+  {
+    "slug": "why-hackers-do-what-they-do",
+    "title": "为什么开发者愿意为开源项目投入时间？",
+    "original": "Why Hackers Do What They Do: Understanding Motivation and Effort in Free/Open Source Software Projects",
+    "date": "2026-12-27T16:00:00+08:00",
+    "byline": "Karim R. Lakhani、Robert G. Wolf · MIT Press，《Perspectives on Free and Open Source Software》 · 2005 年 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "出版社原文（访问受限）",
+        "url": "https://doi.org/10.7551/mitpress/5326.003.0005"
+      },
+      {
+        "label": "MIT OpenCourseWare 完整作者稿 PDF",
+        "url": "https://ocw.mit.edu/courses/15-352-managing-innovation-emerging-trends-spring-2005/8733c45a525ebcede867a9fb282398ca_lakhaniwolf.pdf"
+      }
+    ],
+    "topics": [
+      "商业思维",
+      "开源",
+      "经济学"
+    ],
+    "summary": "作者调查 287 个开源项目的 684 名开发者，发现参与动机可以同时包括实际使用需求、报酬、学习、创造和社区认同。58.7% 的受访者选择工作或个人使用需求，44.9% 选择智力挑战；约四成属于研究定义的广义有偿贡献者。在以自报每周投入时间为指标的回归中，个人感受到的创造性是最强的正向关联因素，报酬和团队认同也呈正相关，其他项目则与投入时间竞争。",
+    "caveat": "数据采自 2001–2002 年 SourceForge，参与者多为西方男性。不能代表今天的开源群体，也无法用关联证明创造感带来投入或以工时衡量代码质量。",
+    "quickread": "先读动机分类与调查结果，再查看回归分析的变量与局限。",
+    "application": "为开源项目设计一个能独立解决真实用户问题的小任务，附复现步骤和验收标准，再观察实际贡献，而非仅看星标。"
+  },
+  {
+    "slug": "parnas-criteria-decomposing-systems",
+    "title": "如何拆分软件模块：围绕变化，而不是执行步骤",
+    "original": "On the Criteria To Be Used in Decomposing Systems into Modules",
+    "date": "2026-12-27T18:00:00+08:00",
+    "byline": "David L. Parnas · Communications of the ACM · 1972 年 12 月 · 约 25–30 分钟",
+    "links": [
+      {
+        "label": "期刊原文（访问受限）",
+        "url": "https://doi.org/10.1145/361598.361623"
+      },
+      {
+        "label": "密西西比大学公开完整 PDF",
+        "url": "https://john.cs.olemiss.edu/~hcc/csci658/notes/localcopy/Parnas_Criteria_Decomposing.pdf"
+      }
+    ],
+    "topics": [
+      "软件架构",
+      "软件开发",
+      "产品设计"
+    ],
+    "summary": "Parnas 以关键词索引系统比较按处理阶段划分模块与按需要隐藏的设计决策划分模块。前者可能让多个步骤依赖同一存储格式，后者通过必要接口将数据表示、计算策略等变化限制在各自模块中。模块的信息隐藏可以降低变更传播，而模块划分与依赖层级并不是同一维度：层级另外影响部分系统的独立复用。",
+    "caveat": "频繁跨模块调用可能增加运行成本；模块边界是设计责任边界，并不必然对应文件、函数或进程。简单稳定的程序未必需要额外抽象。",
+    "quickread": "比较 KWIC 系统的两套模块拆分，观察更换内部数据表示时的改动范围。",
+    "application": "定义统一的内部模型事件接口，让不同供应商适配器处理协议差异；替换模拟适配器，检查 UI、工具执行与历史存储是否必须跟着修改。"
+  },
+  {
+    "slug": "social-interactions-well-being-sun-harris-vazire",
+    "title": "社交的数量与质量，哪个更影响幸福感？",
+    "original": "Is Well-Being Associated With the Quantity and Quality of Social Interactions?",
+    "date": "2026-12-27T20:00:00+08:00",
+    "byline": "Jessie Sun、Kelci Harris、Simine Vazire · Journal of Personality and Social Psychology · 2020 年 12 月 · 约 45–55 分钟",
+    "links": [
+      {
+        "label": "期刊原文（访问可能受限）",
+        "url": "https://doi.org/10.1037/pspp0000272"
+      },
+      {
+        "label": "作者公开完整 PDF",
+        "url": "https://jessiesun.me/publication/sun-2020b/sun-2020b.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "人际关系",
+      "生活方式"
+    ],
+    "summary": "研究者为减少同源测量偏差，追踪 256 名大学生一周，将 3,206 次即时自报与日常录音的第三方评价配对。发生社交互动的时段，参与者的幸福感和联结感通常更高，两种测量方式均支持这种关联。谈话深度与当下联结感相关，但第三方评价的深度与当下幸福感没有明确关联。内外向者的多数关联差别不明显；内向者可能从深入交谈中获得较强联结感，尚属探索性结果。",
+    "caveat": "观察研究不能确定因果方向；心情或共同事件也可能影响社交。样本主要是北美年轻大学生，录音只能捕获有限片段。",
+    "quickread": "查看方法、表 2 和局限部分，区分同一人的时段差异与不同人的平均差异。",
+    "application": "留出一次不看手机、不讨论工作规划的交谈，观察实际联结感，而不是统计社交次数。"
+  },
+  {
+    "slug": "on-bullshit-frankfurt",
+    "title": "论胡扯：为什么不在乎事实，比说谎更危险？",
+    "original": "On Bullshit",
+    "date": "2026-12-27T22:00:00+08:00",
+    "byline": "Harry G. Frankfurt · Raritan · 1986 年；收入剑桥大学出版社 1988 年文集 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "出版社原文（预览）",
+        "url": "https://doi.org/10.1017/CBO9780511818172.011"
+      },
+      {
+        "label": "大学公开完整 PDF",
+        "url": "https://uca.edu/honors/files/2018/10/frankfurt_on-bullshit.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "独立思考",
+      "认知"
+    ],
+    "summary": "法兰克福区分说谎与胡扯：前者试图让别人相信自己认为不真实的事情，后者表面上在传达事实，实际上不以真假约束其表述。因此，即使精心打磨、碰巧正确的言论也可能属于胡扯。作者认为，当发表意见的机会和压力超过实际理解时，此类言论更容易产生；习惯性忽视事实可能削弱辨识和尊重真相的习惯。",
+    "caveat": "这是哲学性判断，并非对两类行为危害大小的实证证明。诚实的误判、比喻和明确标注的头脑风暴不能直接等同于胡扯；与 AI 输出的比较只是行为层面的类比。",
+    "quickread": "重点阅读说谎、虚假姿态与对真相漠不关心的概念区分。",
+    "application": "评估 AI 生成的分析时，追问什么证据足以推翻结论。没有可检验依据的判断应暂列为假设。"
+  }
+]
