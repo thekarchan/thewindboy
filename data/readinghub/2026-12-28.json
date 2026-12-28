@@ -1,0 +1,215 @@
+[
+  {
+    "slug": "tyranny-of-the-clock-woodcock",
+    "title": "时钟的暴政：当衡量时间的工具开始支配生活",
+    "original": "The Tyranny of the Clock",
+    "date": "2026-12-28T10:01:06+08:00",
+    "byline": "George Woodcock · War Commentary · 1944 年 3 月 · 约 9–12 分钟",
+    "links": [
+      {
+        "label": "阅读原文（Spunk Library 完整存档）",
+        "url": "https://spunk.org/texts/writers/woodcock/sp001734.html"
+      }
+    ],
+    "topics": [
+      "人生",
+      "时间",
+      "技术史",
+      "劳动"
+    ],
+    "summary": "Woodcock 从技术史切入，探讨机械钟如何改变人对时间的理解。过去，许多劳动按照自然周期和任务本身的进展安排；机械钟普及后，时间逐渐成为精确计量、交易和管理劳动的尺度。作者批评的不是钟表本身，而是社会将这种尺度变成评价人的标准，甚至让人用同一套逻辑安排休息和娱乐。\n\n计量方式改变了组织方式：精确计时使大规模劳动协调和按时间支付工资成为可能。\n\n外在约束可以转变为自我约束。即使离开工作场所，人也可能因为没有充分利用时间而感到负罪。\n\n可量化的工作速度不等于工作质量。作者认为，当组织只重视单位时间产出时，劳动的品质与乐趣都可能受损。\n\n他的结论并非取消计时，而是让它重新服务于协调和减少不必要的劳动。",
+    "caveat": "这是一篇带有鲜明无政府主义立场的历史评论，不是现代实证研究。它低估了标准时间对交通、公共服务和劳动权益的益处。问题也可能在于谁制定规则、谁享有节省下来的时间，而非计时技术本身。",
+    "application": "留出半小时做一件不计产出的事，例如读纸质书或散步。只设结束时间，不统计页数、步数或效率。观察是否会因没有可衡量的成果而不安。"
+  },
+  {
+    "slug": "malleable-software",
+    "title": "可塑的软件：让用户重新掌握工具的控制权",
+    "original": "Malleable Software: Restoring User Agency in a World of Locked-Down Apps",
+    "date": "2026-12-28T12:05:34+08:00",
+    "byline": "Geoffrey Litt、Josh Horowitz、Peter van Hardenberg、Todd Matthews · Ink & Switch · 2025 年 6 月 · 约 45–55 分钟",
+    "links": [
+      {
+        "label": "阅读原文",
+        "url": "https://www.inkandswitch.com/essay/malleable-software/"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "AI",
+      "软件工程"
+    ],
+    "summary": "作者以一个开发团队的经历提出问题：使用墙上的索引卡管理项目时，团队可以随时改变流程；迁移到线上项目管理软件后，他们却不得不放弃软件无法表达的流程。\n\n他们提出一种不同的软件哲学：用户不必等待开发者满足自己的特殊需求，也不必从零开发应用，而是能够逐渐修改、组合现有工具。\n\n降低从使用到创造的门槛。 电子表格是一个例子：用户可以先填写单元格，再调整公式，最后构建复杂逻辑，不必一开始就成为程序员。\n\n让工具组合，而不是让应用彼此隔离。 不同工具应能够操作同一份数据。作者团队在 Patchwork 写作时，临时创建了一个段落字数统计工具；它能够读取正在编辑的文档，无须重新部署整个应用。\n\nAI 写代码只是其中一环。 如果生成的工具不能接入现有数据和工作流程，生成更多独立应用也不能解决软件僵化的问题。",
+    "caveat": "这些原型展示了技术可能性，但并非已经成熟的产品。允许工具访问共享数据、修改行为，也会增加安全、版本兼容、维护和责任归属的复杂性。作者承认这些问题仍待解决。",
+    "application": "测试一个支持图形与文本双向编辑的流程图工具：先在画布修改节点，再从文本修改它，检查两种操作是否均正确保留节点关系。先验证双向编辑是否可靠，再考虑扩展功能。"
+  },
+  {
+    "slug": "illusion-of-explanatory-depth",
+    "title": "解释深度错觉：为什么我们总以为自己真的懂了？",
+    "original": "The Misunderstood Limits of Folk Science: An Illusion of Explanatory Depth",
+    "date": "2026-12-28T14:00:11+08:00",
+    "byline": "Leonid Rozenblit、Frank Keil · Cognitive Science · 2002 年 9 月 · 全文约 80–100 分钟",
+    "links": [
+      {
+        "label": "出版方原文（可能需订阅）",
+        "url": "https://doi.org/10.1207/s15516709cog2605_1"
+      },
+      {
+        "label": "阅读完整论文（耶鲁大学公开 PDF）",
+        "url": "https://cogdevlab.yale.edu/sites/default/files/files/rozenblit%20%26%20keil%20%202002.pdf"
+      }
+    ],
+    "topics": [
+      "认知",
+      "教育",
+      "元认知"
+    ],
+    "summary": "你知道拉链的用途，但能否解释拉链为什么能够把两排齿准确地咬合在一起？\n\n研究者通过 12 项研究发现，人们尤其容易高估自己对复杂因果机制的理解。他们先让参与者评价自身的理解程度，再要求逐步解释原理、回答诊断性问题，并与专业解释比较。\n\n在研究 2 中，33 名耶鲁本科生对日常机械装置的初始理解评分平均为 3.89（满分 7 分），实际写出解释后降至 3.10，回答进一步问题后降至 2.49。\n\n研究 5 发现，独立评价者给这些解释打出的分数，更接近参与者修正后的自评。这个变化并非单纯变得谦虚。\n\n相比解释装置及自然现象，参与者对事实、操作步骤和电影情节的知识评估更准确。作者推测，人们可能把当下可以借助外部信息推断的内容，误认为自己已经掌握的知识。",
+    "caveat": "研究主要使用学生样本与自评尺度，不能据此推断每个人都同样高估理解力。作者也指出，简化的心智模型有实际价值，并非每件事都需要追究到最底层。",
+    "application": "任选一个熟悉的概念，先给理解程度打 1–7 分。关闭资料，用五分钟画出从输入到输出的因果链，标记解释不清的地方，再评分。优先补齐缺口。",
+    "quickread": "先读研究 1、研究 5、表 7 和最后的综合讨论。"
+  },
+  {
+    "slug": "economic-theory-of-clubs",
+    "title": "俱乐部经济学：共享的东西，并非参与者越多越好",
+    "original": "An Economic Theory of Clubs",
+    "date": "2026-12-28T16:02:37+08:00",
+    "byline": "James M. Buchanan · Economica · 1965 年 2 月 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "出版方原文（可能需订阅）",
+        "url": "https://doi.org/10.2307/2552442"
+      },
+      {
+        "label": "阅读完整论文（公开课程 PDF）",
+        "url": "https://publics22.classes.ryansafner.com/readings/Buchanan-1965.pdf"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "共享资源",
+      "商业模式"
+    ],
+    "summary": "Buchanan 发现，传统经济学将物品区分为私人品和公共品，但现实中存在大量介于二者之间的资源。例如，私人泳池可以几个人共同出资使用，但也会因人数过多而拥挤。\n\n作者因此把使用者数量纳入经济模型：不仅要决定建设多大的设施，也要决定由多少人分享，以及怎样分摊成本。\n\n增加成员可以分摊固定成本，让原本个人无法负担的资源变得可及。\n\n在设施规模不变的情况下，成员继续增加可能使体验下降。最优人数取决于新增成员带来的成本节约，是否仍能抵消拥挤造成的损失。\n\n服务容量与成员规模需要共同决策；扩大容量可能改变最适合的成员数量，而不能只追求规模增长。",
+    "caveat": "论文中的简单模型假设成员需求相同、成本分摊规则明确，并可限制使用者。现实中的平台用户差异很大，而且协调、管理和公平分配本身也有成本。作者明确承认，这些问题超出了原模型的范围。",
+    "application": "以在线服务为例，分别假设 100、1,000、10,000 名活跃用户，估计固定成本分摊、每用户运行成本和高峰等待时间。不要用注册人数代替实际使用成本，也不要假定用户越多越赚钱。"
+  },
+  {
+    "slug": "double-entry-ledgers-missing-primitive",
+    "title": "复式记账：现代软件中被忽略的基础设计模式",
+    "original": "Double-Entry Ledgers: The Missing Primitive in Modern Software",
+    "date": "2026-12-28T18:02:48+08:00",
+    "byline": "Paul Gross · 个人博客 · 2025 年 6 月 17 日 · 约 8–12 分钟",
+    "links": [
+      {
+        "label": "阅读原文",
+        "url": "https://www.pgrs.net/2025/06/17/double-entry-ledgers-missing-primitive-in-modern-software/"
+      }
+    ],
+    "topics": [
+      "软件工程",
+      "数据模型",
+      "复式记账"
+    ],
+    "summary": "作者认为，复式记账的价值远不止财务报表。它也可以是一种软件数据建模方式：不只是保存余额，还要保存余额为何改变，以及变化涉及的两个账户。\n\n文章以在线订单、退款和用户积分为例，解释传统的余额字段加零散日志为何会随着需求增加而变得难以维护。相比之下，统一账本可以让各种资金或数量变动得到一致记录。\n\n每笔交易记录来源与去向，同一计量单位下金额必须平衡。相关记录应当一次性写入，不能只成功一半。\n\n余额异常时，历史记录能够追溯资金流向。作者举例：订单产生的应收款，在支付到账后转入可用余额；部分退款则是另一次反向变动，而非删除旧订单。\n\n这套结构还可以用于积分、库存和 API 用量等非货币资源。",
+    "caveat": "借贷平衡只能发现部分错误，不能证明交易没有重复、金额录入正确或分类合理。个人记账也未必需要重型金融基础设施，简单的本地账本就可能足够。",
+    "application": "用三笔假设交易验证记账模型：购物 100 元；从银行卡转入钱包 100 元；原购物退款 20 元。最终消费净额必须是 80 元，而非 180 元；转账不算支出，退款能追溯至对应消费。"
+  },
+  {
+    "slug": "on-familiar-style-hazlitt",
+    "title": "论平易的文风：用最合适的词，而不是最漂亮的词",
+    "original": "On Familiar Style",
+    "date": "2026-12-28T20:00:31+08:00",
+    "byline": "William Hazlitt · Table-Talk 第二卷 · 1822 年 · 约 15–20 分钟",
+    "links": [
+      {
+        "label": "阅读原文（Project Gutenberg）",
+        "url": "https://www.gutenberg.org/files/3020/3020-h/3020-h.htm#link2H_4_0026"
+      }
+    ],
+    "topics": [
+      "写作",
+      "语言",
+      "文学",
+      "产品文案"
+    ],
+    "summary": "Hazlitt 认为，写得自然并不等于随意。真正平易的表达，需要在多个看似相近的常用词之间作出准确选择。文章批评两类误解：一是把不加选择的口语当成自然，二是把生僻词汇、华丽修辞当成深刻。\n\n他借建筑作比喻：一座拱门的强度取决于材料是否放在恰当的位置，而不是材料看上去多么昂贵。\n\n词语的力量来源于它和具体意思的契合，而非长度、罕见程度或听起来多么庄重。\n\n改善表达，不能只靠机械地替换同义词；首先要重新理解自己想表述的对象。\n\n华丽措辞有时反而掩盖思想的空洞。Hazlitt 借文学批评说明：堆叠形容词，却不说明作品好坏的原因，并没有增进理解。",
+    "caveat": "作者对俚语、方言及古旧表达的评价带有当时英国文学的审美规范。它们并不必然妨碍表达；在合适的语境中也能传递准确的地域经验和身份感。",
+    "application": "修改一段文章或产品说明时，先圈出一个不够准确的词，说清原本想表达什么，再选最自然的替代词。检查改变是否让含义而不仅是语气更准确。",
+    "body": {
+      "language": "en",
+      "rights": "公有领域：William Hazlitt（1778–1830），《Table-Talk》第二卷 1822 年出版，原作著作权期限已届满；Wikisource 原书目录标注全球公有领域。英文据 Project Gutenberg #3020，中文为本次新译。",
+      "rights_url": "https://en.wikisource.org/wiki/Table-Talk",
+      "blocks": [
+        {
+          "original": "It is not easy to write a familiar style. Many people mistake a familiar for a vulgar style, and suppose that to write without affectation is to write at random. On the contrary, there is nothing that requires more precision, and, if I may so say, purity of expression, than the style I am speaking of. It utterly rejects not only all unmeaning pomp, but all low, cant phrases, and loose, unconnected, slipshod allusions. It is not to take the first word that offers, but the best word in common use; it is not to throw words together in any combinations we please, but to follow and avail ourselves of the true idiom of the language. To write a genuine familiar or truly English style is to write as any one would speak in common conversation who had a thorough command and choice of words, or who could discourse with ease, force, and perspicuity, setting aside all pedantic and oratorical flourishes. Or, to give another illustration, to write naturally is the same thing in regard to common conversation as to read naturally is in regard to common speech. It does not follow that it is an easy thing to give the true accent and inflection to the words you utter, because you do not attempt to rise above the level of ordinary life and colloquial speaking. You do not assume, indeed, the solemnity of the pulpit, or the tone of stage-declamation; neither are you at liberty to gabble on at a venture, without emphasis or discretion, or to resort to vulgar dialect or clownish pronunciation. You must steer a middle course. You are tied down to a given and appropriate articulation, which is determined by the habitual associations between sense and sound, and which you can only hit by entering into the author's meaning, as you must find the proper words and style to express yourself by fixing your thoughts on the subject you have to write about. Any one may mouth out a passage with a theatrical cadence, or get upon stilts to tell his thoughts; but to write or speak with propriety and simplicity is a more difficult task. Thus it is easy to affect a pompous style, to use a word twice as big as the thing you want to express: it is not so easy to pitch upon the very word that exactly fits it. Out of eight or ten words equally common, equally intelligible, with nearly equal pretensions, it is a matter of some nicety and discrimination to pick out the very one the preferableness of which is scarcely perceptible, but decisive. The reason why I object to Dr. Johnson's style is that there is no discrimination, no selection, no variety in it. He uses none but 'tall, opaque words,' taken from the 'first row of the rubric'—words with the greatest number of syllables, or Latin phrases with merely English terminations. If a fine style depended on this sort of arbitrary pretension, it would be fair to judge of an author's elegance by the measurement of his words and the substitution of foreign circumlocutions (with no precise associations) for the mother-tongue.(1) How simple is it to be dignified without case, to be pompous without meaning! Surely it is but a mechanical rule for avoiding what is low, to be always pedantic and affected. It is clear you cannot use a vulgar English word if you never use a common English word at all. A fine tact is shown in adhering to those which are perfectly common, and yet never falling into any expressions which are debased by disgusting circumstances, or which owe their signification and point to technical or professional allusions. A truly natural or familiar style can never be quaint or vulgar, for this reason, that it is of universal force and applicability, and that quaintness and vulgarity arise out of the immediate connection of certain words with coarse and disagreeable or with confined ideas. The last form what we understand by cant or slang phrases.—To give an example of what is not very clear in the general statement, I should say that the phrase To cut with a knife, or To cut a piece of wood, is perfectly free from vulgarity, because it is perfectly common; but to cut an acquaintance is not quite unexceptionable, because it is not perfectly common or intelligible, and has hardly yet escaped out of the limits of slang phraseology. I should hardly, therefore, use the word in this sense without putting it in italics as a license of expression, to be received cum grano salis. All provincial or bye-phrases come under the same mark of reprobation—all such as the writer transfers to the page from his fireside or a particular coterie, or that he invents for his own sole use and convenience. I conceive that words are like money, not the worse for being common, but that it is the stamp of custom alone that gives them circulation or value. I am fastidious in this respect, and would almost as soon coin the currency of the realm as counterfeit the King's English. I never invented or gave a new and unauthorised meaning to any word but one single one (the term impersonal applied to feelings), and that was in an abstruse metaphysical discussion to express a very difficult distinction. I have been (I know) loudly accused of revelling in vulgarisms and broken English. I cannot speak to that point; but so far I plead guilty to the determined use of acknowledged idioms and common elliptical expressions. I am not sure that the critics in question know the one from the other, that is, can distinguish any medium between formal pedantry and the most barbarous solecism. As an author I endeavour to employ plain words and popular modes of construction, as, were I a chapman and dealer, I should common weights and measures.",
+          "zh": "写出平易的文风并不容易。许多人误把平易当作粗俗，以为不矫饰便是随心所欲地写。恰恰相反，我所说的这种文风，对精确——容我这样说——和表达的纯正，有着极高的要求。它彻底排斥的不只是空洞的堂皇，还有低俗的套话、松散而不相连的文字，以及草率的暗示。它不是任由最先想到的词脱口而出，而是选取日常用语中最恰当的那一个；也不是任意组合词语，而是遵循并善用语言本来的习惯用法。真正平易、真正地道的英语文风，就像一个能够充分掌握并选择词语的人在日常谈话中说话：从容、有力、清晰，摒弃一切学究气和演说式的花饰。或者再举一个例子，写得自然之于日常谈话，就像朗读得自然之于日常说话。你不试图超出普通生活和口语的范围，并不意味着你就容易把口中的词读出正确的重音和抑扬。诚然，你不必摆出讲坛上的庄严，也不必采用舞台上的朗诵腔；然而你也不能毫无轻重、不加斟酌地信口乱说，更不能诉诸粗俗的方言或乡野腔调。你必须走一条中间道路。你受到某种既定而恰当的发音方式的约束，这种方式由意义和声音之间习惯性的联结决定；只有深入作者的意思才能把握它，就像你必须把思想集中于所要写的主题，才能找到适合表达自己的词语和文风。谁都可以用戏剧腔大声朗读一段文字，也可以踩着高跷陈述自己的思想；但恰如其分而又朴素地写作或说话，却是一件更难的事。因此，装出堂皇的文风很容易；用一个比要表达的事物大上一倍的词也容易；难的是找准那个恰好合适的词。在八个或十个同样常见、同样容易理解、几乎同样有资格入选的词中，辨认出那个优势几乎察觉不到却具有决定意义的词，需要相当细致的判断和辨别力。我反对约翰逊博士的文风，正是因为其中缺乏辨别、选择和变化。他使用的全是那些取自“红字标题第一行”的“高耸而晦暗的词”——音节最多的词，或是仅仅加上英语词尾的拉丁语辞句。假若好文风取决于这种武断的矜夸，那么按词的长度，以及用外来语迂回表达（而且没有确切的联想）取代母语的程度，来判断作者的优雅，也就合理了。¹ 要庄严而不从容、堂皇而无意义，是何等容易！总是一味学究而矫饰，无疑不过是一条机械地避开低俗的规则。很显然，如果你从不使用普通的英语词，你自然就用不到粗俗的英语词。真正细腻的分寸感，体现在坚持使用完全普通的词，却不落入那些因令人厌恶的情境而变得低俗、或因技术和职业上的暗示才获得其意义与趣味的表达。真正自然或平易的文风不会落入古怪或粗俗，因为它的力量和适用性普遍存在；而古怪和粗俗，则源于某些词与粗鄙、不快或狭隘的观念直接相联。最后一种便构成我们所谓的行话或俚语。——举例说明刚才的概括：我会说，“用刀切”（to cut with a knife）或“切一块木头”（to cut a piece of wood）完全不粗俗，因为它们极其普通；但“与熟人断交”（to cut an acquaintance）就并非无可挑剔，因为它还不完全普通或易懂，几乎尚未脱离俚语的范围。因此，如果在这个意义上使用该词，我大概会将它印成斜体，标示这是表达上的特许，需要有所保留地接受。所有地方性的或旁逸的说法，都受到同样的非议——那些作者从自家炉边或某个小圈子带到纸上的说法，或是仅为自己使用方便而发明的说法。我认为词语就像货币，普通并不使它变差；唯有习惯的印记，才能赋予它流通能力或价值。我在这方面很挑剔，几乎宁愿自己铸造王国的货币，也不愿仿造标准英语。我只发明过一个词的新义，或给它赋予过未经公认的新义（将 impersonal，即“非个人的”，用于感情），那是在一场深奥的形而上学讨论中，为了表达一个极难说明的区别。我知道，有人曾大声指责我沉溺于粗俗用语和不合规范的英语。我无法对这一点作答；不过，我倒承认自己有意使用公认的习语和常见的省略表达。我不确信这些批评家能够把两者区分开来，也就是辨认形式上的学究气与最野蛮的语病之间是否存在任何中间地带。作为作者，我力求使用朴素的词语和大众通行的句式，正如我若是一个商贩，便会使用通行的度量衡一样。"
+        },
+        {
+          "original": "The proper force of words lies not in the words themselves, but in their application. A word may be a fine-sounding word, of an unusual length, and very imposing from its learning and novelty, and yet in the connection in which it is introduced may be quite pointless and irrelevant. It is not pomp or pretension, but the adaptation of the expression to the idea, that clenches a writer's meaning:—as it is not the size or glossiness of the materials, but their being fitted each to its place, that gives strength to the arch; or as the pegs and nails are as necessary to the support of the building as the larger timbers, and more so than the mere showy, unsubstantial ornaments. I hate anything that occupies more space than it is worth. I hate to see a load of bandboxes go along the street, and I hate to see a parcel of big words without anything in them. A person who does not deliberately dispose of all his thoughts alike in cumbrous draperies and flimsy disguises may strike out twenty varieties of familiar everyday language, each coming somewhat nearer to the feeling he wants to convey, and at last not hit upon that particular and only one which may be said to be identical with the exact impression in his mind. This would seem to show that Mr. Cobbett is hardly right in saying that the first word that occurs is always the best. It may be a very good one; and yet a better may present itself on reflection or from time to time. It should be suggested naturally, however, and spontaneously, from a fresh and lively conception of the subject. We seldom succeed by trying at improvement, or by merely substituting one word for another that we are not satisfied with, as we cannot recollect the name of a place or person by merely plaguing ourselves about it. We wander farther from the point by persisting in a wrong scent; but it starts up accidentally in the memory when we least expected it, by touching some link in the chain of previous association.",
+          "zh": "词语真正的力量不在词语本身，而在于它们的运用。一个词即使听起来优美、长度异乎寻常，显得学问渊博而新奇，在它出现的语境里也可能毫无意义、无关紧要。使作者的意思牢固确立的，并不是堂皇或矜夸，而是表达与思想的适合；正如使拱门坚固的并非材料的大小或光泽，而是它们各自安放得当；也正如木钉和铁钉同较大的木梁一样，是支撑建筑所必需的，比那些徒有其表、并无实质的装饰更为必要。我厌恶任何占据的空间超过自身价值的东西。我厌恶看到一堆帽盒被运过街道，也厌恶看到一堆空洞的大词。一个不刻意把所有思想都披上笨重衣裳、蒙上轻薄伪装的人，也许会想出二十种熟悉的日常说法，每种都比前一种更贴近自己想传达的感受，然而最终仍未必能找到那唯一一个可以说与内心确切印象完全吻合的说法。这似乎表明，科贝特先生说最先想到的词永远最好，并不十分正确。那个词也许很好，但经过思索，或在后来某个时候，可能会出现更好的词。不过，它应该源于对主题重新形成的鲜活理解，自然而然地浮现。仅仅刻意追求改善，或只是把一个不满意的词换成另一个，我们很少能成功；就像我们无法只靠折磨自己去想起一个地方或一个人的名字。沿着错误的线索不断追索，只会离目标越来越远；可是，当某个过往联想链上的环节受到触动，它却会在我们最意想不到的时候偶然跃入记忆。"
+        },
+        {
+          "original": "There are those who hoard up and make a cautious display of nothing but rich and rare phraseology—ancient medals, obscure coins, and Spanish pieces of eight. They are very curious to inspect, but I myself would neither offer nor take them in the course of exchange. A sprinkling of archaisms is not amiss, but a tissue of obsolete expressions is more fit for keep than wear. I do not say I would not use any phrase that had been brought into fashion before the middle or the end of the last century, but I should be shy of using any that had not been employed by any approved author during the whole of that time. Words, like clothes, get old-fashioned, or mean and ridiculous, when they have been for some time laid aside. Mr. Lamb is the only imitator of old English style I can read with pleasure; and he is so thoroughly imbued with the spirit of his authors that the idea of imitation is almost done away. There is an inward unction, a marrowy vein, both in the thought and feeling, an intuition, deep and lively, of his subject, that carries off any quaintness or awkwardness arising from an antiquated style and dress. The matter is completely his own, though the manner is assumed. Perhaps his ideas are altogether so marked and individual as to require their point and pungency to be neutralised by the affectation of a singular but traditional form of conveyance. Tricked out in the prevailing costume, they would probably seem more startling and out of the way. The old English authors, Burton, Fuller, Coryate, Sir Thomas Browne, are a kind of mediators between us and the more eccentric and whimsical modern, reconciling us to his peculiarities. I do not, however, know how far this is the case or not, till he condescends to write like one of us. I must confess that what I like best of his papers under the signature of Elia (still I do not presume, amidst such excellence, to decide what is most excellent) is the account of 'Mrs. Battle's Opinions on Whist,' which is also the most free from obsolete allusions and turns of expression—",
+          "zh": "有些人只收藏并谨慎展示那些华美而稀有的辞句，犹如古代纪念章、罕见的硬币和西班牙八里亚尔银币。它们很值得观赏，但在交易中，我自己既不会付出这样的货币，也不愿接受。稍稍点缀一些古语无妨，可整篇由过时表达织成的作品，与其穿在身上，倒更适合收藏。我并不是说，上世纪中期或末期以前流行过的任何说法我都不用；但如果整个这段时间没有一位受到认可的作者使用过它，我便会避而不用。词语和衣服一样，搁置一段时间后，会显得过时，或寒酸可笑。兰姆先生是唯一一个让我读得愉快的古英语文风模仿者；他深深浸润在那些作者的精神之中，以至于几乎消除了模仿的意味。他的思想与感情之中，有一种内在的温润和丰厚有力的底蕴，对主题又有深刻、生动的直觉，足以消解古老文体和衣装造成的古怪或笨拙。他的内容完全属于他自己，尽管表现形式是借来的。也许他的思想十分鲜明而独特，以至于需要用独特而传统的表现形式这种矫饰，来缓和思想的尖锐辛辣。如果换上时下流行的衣装，它们可能显得更加惊人，更不合常规。伯顿、富勒、科里亚特、托马斯·布朗爵士这些古英语作者，仿佛是我们与这位更加古怪、奇思异想的现代作家之间的中介，使我们能够接受他的独特之处。不过，在他肯屈尊像我们一样写作以前，我不知道事情是否果真如此，也不知道程度如何。我必须承认，在他以“伊利亚”（Elia）署名的随笔中，我最喜欢的是《巴特尔太太论惠斯特牌》（在这些杰作中，我仍不敢裁定何者最为出色）；那篇也是最少使用陈旧典故和措辞的一篇——"
+        },
+        {
+          "original": "A well of native English undefiled.",
+          "zh": "一口纯净未染的本土英语之泉。"
+        },
+        {
+          "original": "To those acquainted with his admired prototypes, these Essays of the ingenious and highly gifted author have the same sort of charm and relish that Erasmus's Colloquies or a fine piece of modern Latin have to the classical scholar. Certainly, I do not know any borrowed pencil that has more power or felicity of execution than the one of which I have here been speaking.",
+          "zh": "对于熟悉他所推崇的前辈作品的人，这位才思敏捷、天赋极高的作者的随笔，具有一种魅力和趣味，正如伊拉斯谟的《对话集》或一篇优美的现代拉丁文之于古典学者。的确，我不知道还有哪一支借来的画笔，比我刚才所说的这一支具有更大的表现力量或更高的运笔妙处。"
+        },
+        {
+          "original": "It is as easy to write a gaudy style without ideas as it is to spread a pallet of showy colours or to smear in a flaunting transparency. 'What do you read?' 'Words, words, words.'—'What is the matter?' 'Nothing,' it might be answered. The florid style is the reverse of the familiar. The last is employed as an unvarnished medium to convey ideas; the first is resorted to as a spangled veil to conceal the want of them. When there is nothing to be set down but words, it costs little to have them fine. Look through the dictionary, and cull out a florilegium, rival the tulippomania. Rouge high enough, and never mind the natural complexion. The vulgar, who are not in the secret, will admire the look of preternatural health and vigour; and the fashionable, who regard only appearances, will be delighted with the imposition. Keep to your sounding generalities, your tinkling phrases, and all will be well. Swell out an unmeaning truism to a perfect tympany of style. A thought, a distinction is the rock on which all this brittle cargo of verbiage splits at once. Such writers have merely verbal imaginations, that retain nothing but words. Or their puny thoughts have dragon-wings, all green and gold. They soar far above the vulgar failing of the Sermo humi obrepens—their most ordinary speech is never short of an hyperbole, splendid, imposing, vague, incomprehensible, magniloquent, a cento of sounding common-places. If some of us, whose 'ambition is more lowly,' pry a little too narrowly into nooks and corners to pick up a number of 'unconsidered trifles,' they never once direct their eyes or lift their hands to seize on any but the most gorgeous, tarnished, threadbare, patchwork set of phrases, the left-off finery of poetic extravagance, transmitted down through successive generations of barren pretenders. If they criticise actors and actresses, a huddled phantasmagoria of feathers, spangles, floods of light, and oceans of sound float before their morbid sense, which they paint in the style of Ancient Pistol. Not a glimpse can you get of the merits or defects of the performers: they are hidden in a profusion of barbarous epithets and wilful rhodomontade. Our hypercritics are not thinking of these little fantoccini beings—",
+          "zh": "写出一种华丽而没有思想的文风，容易得就像在调色板上铺开鲜艳的颜色，或者在炫目的透明画上随意涂抹。“你在读什么？”“词语、词语、词语。”——“内容是什么？”也许可以答：“什么也没有。”浮华的文风与平易的文风正好相反。后者是传达思想的一种未经粉饰的媒介；前者则是一层缀满亮片的面纱，用来遮掩思想的匮乏。当除了词语再没有什么可写时，要使词语优美并不费事。翻遍词典，挑选出一本词藻集，好同郁金香狂热一争高下吧。把胭脂涂得够浓，就别管天然的肤色。不知内情的普通人会赞叹那异乎寻常的健康与活力；眼里只有外表的时髦人士，也会为这种欺骗而欣喜。只要坚持那些响亮的泛论、叮当作响的辞句，一切便会顺利。把一句无意义的老生常谈鼓胀起来，直到文风仿佛患了鼓胀症。一种思想、一次辨别，就是一块礁石，所有这些脆弱而满载辞藻的船只，一碰上它便会碎裂。这样的作者仅有文字上的想象力，记住的不过是词语。或者，他们微小的思想长着绿金相间的龙翼。他们高高飞越那在地面爬行的寻常言语（Sermo humi obrepens）这一所谓的俗病；哪怕最普通的话也永远少不了夸张，辉煌、壮观、含糊、不可理解、辞气宏大，宛如一篇由响亮陈词拼缀而成的作品。倘若我们有些“志向较低”的人，未免过于仔细地在角落里搜寻一些“不被看重的琐事”，他们却从不把目光投向、从不伸手拾取任何东西，除非是那最绚丽却已失去光泽、磨损褴褛的拼缀辞句——诗意夸饰留下的旧华服，由一代又一代没有创造力的冒充者传递下来。如果他们评论男女演员，一片杂乱的幻景就会浮现在他们病态的感官面前：羽毛、闪片、泛滥的光和声音的海洋，再让他们用古代皮斯托尔（Ancient Pistol）的腔调描绘出来。演员的优点或缺点却丝毫看不到；它们全被大量粗野的形容词和有意的夸言遮蔽了。我们的苛刻批评家想的并不是这些小小的傀儡人物——"
+        },
+        {
+          "original": "That strut and fret their hour upon the stage—",
+          "zh": "在舞台上趾高气扬、焦躁不安地度过他们的短暂时辰——"
+        },
+        {
+          "original": "but of tall phantoms of words, abstractions, genera and species, sweeping clauses, periods that unite the Poles, forced alliterations, astounding antitheses—",
+          "zh": "而是在想着高大空幻的词语、抽象概念、属与种、包罗万象的分句、贯通两极的长句、刻意的头韵，以及令人惊叹的对照——"
+        },
+        {
+          "original": "And on their pens Fustian sits plumed.",
+          "zh": "而他们的笔尖，浮夸的辞藻插羽而坐。"
+        },
+        {
+          "original": "If they describe kings and queens, it is an Eastern pageant. The Coronation at either House is nothing to it. We get at four repeated images—a curtain, a throne, a sceptre, and a footstool. These are with them the wardrobe of a lofty imagination; and they turn their servile strains to servile uses. Do we read a description of pictures? It is not a reflection of tones and hues which 'nature's own sweet and cunning hand laid on,' but piles of precious stones, rubies, pearls, emeralds, Golconda's mines, and all the blazonry of art. Such persons are in fact besotted with words, and their brains are turned with the glittering but empty and sterile phantoms of things. Personifications, capital letters, seas of sunbeams, visions of glory, shining inscriptions, the figures of a transparency, Britannia with her shield, or Hope leaning on an anchor, make up their stock-in-trade. They may be considered as hieroglyphical writers. Images stand out in their minds isolated and important merely in themselves, without any groundwork of feeling—there is no context in their imaginations. Words affect them in the same way, by the mere sound, that is, by their possible, not by their actual application to the subject in hand. They are fascinated by first appearances, and have no sense of consequences. Nothing more is meant by them than meets the ear: they understand or feel nothing more than meets their eye. The web and texture of the universe, and of the heart of man, is a mystery to them: they have no faculty that strikes a chord in unison with it. They cannot get beyond the daubings of fancy, the varnish of sentiment. Objects are not linked to feelings, words to things, but images revolve in splendid mockery, words represent themselves in their strange rhapsodies. The categories of such a mind are pride and ignorance—pride in outside show, to which they sacrifice everything, and ignorance of the true worth and hidden structure both of words and things. With a sovereign contempt for what is familiar and natural, they are the slaves of vulgar affectation—of a routine of high-flown phrases. Scorning to imitate realities, they are unable to invent anything, to strike out one original idea. They are not copyists of nature, it is true; but they are the poorest of all plagiarists, the plagiarists of words. All is far-fetched, dear bought, artificial, oriental in subject and allusion; all is mechanical, conventional, vapid, formal, pedantic in style and execution. They startle and confound the understanding of the reader by the remoteness and obscurity of their illustrations; they soothe the ear by the monotony of the same everlasting round of circuitous metaphors. They are the mock-school in poetry and prose. They flounder about between fustian in expression and bathos in sentiment. They tantalise the fancy, but never reach the head nor touch the heart. Their Temple of Fame is like a shadowy structure raised by Dulness to Vanity, or like Cowper's description of the Empress of Russia's palace of ice, 'as worthless as in show 'twas glittering'—",
+          "zh": "如果他们描写国王和王后，那便是一场东方盛典。议会两院的加冕典礼相比之下也不算什么。我们反复看到四个意象——帷幕、宝座、权杖和脚凳。对他们来说，这些就是崇高想象力的衣橱；他们还将献媚的辞句用于献媚的目的。我们读到一段绘画描写吗？它并非对“自然自己温柔而灵巧的手所布置”的色调和色彩的映照，而是一堆堆宝石、红宝石、珍珠、祖母绿、戈尔康达的矿山和艺术的一切炫耀性标志。这些人实际上为词语所迷醉，他们的头脑被万物闪耀而空虚、贫瘠的幻影弄得晕头转向。拟人、首字母大写、阳光的海洋、荣耀的幻景、闪亮的碑文、透明画中的人物形象、手执盾牌的不列颠尼亚，或倚靠船锚的希望女神，就是他们的全部家当。不妨把他们看作象形符号式的作者。意象在他们头脑中孤立地凸显，因自身而显得重要，却毫无感情的基础——他们的想象力中没有上下文。词语也以同样的方式作用于他们，凭其声音本身，也就是说，凭它们可能的、而不是实际针对眼前主题的用途。他们被第一眼的印象迷住，对后果却毫无感觉。他们的意思不超过耳朵所听见的，他们所理解或感受的也不超过眼睛所看见的。宇宙与人心的经纬结构对他们而言都是谜；他们没有一种能力能够拨动与之共鸣的琴弦。他们无法超越幻想的胡乱涂抹和感伤的表面油彩。事物不与感情相联，词语不与事物相联；意象在辉煌的戏仿中旋转，词语在奇异的狂想中仅仅代表它们自身。这种心灵的两大范畴，是傲慢和无知——为外在炫耀而牺牲一切的傲慢，以及对词语和事物真正的价值与内在结构的无知。他们极端轻蔑平易和自然，却成了粗俗矫饰的奴隶，成了一套例行的浮夸辞句的奴隶。他们不屑模仿现实，却也无力发明任何东西，无力提出一个独创的观念。他们诚然不是自然的临摹者，却是最贫乏的剽窃者——词语的剽窃者。一切都牵强附会、代价昂贵、人工造作，主题和典故都充满东方情调；在文风和表现上，一切又都机械、陈规、乏味、形式化、学究气。他们用遥远晦涩的例证使读者的理解受到惊吓而陷入混乱；又用同样一圈永无止境、迂回曲折的隐喻的单调声调安抚耳朵。他们是诗歌和散文中的伪学派，在夸大的表达与低劣的感情之间挣扎。他们撩拨想象，却从未触及头脑，也未曾打动心灵。他们的名誉神殿如同愚钝为虚荣筑起的一座虚幻建筑，又如考珀描写俄罗斯女皇的冰宫：“它的无用，恰与它外表的辉煌相称”——"
+        },
+        {
+          "original": "It smiled, and it was cold!",
+          "zh": "它微笑着，却冰冷无比！"
+        },
+        {
+          "original": "(1) I have heard of such a thing as an author who makes it a rule never to admit a monosyllable into his vapid verse. Yet the charm and sweetness of Marlowe's lines depended often on their being made up almost entirely of monosyllables.",
+          "zh": "（1）我听说过这样一位作者，他给自己定下规矩，绝不让单音节词出现在他乏味的诗句里。然而马洛诗行的魅力与甜美，往往恰恰在于它们几乎全部由单音节词构成。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "pursuit-of-the-ideal-berlin",
+    "title": "对理想的追求：有些美好的东西无法同时拥有",
+    "original": "The Pursuit of the Ideal",
+    "date": "2026-12-28T22:00:10+08:00",
+    "byline": "Isaiah Berlin（以赛亚·伯林） · 1988 年 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "阅读原文（牛津大学 Wolfson College 官方完整存档）",
+        "url": "https://isaiah-berlin.wolfson.ox.ac.uk/sites/default/files/inline-files/bib196%20-%20Pursuit%20of%20the%20Ideal_3.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "价值多元论",
+      "决策"
+    ],
+    "summary": "伯林回顾自己的思想转变。年轻时，他相信伦理与政治问题如同科学问题，最终都存在唯一正确且相互兼容的答案。阅读马基雅维利、维柯和赫尔德之后，他开始怀疑这一前提。\n\n他提出价值多元论：自由、平等、正义、仁慈等都值得追求，却可能发生真实冲突。人们并不是只要足够聪明，就能够找到一种把所有善完美结合起来的制度或生活。\n\n马基雅维利让伯林意识到，不同道德体系可以有各自的理由，却不存在显而易见的统一标准。\n\n多元论不等于相对主义。我们能够理解、评价其他文化的价值，也可以坚守底线，并非所有选择都同样合理。\n\n如果承认解决旧问题会产生新问题，就不应以永远完美的未来为理由，无限牺牲当下的人。更可取的是在具体情境中权衡，尽可能避免严重的苦难。",
+    "caveat": "承认价值冲突，并没有直接告诉我们冲突时该怎样排序。伯林的妥协原则也需要制度和边界，不能被用来回避不公正或逃避必要的决定。",
+    "application": "挑出两个最重要的目标，分别写出为了其中一个愿意暂时牺牲什么，以及绝不愿意牺牲什么。将真实代价写进计划。"
+  }
+]
