@@ -1,0 +1,209 @@
+[
+  {
+    "slug": "case-against-perfection-sandel",
+    "title": "反对完美：当一切都可以被优化时，我们失去了什么？",
+    "original": "The Case Against Perfection: What's Wrong with Designer Children, Bionic Athletes, and Genetic Engineering",
+    "date": "2026-12-30T10:06:22+08:00",
+    "byline": "Michael J. Sandel · The Atlantic · 2004 年 4 月 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（网站访问可能受限）",
+        "url": "https://www.theatlantic.com/magazine/archive/2004/04/the-case-against-perfection/302927/"
+      },
+      {
+        "label": "哈佛大学存档完整 PDF",
+        "url": "https://cyber.harvard.edu/cyberlaw2005/sites/cyberlaw2005/images/Case_Against_Perfection.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "伦理",
+      "亲子教育",
+      "科技"
+    ],
+    "summary": "桑德尔以基因工程为例指出，即使增强技术安全、公平，一个人是否应当尽可能控制自身和后代的能力，仍是独立的伦理问题。治疗疾病与追求竞争优势的目的有所不同。若父母把培养孩子变成预先确定结果的工程，可能削弱对其自身特点的接纳。作者认为认识到天赋与处境并非完全出自个人努力，有助于保持谦逊与社会团结。",
+    "caveat": "这是伦理论证，不是对技术社会影响的因果实证；治疗与增强在实践中的界线并不总是清晰。",
+    "application": "评价一项改进时，区分它是在减少限制、扩大选择，还是强加某个预设的理想标准。"
+  },
+  {
+    "slug": "design-rules-human-error-norman",
+    "title": "好的设计，要从人为什么犯错开始",
+    "original": "Design Rules Based on Analyses of Human Error",
+    "date": "2026-12-30T12:06:11+08:00",
+    "byline": "Donald A. Norman · Communications of the ACM 26(4) · 1983 年 4 月 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读原文（可能需订阅）",
+        "url": "https://doi.org/10.1145/2163.358092"
+      },
+      {
+        "label": "完整论文 PDF",
+        "url": "https://simson.net/ref/1983/Norman_1983_Design_Rules.pdf"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "交互设计",
+      "认知"
+    ],
+    "summary": "诺曼把错误分为目标或判断本身不当的 mistake，以及目标正确但执行偏离的 slip。习惯、相似操作、模式切换和注意力变化都会引发后者。设计不能仅依靠使用者谨慎操作，还要让状态可辨、反馈明确、容易混淆的命令有所区分，并根据风险选择可逆操作与保护措施。",
+    "caveat": "论文主要通过案例分析提出设计原则，并未量化每条规则的普遍效益。增加确认也可能形成习惯性忽略。",
+    "application": "设计记账工具时，分别测试错选类别与误删记录；前者应能迅速更正，后者应能恢复或在永久删除前确认。"
+  },
+  {
+    "slug": "productive-failure-in-learning-math-kapur",
+    "title": "生产性失败：为什么先做错，反而可能学得更好？",
+    "original": "Productive Failure in Learning Math",
+    "date": "2026-12-30T14:05:50+08:00",
+    "byline": "Manu Kapur · Cognitive Science 38(5) · 2014 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（访问可能受限）",
+        "url": "https://doi.org/10.1111/cogs.12107"
+      },
+      {
+        "label": "完整论文 PDF",
+        "url": "https://www.cse.iitk.ac.in/users/se367/14/Readings/papers/kapur-14_productive-failure-in-learning-math.pdf"
+      }
+    ],
+    "topics": [
+      "教育",
+      "学习",
+      "认知"
+    ],
+    "summary": "两项随机实验让九年级学生学习标准差：一组先探索问题再接受教学，另一组顺序相反。探索组虽未先找到标准解法，但随后对概念的理解与迁移表现更好；程序性知识差异不显著。第一项实验中迁移测验均分为 5.37 与 3.11（满分 10）。第二项实验显示，仅分析同伴错误也能改善概念理解，但迁移优势仍以亲自探索者更明显。作者提出先尝试可以激活已有知识、提供比较材料。",
+    "caveat": "研究对象和数学主题有限，主要是即时测验；不能由此推断失败本身必然促进学习，或同样适用于所有领域。",
+    "application": "学新概念前先尝试两种解法，再读正式解释、纠正差异，最后用独立新题检验迁移。"
+  },
+  {
+    "slug": "economics-coming-spaceship-earth-boulding",
+    "title": "地球飞船经济学：增长是否等于变得更富有？",
+    "original": "The Economics of the Coming Spaceship Earth",
+    "date": "2026-12-30T16:02:32+08:00",
+    "byline": "Kenneth E. Boulding · Environmental Quality in a Growing Economy · 1966 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（1966 年原版扫描）",
+        "url": "https://gwern.net/doc/economics/1966-boulding.pdf"
+      },
+      {
+        "label": "全文文本版",
+        "url": "https://bio.utexas.edu/courses/bio357/BOULDING.pdf"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "生态",
+      "长期主义"
+    ],
+    "summary": "鲍尔丁区分把资源和废物视为近乎无限的开放经济，与必须考虑物质循环、能源输入和环境约束的有限经济。他指出，生产消费流量不是财富存量本身；健康、知识、耐用资产和生态质量也决定生活水平。若用更少的资源维持这些存量，福利未必下降。文章同时讨论代际责任以及活动与多样性的自身价值。",
+    "caveat": "这是一篇理论性的历史文章，不是否定一切增长或消费；具体资源限制及技术条件随时代变化。",
+    "application": "评估项目时，分别列出持续投入与留下的可复用资产、用户价值和收益，避免把大量活动直接等同于成果。"
+  },
+  {
+    "slug": "a-note-on-distributed-computing-waldo",
+    "title": "论分布式计算：有些复杂性，不能靠封装消除",
+    "original": "A Note on Distributed Computing",
+    "date": "2026-12-30T18:01:18+08:00",
+    "byline": "Jim Waldo、Geoff Wyant、Ann Wollrath、Sam Kendall · Sun Microsystems Laboratories SMLI TR-94-29 · 1994 年 11 月 · 约 45–55 分钟",
+    "links": [
+      {
+        "label": "读原文（原始研究报告）",
+        "url": "https://www.cs.cmu.edu/~aldrich/papers/classic/note-on-distributed-computing.pdf"
+      },
+      {
+        "label": "作者的出版记录（访问可能受限）",
+        "url": "https://waldo.scholars.harvard.edu/publications/note-distributed-computing"
+      }
+    ],
+    "topics": [
+      "软件架构",
+      "分布式系统",
+      "Agent"
+    ],
+    "summary": "作者反对把远程调用与本地调用完全视为等价：网络延迟、不同地址空间、部分故障及并发改变了程序的实际语义。远端请求失败后，调用方可能无法知道操作是否已经执行；其他组件仍可能继续运作。因此接口不能只隐藏网络细节，还应表达失败条件、结果不确定性与恢复责任。相同的描述语言并不意味着相同的运行保证。",
+    "caveat": "报告发表于 1994 年，其中部分实现例子具有历史背景；现代中间件可以提供更强的保证，但仍需明确保证的范围和前提。",
+    "application": "测试两台设备离线修改不同记录后重新连接，验证两份更改均保留，且旧版本不会无声覆盖新版本。"
+  },
+  {
+    "slug": "pleasures-of-ignorance-lynd",
+    "title": "无知的乐趣：世界并没有因为熟悉而失去新鲜感",
+    "original": "The Pleasures of Ignorance",
+    "date": "2026-12-30T20:06:27+08:00",
+    "byline": "Robert Lynd · The Pleasures of Ignorance（Grant Richards） · 1921 · 约 15–20 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://www.gutenberg.org/cache/epub/13448/pg13448.html#id00040"
+      }
+    ],
+    "topics": [
+      "阅读",
+      "生活",
+      "认知"
+    ],
+    "summary": "林德借乡间散步发现，人们即使熟悉日常环境也可能未认真观察其中的生物。无知意味着尚有可发现的世界，而知识增长又会暴露新的问题。甚至忘记一本读过的书，也可能令重读成为新的发现。散文赞赏的不是无知本身，而是不断发问和重新观察的乐趣。",
+    "caveat": "这是一篇带有幽默和夸张的散文，部分自然知识反映了当时背景；在专业实践中，无知可能造成损失，好奇心不能替代求证。",
+    "application": "重读一篇几年前熟悉的文章，在不看旧笔记的情况下记录现在的关注点，随后比较两次阅读。",
+    "body": {
+      "language": "en",
+      "rights": "原作于 1921 年出版；作者 Robert Lynd（1879–1949）。Project Gutenberg 标明美国公版，采用该版原文，中文译文为本次新译。",
+      "rights_url": "https://www.gutenberg.org/ebooks/13448",
+      "blocks": [
+        {
+          "original": "It is impossible to take a walk in the country with an average townsman—especially, perhaps, in April or May—without being amazed at the vast continent of his ignorance. It is impossible to take a walk in the country oneself without being amazed at the vast continent of one's own ignorance. Thousands of men and women live and die without knowing the difference between a beech and an elm, between the song of a thrush and the song of a blackbird. Probably in a modern city the man who can distinguish between a thrush's and a blackbird's song is the exception. It is not that we have not seen the birds. It is simply that we have not noticed them. We have been surrounded by birds all our lives, yet so feeble is our observation that many of us could not tell whether or not the chaffinch sings, or the colour of the cuckoo. We argue like small boys as to whether the cuckoo always sings as he flies or sometimes in the branches of a tree—whether Chapman drew on his fancy or his knowledge of nature in the lines:",
+          "zh": "同一个普通城里人去乡间散步，尤其是在四五月间，几乎不可能不惊讶于他那片广袤的无知大陆。自己去乡间散步，也几乎不可能不惊讶于自己那片广袤的无知大陆。成千上万的男女活了一辈子，直到死也不知道山毛榉和榆树有什么区别，不知道鸫鸟和乌鸫的歌声有何不同。如今在城市里，能辨别两种鸟鸣的人恐怕才是例外。并不是我们不曾见过这些鸟，只是从未留心。鸟儿环绕我们一生，可我们的观察力如此薄弱，许多人甚至不能说出苍头燕雀会不会唱歌，或布谷鸟是什么颜色。我们像小男孩一样争论布谷鸟是不是总在飞翔时鸣叫，有时是否也在树枝上鸣叫；争论查普曼写下这几行诗时，凭的是想象还是自然知识："
+        },
+        {
+          "original": "When in the oak's green arms the cuckoo sings,  \nAnd first delights men in the lovely springs.",
+          "zh": "当布谷鸟在橡树翠绿的怀抱里歌唱，  \n初次以美好的春天给人们带来欢欣。"
+        },
+        {
+          "original": "This ignorance, however, is not altogether miserable. Out of it we get the constant pleasure of discovery. Every fact of nature comes to us each spring, if only we are sufficiently ignorant, with the dew still on it. If we have lived half a lifetime without having ever even seen a cuckoo, and know it only as a wandering voice, we are all the more delighted at the spectacle of its runaway flight as it hurries from wood to wood conscious of its crimes, and at the way in which it halts hawk-like in the wind, its long tail quivering, before it dares descend on a hill-side of fir-trees where avenging presences may lurk. It would be absurd to pretend that the naturalist does not also find pleasure in observing the life of the birds, but his is a steady pleasure, almost a sober and plodding occupation, compared to the morning enthusiasm of the man who sees a cuckoo for the first time, and, behold, the world is made new.",
+          "zh": "然而，这种无知并非全然令人苦恼。我们由此不断获得发现的乐趣。如果我们足够无知，每年春天，自然界的每个事实来到我们面前时，都还带着露珠。假如我们活了半辈子，还没有亲眼见过一只布谷鸟，只知道它是个游荡的声音，那么当我们看见它匆匆从一片树林飞向另一片树林，仿佛知道自己犯了罪、正在逃跑；看见它像鹰一样在风中停住，长尾颤动，然后才敢降落到可能潜伏着报复者的杉树林山坡时，我们便更加欣喜。若说博物学家观察鸟类生活时并无乐趣，那当然荒唐。但他的乐趣是稳定的，几乎像一项冷静而踏实的工作；相比之下，一个初次看见布谷鸟的人却满怀清晨般的热情，而瞧，世界焕然一新。"
+        },
+        {
+          "original": "And, as to that, the happiness even of the naturalist depends in some measure upon his ignorance, which still leaves him new worlds of this kind to conquer. He may have reached the very Z of knowledge in the books, but he still feels half ignorant until he has confirmed each bright particular with his eyes. He wishes with his own eyes to see the female cuckoo—rare spectacle!—as she lays her egg on the ground and takes it in her bill to the nest in which it is destined to breed infanticide. He would sit day after day with a field-glass against his eyes in order personally to endorse or refute the evidence suggesting that the cuckoo does lay on the ground and not in a nest. And, if he is so far fortunate as to discover this most secretive of birds in the very act of laying, there still remain for him other fields to conquer in a multitude of such disputed questions as whether the cuckoo's egg is always of the same colour as the other eggs in the nest in which she abandons it. Assuredly the men of science have no reason as yet to weep over their lost ignorance. If they seem to know everything, it is only because you and I know almost nothing. There will always be a fortune of ignorance waiting for them under every fact they turn up. They will never know what song the Sirens sang to Ulysses any more than Sir Thomas Browne did.",
+          "zh": "说到这里，甚至博物学家的幸福，在某种程度上也依赖于他的无知，因为无知还给他留下许多这样的新天地去征服。即使他已经读遍从头至尾的知识，若未亲眼证实其中每一个鲜明的细节，他仍觉得自己半懂不懂。他想亲眼看见母布谷鸟——多么罕见的景象！——在地上产卵，再用嘴把卵衔到那个注定会发生杀害幼雏之事的鸟巢中。他愿意日复一日举着望远镜，亲自证实或推翻布谷鸟确在地上而非巢中产卵的证据。如果他有幸亲眼看见这只极隐秘的鸟产卵，还有其他疆域等待征服，比如诸多有争议的问题：布谷鸟留在别的鸟巢中的卵，是否总与该巢其他卵颜色相同？科学家实在还没有理由为失去的无知哭泣。若他们显得无所不知，那只是因为你我几乎什么都不知道。他们翻起的每个事实下面，都有一笔无知的财富在等着他们。他们永远不会比托马斯·布朗爵士更清楚塞壬曾向尤利西斯唱过什么歌。"
+        },
+        {
+          "original": "If I have called in the cuckoo to illustrate the ordinary man's ignorance, it is not because I can speak with authority on that bird. It is simply because, passing the spring in a parish that seemed to have been invaded by all the cuckoos of Africa, I realised how exceedingly little I, or anybody else I met, knew about them. But your and my ignorance is not confined to cuckoos. It dabbles in all created things, from the sun and moon down to the names of the flowers. I once heard a clever lady asking whether the new moon always appears on the same day of the week. She added that perhaps it is better not to know, because, if one does not know when or in what part of the sky to expect it, its appearance is always a pleasant surprise. I fancy, however, the new moon always comes as a surprise even to those who are familiar with her time-tables. And it is the same with the coming in of spring and the waves of the flowers. We are not the less delighted to find an early primrose because we are sufficiently learned in the services of the year to look for it in March or April rather than in October. We know, again, that the blossom precedes and not succeeds the fruit of the apple-tree, but this does not lessen our amazement at the beautiful holiday of a May orchard.",
+          "zh": "我拿布谷鸟来说明普通人的无知，并不是因为我有资格权威地谈论这种鸟。只是有一年春天，我在一个仿佛被整个非洲的布谷鸟侵入的教区里度过，才意识到自己和遇见的所有人对它们所知何其少。可是你我的无知并不局限于布谷鸟。它遍及万物，从日月直到花朵的名字。我曾听一位聪明的女士问，新月是不是总在星期里的同一天出现。她又说，也许最好不要知道，因为如果不知道何时、在天空哪一处等待它，它的出现便总是一份愉快的惊喜。不过我想，即使熟知月亮时刻表的人，也总会对新月感到惊喜。春天来临、鲜花一波波盛开也是如此。即使我们熟悉一年的自然时序，知道应在三四月而不是十月寻找早开的报春花，发现它时的喜悦也不会减少。我们同样知道，苹果树先开花而后结果，而不是相反；这并不减损我们面对五月果园那美丽节日景象时的惊叹。"
+        },
+        {
+          "original": "At the same time there is, perhaps, a special pleasure in re-learning the names of many of the flowers every spring. It is like re-reading a book that one has almost forgotten. Montaigne tells us that he had so bad a memory that he could always read an old book as though he had never read it before. I have myself a capricious and leaking memory. I can read Hamlet itself and The Pickwick Papers as though they were the work of new authors and had come wet from the press, so much of them fades between one reading and another. There are occasions on which a memory of this kind is an affliction, especially if one has a passion for accuracy. But this is only when life has an object beyond entertainment. In respect of mere luxury, it may be doubted whether there is not as much to be said for a bad memory as for a good one. With a bad memory one can go on reading Plutarch and The Arabian Nights all one's life. Little shreds and tags, it is probable, will stick even in the worst memory, just as a succession of sheep cannot leap through a gap in a hedge without leaving a few wisps of wool on the thorns. But the sheep themselves escape, and the great authors leap in the same way out of an idle memory and leave little enough behind.",
+          "zh": "与此同时，每年春天重新学会许多花的名字，或许别有一番乐趣。这就像重读一本自己几乎忘掉的书。蒙田告诉我们，他的记性坏到能把旧书当作从未读过的书来读。我自己的记忆也反复无常，且漏得厉害。《哈姆雷特》乃至《匹克威克外传》，我都可以当作新作者刚刚印出来、油墨尚未干的作品来读，因为两次阅读之间，太多内容已经淡去。有时候这种记忆是可怕的负担，尤其对热衷准确的人来说。然而，那也只是生活另有娱乐之外的目的时才如此。若仅仅谈享受，坏记性与好记性相比，或许也有同样多的可取之处。凭着坏记性，一个人可以一辈子读普鲁塔克和《一千零一夜》。哪怕最糟糕的记忆，也大概会留下些零星片段，就像一群羊跳过篱笆缺口，总会在荆棘上留下几缕羊毛。然而羊群自身已跑远，伟大的作家也这样从一个疏懒的记忆中跃出去，留下的少之又少。"
+        },
+        {
+          "original": "And, if we can forget books, it is as easy to forget the months and what they showed us, when once they are gone. Just for the moment I tell myself that I know May like the multiplication table and could pass an examination on its flowers, their appearance and their order. To-day I can affirm confidently that the buttercup has five petals. (Or is it six? I knew for certain last week.) But next year I shall probably have forgotten my arithmetic, and may have to learn once more not to confuse the buttercup with the celandine. Once more I shall see the world as a garden through the eyes of a stranger, my breath taken away with surprise by the painted fields. I shall find myself wondering whether it is science or ignorance which affirms that the swift (that black exaggeration of the swallow and yet a kinsman of the humming-bird) never settles even on a nest, but disappears at night into the heights of the air. I shall learn with fresh astonishment that it is the male, and not the female, cuckoo that sings. I may have to learn again not to call the campion a wild geranium, and to rediscover whether the ash comes early or late in the etiquette of the trees. A contemporary English novelist was once asked by a foreigner what was the most important crop in England. He answered without a moment's hesitation: \"Rye.\" Ignorance so complete as this seems to me to be touched with magnificence; but the ignorance even of illiterate persons is enormous. The average man who uses a telephone could not explain how a telephone works. He takes for granted the telephone, the railway train, the linotype, the aeroplane, as our grandfathers took for granted the miracles of the gospels. He neither questions nor understands them. It is as though each of us investigated and made his own only a tiny circle of facts. Knowledge outside the day's work is regarded by most men as a gewgaw. Still we are constantly in reaction against our ignorance. We rouse ourselves at intervals and speculate. We revel in speculations about anything at all—about life after death or about such questions as that which is said to have puzzled Aristotle, \"why sneezing from noon to midnight was good, but from night to noon unlucky.\" One of the greatest joys known to man is to take such a flight into ignorance in search of knowledge. The great pleasure of ignorance is, after all, the pleasure of asking questions. The man who has lost this pleasure or exchanged it for the pleasure of dogma, which is the pleasure of answering, is already beginning to stiffen. One envies so inquisitive a man as Jowett, who sat down to the study of physiology in his sixties. Most of us have lost the sense of our ignorance long before that age. We even become vain of our squirrel's hoard of knowledge and regard increasing age itself as a school of omniscience. We forget that Socrates was famed for wisdom not because he was omniscient but because he realised at the age of seventy that he still knew nothing.",
+          "zh": "如果连书都能忘记，那么月份一旦过去，要忘掉它们以及它们曾向我们展示的景象也一样容易。此刻我告诉自己，我像熟悉乘法表一样熟悉五月，甚至可以通过一场关于五月花朵、花的形态与开放次序的考试。今天我能自信地说毛茛有五片花瓣。（还是六片呢？上周我还知道得很确切。）可是明年我大概已经忘记了这些算术，又得从头学起，别把毛茛跟白屈菜弄混。再一次，我会以陌生人的眼光看世界这座花园，被色彩斑斓的田野惊得屏住呼吸。我会琢磨，那种被称作雨燕的鸟（仿佛放大而变黑的燕子，却与蜂鸟有亲缘关系）是不是如人们所说连巢都不落，夜里便消失在高空；这究竟是科学还是无知呢？我会重新惊讶地得知，鸣叫的是雄布谷鸟而非雌鸟。我或许又得学会别把剪秋罗叫作野生天竺葵，重新弄明白在树木的礼仪中，白蜡树究竟早到还是迟到。有位同时代的英国小说家曾被一个外国人问到，英格兰最重要的作物是什么。他毫不犹豫地回答：黑麦。如此彻底的无知，在我看来几乎带有一种壮丽；然而，甚至不识字的人，其无知也是惊人的。普通使用电话的人无法解释电话怎样运作。他把电话、火车、莱诺铸排机和飞机视为理所当然，正如我们的祖父辈把福音书中的奇迹视为理所当然一样。他既不提问也不理解。这仿佛我们每个人只研究并真正掌握一小圈事实。大多数人把日常工作之外的知识当作小摆设。不过，我们也不断对自身的无知作出反抗。不时振作起来，展开思考。我们纵情思索各种事情——关于死后的生命，或关于据说曾困扰亚里士多德的那类问题：为什么从中午到午夜打喷嚏是吉利的，而从夜里到中午就不吉利？人所知最伟大的乐趣之一，正是这样飞进无知的领域去寻求知识。说到底，无知最大的乐趣，是提问的乐趣。失去这份乐趣，或把它换成教条的乐趣，也就是回答的乐趣的人，已经开始变得僵化了。人们羡慕像乔伊特这样如此好问的人，他六十多岁仍坐下来研究生理学。我们大多数人在远未到这个年纪的时候，就已失去了对自身无知的感知。我们甚至开始为自己像松鼠囤果实那样囤积的知识而自满，把年龄增长本身看成一所教人无所不知的学校。我们忘了，苏格拉底以智慧闻名，并非因为他无所不知，而是因为他到了七十岁，仍然意识到自己一无所知。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "how-to-disagree-about-how-to-disagree-elga",
+    "title": "如何面对分歧：独立思考与虚心接受意见的边界",
+    "original": "How to Disagree about How to Disagree",
+    "date": "2026-12-30T22:01:09+08:00",
+    "byline": "Adam Elga · Disagreement（Oxford University Press） · 2010 年 8 月 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文（访问可能受限）",
+        "url": "https://doi.org/10.1093/acprof:oso/9780199226078.003.0008"
+      },
+      {
+        "label": "完整章节 PDF",
+        "url": "https://www.kevindorst.com/uploads/8/8/1/7/88177244/elga_-_how_to_disagree_about_how_to_disagree_-_2010.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "认知",
+      "决策"
+    ],
+    "summary": "面对掌握相同证据的可靠同侪，分歧可能提示自己判断有误，但重复意见或高度相关的群体意见并不提供同等的新信息。埃尔加进一步分析，如果一套基础判断规则因另一规则的反对而要求放弃自己，它可能同时指示接受互不相容的结论。作者因此论证，在许多具体问题上让步与无条件接受对方法本身的反对，是不同的主张。",
+    "caveat": "同侪能力相当、证据相同以及独立判断是理想化前提。关于基本规则能否包含自我修订机制仍有争议，不能据此认定任何具体方法都不应更新。",
+    "application": "在多人或多个系统独立评审方案时，比较其证据来源与推理过程，而非简单统计同意票数。"
+  }
+]
