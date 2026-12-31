@@ -1,0 +1,361 @@
+[
+  {
+    "slug": "reflexions-bon-usage-etudes-scolaires-weil",
+    "title": "学习的意义：培养真正的注意力",
+    "original": "Réflexions sur le bon usage des études scolaires en vue de l’Amour de Dieu",
+    "date": "2026-12-31T10:04:52+08:00",
+    "byline": "Simone Weil · Attente de Dieu，1950 · 约 20–30 分钟",
+    "links": [
+      {
+        "label": "读原文（法语）",
+        "url": "https://fr.wikisource.org/wiki/Attente_de_Dieu/R%C3%A9flexions_sur_le_bon_usage_des_%C3%A9tudes_scolaires_en_vue_de_l%E2%80%99Amour_de_Dieu"
+      },
+      {
+        "label": "英文译文（完整章节）",
+        "url": "https://www.valpo.edu/christ-college/wp-content/uploads/sites/6/2025/05/Reflections-on-the-Right-Use-of-School-Studies.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "教育",
+      "认知"
+    ],
+    "summary": "韦伊认为，学习的意义超出成绩：认真面对难题和失败，练习不急于用既有判断填补未知、保持心灵的开放。她把注意力视作认识和精神生活的基础，并将其延伸到对他人的关注：真正看见一个人，而不只是把他归入某种类型。",
+    "caveat": "文章具有明确基督教精神哲学背景，关于注意力在学术和精神领域之间迁移的主张并非实证因果研究。",
+    "application": "在看一份题目解释前先写下自己具体不懂的地方与假设，再对照解释，检查哪些理解发生了改变。"
+  },
+  {
+    "slug": "psychology-of-waiting-lines-maister",
+    "title": "等待的心理学：同样的十秒，为什么感受不同？",
+    "original": "The Psychology of Waiting Lines",
+    "date": "2026-12-31T12:00:23+08:00",
+    "byline": "David Maister · The Service Encounter，1985 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文",
+        "url": "https://davidmaister.com/articles/1/52/"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "心理学",
+      "服务设计"
+    ],
+    "summary": "迈斯特区分等待的客观时长、感知时长与预期。医疗分诊案例显示，即使医生接诊前的等待并未减少，确认服务已开始也可改善感受。餐厅先为人数匹配的顾客安排座位，可能提高效率却造成插队感；设计有用的等待活动、有效反馈与可解释规则，同样重要。",
+    "caveat": "主要是作者从案例提出的可检验命题，并非所有情境均有效的实验定律。任何反馈都不能代替实际性能改善，更不能虚构倒计时。",
+    "application": "记录点击到首次有效反馈和可用结果的时间，并验证取消、失败与待处理状态是否清晰。"
+  },
+  {
+    "slug": "self-determination-theory-perspective-parenting-joussemet",
+    "title": "养育孩子：让他愿意遵守规则，而不只是服从",
+    "original": "A Self-Determination Theory Perspective on Parenting",
+    "date": "2026-12-31T14:02:30+08:00",
+    "byline": "Mireille Joussemet、Renée Landry、Richard Koestner · Canadian Psychology，2008 · 约 30–35 分钟",
+    "links": [
+      {
+        "label": "读原文（完整论文 PDF）",
+        "url": "https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2008_JoussemetLandryKoestner_CanPsych.pdf"
+      }
+    ],
+    "topics": [
+      "亲子",
+      "心理学",
+      "教育"
+    ],
+    "summary": "自我决定理论区分自主与独立、自主支持与放任，也区分行为规范与心理控制。同样的规则可以通过解释理由、承认感受、提供有意义的选择来传达。综述汇集了实验和观察研究，探讨自主支持与规则内化、坚持及心理社会发展的联系，也关注父母压力如何引发控制。",
+    "caveat": "这是 2008 年的叙述性综述，不同年龄、文化和研究设计的证据强度不同，不能据此量化所有家庭的因果效果。",
+    "application": "整理玩具时保留明确要求，解释原因，承认孩子不愿停止游戏的感受，让孩子选择整理顺序，观察是否更主动遵守。"
+  },
+  {
+    "slug": "winners-curse-thaler",
+    "title": "赢家的诅咒：为什么赢得竞争，反而更容易高估价值？",
+    "original": "Anomalies: The Winner’s Curse",
+    "date": "2026-12-31T16:00:07+08:00",
+    "byline": "Richard H. Thaler · Journal of Economic Perspectives，1988 年冬 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "读原文（完整论文 PDF）",
+        "url": "https://kylewoodward.com/blog-data/pdfs/references/thaler-journal-of-economic-perspectives-1988A.pdf"
+      },
+      {
+        "label": "出版方页面",
+        "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.2.1.191"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "决策",
+      "价值投资"
+    ],
+    "summary": "当竞标者估计同一未知价值时，最高出价往往来自最乐观的估计，从而出现选择偏差：即使所有估计平均合理，胜出者仍应修正赢得竞标后对标的价值的判断。文中回顾实验拍卖与石油租赁证据，讨论实际亏损与收益低于预期两种赢家诅咒。",
+    "caveat": "共同价值、私有价值、独有信息和协同收益需分别考虑；油田竞价的实证结果对估值假设敏感，赢并不必然意味着亏损。",
+    "application": "比较多个投资项目时，预先写下保守收入、成本及需求证据，并对最乐观的候选项目做收入减半的压力测试。"
+  },
+  {
+    "slug": "data-cascades-high-stakes-ai-sambasivan",
+    "title": "人人都想做模型，却没人愿意做数据：高风险 AI 的数据级联问题",
+    "original": "“Everyone wants to do the model work, not the data work”: Data Cascades in High-Stakes AI",
+    "date": "2026-12-31T18:04:27+08:00",
+    "byline": "Nithya Sambasivan、Shivani Kapania、Hannah Highfill、Diana Akrong、Praveen Paritosh、Lora Aroyo · ACM CHI，2021 · 约 40–50 分钟",
+    "links": [
+      {
+        "label": "读原文（完整论文 PDF）",
+        "url": "https://storage.googleapis.com/gweb-research2023-media/pubtools/5936.pdf"
+      },
+      {
+        "label": "Google Research 论文页面",
+        "url": "https://research.google/pubs/everyone-wants-to-do-the-model-work-not-the-data-work-data-cascades-in-high-stakes-ai/"
+      }
+    ],
+    "topics": [
+      "AI",
+      "机器学习",
+      "数据质量",
+      "Evals"
+    ],
+    "summary": "研究者访谈 53 位高风险 AI 从业者，92% 报告至少一次数据级联：早期数据问题经多个阶段传递，最终影响部署。现实环境变化、领域知识不足、激励冲突与跨组织文档欠缺是重要原因。模型分数高不代表输入代表性充分，数据清洗、标签来源和维护责任都需要独立验证。",
+    "caveat": "这是特定领域和地区的定性访谈及自报记录，不能将比例直接外推到所有 AI 项目，也不能把全部错误归因于数据。",
+    "application": "将识别错误区分为采集、OCR、标签、数据覆盖和模型推断问题，独立人审固定测试集，再决定优化哪一环。"
+  },
+  {
+    "slug": "mistakenly-seeking-solitude-epley-schroeder",
+    "title": "误以为独处更快乐：我们为何低估与陌生人交谈的价值？",
+    "original": "Mistakenly Seeking Solitude",
+    "date": "2026-12-31T20:03:11+08:00",
+    "byline": "Nicholas Epley、Juliana Schroeder · Journal of Experimental Psychology: General，2014 · 约 40–50 分钟",
+    "links": [
+      {
+        "label": "读原文（完整论文 PDF）",
+        "url": "https://faculty.haas.berkeley.edu/jschroeder/Publications/Epley%26Schroeder2014.pdf"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "生活方式",
+      "认知"
+    ],
+    "summary": "通勤及候客室实验比较短暂交谈与独处的预期和实际体验。火车实验中纳入分析的 97 名乘客显示，交谈比独处更积极，而另一组预测相反。人们可能低估陌生人愿意交谈的程度，把互相沉默误解为对方没有兴趣，从而缺少修正预期的真实经验。",
+    "caveat": "短时自报体验主要来自美国特定场景，不代表长期幸福或客观生产力；个人边界、文化和安全感仍然重要。",
+    "application": "在合适的社交场合尝试一次自然简短的交流，对照事前预期与实际感受，尊重对方无意交流的信号。"
+  },
+  {
+    "slug": "american-scholar-emerson",
+    "title": "美国学者：成为一个真正思考的人",
+    "original": "The American Scholar",
+    "date": "2026-12-31T22:04:41+08:00",
+    "byline": "Ralph Waldo Emerson（爱默生） · Phi Beta Kappa 演讲，1837；1838 年第二版 · 约 35–45 分钟",
+    "links": [
+      {
+        "label": "读原文（1838 年第二版）",
+        "url": "https://en.wikisource.org/w/index.php?title=The_American_Scholar&oldid=8978495"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "独立思考",
+      "教育"
+    ],
+    "summary": "爱默生将自然、过去的书籍与行动视为学者教育的三种来源。分工不应把人缩减成职业角色，前人的创造也不应凝固成权威。阅读激发创造；行动提供经验，反思将经验转化为思想。学者面对时代变化，需要耐心观察、独立判断，并留意平凡生活中的价值。",
+    "caveat": "演讲源于十九世纪美国的超验主义背景；内在直觉并非不受证据约束的真理，独立判断仍需要专业知识与他人纠正。",
+    "application": "写下三次改变判断的经历：原先的认知、后来发生的事实、如今的判断，再据此选择未来的行动。",
+    "body": {
+      "language": "en",
+      "rights": "公版（1838 年波士顿第二版，Ralph Waldo Emerson 于 1882 年逝世；Wikisource 标注全球公版）。英文原文据经校订的 Wikisource 版本，中文为本站自译。",
+      "rights_url": "https://en.wikisource.org/w/index.php?title=The_American_Scholar&oldid=8978495",
+      "blocks": [
+        {
+          "original": "## Oration",
+          "zh": "## 演说"
+        },
+        {
+          "original": "Mr. President and Gentlemen,",
+          "zh": "主席先生、诸位先生："
+        },
+        {
+          "original": "I greet you on the re-commencement of our literary year. Our anniversary is one of hope, and, perhaps, not enough of labor. We do not meet for games of strength or skill, for the recitation of histories, tragedies, and odes, like the ancient Greeks; for parliaments of love and poesy, like the Troubadours; nor for the advancement of science, like our cotemporaries in the British and European capitals. Thus far, our holiday has been simply a friendly sign of the survival of the love of letters amongst a people too busy to give to letters any more. As such, it is precious as the sign of an indestructible instinct. Perhaps the time is already come, when it ought to be, and will be, something else; when the sluggard intellect of this continent will look from under its iron lids, and fill the postponed expectation of the world with something better than the exertions of mechanical skill. Our day of dependence, our long apprenticeship to the learning of other lands, draws to a close. The millions, that around us are rushing into life, cannot always be fed on the sere remains of foreign harvests. Events, actions arise, that must be sung, that will sing themselves. Who can doubt, that poetry will revive and lead in a new age, as the star in the constellation Harp, which now flames in our zenith, astronomers announce, shall one day be the pole-star for a thousand years?",
+          "zh": "在我们的文学新年重新开始之际，我向诸位致意。我们的周年纪念充满希望，也许却还缺少足够的实干。我们聚在这里，并非像古希腊人那样为了力量和技巧的竞技，或吟诵历史、悲剧和颂歌；并非像游吟诗人那样集会谈论爱情和诗歌；也并非像英国和欧洲各首都与我们同时代的人那样为了推进科学。迄今，我们的节日只是一种友好的标志：在一个忙得几乎不能再为文学付出什么的民族中，对文学的热爱依然存在。作为一种不可摧毁的本能的标志，它十分珍贵。也许时机已经来到，它应该而且将会具有另一种意义；这片大陆迟钝的才智将从铁铸的眼睑下睁开眼睛，以比机械技巧的发挥更好的东西，满足世界久候未果的期待。我们的依赖时代、向别国学问长期做学徒的时代，正在走向结束。我们周围涌入人生的千百万人，不能永远靠外国收获的枯萎残余为食。事件和行动正在发生，它们必将被歌唱，也将自行唱出歌声。谁能怀疑诗歌会复兴，并引领一个新的时代，正如天文学家预言，此刻在我们天顶辉耀的天琴座之星，有一天将成为一千年间的北极星？"
+        },
+        {
+          "original": "In the light of this hope, I accept the topic which not only usage, but the nature of our association, seem to prescribe to this day,—the American Scholar. Year by year, we come up hither to read one more chapter of his biography. Let us inquire what new lights, new events and more days have thrown on his character, his duties, and his hopes.",
+          "zh": "怀着这一希望，我接受我们协会的惯例乃至性质似乎都为今天规定的主题——美国学者。年复一年，我们来到这里，阅读他生平的新一章。让我们探究新的光明、新的事件以及增加的岁月，对他的品格、职责和希望有何新的启示。"
+        },
+        {
+          "original": "It is one of those fables, which, out of an unknown antiquity, convey an unlooked-for wisdom, that the gods, in the beginning, divided Man into men, that he might be more helpful to himself; just as the hand was divided into fingers, the better to answer its end.",
+          "zh": "有一则寓言，自不可考的古代流传而来，传达了意想不到的智慧：起初众神把人分成了一个个的人，以便他能更好地帮助自己；正像手分成手指，才能更好地实现它的目的。"
+        },
+        {
+          "original": "The old fable covers a doctrine ever new and sublime; that there is One Man,—present to all particular men only partially, or through one faculty; and that you must take the whole society to find the whole man. Man is not a farmer, or a professor, or an engineer, but he is all. Man is priest, and scholar, and statesman, and producer, and soldier. In the *divided* or social state, these functions are parcelled out to individuals, each of whom aims to do his stint of the joint work, whilst each other performs his. The fable implies, that the individual, to possess himself, must sometimes return from his own labor to embrace all the other laborers. But unfortunately, this original unit, this fountain of power, has been so distributed to multitudes, has been so minutely subdivided and peddled out, that it is spilled into drops, and cannot be gathered. The state of society is one in which the members have suffered amputation from the trunk, and strut about so many walking monsters,—a good finger, a neck, a stomach, an elbow, but never a man.",
+          "zh": "这个古老寓言蕴含永远新颖而崇高的道理：存在一个完整的人，他在每个具体的人身上只部分呈现，或者只通过一种能力呈现；必须通过整个社会，方能见到完整的人。人不仅是农夫、教授或工程师，他也是所有这些人。人是祭司、学者、政治家、生产者和士兵。在分工的社会状态下，这些职能被分派给各个人，每个人都力求完成共同工作中自己的那一份，其他人也各自承担其份内的任务。寓言意味着，个人要真正拥有自己，就必须有时离开自己的劳作，去接纳其他所有劳动者。然而不幸的是，这个原初的整体、这个力量的源泉，已被四散分配，细分零卖得如此彻底，以致碎成无数水滴，再也无法收聚。社会的情形，就像肢体已经从躯干上截断，却还神气活现地走来走去，成为一个个怪物：一根好手指，一个脖颈，一个胃，一只胳膊肘，却从不见一个完整的人。"
+        },
+        {
+          "original": "Man is thus metamorphosed into a thing, into many things. The planter, who is Man sent out into the field to gather food, is seldom cheered by any idea of the true dignity of his ministry. He sees his bushel and his cart, and nothing beyond, and sinks into the farmer, instead of Man on the farm. The tradesman scarcely ever gives an ideal worth to his work, but is ridden by the routine of his craft, and the soul is subject to dollars. The priest becomes a form; the attorney, a statute-book; the mechanic, a machine; the sailor, a rope of a ship.",
+          "zh": "人因此变成了物，变成了许多种物。农夫本是被派到田野中取来食物的人，却很少因意识到自己使命的真正尊严而得到鼓舞。他看到的是一蒲式耳谷物和一辆车，除此之外什么也没有；他沦为农夫，而不再是田野中的人。商人几乎从不给自身工作赋予理想的价值，反被行业惯例所驱使，灵魂受金钱支配。祭司变成一种形式；律师变成一本法条；技工变成一架机器；水手变成船上的一根绳子。"
+        },
+        {
+          "original": "In this distribution of functions, the scholar is the delegated intellect. In the right state, he is, *Man Thinking*. In the degenerate state, when the victim of society, he tends to become a mere thinker, or, still worse, the parrot of other men's thinking.",
+          "zh": "在这般职能分配中，学者是被委托担当才智的人。在正常状态下，他是正在思考的人。在退化的状态下，成为社会的牺牲品时，他往往沦为只会思索的人，或者更坏，成为复述他人思想的鹦鹉。"
+        },
+        {
+          "original": "In this view of him, as Man Thinking, the whole theory of his office is contained. Him nature solicits with all her placid, all her monitory pictures. Him the past instructs. Him the future invites. Is not, indeed, every man a student, and do not all things exist for the student's behoof? And, finally, is not the true scholar the only true master? But, as the old oracle said, \"All things have two handles. Beware of the wrong one.\" In life, too often, the scholar errs with mankind and forfeits his privilege. Let us see him in his school, and consider him in reference to the main influences he receives.",
+          "zh": "将他看作正在思考的人，便包含了关于其职分的全部理论。大自然以一切宁静而有警示意义的景象召唤他，过去教导他，未来邀请他。实际上，难道每个人不是学生，一切事物不是为了学生的获益而存在？而真正的学者，难道不是唯一真正的主人？但如古时神谕所说，万事都有两个把手，要当心别握错。在生活中，学者太常同世人一起犯错，失去自己的特权。让我们看看他在自己的学校里，考虑他所受到的主要影响。"
+        },
+        {
+          "original": "I. The first in time and the first in importance of the influences upon the mind is that of nature. Every day, the sun; and, after sunset, night and her stars. Ever the winds blow; ever the grass grows. Every day, men and women, conversing, beholding and beholden. The scholar must needs stand wistful and admiring before this great spectacle. He must settle its value in his mind. What is nature to him? There is never a beginning, there is never an end, to the inexplicable continuity of this web of God, but always circular power returning into itself. Therein it resembles his own spirit, whose beginning, whose ending, he never can find,—so entire, so boundless. Far, too, as her splendors shine, system on system shooting like rays, upward, downward, without centre, without circumference,—in the mass and in the particle, nature hastens to render account of herself to the mind. Classification begins. To the young mind, every thing is individual, stands by itself. By and by, it finds how to join two things, and see in them one nature; then three, then three thousand; and so, tyrannized over by its own unifying instinct, it goes on tying things together, diminishing anomalies, discovering roots running under ground, whereby contrary and remote things cohere, and flower out from one stem. It presently learns, that, since the dawn of history, there has been a constant accumulation and classifying of facts. But what is classification but the perceiving that these objects are not chaotic, and are not foreign, but have a law which is also a law of the human mind? The astronomer discovers that geometry, a pure abstraction of the human mind, is the measure of planetary motion. The chemist finds proportions and intelligible method throughout matter; and science is nothing but the finding of analogy, identity, in the most remote parts. The ambitious soul sits down before each refractory fact; one after another, reduces all strange constitutions, all new powers, to their class and their law, and goes on for ever to animate the last fibre of organization, the outskirts of nature, by insight.",
+          "zh": "一、在时间上最早、在重要性上也居首位的心灵影响，就是自然。每天有太阳，日落后有夜晚和她的星辰。风总在吹，草总在长。每天都有男人和女人交谈，观看别人，也被别人观看。学者不免怀着渴望和惊叹站在这伟大景象前，他必须在心中确定它的价值。自然于他是什么？上帝这张不可思议的连续之网没有开端、没有终结，只有循环的力量不断回归自身。就此而言，它与他自己的精神相似，那精神如此完整、如此无边，他永远找不到它的起点和终点。她的光辉无论照得多远，一个系统接着一个系统，如射线向上向下扩展，无中心，无圆周；无论大整体还是小微粒，自然都急于向心灵交代自身。于是分类开始了。对年轻的心灵来说，每一件东西都是独立的，各自存在。渐渐地，它发现怎样把两件事联系起来，在其中看到同一种本质；继而是三件，再是三千件。它受自身寻求统一的本能强力驱使，不断将事物连接起来，减少异常，发现地下延伸的根脉；相反而遥远的事物因而相连，从同一根茎开出花朵。它很快了解到，自历史开始，事实一直在积累和分类。但分类不就是认识到这些对象并非混乱无序，也不是与我们毫无关系，而遵循的规律也是人类心灵的规律吗？天文学家发现，几何学这种人类心灵的纯粹抽象，是衡量行星运动的尺度；化学家发现物质处处具有比例和可理解的方法；科学不外乎在最遥远的事物中发现类比和同一。雄心勃勃的灵魂面对每一件顽固的事实，一件又一件，将所有奇异的构成和新的力量归入它们的类别及规律，并永不停息，以洞见赋予自然的最末一丝组织、最外围的地带以生机。"
+        },
+        {
+          "original": "Thus to him, to this school-boy under the bending dome of day, is suggested, that he and it proceed from one root; one is leaf and one is flower; relation, sympathy, stirring in every vein. And what is that Root? Is not that the soul of his soul?—A thought too bold,—a dream too wild. Yet when this spiritual light shall have revealed the law of more earthly natures,—when he has learned to worship the soul, and to see that the natural philosophy that now is, is only the first gropings of its gigantic hand, he shall look forward to an ever expanding knowledge as to a becoming creator. He shall see, that nature is the opposite of the soul, answering to it part for part. One is seal, and one is print. Its beauty is the beauty of his own mind. Its laws are the laws of his own mind. Nature then becomes to him the measure of his attainments. So much of nature as he is ignorant of, so much of his own mind does he not yet possess. And, in fine, the ancient precept, \"Know thyself,\" and the modern precept, \"Study nature,\" become at last one maxim.",
+          "zh": "于是，对日光穹顶下的这个学生而言，仿佛得到启示：他与自然出于同一根脉；他是叶，自然是花；每一条脉络中都涌动着联系与共鸣。这根脉是什么呢？难道不是他灵魂的灵魂？这是过于大胆的思想，过于狂放的梦。然而，当这精神的光揭示更为尘世的自然的规律时，当他学会敬重灵魂，并看到当今的自然哲学只是其巨手最初的摸索时，他将期望知识不断扩展，仿佛自己正在成为创造者。他将看到，自然与灵魂相对，其各个部分一一对应。一个是印章，一个是印迹。自然的美是他自己心灵的美；自然的规律是他自己心灵的规律。于是自然成为衡量他的成就的尺度。他对于自然无知多少，就还有多少自己的心灵尚未拥有。最终，古老的训诫认识你自己与现代的训诫研究自然，终成了一条格言。"
+        },
+        {
+          "original": "II. The next great influence into the spirit of the scholar, is, the mind of the Past,—in whatever form, whether of literature, of art, of institutions, that mind is inscribed. Books are the best type of the influence of the past, and perhaps we shall get at the truth,—learn the amount of this influence more conveniently,—by considering their value alone.",
+          "zh": "二、对学者精神的下一种重大影响，是过去的心灵，无论它以文学、艺术或制度的何种形式被铭刻下来。书籍最能代表过去的影响，也许单考察书籍的价值，我们可以更便于接近真理，了解这种影响究竟有多大。"
+        },
+        {
+          "original": "The theory of books is noble. The scholar of the first age received into him the world around; brooded thereon; gave it the new arrangement of his own mind, and uttered it again. It came into him,—life; it went out from him,—truth. It came to him,—short-lived actions; it went out from him,—immortal thoughts. It came to him,—business; it went from him,—poetry. It was,—dead fact; now, it is quick thought. It can stand, and it can go. It now endures, it now flies, it now inspires. Precisely in proportion to the depth of mind from which it issued, so high does it soar, so long does it sing.",
+          "zh": "关于书籍的原理是崇高的。最初时代的学者将周围世界吸纳到自身，对它深思，以自己的心灵重新组织，再把它表达出来。进入他的是生活，出来的是真理；进入他的是短暂的行动，出来的是不朽的思想；进入他的是事务，出来的是诗歌。它原是死去的事实，如今是活生生的思想。它能屹立，也能远行；如今能持久，能飞翔，能激发人。它从多么深邃的心灵中发出，就能飞得多高，歌唱得多长久。"
+        },
+        {
+          "original": "Or, I might say, it depends on how far the process had gone, of transmuting life into truth. In proportion to the completeness of the distillation, so will the purity and imperishableness of the product be. But none is quite perfect. As no air-pump can by any means make a perfect vacuum, so neither can any artist entirely exclude the conventional, the local, the perishable from his book, or write a book of pure thought, that shall be as efficient, in all respects, to a remote posterity, as to cotemporaries, or rather to the second age. Each age, it is found, must write its own books; or rather, each generation for the next succeeding. The books of an older period will not fit this.",
+          "zh": "或者说，这取决于把生活转化为真理的过程进行到何种程度。提炼得越彻底，产物就越纯净、越不朽。然而没有一种完全完美。正像任何气泵都不能制造绝对真空，艺术家也不能从书中完全排除习俗、地方色彩和易逝成分，或者写出一本纯粹思想的书，令它在各方面对遥远后代都和对同时代人，或不如说对下一时代的人一样有效。事实表明，每个时代都必须写自己的书，或者说，每一代为继起的一代写书。旧时代的书不适用于新时代。"
+        },
+        {
+          "original": "Yet hence arises a grave mischief. The sacredness which attaches to the act of creation,—the act of thought,—is instantly transferred to the record. The poet chanting, was felt to be a divine man. Henceforth the chant is divine also. The writer was a just and wise spirit. Henceforward it is settled, the book is perfect; as love of the hero corrupts into worship of his statue. Instantly, the book becomes noxious. The guide is a tyrant. We sought a brother, and lo, a governor. The sluggish and perverted mind of the multitude, always slow to open to the incursions of Reason, having once so opened, having once received this book, stands upon it, and makes an outcry, if it is disparaged. Colleges are built on it. Books are written on it by thinkers, not by Man Thinking; by men of talent, that is, who start wrong, who set out from accepted dogmas, not from their own sight of principles. Meek young men grow up in libraries, believing it their duty to accept the views, which Cicero, which Locke, which Bacon, have given, forgetful that Cicero, Locke, and Bacon were only young men in libraries when they wrote these books.",
+          "zh": "然而，由此发生一种严重弊病。附于创造行为、思考行为的神圣性立即被转移到记录本身。人们感到吟唱的诗人是神圣之人，于是此后的吟唱也成了神圣之物。作者是正直而智慧的精神，于是人们断言他的书完美无缺；就如对英雄的爱堕落为对雕像的崇拜。书瞬间变得有害，向导变成暴君。我们寻找一个兄弟，却找来一个统治者。群众迟滞而偏误的心灵，总是迟迟不开门让理性进来，但一旦打开门、接受这本书，便立足于它；若有人贬低它，便大声抗议。学院建在它之上。由只会思索的人、而非正在思考的人，为它写出又一本本书；也就是说，有才能的人从错误出发，从公认的教条而非自己对原理的洞见出发。温顺的年轻人在图书馆长大，以为接受西塞罗、洛克、培根的观点是他们的职责，却忘记这些人写书时，也只是图书馆里的年轻人。"
+        },
+        {
+          "original": "Hence, instead of Man Thinking, we have the bookworm. Hence, the book-learned class, who value books, as such; not as related to nature and the human constitution, but as making a sort of Third Estate with the world and the soul. Hence, the restorers of readings, the emendators, the bibliomaniacs of all degrees.",
+          "zh": "于是，我们没有正在思考的人，只有书呆子。于是，有了重视书本本身的博学阶层；他们不关注书与自然及人的本性的关系，却把它们看成与世界和灵魂并立的某个第三等级。于是，有了校勘异文者、订正者以及程度不同的藏书癖者。"
+        },
+        {
+          "original": "This is bad; this is worse than it seems. Books are the best of things, well used; abused, among the worst. What is the right use? What is the one end, which all means go to effect? They are for nothing but to inspire. I had better never see a book than to be warped by its attraction clean out of my own orbit, and made a satellite instead of a system. The one thing in the world of value, is, the active soul,—the soul, free, sovereign, active. This every man is entitled to; this every man contains within him, although, in almost all men, obstructed, and as yet unborn. The soul active sees absolute truth; and utters truth, or creates. In this action, it is genius; not the privilege of here and there a favorite, but the sound estate of every man. In its essence, it is progressive. The book, the college, the school of art, the institution of any kind, stop with some past utterance of genius. This is good, say they,—let us hold by this. They pin me down. They look backward and not forward. But genius always looks forward. The eyes of man are set in his forehead, not in his hindhead. Man hopes. Genius creates. To create,—to create,—is the proof of a divine presence. Whatever talents may be, if the man create not, the pure efflux of the Deity is not his;—cinders and smoke there may be, but not yet flame. There are creative manners, there are creative actions, and creative words; manners, actions, words, that is, indicative of no custom or authority, but springing spontaneous from the mind's own sense of good and fair.",
+          "zh": "这很糟，比表面上看起来更加糟糕。书用得好是最好的东西，误用时便成了最坏的东西之一。正确的用途是什么？一切手段共同服务的那个目的是什么？它们无非为了激发灵感。我宁可从未见过一本书，也不愿因它的吸引力被完全拉离自己的轨道，成为一颗卫星而非一个自有体系。世界上唯一有价值的东西，是活跃的灵魂，自由、自主、有行动力的灵魂。每个人都有权这样活着，每个人自身都包含它，虽则几乎每个人身上的它都受到阻碍，尚未诞生。活跃的灵魂看见绝对真理，表达真理，或者创造。在这一行动中，它就是天才；天才不是少数幸运儿的特权，而是每个人的正常状态。就其本质而言，它是进步的。书籍、学院、艺术学校以及任何制度，都停在天才曾经说出的话上。它们说，这是好的，就坚持这一点吧。它们将我钉在原处。它们向后看，而不向前看；但天才总是向前看。人的眼睛长在前额而不在后脑。人怀抱希望，天才创造。创造、创造，是神圣存在的证据。无论有多少才能，如果一个人不创造，神性的纯粹流溢就不属于他；也许有灰烬和烟，却还没有火焰。有富于创造性的举止、行动与言语，它们不表明任何习俗或权威，而是自然而然生发于心灵自身对善与美的感受。"
+        },
+        {
+          "original": "On the other part, instead of being its own seer, let it receive always from another mind its truth, though it were in torrents of light, without periods of solitude, inquest, and self-recovery, and a fatal disservice is done. Genius is always sufficiently the enemy of genius by over-influence. The literature of every nation bear me witness. The English dramatic poets have Shakspearized now for two hundred years.",
+          "zh": "另一方面，如果心灵不作自己的观察者，却总从别的心灵那里接受真理，即使那真理如洪流般灿烂，却没有独处、探究和恢复自我的间歇，这就造成了致命的损害。由于影响过度，天才已经足够成为天才的敌人。各民族的文学均可为我作证。英格兰的戏剧诗人已经莎士比亚化两百年了。"
+        },
+        {
+          "original": "Undoubtedly there is a right way of reading, so it be sternly subordinated. Man Thinking must not be subdued by his instruments. Books are for the scholar's idle times. When he can read God directly, the hour is too precious to be wasted in other men's transcripts of their readings. But when the intervals of darkness come, as come they must,—when the soul seeth not, when the sun is hid, and the stars withdraw their shining,—we repair to the lamps which were kindled by their ray, to guide our steps to the East again, where the dawn is. We hear, that we may speak. The Arabian proverb says, \"A fig tree, looking on a fig tree, becometh fruitful.\"",
+          "zh": "毫无疑问，有一种正确的阅读方式，只要将阅读严格置于从属地位。正在思考的人不可被自己的工具制服。书籍适合学者的闲暇时光。他能够直接阅读上帝的时候，那一刻太宝贵了，不应浪费在别人阅读的抄本上。但黑暗的间歇来了，而且必定会来；灵魂看不见，太阳隐匿，星星收回光辉；我们便回到由它们的光芒点燃的灯旁，让这些灯引导我们再次朝向东方，那是黎明所在。我们倾听，为的是自己开口说话。阿拉伯谚语说，一棵无花果树望着另一棵无花果树，便会结果。"
+        },
+        {
+          "original": "It is remarkable, the character of the pleasure we derive from the best books. They impress us ever with the conviction, that one nature wrote and the same reads. We read the verses of one of the great English poets, of Chaucer, of Marveil, of Dryden, with the most modern joy,—with a pleasure, I mean, which is in great part caused by the abstraction of all *time* from their verses. There is some awe mixed with the joy of our surprise, when this poet, who lived in some past world, two or three hundred years ago, says that which lies close to my own soul, that which I also had wellnigh thought and said. But for the evidence thence afforded to the philosophical doctrine of the identity of all minds, we should suppose some preëstablished harmony, some foresight of souls that were to be, and some preparation of stores for their future wants, like the fact observed in insects, who lay up food before death for the young grub they shall never see.",
+          "zh": "我们从最好的书中获得的快乐，其性质值得注意。它们总让我们深信，同一个本性写作，又由同一个本性阅读。读乔叟、马维尔、德莱顿等英国伟大诗人的诗句，我们体验到完全现代的喜悦；我的意思是，这种喜悦在很大程度上源于诗句中一切时间印记的消失。当一个生活在两三百年前某个过去世界中的诗人，说出贴近我灵魂的事，说出我自己也几乎想过、说过的事时，我们的惊喜中混杂着些许敬畏。若非由此获得证据，支持所有心灵同一的哲学学说，我们就会以为有某种预先设定的和谐，某种对于未来灵魂的预见，某种为他们日后所需而储备的物资，正如人们在昆虫身上观察到的现象：成虫临死之前，给它们永远见不到的幼虫储存食物。"
+        },
+        {
+          "original": "I would not be hurried by any love of system, by any exaggeration of instincts, to underrate the Book. We all know, that, as the human body can be nourished on any food, though it were boiled grass and the broth of shoes, so the human mind can be fed by any knowledge. And great and heroic men have existed, who had almost no other information than by the printed page. I only would say, that it needs a strong head to bear that diet. One must be an inventor to read well. As the proverb says, \"He that would bring home the wealth of the Indies, must carry out the wealth of the Indies.\" There is then creative reading as well as creative writing. When the mind is braced by labor and invention, the page of whatever book we read becomes luminous with manifold allusion. Every sentence is doubly significant, and the sense of our author is as broad as the world. We then see, what is always true, that, as the seer's hour of vision is short and rare among heavy days and months, so is its record, perchance, the least part of his volume. The discerning will read, in his Plato or Shakspeare, only that least part,—only the authentic utterances of the oracle,—and all the rest he rejects, were it never so many times Plato's and Shakspeare's.",
+          "zh": "我不愿因爱好体系或夸大本能而轻率低估书籍。我们都知道，人的身体可以靠各种食物获取营养，即使是煮过的草和鞋熬成的汤；同样，人的心灵也可以从任何知识中获取养分。确有伟大而英勇的人，他们几乎没有从印刷书页以外得到什么消息。我只想说，必须有一个强健的头脑承受这种食谱。要善于阅读，人必须善于创造。谚语说，想把印度的财富带回家的人，必须带着印度的财富出发。因此，不仅有创造性的写作，也有创造性的阅读。当心灵因劳作与创造而强健，我们所读的任何书页都发出多重联想的光辉。每句话的意义加倍，作者的旨意如世界一般广阔。于是我们看到了永恒的真相：在漫长而沉重的日日月月中，先知的洞见时刻短促而稀少，它的记录或许也是整卷书中最小的一部分。具有辨别力的人在柏拉图或莎士比亚著作中只读那最小的一部分，只读神谕真正的言辞，其他的一切他都拒绝，无论那是何等地属于柏拉图和莎士比亚。"
+        },
+        {
+          "original": "Of course, there is a portion of reading quite indispensable to a wise man. History and exact science he must learn by laborious reading. Colleges, in like manner, have their indispensable office,—to teach elements. But they can only highly serve us, when they aim not to drill, but to create; when they gather from far every ray of various genius to their hospitable halls, and, by the concentrated fires, set the hearts of their youth on flame. Thought and knowledge are natures in which apparatus and pretension avail nothing. Gowns, and pecuniary foundations, though of towns of gold, can never countervail the least sentence or syllable of wit. Forget this, and our American colleges will recede in their public importance, whilst they grow richer every year.",
+          "zh": "当然，有一部分阅读对智慧之人是不可或缺的。历史与精确科学，必须通过艰苦阅读来学习。同样，学院有其不可或缺的职分，即教授基础知识。但只有当学院旨在创造而非操练，从远方把各种天才的每一束光汇集到广纳宾客的大厅，以集中之火点燃年轻人的心灵，它们才能给我们极大的帮助。思想与知识是这样的本性：任何装备和虚饰都无济于事。学袍和捐助基金，即使充裕到黄金之城的地步，也无法抵偿一句乃至一个音节的智慧。倘若忘记这一点，美国学院的公众重要性就会日渐衰落，虽则它们每年都变得更加富有。"
+        },
+        {
+          "original": "III. There goes in the world a notion, that the scholar should be a recluse, a valetudinarian,—as unfit for any handiwork or public labor, as a penknife for an axe. The so-called 'practical men' sneer at speculative men, as if, because they speculate or *see*, they could do nothing. I have heard it said that the clergy,—who are always, more universally than any other class, the scholars of their day,—are addressed as women; that the rough, spontaneous conversation of men they do not hear, but only a mincing and diluted speech. They are often virtually disfranchised; and, indeed, there are advocates for their celibacy. As far as this is true of the studious classes, it is not just and wise. Action is with the scholar subordinate, but it is essential. Without it, he is not yet man. Without it, thought can never ripen into truth. Whilst the world hangs before the eye as a cloud of beauty, we cannot even see its beauty. Inaction is cowardice, but there can be no scholar without the heroic mind. The preamble of thought, the transition through which it passes from the unconscious to the conscious, is action. Only so much do I know, as I have lived. Instantly we know whose words are loaded with life, and whose not.",
+          "zh": "三、世间流行一种观念，以为学者应当隐居，体弱多病，不适合任何手工或公共劳动，正像小刀不适合做斧头的工作。所谓实干家讥笑思索的人，仿佛后者因为思索或观察，便什么也做不了。我听人说，神职人员比当时任何其他阶层更普遍地是学者，却被人像对待妇女那样谈话；他们听不到男人粗犷而自然的交谈，只听到矫饰而淡薄的话。他们事实上常被剥夺了参与公共事务的资格，甚至有人倡导他们独身。就这种状况适用于治学阶层而言，它既不公正，也不明智。对于学者，行动处居从属地位，但它是不可或缺的；没有行动，他尚未成为完整的人。没有行动，思想绝不能成熟为真理。当世界如一片美丽的云悬在眼前时，我们甚至还看不清它的美。不行动是懦弱，没有英勇的心灵便不能有学者。行动是思想的前奏，是思想从无意识到有意识所经过的过渡。我实际生活过多少，就知道多少。我们立即知晓谁的话语饱含生活，又是谁的话没有生活。"
+        },
+        {
+          "original": "The world,—this shadow of the soul, or *other me*, lies wide around. Its attractions are the keys which unlock my thoughts and make me acquainted with myself. I launch eagerly into this resounding tumult. I grasp the hands of those next me, and take my place in the ring to suffer and to work, taught by an instinct, that so shall the dumb abyss be vocal with speech. I pierce its order; I dissipate its fear; I dispose of it within the circuit of my expanding life. So much only of life as I know by experience, so much of the wilderness have I vanquished and planted, or so far have I extended my being, my dominion. I do not see how any man can afford, for the sake of his nerves and his nap, to spare any action in which he can partake. It is pearls and rubies to his discourse. Drudgery, calamity, exasperation, want, are instructers in eloquence and wisdom. The true scholar grudges every opportunity of action past by, as a loss of power.",
+          "zh": "世界，这个灵魂的影子，或另一个我，广阔地横亘在四周。它的吸引力是开启我思想并让我认识自己的钥匙。我热切地投身这喧响的混乱中。我握住身旁人的手，在圆圈中占据一席，去承受并劳作；本能告诉我，如此无言的深渊便会发出声音。我洞悉它的秩序，消散它的恐惧，把它纳入我不断扩张的生命圈中。我凭经验对生活了解多少，就征服和栽培多少荒野，也就扩展了多少自身存在和领地。我不明白，一个人怎么能为了养神和小睡而舍弃任何他能参加的行动。行动是他言辞中的珍珠和红宝石。苦差、灾难、愤怒与匮乏是雄辩和智慧的教师。真正的学者惋惜每一次错过的行动机会，因为那就是力量的损失。"
+        },
+        {
+          "original": "It is the raw material out of which the intellect moulds her splendid products. A strange process too, this, by which experience is converted into thought, as a mulberry leaf is converted into satin. The manufacture goes forward at all hours.",
+          "zh": "行动是才智塑造其光辉成果的原材料。经验转化为思想的过程也很奇妙，就像桑叶转化成绸缎一样。这样的制造每一刻都在进行。"
+        },
+        {
+          "original": "The actions and events of our childhood and youth, are now matters of calmest observation. They lie like fair pictures in the air. Not so with our recent actions,—with the business which we now have in hand. On this we are quite unable to speculate. Our affections as yet circulate through it. We no more feel or know it, than we feel the feet, or the hand, or the brain of our body. The new deed is yet a part of life,—remains for a time immersed in our unconscious life. In some contemplative hour, it detaches itself from the life like a ripe fruit, to become a thought of the mind. Instantly, it is raised, transfigured; the corruptible has put on in-corruption. Always now it is an object of beauty, however base its origin and neighbourhood. Observe, too, the impossibility of antedating this act. In its grub state, it cannot fly, it cannot shine,—it is a dull grub. But suddenly, without observation, the selfsame thing unfurls beautiful wings, and is an angel of wisdom. So is there no fact, no event, in our private history, which shall not, sooner or later, lose its adhesive, inert form, and astonish us by soaring from our body into the empyrean. Cradle and infancy, school and playground, the fear of boys, and dogs, and ferules, the love of little maids and berries, and many another fact that once filled the whole sky, are gone already; friend and relative, profession and party, town and country, nation and world, must also soar and sing.",
+          "zh": "童年与青年时代的行动和事件，如今已成为我们最平静地观察的对象。它们像美丽的图画悬浮在空中。最近的行动、我们当前经手的事务却不是这样。对它们我们全然无法作抽象思考。我们的情感仍然流经其中。我们无法感知或认知它们，正如我们不感知身体的脚、手或者脑。新的行动还属于生活，仍有一段时间沉浸在无意识的生活中。在某个沉思的时刻，它像成熟的水果脱离生活，成为心灵中的一个思想。顷刻间，它被提升、改造，易朽者披上了不朽的衣裳。此后它永远是一个美的对象，无论它出身的地方何等卑微，周围何等低劣。还请注意，这一行动不可能预先完成。在它尚为幼虫的时候，既不能飞，又不能发光，不过是一条迟钝的幼虫。可是突然间，在无人察觉之际，同一事物展开美丽的双翼，成为智慧的天使。于是，我们个人历史中没有一件事实，没有一个事件，不会迟早脱去原来黏滞、呆板的形态，令人惊奇地从身体飞入最高的天空。摇篮和婴儿时代，学校和操场，对男孩、狗以及教鞭的恐惧，对小姑娘和浆果的喜爱，还有许多一度占满整个天空的事实，已经消逝；朋友和亲属、职业和党派、城镇和国家、民族和世界，也必将飞翔并歌唱。"
+        },
+        {
+          "original": "Of course, he who has put forth his total strength in fit actions, has the richest return of wisdom. I will not shut myself out of this globe of action and transplant an oak into a flower-pot, there to hunger and pine; nor trust the revenue of some single faculty, and exhaust one vein of thought, much like those Savoyards, who, getting their livelihood by carving shepherds, shepherdesses, and smoking Dutchmen, for all Europe, went out one day to the mountain to find stock, and discovered that they had whittled up the last of their pine trees. Authors we have, in numbers, who have written out their vein, and who, moved by a commendable prudence, sail for Greece or Palestine, follow the trapper into the prairie, or ramble round Algiers to replenish their merchantable stock.",
+          "zh": "自然，曾将全部力量投入适当行动的人，会得到最丰富的智慧回报。我不会把自己关在这个行动世界之外，像把橡树移栽进花盆一样让它饥饿枯萎；也不依赖某一种能力的收益，耗尽某一条思想的矿脉，就像那些萨伏依人，靠为整个欧洲雕刻牧羊人、牧羊女和抽烟的荷兰人而维生，有一天到山里寻找原料，却发现他们已把最后一棵松树削尽。我们有许多作家，已写尽了自身的思想矿脉；在一种值得称赞的审慎驱使下，他们乘船去希腊或巴勒斯坦，随猎手进入草原，或者在阿尔及尔闲逛，以补充可以出售的库存。"
+        },
+        {
+          "original": "If it were only for a vocabulary the scholar would be covetous of action. Life is our dictionary. Years are well spent in country labors; in town,—in the insight into trades and manufactures; in frank intercourse with many men and women; in science; in art; to the one end of mastering in all their facts a language by which to illustrate and embody our perceptions. I learn immediately from any speaker how much he has already lived, through the poverty or the splendor of his speech. Life lies behind us as the quarry from whence we get tiles and copestones for the masonry of to-day. This is the way to learn grammar. Colleges and books only copy the language which the field and the work-yard made.",
+          "zh": "哪怕只是为了获得词汇，学者也会渴望行动。生活就是我们的字典。在乡间的劳动、城镇中对商业和制造业的深入了解、与许多男女坦诚交往、科学和艺术中度过的岁月，都是花得值得的；所有这些只为了一个目的，即掌握其全部事实中的一门语言，用来阐明并体现我们的认识。从任何讲话者语言的贫乏或华美中，我立刻就能知道他已经经历过多少生活。生活在我们身后，犹如一座采石场，我们从那里取得砖石和压顶石，供今日的营建。这才是学习语法的方式。学院和书籍只是抄录田野和工场创造的语言。"
+        },
+        {
+          "original": "But the final value of action, like that of books, and better than books, is, that it is a resource. That great principle of Undulation in nature, that shows itself in the inspiring and expiring of the breath; in desire and satiety; in the ebb and flow of the sea; in day and night; in heat and cold; and as yet more deeply ingrained in every atom and every fluid, is known to us under the name of Polarity,—these 'fits of easy transmission and reflection,' as Newton called them, are the law of nature because they are the law of spirit.",
+          "zh": "然而，行动的最终价值，与书籍的价值相同，却比书籍更好，在于它是一种可随时返回的资源。自然中波动的伟大原理，表现在吸气与呼气、欲望与饱足、潮落与潮涨、昼夜、寒热中；它更深地贯穿一切原子与流体，我们称它为极性。牛顿所称这些易于透射和反射的交替状态，是自然的规律，因为它们也是精神的规律。"
+        },
+        {
+          "original": "The mind now thinks; now acts; and each fit reproduces the other. When the artist has exhausted his materials, when the fancy no longer paints, when thoughts are no longer apprehended, and books are a weariness,—he has always the resource *to live*. Character is higher than intellect. Thinking is the function. Living is the functionary. The stream retreats to its source. A great soul will be strong to live, as well as strong to think. Does he lack organ or medium to impart his truths? He can still fall back on this elemental force of living them. This is a total act. Thinking is a partial act. Let the grandeur of justice shine in his affairs. Let the beauty of affection cheer his lowly roof. Those 'far from fame', who dwell and act with him, will feel the force of his constitution in the doings and passages of the day better than it can be measured by any public and designed display. Time shall teach him, that the scholar loses no hour which the man lives. Herein he unfolds the sacred germ of his instinct, screened from influence. What is lost in seemliness is gained in strength. Not out of those, on whom systems of education have exhausted their culture, comes the helpful giant to destroy the old or to build the new, but out of unhandselled savage nature, out of terrible Druids and Berserkirs, come at last Alfred and Shakspeare.",
+          "zh": "心灵时而思考，时而行动，每一阶段又再生另一阶段。当艺术家用尽材料，想象不再描画，思想不再为他所领会，书籍令他厌倦时，他总还有一个资源：去生活。品格高于才智。思考是职能；生活着的人是行使职能的主体。溪流退回它的源头。伟大的灵魂将既有思考的力量，也有生活的力量。若他缺乏传播真理的器官或媒介，他仍可以倚靠这一原始力量，将真理活出来。这是一种完整的行为，思考只是部分行为。让正义的伟大照耀他的事务，让情爱的美丽温暖他卑微的家屋。那些远离名声、与他生活并共同行动的人，将在日常的行事与交往中感受他的本性之力量，这比任何公开而有意设计的展示所能度量的都更深。时间将教导他，一个人实际生活过的每个小时，都不是学者失去的时间。在这里，他展开自己本能的神圣胚芽，免受外界影响。他失去的是表面的端庄，赢得的是力量。能够毁掉旧世界或建设新世界的有用巨人，并非来自教育制度已经竭尽培养的人，而是从未经触碰的野性自然中，从可怖的德鲁伊和狂战士中，终于走出了阿尔弗雷德和莎士比亚。"
+        },
+        {
+          "original": "I hear therefore with joy whatever is beginning to be said of the dignity and necessity of labor to every citizen. There is virtue yet in the hoe and the spade, for learned as well as for unlearned hands. And labor is everywhere welcome; always we are invited to work; only be this limitation observed, that a man shall not for the sake of wider activity sacrifice any opinion to the popular judgments and modes of action.",
+          "zh": "所以，我欣然听到当下开始谈论劳动对于每个公民的尊严与必要性。锄头和铁锹中仍有德性，无论有学问还是没学问的手都一样。劳动处处受到欢迎，我们总受邀工作；只须遵守一条限制：人不应为了参与更广泛的活动，就向流行的判断和行动方式牺牲自己的任何见解。"
+        },
+        {
+          "original": "I have now spoken of the education of the scholar by nature, by books, and by action. It remains to say somewhat of his duties.",
+          "zh": "我现已谈过学者如何由自然、书籍和行动得到教育。剩下还需要说一些他的职责。"
+        },
+        {
+          "original": "They are such as become Man Thinking. They may all be comprised in self-trust. The office of the scholar is to cheer, to raise, and to guide men by showing them facts amidst appearances. He plies the slow, unhonored, and unpaid task of observation. Flamsteed and Herschel, in their glazed observatories, may catalogue the stars with the praise of all men, and, the results being splendid and useful, honor is sure. But he, in his private observatory, cataloguing obscure and nebulous stars of the human mind, which as yet no man has thought of as such,—watching days and months, sometimes, for a few facts; correcting still his old records;—must relinquish display and immediate fame. In the long period of his preparation, he must betray often an ignorance and shiftlessness in popular arts, incurring the disdain of the able who shoulder him aside. Long he must stammer in his speech; often forego the living for the dead. Worse yet, he must accept,—how often! poverty and solitude. For the ease and pleasure of treading the old road, accepting the fashions, the education, the religion of society, he takes the cross of making his own, and, of course, the self-accusation, the faint heart, the frequent uncertainty and loss of time, which are the nettles and tangling vines in the way of the self-relying and self-directed; and the state of virtual hostility in which he seems to stand to society, and especially to educated society. For all this loss and scorn, what offset? He is to find consolation in exercising the highest functions of human nature. He is one, who raises himself from private considerations, and breathes and lives on public and illustrious thoughts. He is the world's eye. He is the world's heart. He is to resist the vulgar prosperity that retrogrades ever to barbarism, by preserving and communicating heroic sentiments, noble biographies, melodious verse, and the conclusions of history. Whatsoever oracles the human heart in all emergencies, in all solemn hours, has uttered as its commentary on the world of actions,—these he shall receive and impart. And whatsoever new verdict Reason from her inviolable seat pronounces on the passing men and events of to-day,—this he shall hear and promulgate.",
+          "zh": "他的职责应符合正在思考的人。这些职责可以全部归结为自信。学者的职分是通过在种种表象中向人们指出事实，鼓舞、提升并引导人们。他从事缓慢、无荣誉、无报酬的观察工作。弗拉姆斯蒂德和赫歇尔在他们装着玻璃的天文台里为星辰编目，受到所有人的赞扬；结果既辉煌又有用，荣誉是必然的。然而，在他私人的观察台里，他为人类心灵中模糊而呈星云状的星辰编目，那些星辰还没有人想过可以这样看待；他有时观察数日数月，只为了得到几件事实，还不断订正旧的记录；他必须放弃炫耀和立即得到的名声。在漫长的准备期间，他常暴露自己对流行技艺的无知和无能，招致那些把他挤到一旁的能人的鄙视。他的言语必得结巴很久，常常为死者而舍弃生者。更糟的是，他必须接受——而且是何等经常地接受——贫困与孤独。他本来可以舒适愉快地踏着老路，接受社会的时尚、教育与宗教，现在却背起创造自己的道路的十字架，因此也承受自责、气馁、频频的不确定和时间损失；这是自立、自我引导者路上的荨麻和纠缠的藤蔓，也是他看似对社会、特别是受过教育的社会处于实际敌对的状态。对于所有这些损失和轻蔑，有什么补偿呢？他将在行使人性最高职能中找到慰藉。他是一个超越私人考虑、呼吸和生活在公共而辉煌思想中的人。他是世界之眼，是世界之心。他要通过保存和传播英勇的情感、高贵的传记、优美的诗篇与历史的结论，抵抗那不断退向野蛮的庸俗繁荣。凡人类心灵在紧急情形和庄严时刻对行动的世界发出的神谕，他都将接受并传播。凡理性从不可侵犯的座位上对今日来往的人与事宣告的新判断，他都将倾听并公布。"
+        },
+        {
+          "original": "These being his functions, it becomes him to feel all confidence in himself, and to defer never to the popular cry. He and he only knows the world. The world of any moment is the merest appearance. Some great decorum, some fetish of a government, some ephemeral trade, or war, or man, is cried up by half mankind and cried down by the other half, as if all depended on this particular up or down. The odds are that the whole question is not worth the poorest thought which the scholar has lost in listening to the controversy. Let him not quit his belief that a popgun is a popgun, though the ancient and honorable of the earth affirm it to be the crack of doom. In silence, in steadiness, in severe abstraction, let him hold by himself; add observation to observation, patient of neglect, patient of reproach; and bide his own time,—happy enough, if he can satisfy himself alone, that this day he has seen something truly. Success treads on every right step. For the instinct is sure, that prompts him to tell his brother what he thinks. He then learns, that in going down into the secrets of his own mind, he has descended into the secrets of all minds. He learns that he who has mastered any law in his private thoughts, is master to that extent of all men whose language he speaks, and of all into whose language his own can be translated. The poet, in utter solitude remembering his spontaneous thoughts and recording them, is found to have recorded that, which men in 'cities vast' find true for them also. The orator distrusts at first the fitness of his frank confessions,—his want of knowledge of the persons he addresses,—until he finds that he is the complement of his hearers;—that they drink his words because he fulfils for them their own nature; the deeper he dives into his privatest, secretest presentiment, to his wonder he finds, this is the most acceptable, most public, and universally true. The people delight in it; the better part of every man feels, This is my music; this is myself.",
+          "zh": "既有这样的职能，他便应对自己怀有完全的信心，绝不屈从于大众的呼喊。他，也只有他认识世界。任何一个时刻的世界不过是表象。一些煞有介事的礼仪、政府的偶像、短暂的贸易、战争或人物，被一半人捧上天，被另一半人贬下地，仿佛一切都系于这一次升降。大概整个问题都不值得学者在倾听这场争论时浪费的最微不足道的一念。即使世上年长而备受尊敬的人断言玩具枪的响声是末日的轰鸣，也当让他坚持自己关于玩具枪只是玩具枪的信念。在沉默、稳定和严谨的抽象思考中，让他忠于自己，把一次观察加到另一次观察之上，耐受忽视，耐受责难，等待属于自己的时机；只要能独自确信今天他确实看见了一件事，便足够幸福。成功追随着每一个正确的步伐。因为促使他把思想告诉同胞的本能是可靠的。于是他知道，深入自己心灵的秘密时，他已深入所有心灵的秘密。他知道，谁在私人思想里掌握了某个规律，谁就对说同种语言以及他的语言能够翻译成他们语言的所有人，在那个范围内成了主人。诗人在彻底独处中回忆并记下自发涌现的思想，后来人们发现，他所记录的正是大城市中的人也认为真实的事物。演说者起初怀疑坦率的自我表白是否恰当，怀疑自己对听众缺乏认识；直到发现自己补全了听众，他们畅饮他的话，因为他为他们实现了他们自己的本性；他越深入自己最私密的、最隐秘的预感，就越惊讶地发现，这是最受欢迎、最公共、最普遍真实的东西。大众为之欣喜，每个人较好的一面都感到：这是我的音乐，这是我自己。"
+        },
+        {
+          "original": "In self-trust, all the virtues are comprehended. Free should the scholar be,—free and brave. Free even to the definition of freedom, \"without any hindrance that does not arise out of his own constitution.\" Brave; for fear is a thing, which a scholar by his very function puts behind him. Fear always springs from ignorance. It is a shame to him if his tranquillity, amid dangerous times, arise from the presumption, that, like children and women, his is a protected class; or if he seek a temporary peace by the diversion of his thoughts from politics or vexed questions, hiding his head like an ostrich in the flowering bushes, peeping into microscopes, and turning rhymes, as a boy whistles to keep his courage up. So is the danger a danger still; so is the fear worse. Manlike let him turn and face it. Let him look into its eye and search its nature, inspect its origin,—see the whelping of this lion,—which lies no great way back; he will then find in himself a perfect comprehension of its nature and extent; he will have made his hands meet on the other side, and can henceforth defy it, and pass on superior. The world is his, who can see through its pretension. What deafness, what stone-blind custom, what overgrown error you behold, is there only by sufferance,—by your sufferance. See it to be a lie, and you have already dealt it its mortal blow.",
+          "zh": "自信包含了全部德性。学者应当自由、勇敢。自由，甚至按自由的定义而言，不受任何非出自自己本性的阻碍。勇敢，因为恐惧正是学者凭其职能置于身后的东西。恐惧总是源于无知。如果他在危险时代的安宁来自这样一种设想，即自己像儿童和妇女一样属于受保护的阶层；或者他避开政治和棘手问题，借转移思想来寻找暂时的宁静，像鸵鸟把头藏进开花的灌木丛中，窥视显微镜、推敲韵律，像男孩吹口哨给自己壮胆，这都是他的羞耻。危险仍是危险，而恐惧更糟糕。让他像一个真正的人那样转身面对它。让他看向它的眼睛，探究它的本性，考察其起源，看这头狮子怎样出生，那并不在久远的过去；于是他将在自己内部找到对它的本性和范围的完整理解，将双手在它的另一边相接，从此可以蔑视它，超越它向前走。世界属于能够看穿它的虚饰的人。你所见到的耳聋、顽固盲目的习俗、膨胀的错误，只因有人容忍才存在，正因你的容忍。认清它是谎言，你已经给予它致命一击。"
+        },
+        {
+          "original": "Yes, we are the cowed,—we the trustless. It is a mischievous notion that we are come late into nature; that the world was finished a long time ago. As the world was plastic and fluid in the hands of God, so it is ever to so much of his attributes as we bring to it. To ignorance and sin, it is flint. They adapt themselves to it as they may; but in proportion as a man has any thing in him divine, the firmament flows before him and takes his signet and form. Not he is great who can alter matter, but he who can alter my state of mind. They are the kings of the world who give the color of their present thought to all nature and all art, and persuade men by the cheerful serenity of their carrying the matter, that this thing which they do, is the apple which the ages have desired to pluck, now at last ripe, and inviting nations to the harvest. The great man makes the great thing. Wherever Macdonald sits, there is the head of the table. Linnaeus makes botany the most alluring of studies and wins it from the farmer and the herb-woman. Davy, chemistry; and Cuvier, fossils. The day is always his, who works in it with serenity and great aims. The unstable estimates of men crowd to him whose mind is filled with a truth, as the heaped waves of the Atlantic follow the moon.",
+          "zh": "是的，是我们被吓倒，是我们不自信。以为我们迟来于自然、世界很久以前就完成了，这是有害的观念。世界在上帝手中如何柔软而流动，对于我们带入其中的属于他的属性，也就永远如何。对于无知与罪恶，它是坚硬的燧石；它们尽其所能适应它。但一个人内心有多少神性的东西，苍穹便在他面前有多少流动，接受他的印记和形状。伟大的人不是能改变物质的人，而是能改变我心灵状态的人。那些将其当下思想的色彩赋予整个自然与艺术，并以欢快宁静的行事方式说服人们，相信他所做的就是历代渴望摘取、如今终于成熟并邀请各国收获的苹果的人，是世界的君王。伟大的人创造伟大的事。麦克唐纳坐在哪里，哪里便是桌子的上首。林奈让植物学成为最迷人的研究，将它从农夫和草药妇手中赢来；戴维之于化学，居维叶之于化石，也是如此。带着宁静和宏大目标工作的人，今天永远属于他。众人不稳定的评价涌向心灵充满真理的人，就像大西洋堆积的波浪追随月亮。"
+        },
+        {
+          "original": "For this self-trust, the reason is deeper than can be fathomed,—darker than can be enlightened. I might not carry with me the feeling of my audience in stating my own belief. But I have already shown the ground of my hope, in adverting to the doctrine that man is one. I believe man has been wronged; he has wronged himself. He has almost lost the light, that can lead him back to his prerogatives. Men are become of no account. Men in history, men in the world of to-day are bugs, are spawn, and are called 'the mass' and 'the herd.' In a century, in a millenium, one or two men; that is to say,—one or two approximations to the right state of every man. All the rest behold in the hero or the poet their own green and crude being,—ripened; yes, and are content to be less, so that may attain to its full stature. What a testimony,—full of grandeur, full of pity, is borne to the demands of his own nature, by the poor clansman, the poor partisan, who rejoices in the glory of his chief. The poor and the low find some amends to their immense moral capacity, for their acquiescence in a political and social inferiority. They are content to be brushed like flies from the path of a great person, so that justice shall be done by him to that common nature which it is the dearest desire of all to see enlarged and glorified. They sun themselves in the great man's light, and feel it to be their own element. They cast the dignity of man from their downtrod selves upon the shoulders of a hero, and will perish to add one drop of blood to make that great heart beat, those giant sinews combat and conquer. He lives for us, and we live in him.",
+          "zh": "这种自信的理由深不可测，晦暗难明。陈述我自己的信念，未必能获得听众的共情。但我已经通过指出人类一体的学说，说明我抱持希望的根源。我相信，人遭受了亏待；他自己亏待了自己。他几乎丢失了能够引他回到其特有权利的光。人们变得无足轻重。历史上的人、今天世界上的人被当成虫豸、卵苗，被称作群众和群畜。一个世纪、一千年，才有一两个人；也就是说，只有一两个人接近每个人应有的正常状态。其他所有人都在英雄或诗人身上看到自己青涩而粗糙的存在成熟了；是的，他们甘于少成就一些，以便那一个人能够达到其完整的身量。贫穷的族人和贫穷的党徒为其首领的荣耀欢欣鼓舞，这为自身本性的要求提供了何等宏伟、何等可悲的见证。贫穷和地位低下的人，在屈从于政治及社会上的卑下地位时，从某些事上获得对自身巨大道德能力的补偿。他们甘愿像苍蝇一样被从大人物的道路上拂去，只要那人能还给共同本性以公道；他们最热切的愿望，就是见到这种共同本性扩大并获得荣耀。他们沐浴于伟人的光明，感到这是他们自己的环境。他们把人的尊严从遭践踏的自己身上转移到英雄肩上，为给那颗伟大的心添一滴跳动的血，让那些巨大的筋腱战斗并获胜，甚至甘愿死去。他为我们而活，我们在他身上活着。"
+        },
+        {
+          "original": "Men such as they are, very naturally seek money or power; and power because it is as good as money,—the 'spoils,' so called, 'of office.' And why not? for they aspire to the highest, and this, in their sleep-walking, they dream is highest. Wake them, and they shall quit the false good and leap to the true, and leave governments to clerks and desks. This revolution is to be wrought by the gradual domestication of the idea of Culture. The main enterprise of the world for splendor, for extent, is the upbuilding of a man. Here are the materials strown along the ground. The private life of one man shall be a more illustrious monarchy,—more formidable to its enemy, more sweet and serene in its influence to its friend, than any kingdom in history. For a man, rightly viewed, comprehendeth the particular natures of all men. Each philosopher, each bard, each actor, has only done for me, as by a delegate, what one day I can do for myself. The books which once we valued more than the apple of the eye, we have quite exhausted. What is that but saying, that we have come up with the point of view which the universal mind took through the eyes of that one scribe; we have been that man, and have passed on. First, one; then, another; we drain all cisterns, and, waxing greater by all these supplies, we crave a better and more abundant food. The man has never lived that can feed us ever. The human mind cannot be enshrined in a person, who shall set a barrier on any one side to this unbounded, unboundable empire. It is one central fire, which, flaming now out of the lips of Etna, lightens the capes of Sicily; and, now out of the throat of Vesuvius, illuminates the towers and vineyards of Naples. It is one light which beams out of a thousand stars. It is one soul which animates all men.",
+          "zh": "照人们目前的样子，他们非常自然地寻求金钱或权力；寻求权力，是因为它和金钱一样好用，即所谓职位的战利品。为什么不呢？他们渴望最高的东西，只是在梦游中以为这些就是最高的。唤醒他们吧，他们将舍弃虚假的善而奔向真实的善，把政府留给办事人员和办公桌。这场革命须通过让教养的观念逐渐进入日常生活来完成。世界上最壮丽、最宏大的事业，是建造一个人。材料就散放在地上。一个人的私人生活将成为比历史上任何王国都更加辉煌的王国；令其敌人更为畏惧，对其朋友的影响更加温柔宁静。因为一个人若被正确理解，就包含所有人的独特本性。每一位哲学家、诗人、演员，只是作为代理者替我做了有一天我可以自己做到的事。曾经被我们看得比眼珠还宝贵的书，如今我们已经读透。这不就是说，我们达到了普遍心灵曾经透过那位作者的眼睛所采取的观点；我们成过那个人，又走过去了。先是一个，再是另一个；我们喝干所有蓄水池，经由所有这些供给成长起来，渴望更好且更丰富的食物。还从来没有一个人能够永远养活我们。人类的心灵不能被供奉在一位个人之中，由他在任何一边给这无边、不能被限制的疆域设置屏障。它是同一团中心之火：有时从埃特纳火山口喷出，照亮西西里的海岬；有时从维苏威火山的喉咙喷出，照亮那不勒斯的塔楼与葡萄园。它是从千颗星辰射出的同一道光，是赋予所有人生命的同一个灵魂。"
+        },
+        {
+          "original": "But I have dwelt perhaps tediously upon this abstraction of the Scholar. I ought not to delay longer to add what I have to say, of nearer reference to the time and to this country.",
+          "zh": "然而，我可能已经在学者这一抽象概念上讲得过于冗长。我不该再拖延，应当接着说一些与这个时代和这个国家关系更加密切的话。"
+        },
+        {
+          "original": "Historically, there is thought to be a difference in the ideas which predominate over successive epochs, and there are data for marking the genius of the Classic, of the Romantic, and now of the Reflective or Philosophical age. With the views I have intimated of the oneness or the identity of the mind through all individuals, I do not much dwell on these differences. In fact, I believe each individual passes through all three. The boy is a Greek; the youth, romantic; the adult, reflective. I deny not, however, that a revolution in the leading idea may be distinctly enough traced.",
+          "zh": "从历史上看，人们认为，各个连续的时代占主导地位的思想有所不同，而且有资料供我们标记古典、浪漫、如今的反思或哲学时代的精神。根据我已经暗示的有关心灵贯穿全体个体的统一性或同一性的观点，我不大停留在这些差别上。事实上，我相信每个人都会经过这三个阶段。男孩是希腊人，青年是浪漫主义者，成人是反思者。不过我并不否认，在主导思想中，可以相当明确地追踪一场革命。"
+        },
+        {
+          "original": "Our age is bewailed as the age of Introversion. Must that needs be evil? We, it seems, are critical. We are embarrassed with second thoughts. We cannot enjoy any thing for hankering to know whereof the pleasure consists. We are lined with eyes. We see with our feet. The time is infected with Hamlet's unhappiness,—",
+          "zh": "我们的时代被哀叹为内省的时代。然而这必然是坏事吗？看来我们善于批判。我们被第二念所困扰；因为渴望知道快乐究竟由什么组成，我们不能享受任何事物。我们全身排列着眼睛，甚至用脚观看。这个时代染上了哈姆雷特的不幸："
+        },
+        {
+          "original": "\"Sicklied o'er with the pale cast of thought.\"",
+          "zh": "“被思虑的苍白色泽染上病容。”"
+        },
+        {
+          "original": "Is it so bad then? Sight is the last thing to be pitied. Would we be blind? Do we fear lest we should outsee nature and God, and drink truth dry? I look upon the discontent of the literary class, as a mere announcement of the fact, that they find themselves not in the state of mind of their fathers, and regret the coming state as untried; as a boy dreads the water before he has learned that he can swim. If there is any period one would desire to be born in,—is it not the age of Revolution; when the old and the new stand side by side, and admit of being compared; when the energies of all men are searched by fear and by hope; when the historic glories of the old, can be compensated by the rich possibilities of the new era? This time, like all times, is a very good one, if we but know what to do with it.",
+          "zh": "这真的如此糟糕吗？视力是最不该被怜悯的。我们愿盲目吗？我们害怕看得比自然和上帝更远，把真理饮尽吗？我把文人阶层的不满，仅仅视为一项事实的宣告：他们发现自身不再处于父辈的心态，并因即将到来的状态尚未经试验而对它忧惧；好像一个男孩在学会自己能游泳之前害怕水。如果有一个时期值得人们希望出生于其中，难道不就是革命的时代吗？旧和新并肩而立，可以加以比较；所有人的能量受到恐惧和希望的探查；旧时代的历史荣耀可以由新时代丰富的可能性加以补偿。这个时代与所有时代一样，都是一个非常好的时代，只要我们知道如何利用它。"
+        },
+        {
+          "original": "I read with joy some of the auspicious signs of the coming days, as they glimmer already through poetry and art, through philosophy and science, through church and state.",
+          "zh": "我欣然读到未来日子的一些吉兆，它们已经在诗歌和艺术里，在哲学和科学里，在教会和国家里闪烁。"
+        },
+        {
+          "original": "One of these signs is the fact, that the same movement which effected the elevation of what was called the lowest class in the state, assumed in literature a very marked and as benign an aspect. Instead of the sublime and beautiful; the near, the low, the common, was explored and poetized. That, which had been negligently trodden under foot by those who were harnessing and provisioning themselves for long journeys into far countries, is suddenly found to be richer than all foreign parts. The literature of the poor, the feelings of the child, the philosophy of the street, the meaning of household life, are the topics of the time. It is a great stride. It is a sign,—is it not? of new vigor, when the extremities are made active, when currents of warm life run into the hands and the feet. I ask not for the great, the remote, the romantic; what is doing in Italy or Arabia; what is Greek art, or Provencal minstrelsy; I embrace the common, I explore and sit at the feet of the familiar, the low. Give me insight into to-day, and you may have the antique and future worlds. What would we really know the meaning of? The meal in the firkin; the milk in the pan; the ballad in the street; the news of the boat; the glance of the eye; the form and the gait of the body;—show me the ultimate reason of these matters; show me the sublime presence of the highest spiritual cause lurking, as always it does lurk, in these suburbs and extremities of nature; let me see every trifle bristling with the polarity that ranges it instantly on an eternal law; and the shop, the plough, and the leger, referred to the like cause by which light undulates and poets sing;—and the world lies no longer a dull miscellany and lumber-room, but has form and order; there is no trifle; there is no puzzle; but one design unites and animates the farthest pinnacle and the lowest trench.",
+          "zh": "其中一个迹象是，提升了国家中所谓最低阶层的同一运动，在文学中采取了极鲜明同样有益的形态。人们不再探究崇高与美丽，而去探究并诗化身边的、卑微的、平常的东西。那些为了奔赴异国远方而忙于备马和预备粮草的人们曾随意践踏脚下之物，如今突然发现它比一切异域都更丰饶。穷人的文学、孩童的感觉、街道的哲学、家庭生活的意义，成为这个时代的主题。这是一大步。四肢开始活动，温暖生命的血流进入手足时，难道不显露新的活力吗？我并不要求伟大的、遥远的、浪漫的事物，不求知道意大利或阿拉伯在发生什么，不问希腊艺术或普罗旺斯游吟诗是什么；我拥抱平常之物，我探究并坐在熟悉而卑微之物的脚下。给我对今日的洞见，你们可以拥有古代和未来的世界。我们真正想知道什么的意义呢？小桶里的粗粮、盆里的牛奶、街上的歌谣、船上的消息、目光、身体的形态和步态；把这些事物的终极理由告诉我，把潜伏于这些自然的城郊与边缘、而其实总潜伏其中的最高精神原因的崇高存在展示给我；让我看到每件琐事都充满极性，极性立即把它排入永恒规律之中；让商店、犁和账簿归于与光之波动和诗人歌唱相同的原因。这样，世界不再是沉闷的杂物堆和储藏室，而拥有形式与秩序；没有琐事，没有谜团，一种设计统一并激活最远的高峰与最低的沟壑。"
+        },
+        {
+          "original": "This idea has inspired the genius of Goldsmith, Burns, Cowper, and, in a newer time, of Goethe, Wordsworth, and Carlyle. This idea they have differently followed and with various success. In contrast with their writing, the style of Pope, of Johnson, of Gibbon, looks cold and pedantic. This writing is blood-warm. Man is surprised to find that things near are not less beautiful and wondrous than things remote. The near explains the far. The drop is a small ocean. A man is related to all nature. This perception of the worth of the vulgar is fruitful in discoveries. Goethe, in this very thing the most modern of the moderns, has shown us, as none ever did, the genius of the ancients.",
+          "zh": "这一观念曾启发戈德史密斯、彭斯、考珀的天才，以及后来歌德、华兹华斯、卡莱尔的天才。他们以不同方式追求这一观念，获得各不相同的成功。与他们的作品相比，蒲柏、约翰逊、吉本的文体显得冷淡而学究气。这种写作有血的温度。人惊奇地发现，身边的事物不比遥远的事物缺少美与奇迹。近处解释远方，一滴水是一片小海洋，人同整个自然相联系。对平常事物价值的这种认识，产生丰富的发现。在这一点上，最现代的现代人歌德，前所未有地向我们展示了古人的天才。"
+        },
+        {
+          "original": "There is one man of genius, who has done much for this philosophy of life, whose literary value has never yet been rightly estimated;—I mean Emanuel Swedenborg. The most imaginative of men, yet writing with the precision of a mathematician, he endeavoured to engraft a purely philosophical Ethics on the popular Christianity of his time. Such an attempt, of course, must have difficulty, which no genius could surmount. But he saw and showed the connexion between nature and the affections of the soul. He pierced the emblematic or spiritual character of the visible, audible, tangible world. Especially did his shade-loving muse hover over and interpret the lower parts of nature; he showed the mysterious bond that allies moral evil to the foul material forms, and has given in epical parables a theory of insanity, of beasts, of unclean and fearful things.",
+          "zh": "有一个天才为这种人生哲学做了很多，他的文学价值还从未得到恰当评价；我指的是伊曼纽尔·斯威登堡。他是想象力最丰富的人，却以数学家的精确写作，努力把纯粹哲学化的伦理学嫁接到当时流行的基督教上。这种尝试自然必然遇到困难，任何天才也无法克服。但他看见并展示了自然与灵魂情感之间的联系。他洞穿了可见、可闻、可触世界的象征性或精神性。尤其是他爱好阴翳的缪斯徘徊在自然较低的部分并对之作解释；他指出把道德之恶与污秽物质形态连接起来的神秘纽带，并在史诗般的寓言中提出一套关于精神失常、野兽以及不洁和可怕之物的理论。"
+        },
+        {
+          "original": "Another sign of our times, also marked by an analogous political movement, is, the new importance given to the single person. Every thing that tends to insulate the individual,—to surround him with barriers of natural respect, so that each man shall feel the world is his, and man shall treat with man as a sovereign state with a sovereign state;—tends to true union as well as greatness. \"I learned,\" said the melancholy Pestalozzi, \"that no man in God's wide earth is either willing or able to help any other man.\" Help must come from the bosom alone. The scholar is that man who must take up into himself all the ability of the time, all the contributions of the past, all the hopes of the future. He must be an university of knowledges. If there be one lesson more than another, which should pierce his ear, it is, The world is nothing, the man is all; in yourself is the law of all nature, and you know not yet how a globule of sap ascends; in yourself slumbers the whole of Reason; it is for you to know all, it is for you to dare all. Mr. President and Gentlemen, this confidence in the unsearched might of man belongs, by all motives, by all prophecy, by all preparation, to the American Scholar. We have listened too long to the courtly muses of Europe. The spirit of the American freeman is already suspected to be timid, imitative, tame. Public and private avarice make the air we breathe thick and fat. The scholar is decent, indolent, complaisant. See already the tragic consequence. The mind of this country, taught to aim at low objects, eats upon itself. There is no work for any but the decorous and the complaisant. Young men of the fairest promise, who begin life upon our shores, inflated by the mountain winds, shined upon by all the stars of God, find the earth below not in unison with these,—but are hindered from action by the disgust which the principles on which business is managed inspire, and turn drudges, or die of disgust,—some of them suicides. What is the remedy? They did not yet see, and thousands of young men as hopeful now crowding to the barriers for the career, do not yet see, that, if the single man plant himself indomitably on his instincts, and there abide, the huge world will come round to him. Patience,—patience;—with the shades of all the good and great for company; and for solace, the perspective of your own infinite life; and for work, the study and the communication of principles, the making those instincts prevalent, the conversion of the world. Is it not the chief disgrace in the world, not to be an unit;—not to be reckoned one character;—not to yield that peculiar fruit which each man was created to bear, but to be reckoned in the gross, in the hundred, or the thousand, of the party, the section, to which we belong; and our opinion predicted geographically, as the north, or the south. Not so, brothers and friends,—please God, ours shall not be so. We will walk on our own feet; we will work with our own hands; we will speak our own minds. Then shall man be no longer a name for pity, for doubt, and for sensual indulgence. The dread of man and the love of man shall be a wall of defence and a wreath of joy around all. A nation of men will for the first time exist, because each believes himself inspired by the Divine Soul which also inspires all men.",
+          "zh": "我们时代的另一个征兆也具有一个类似的政治运动所赋予的标记：个体新近获得的重要性。凡是有助于使个体保持独立、以自然的尊重作为周围屏障，使每个人都感到世界是他的，使人与人像主权国家与主权国家一样相待的事物，都将有助于真正的联合和伟大。忧郁的裴斯泰洛齐说过：“我懂得，在上帝广阔的大地上，没有一个人愿意或能够帮助另一个人。”帮助必定来自自己的内心。学者就是这样一个人，必须把时代的一切能力、过去的所有贡献、未来的一切希望都吸纳于自己；他必须是一所知识的大学。如果有一条教训比其他任何一条更应该刺入他的耳朵，那就是：世界是无，人是一切；整个自然的规律在你自己内部，而你还不知道小小的一滴树液怎样上升；整个理性在你内部沉睡，要由你认识一切，要由你敢于一切。主席先生、诸位先生，由一切动机、一切预言、一切准备而来的，对于人尚未探究的力量的这种信心，属于美国学者。我们聆听欧洲宫廷的缪斯已经太久。美国自由人的精神已经被怀疑是怯懦、模仿、驯服的。公共和私人的贪婪让我们呼吸的空气变得浓厚油腻，学者端庄、懒惰、顺从。看看那悲剧性的结果：这个国家的心灵被教导以低微的事物为目标，便吞噬自身。除了守规矩和顺从的人，无人有工作。在我们海岸开始人生的、最有前途的年轻人，胸中充满山间的风，受上帝的所有星辰照耀；他们发现脚下的土地与这些并不和谐，却又因厌恶经营商务所遵循的原则而无法行动，沦为苦役者，或死于这种厌恶，其中有人自杀。有什么补救办法？他们当时还不明白，而如今成千上万同样满怀希望、挤到职业生涯关口的年轻人也尚未明白：如果一个人坚定不屈地立足于自身本能，并坚持在那里，巨大的世界将会向他转来。耐心，耐心；让所有善良伟大者的幽影相伴；以自身无限生命的前景为安慰；以研究并传播原理、使那些本能流行、转化世界为工作。这个世界上最大的耻辱，难道不就是不成为一个独立的个体，不被算作一个独立的品格，不结出每个人受造时注定要结的独特果实，却被笼统地归入我们所属的党派、地区的百人或千人之中，甚至我们的意见可以按地域被预测，就像北方或南方那样？不，兄弟和朋友们，愿上帝保佑，我们不应如此。我们将用自己的脚走路，用自己的手工作，说出自己的思想。那时，人将不再是怜悯、怀疑和感官放纵的代名词。对人的敬畏和爱将成为环绕所有人的防御墙和喜悦之花环。一个由真正的人组成的国家第一次存在，因为每个人都相信自己受那也激励所有人的神圣灵魂启示。"
+        }
+      ]
+    }
+  }
+]
