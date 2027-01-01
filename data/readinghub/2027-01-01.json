@@ -1,0 +1,818 @@
+[
+  {
+    "slug": "gospel-of-relaxation-james",
+    "title": "放松的福音：为什么越努力控制自己，有时反而越疲惫？",
+    "original": "The Gospel of Relaxation",
+    "date": "2027-01-01T10:00:00+08:00",
+    "byline": "William James · Talks to Teachers on Psychology and to Students on Some of Life’s Ideals，1899 · 约 25–35 分钟",
+    "links": [
+      {
+        "label": "读原文（公开 PDF）",
+        "url": "https://files.blogs.baruch.cuny.edu/wp-content/blogs.dir/4565/files/2016/02/William-James-The-Gospel-of-Relaxation.pdf"
+      },
+      {
+        "label": "古登堡计划完整版本",
+        "url": "https://www.gutenberg.org/files/16287/16287-h/16287-h.htm#I__THE_GOSPEL_OF_RELAXATION"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "生活方式",
+      "认知"
+    ],
+    "summary": "詹姆斯将持续紧绷看作疲惫的一个可能来源。他从身体动作与情绪的关系出发，观察人在休息时仍保持预备行动的紧张状态，并讨论匆忙如何通过社会模仿成为习惯。准备时的审慎不等于执行时的自我监控；充分准备之后，减少对结果的反复担忧有助于从容行动。",
+    "caveat": "这是十九世纪心理学讲演，以理论和观察为主，不能当作现代实验证据。疲劳也可能来自睡眠、工作负荷及环境；结尾关于宗教的解释属于作者思想立场。",
+    "quickread": "从身体与情绪的联系读到准备和执行的区分，注意论证方式与时代背景。",
+    "application": "留出一段不追踪产出、无需达标的休息时间。",
+    "body": {
+      "language": "en",
+      "rights": "公版：William James（1842–1910），首刊于1899年；据 Project Gutenberg 所收1925年 Henry Holt 版原文逐段整理，中文为本刊译文。",
+      "rights_url": "https://www.gutenberg.org/ebooks/16287",
+      "blocks": [
+        {
+          "original": "## I. THE GOSPEL OF RELAXATION",
+          "zh": "## 一、放松的福音"
+        },
+        {
+          "original": "I wish in the following hour to take certain psychological doctrines and show their practical applications to mental hygiene,—to the hygiene of our American life more particularly. Our people, especially in academic circles, are turning towards psychology nowadays with great expectations; and, if psychology is to justify them, it must be by showing fruits in the pedagogic and therapeutic lines.",
+          "zh": "接下来这一小时，我想谈谈若干心理学理论，说明它们如何实际应用于心理卫生，尤其是我们美国生活的心理卫生。如今，我国人民，尤其是学术界，正怀着极大期望转向心理学；心理学若要不负这些期望，就必须在教育和治疗领域显示出成果。"
+        },
+        {
+          "original": "The reader may possibly have heard of a peculiar theory of the emotions, commonly referred to in psychological literature as the Lange-James theory. According to this theory, our emotions are mainly due to those organic stirrings that are aroused in us in a reflex way by the stimulus of the exciting object or situation. An emotion of fear, for example, or surprise, is not a direct effect of the object's presence on the mind, but an effect of that still earlier effect, the bodily commotion which the object suddenly excites; so that, were this bodily commotion suppressed, we should not so much *feel* fear as call the situation fearful; we should not feel surprise, but coldly recognize that the object was indeed astonishing. One enthusiast has even gone so far as to say that when we feel sorry it is because we weep, when we feel afraid it is because we run away, and not conversely. Some of you may perhaps be acquainted with the paradoxical formula. Now, whatever exaggeration may possibly lurk in this account of our emotions (and I doubt myself whether the exaggeration be very great), it is certain that the main core of it is true, and that the mere giving way to tears, for example, or to the outward expression of an anger-fit, will result for the moment in making the inner grief or anger more acutely felt. There is, accordingly, no better known or more generally useful precept in the moral training of youth, or in one's personal self-discipline, than that which bids us pay primary attention to what we do and express, and not to care too much for what we feel. If we only check a cowardly impulse in time, for example, or if we only *don't* strike the blow or rip out with the complaining or insulting word that we shall regret as long as we live, our feelings themselves will presently be the calmer and better, with no particular guidance from us on their own account. Action seems to follow feeling, but really action and feeling go together; and by regulating the action, which is under the more direct control of the will, we can indirectly regulate the feeling, which is not.",
+          "zh": "读者也许听说过一种独特的情绪理论，心理学文献通常称它为朗格—詹姆斯理论。按照这种理论，我们的情绪主要来自令人激动的对象或情境所刺激的、以反射方式产生于体内的生理激荡。例如，恐惧或惊讶并不是对象的出现直接作用于心灵的结果，而是那个更早的结果——对象突然激起的身体骚动——所产生的结果。因此，如果这种身体骚动受到抑制，我们与其说是*感到*恐惧，不如说是称这种情境可怕；我们并不感到惊讶，而只是冷静地承认这事的确令人惊讶。甚至有一位热衷于此论的人说，我们感到悲伤是因为我们哭泣，感到害怕是因为我们逃跑，而非相反。你们中也许有人熟悉这个看似矛盾的说法。那么，无论这种情绪论中可能潜藏着怎样的夸大（我自己怀疑夸大的程度并不很大），它的主要核心无疑是真实的；例如，仅仅是任由自己流泪，或者任由一阵怒气外露，就会使当下内心的悲痛或愤怒感受得更加尖锐。因此，无论在青年人的道德训练中还是个人自律中，再没有比这样一条训诫更广为人知、更普遍有用的了：首先注意我们的行为和表达，不要过分在意我们的感受。例如，只要我们及时抑制懦弱的冲动，或者只要我们*不*打出那一下、不脱口而出那句会令我们终身悔恨的抱怨或侮辱，那么我们的感受很快就会变得更加平静、更好，并无需我们专门加以引导。行动似乎跟随着感受，其实行动和感受是相伴的；调节更直接受意志控制的行动，我们便能间接调节不那么直接受意志控制的感受。"
+        },
+        {
+          "original": "Thus the sovereign voluntary path to cheerfulness, if our spontaneous cheerfulness be lost, is to sit up cheerfully, to look round cheerfully, and to act and speak as if cheerfulness were already there. If such conduct does not make you soon feel cheerful, nothing else on that occasion can. So to feel brave, act as if we *were* brave, use all our will to that end, and a courage-fit will very likely replace the fit of fear. Again, in order to feel kindly toward a person to whom we have been inimical, the only way is more or less deliberately to smile, to make sympathetic inquiries, and to force ourselves to say genial things. One hearty laugh together will bring enemies into a closer communion of heart than hours spent on both sides in inward wrestling with the mental demon of uncharitable feeling. To wrestle with a bad feeling only pins our attention on it, and keeps it still fastened in the mind: whereas, if we act as if from some better feeling, the old bad feeling soon folds its tent like an Arab, and silently steals away.",
+          "zh": "因此，如果自发的愉快心情消失了，凭意志恢复愉快的最佳途径就是愉快地坐直身子，愉快地环顾四周，像已经心情愉快一样行动和说话。如果这种举止不能很快让你感到愉快，那么在那个时候，别的办法也不能。所以，要想感到勇敢，就像我们*确实*勇敢一样行动，为此运用全部意志，一阵勇气便很可能取代一阵恐惧。同样，要想对曾经怀有敌意的人产生善意，唯一的办法是或多或少有意识地微笑，关切地询问，并强迫自己说些亲切的话。一起开怀大笑一次，比双方各自花费数小时在内心与不宽厚情感的心魔搏斗，更能使敌人从心底彼此接近。同恶劣感受搏斗，只会把注意力钉在它上面，使它依然牢牢地留在心里；而如果我们像出于某种更好的感受那样行动，原有的恶劣感受很快就会像阿拉伯人收起帐篷那样，悄悄地离开。"
+        },
+        {
+          "original": "The best manuals of religious devotion accordingly reiterate the maxim that we must let our feelings go, and pay no regard to them whatever. In an admirable and widely successful little book called 'The Christian's Secret of a Happy Life,' by Mrs. Hannah Whitall Smith, I find this lesson on almost every page. *Act* faithfully, and you really have faith, no matter how cold and even how dubious you may feel. \"It is your purpose God looks at,\" writes Mrs. Smith, \"not your feelings about that purpose; and your purpose, or will, is therefore the only thing you need attend to.... Let your emotions come or let them go, just as God pleases, and make no account of them either way.... They really have nothing to do with the matter. They are not the indicators of your spiritual state, but are merely the indicators of your temperament or of your present physical condition.\"",
+          "zh": "因此，最好的宗教灵修手册反复强调一个箴言：我们必须放下感受，完全不去顾及它们。在汉娜·惠特尔·史密斯夫人的一本令人钦佩且广受欢迎的小书《基督徒幸福生活的秘诀》中，几乎每页都能找到这条教诲。忠实地*行动*，你便真正有了信仰，无论你的感受是多么冷淡，甚至多么怀疑。史密斯夫人写道：“上帝所看的是你的意图，不是你对这意图的感受；因此，你唯一需要留意的就是你的意图或意志……让情绪随上帝的意愿来去，无论来去都不要放在心上……它们其实与此事毫无关系。它们不是你精神状态的指标，只是你的气质或眼下身体状况的指标。”"
+        },
+        {
+          "original": "But you all know these facts already, so I need no longer press them on your attention. From our acts and from our attitudes ceaseless inpouring currents of sensation come, which help to determine from moment to moment what our inner states shall be: that is a fundamental law of psychology which I will therefore proceed to assume.",
+          "zh": "不过，这些事实你们早已知道，所以我不必再着力提醒你们。从我们的行动和姿态中，不断有感觉的流泉涌入，帮助决定每一时刻我们的内在状态。这是心理学的一条基本规律，接下来我将以它为前提。"
+        },
+        {
+          "original": "A Viennese neurologist of considerable reputation has recently written about the *Binnenleben*, as he terms it, or buried life of human beings. No doctor, this writer says, can get into really profitable relations with a nervous patient until he gets some sense of what the patient's *Binnenleben* is, of the sort of unuttered inner atmosphere in which his consciousness dwells alone with the secrets of its prison-house. This inner personal tone is what we can't communicate or describe articulately to others; but the wraith and ghost of it, so to speak, are often what our friends and intimates feel as our most characteristic quality. In the unhealthy-minded, apart from all sorts of old regrets, ambitions checked by shames and aspirations obstructed by timidities, it consists mainly of bodily discomforts not distinctly localized by the sufferer, but breeding a general self-mistrust and sense that things are not as they should be with him. Half the thirst for alcohol that exists in the world exists simply because alcohol acts as a temporary anæsthetic and effacer to all these morbid feelings that never ought to be in a human being at all. In the healthy-minded, on the contrary, there are no fears or shames to discover; and the sensations that pour in from the organism only help to swell the general vital sense of security and readiness for anything that may turn up.",
+          "zh": "维也纳一位颇有声望的神经病学家最近写到他所谓人的*内在生活*（Binnenleben），或深藏的生活。这位作者说，在医生还未大致体察到神经疾病患者的内在生活是怎样的、患者的意识独自伴随着那座牢房的秘密栖居于何种不可言传的内在氛围中时，便不可能与患者建立真正有益的关系。这种内在的个人基调，是我们无法与别人清楚沟通或描述的；然而，可以说，若隐若现的它，常是朋友和亲密之人所感到的我们最有特色的品质。对于心态不健康的人，除了种种旧日悔恨、因羞耻而受挫的抱负和因怯懦而受阻的愿望之外，这基调主要是一种种身体不适，患者无法明确指出其所在，却因此产生普遍的自我怀疑和自身情况不对劲的感觉。世界上对酒精渴求的一半，单单是因为酒精可以暂时麻痹和抹去这些本不该存在于人体中的病态感受。反之，心态健康的人没有什么恐惧或羞耻可供发现；从身体涌入的感觉只会加强整体上充满生命力的安全感，以及随时准备应付任何突发情况的感觉。"
+        },
+        {
+          "original": "Consider, for example, the effects of a well-toned *motor-apparatus*, nervous and muscular, on our general personal self-consciousness, the sense of elasticity and efficiency that results. They tell us that in Norway the life of the women has lately been entirely revolutionized by the new order of muscular feelings with which the use of the *ski*, or long snow-shoes, as a sport for both sexes, has made the women acquainted. Fifteen years ago the Norwegian women were even more than the women of other lands votaries of the old-fashioned ideal of femininity, 'the domestic angel,' the 'gentle and refining influence' sort of thing. Now these sedentary fireside tabby-cats of Norway have been trained, they say, by the snow-shoes into lithe and audacious creatures, for whom no night is too dark or height too giddy, and who are not only saying good-bye to the traditional feminine pallor and delicacy of constitution, but actually taking the lead in every educational and social reform. I cannot but think that the tennis and tramping and skating habits and the bicycle-craze which are so rapidly extending among our dear sisters and daughters in this country are going also to lead to a sounder and heartier moral tone, which will send its tonic breath through all our American life.",
+          "zh": "以训练有素的、由神经和肌肉构成的*运动系统*为例，想想它给我们整体的个人自我意识带来的影响，及由此产生的活力和效能感。据说，在挪威，近年来，由于男女两性都参加滑雪（即穿长雪鞋）的运动，女性体验到了全新的肌肉感受，生活已因此完全改观。十五年前，挪威妇女甚至比其他国家的妇女还要崇尚旧式的女性理想，也就是“家庭中的天使”、拥有“温柔高雅的影响力”之类。现在，据说这些久坐炉边、如家猫一般的挪威妇女，借滑雪训练成了敏捷而勇敢的人，对她们来说，没有什么夜晚太黑暗，没有什么山峰高得令人眩晕。她们不仅在告别传统的女性苍白面色与体质娇弱，事实上还正在每一项教育和社会改革中走在前列。我不禁认为，网球、徒步、滑冰以及骑自行车的热潮，在我国亲爱的姊妹和女儿之间如此迅速地蔓延，也将带来一种更加健全、爽朗的精神基调，把它鼓舞人心的气息传遍我们美国生活的各个方面。"
+        },
+        {
+          "original": "I hope that here in America more and more the ideal of the well-trained and vigorous body will be maintained neck by neck with that of the well-trained and vigorous mind as the two coequal halves of the higher education for men and women alike. The strength of the British Empire lies in the strength of character of the individual Englishman, taken all alone by himself. And that strength, I am persuaded, is perennially nourished and kept up by nothing so much as by the national worship, in which all classes meet, of athletic outdoor life and sport.",
+          "zh": "我希望，在美国，训练有素而强健的身体这一理想，将越来越能和训练有素而强健的心智这一理想齐头并进，成为男女平等的高等教育中两个同等重要的部分。大英帝国的力量，在于每个单独看待的英国人自身的性格力量。而我相信，没有什么比各个阶层共同崇尚的户外运动生活和体育这一国民风尚，更能持续地滋养和维持这种力量。"
+        },
+        {
+          "original": "I recollect, years ago, reading a certain work by an American doctor on hygiene and the laws of life and the type of future humanity. I have forgotten its author's name and its title, but I remember well an awful prophecy that it contained about the future of our muscular system. Human perfection, the writer said, means ability to cope with the environment; but the environment will more and more require mental power from us, and less and less will ask for bare brute strength. Wars will cease, machines will do all our heavy work, man will become more and more a mere director of nature's energies, and less and less an exerter of energy on his own account. So that, if the *homo sapiens* of the future can only digest his food and think, what need will he have of well-developed muscles at all? And why, pursued this writer, should we not even now be satisfied with a more delicate and intellectual type of beauty than that which pleased our ancestors? Nay, I have heard a fanciful friend make a still further advance in this 'new-man' direction. With our future food, he says, itself prepared in liquid form from the chemical elements of the atmosphere, pepsinated or half-digested in advance, and sucked up through a glass tube from a tin can, what need shall we have of teeth, or stomachs even? They may go, along with our muscles and our physical courage, while, challenging ever more and more our proper admiration, will grow the gigantic domes of our crania, arching over our spectacled eyes, and animating our flexible little lips to those floods of learned and ingenious talk which will constitute our most congenial occupation.",
+          "zh": "我记得多年前读过一位美国医生关于卫生、生命规律以及未来人类类型的著作。我忘了作者姓名和书名，却清楚记得书中关于我们肌肉系统未来的一项可怕预言。作者说，人类的完善意味着适应环境的能力；但环境将越来越多要求我们拥有脑力，越来越少要求纯粹的蛮力。战争将消失，机器将替我们做一切重活，人类将越来越只是自然能量的指挥者，越来越少亲自付出能量。因此，如果未来的*智人*只需消化食物和思考，他究竟还需要发达的肌肉做什么呢？作者接着问，我们为什么甚至现在都不能满足于一种比祖先所欣赏的更纤弱、更富智慧的美呢？不止如此，我还听过一位富于幻想的朋友在这条“新人类”的道路上又迈进了一步。他说，未来的食物将由大气中的化学元素制成液态，预先用胃蛋白酶处理或半消化，再用玻璃管从铁罐里吸出来。那时我们还要牙齿，甚至还要胃做什么呢？它们可以与我们的肌肉和生理上的勇气一起消失。与此同时，愈来愈值得我们由衷赞赏的巨大的颅骨圆顶将逐渐长成，拱在架着眼镜的眼睛之上，驱使我们灵活的小嘴唇滔滔不绝地吐出博学而机巧的话语，而这将构成我们最合心意的消遣。"
+        },
+        {
+          "original": "I am sure that your flesh creeps at this apocalyptic vision. Mine certainly did so; and I cannot believe that our muscular vigor will ever be a superfluity. Even if the day ever dawns in which it will not be needed for fighting the old heavy battles against Nature, it will still always be needed to furnish the background of sanity, serenity, and cheerfulness to life, to give moral elasticity to our disposition, to round off the wiry edge of our fretfulness, and make us good-humored and easy of approach. Weakness is too apt to be what the doctors call irritable weakness. And that blessed internal peace and confidence, that *acquiescentia in seipso*, as Spinoza used to call it, that wells up from every part of the body of a muscularly well-trained human being, and soaks the indwelling soul of him with satisfaction, is, quite apart from every consideration of its mechanical utility, an element of spiritual hygiene of supreme significance.",
+          "zh": "我相信，你们对这幅末日般的幻景一定毛骨悚然，我当时的确如此。我无法相信，我们的肌肉活力有朝一日会成为多余之物。哪怕真的有一天，它不再为同自然进行那些艰苦的旧日斗争所需要，它也永远为生活提供健全、安宁而愉快的底色，为性情赋予精神上的弹性，消磨我们烦躁不安的锋利棱角，使我们脾气温和、容易接近。虚弱太容易成为医生所谓可激惹的虚弱。那有福的内在平静和信心，那种斯宾诺莎称作*acquiescentia in seipso*（自我满足）的情绪，从一个肌肉训练有素的人身体的每个部位涌出，以满足感浸润其内在灵魂；完全撇开其机械上的用处不谈，它也是精神卫生中极为重要的要素。"
+        },
+        {
+          "original": "And now let me go a step deeper into mental hygiene, and try to enlist your insight and sympathy in a cause which I believe is one of paramount patriotic importance to us Yankees. Many years ago a Scottish medical man, Dr. Clouston, a mad-doctor as they call him there, or what we should call an asylum physician (the most eminent one in Scotland), visited this country, and said something that has remained in my memory ever since. \"You Americans,\" he said, \"wear too much expression on your faces. You are living like an army with all its reserves engaged in action. The duller countenances of the British population betoken a better scheme of life. They suggest stores of reserved nervous force to fall back upon, if any occasion should arise that requires it. This inexcitability, this presence at all times of power not used, I regard,\" continued Dr. Clouston, \"as the great safeguard of our British people. The other thing in you gives me a sense of insecurity, and you ought somehow to tone yourselves down. You really do carry too much expression, you take too intensely the trivial moments of life.\"",
+          "zh": "现在，让我再深入一步探讨心理卫生，试图为一个我认为对我们美国人具有头等爱国意义的事业，争取你们的洞见和同情。多年前，一位苏格兰医生克劳斯顿博士——当地称他为精神病医生，我们则称精神病院医师（他是苏格兰最卓越的一位）——访问美国，说了一件至今留在我记忆中的事。“你们美国人，”他说，“脸上的表情太多了。你们的生活就像一支把所有后备军队都投入了战斗的军队。英国民众较为平淡的脸孔显示出一种更好的生活安排。那些脸孔使人想到，若遇到任何需要的时机，还有储备的神经力量可以依靠。”克劳斯顿医生继续说，“这种不易激动，这种时时拥有而未动用的力量，在我看来，是我们英国人民的巨大保障。你们身上的另一种特质使我感到不安，你们应该以某种方式使自己缓和下来。你们真是带有太多表情，把生活中琐碎的时刻看得太强烈了。”"
+        },
+        {
+          "original": "Now Dr. Clouston is a trained reader of the secrets of the soul as expressed upon the countenance, and the observation of his which I quote seems to me to mean a great deal. And all Americans who stay in Europe long enough to get accustomed to the spirit that reigns and expresses itself there, so unexcitable as compared with ours, make a similar observation when they return to their native shores. They find a wild-eyed look upon their compatriots' faces, either of too desperate eagerness and anxiety or of too intense responsiveness and good-will. It is hard to say whether the men or the women show it most. It is true that we do not all feel about it as Dr. Clouston felt. Many of us, far from deploring it, admire it. We say: \"What intelligence it shows! How different from the stolid cheeks, the codfish eyes, the slow, inanimate demeanor we have been seeing in the British Isles!\" Intensity, rapidity, vivacity of appearance, are indeed with us something of a nationally accepted ideal; and the medical notion of 'irritable weakness' is not the first thing suggested by them to our mind, as it was to Dr. Clouston's. In a weekly paper not very long ago I remember reading a story in which, after describing the beauty and interest of the heroine's personality, the author summed up her charms by saying that to all who looked upon her an impression as of 'bottled lightning' was irresistibly conveyed.",
+          "zh": "克劳斯顿博士是个训练有素的人，善于从面容中解读灵魂表露的秘密；我认为上述观察意味深长。凡在欧洲停留足够久、习惯了那里弥漫并表现出来的、与我们相比很不易激动的精神的美国人，在回到故土时都会有类似的观察。他们发现同胞脸上有一种眼神狂乱的表情：或是太过迫切焦虑，或是过于热切应和、过于善意。很难说这种现象在男人还是女人身上更为明显。诚然，我们并不都像克劳斯顿博士那样看待这一现象。我们许多人非但不痛惜它，反而赞赏它。我们说：“那显示出多么聪慧！和我们在不列颠诸岛见到的迟钝面颊、鳕鱼般的眼睛、缓慢而没有生气的举止多么不同！”表情的强烈、迅疾和活泼，在我国的确成了某种举国认同的理想；医学上的“可激惹的虚弱”这个概念，并不像对克劳斯顿博士那样，会是它们首先使我们想到的东西。不久前我记得在一份周报上读过一篇故事，作者描述了女主人公的美丽与迷人的个性后，将她的魅力归结为：凡见到她的人都会不可抗拒地获得一种“瓶装闪电”般的印象。"
+        },
+        {
+          "original": "Bottled lightning, in truth, is one of our American ideals, even of a young girl's character! Now it is most ungracious, and it may seem to some persons unpatriotic, to criticise in public the physical peculiarities of one's own people, of one's own family, so to speak. Besides, it may be said, and said with justice, that there are plenty of bottled-lightning temperaments in other countries, and plenty of phlegmatic temperaments here; and that, when all is said and done, the more or less of tension about which I am making such a fuss is a very small item in the sum total of a nation's life, and not worth solemn treatment at a time when agreeable rather than disagreeable things should be talked about. Well, in one sense the more or less of tension in our faces and in our unused muscles is a small thing: not much mechanical work is done by these contractions. But it is not always the material size of a thing that measures its importance: often it is its place and function. One of the most philosophical remarks I ever heard made was by an unlettered workman who was doing some repairs at my house many years ago. \"There is very little difference between one man and another,\" he said, \"when you go to the bottom of it. But what little there is, is very important.\" And the remark certainly applies to this case. The general over-contraction may be small when estimated in foot-pounds, but its importance is immense on account of its *effects on the over-contracted person's spiritual life*. This follows as a necessary consequence from the theory of our emotions to which I made reference at the beginning of this article. For by the sensations that so incessantly pour in from the over-tense excited body the over-tense and excited habit of mind is kept up; and the sultry, threatening, exhausting, thunderous inner atmosphere never quite clears away. If you never wholly give yourself up to the chair you sit in, but always keep your leg- and body-muscles half contracted for a rise; if you breathe eighteen or nineteen instead of sixteen times a minute, and never quite breathe out at that,—what mental mood *can* you be in but one of inner panting and expectancy, and how can the future and its worries possibly forsake your mind? On the other hand, how can they gain admission to your mind if your brow be unruffled, your respiration calm and complete, and your muscles all relaxed?",
+          "zh": "确实，“瓶装闪电”是我们美国人的一种理想，甚至是一种年轻女子的性格理想！公开批评自己民族、也可以说自己家族的生理特征，是非常失礼的，有些人可能还认为是不爱国的。此外，人们也许会说，并且有理由这么说：其他国家也有大量的“瓶装闪电”式气质，而我们这里也有大量迟缓平静的气质；而且说到底，我如此大惊小怪的或多或少的紧张，在一个民族生活的总量中只是极小的一项。在本该谈令人愉快而非不愉快的事情的时候，它不值得这么庄重地处理。好吧，就某种意义而言，脸孔和未使用的肌肉上或多或少的紧张是小事；这些收缩没有做多少机械功。但衡量一件事的重要性，并不总是取决于它物质上的大小；常常取决于它的位置和功能。多年前一位没受过教育的工人在我家做修理时，说过一句我所听过的最富哲理的话：“追根究底，人与人之间的差别很小，”他说，“但那一点点差别却非常重要。”这话当然也适用于这里的情形。以英尺-磅衡量，总体上的过度收缩或许很小，但它的重要性极其巨大，因为它对*过度紧绷者的精神生活产生影响*。这是本文开头提到的情绪理论必然导出的结论。因为从过度紧绷激动的身体里不断涌来的感觉，使过度紧绷激动的心态维持下去，闷热、威胁、令人疲竭、雷声隆隆的内在氛围始终无法完全散去。假如你从未把自己全然交给所坐的椅子，而总是让腿部和身体肌肉半收缩，随时准备站起来；假如你每分钟呼吸十八或十九次而不是十六次，且每次都没真正呼尽，那么除了内心喘息和期待，你*还能*有怎样的心情呢？未来及其忧虑又怎么可能离开你的心灵？反过来，假如你的额头舒展、呼吸平缓而充分、所有肌肉都放松了，它们又怎么可能进入你的心灵呢？"
+        },
+        {
+          "original": "Now what is the cause of this absence of repose, this bottled-lightning quality in us Americans? The explanation of it that is usually given is that it comes from the extreme dryness of our climate and the acrobatic performances of our thermometer, coupled with the extraordinary progressiveness of our life, the hard work, the railroad speed, the rapid success, and all the other things we know so well by heart. Well, our climate is certainly exciting, but hardly more so than that of many parts of Europe, where nevertheless no bottled-lightning girls are found. And the work done and the pace of life are as extreme an every great capital of Europe as they are here. To me both of these pretended causes are utterly insufficient to explain the facts.",
+          "zh": "那么，我们美国人这种缺乏安宁、“瓶装闪电”般的特质，原因是什么呢？通常的解释是，这来自我们极度干燥的气候、气温的剧烈变化，加上我们生活中非同寻常的进取性、繁重劳动、铁路的速度、迅速取得的成就，以及其他种种我们耳熟能详的事物。好吧，我们的气候确实令人兴奋，但很难说比欧洲许多地区更令人兴奋；在那里却找不到“瓶装闪电”式的女孩。而所做的工作和生活节奏，在欧洲每一座大都市中，也和我们这里一样达到极端。在我看来，这两个所谓的原因都全然不足以解释事实。"
+        },
+        {
+          "original": "To explain them, we must go not to physical geography, but to psychology and sociology. The latest chapter both in sociology and in psychology to be developed in a manner that approaches adequacy is the chapter on the imitative impulse. First Bagehot, then Tarde, then Royce and Baldwin here, have shown that invention and imitation, taken together, form, one may say, the entire warp and woof of human life, in so far as it is social. The American over-tension and jerkiness and breathlessness and intensity and agony of expression are primarily social, and only secondarily physiological, phenomena. They are *bad habits*, nothing more or less, bred of custom and example, born of the imitation of bad models and the cultivation of false personal ideals. How are idioms acquired, how do local peculiarities of phrase and accent come about? Through an accidental example set by some one, which struck the ears of others, and was quoted and copied till at last every one in the locality chimed in. Just so it is with national tricks of vocalization or intonation, with national manners, fashions of movement and gesture, and habitual expressions of face. We, here in America, through following a succession of pattern-setters whom it is now impossible to trace, and through influencing each other in a bad direction, have at last settled down collectively into what, for better or worse, is our own characteristic national type,—a type with the production of which, so far as these habits go, the climate and conditions have had practically nothing at all to do.",
+          "zh": "要解释它们，我们必须求助于心理学和社会学，而不是自然地理学。社会学与心理学中最新得到较为充分发展的一个研究领域，是模仿的冲动。先是白芝浩（Bagehot），然后是塔尔德（Tarde），再有我国的罗伊斯和鲍德温，都已表明：发明与模仿共同构成了人类生活中整个社会部分的经纬。美国人的过度紧张、急促不连贯、气喘吁吁、强烈的表现以及表情的痛苦，首先是社会现象，其次才是生理现象。它们是*坏习惯*，不多也不少，由习俗和榜样孕育，产生于对不良范式的模仿和对错误个人理想的培养。语言习惯如何习得，地方特有的措辞和口音如何产生呢？有某个人偶然树立一个样板，引起别人的注意，随后被引用和模仿，最终当地人人都附和起来。民族特有的发声或语调、民族举止、动作和手势的风尚、习惯性的面部表情等，也正是如此。我们在美国，通过效仿一系列如今已经无法追溯的榜样，并朝着不良方向相互影响，最终集体形成了我们自身特有的民族类型，无论它好或坏。至少就这些习惯而言，气候和环境实际上与这种类型的形成毫无关系。"
+        },
+        {
+          "original": "This type, which we have thus reached by our imitativeness, we now have fixed upon us, for better or worse. Now no type can be *wholly* disadvantageous; but, so far as our type follows the bottled-lightning fashion, it cannot be wholly good. Dr. Clouston was certainly right in thinking that eagerness, breathlessness, and anxiety are not signs of strength: they are signs of weakness and of bad co-ordination. The even forehead, the slab-like cheek, the codfish eye, may be less interesting for the moment; but they are more promising signs than intense expression is of what we may expect of their possessor in the long run. Your dull, unhurried worker gets over a great deal of ground, because he never goes backward or breaks down. Your intense, convulsive worker breaks down and has bad moods so often that you never know where he may be when you most need his help,—he may be having one of his 'bad days.' We say that so many of our fellow-countrymen collapse, and have to be sent abroad to rest their nerves, because they work so hard. I suspect that this is an immense mistake. I suspect that neither the nature nor the amount of our work is accountable for the frequency and severity of our breakdowns, but that their cause lies rather in those absurd feelings of hurry and having no time, in that breathlessness and tension, that anxiety of feature and that solicitude for results, that lack of inner harmony and ease, in short, by which with us the work is so apt to be accompanied, and from which a European who should do the same work would nine times out of ten be free. These perfectly wanton and unnecessary tricks of inner attitude and outer manner in us, caught from the social atmosphere, kept up by tradition, and idealized by many as the admirable way of life, are the last straws that break the American camel's back, the final overflowers of our measure of wear and tear and fatigue.",
+          "zh": "这种类型是我们通过模仿到达的，如今无论好坏，它已固定在我们身上。没有一种类型可能*完全*不利，但就我们遵循“瓶装闪电”风尚而言，它也不可能全然是好的。克劳斯顿博士认为迫切、气喘吁吁、焦虑并不是力量的标志，而是虚弱和协调不良的标志，这无疑是正确的。平静的额头、平板般的面颊、鳕鱼般的眼睛，或许一时不那么引人注目；但从长远来看，它们比强烈的表情更能令人期待这些特征的主人。你那看似乏味、不慌不忙的工作者走的路很远，因为他从不倒退或垮掉。你那紧张而动作痉挛的工作者则经常垮掉、心情不佳，以至于当你最需要他的帮助时，你永远不知道他在哪里——或许那正是他的一个“糟糕日子”。我们说，许多同胞崩溃，不得不被送到国外让神经得到休息，这是因为他们工作太努力了。我怀疑这是一个极大的错误。我怀疑，我们崩溃的频繁和严重程度，既不能归因于工作性质，也不能归因于工作量；其原因倒在于那些荒唐的匆忙感和没时间的感觉，在于气喘吁吁和紧张、脸上的焦虑和对成果的操心，简言之，在于我们工作时很容易伴随的内在不和谐和不自在，而欧洲人做同样的工作却十有八九不受这些因素的困扰。我们这些全然任性而不必要的内在姿态和外在举止的伎俩，从社会氛围中感染而来，由传统维持，又被许多人理想化为值得赞赏的生活方式，却正是压垮美国骆驼的最后稻草，使磨损和疲劳之杯最终满溢。"
+        },
+        {
+          "original": "The voice, for example, in a surprisingly large number of us has a tired and plaintive sound. Some of us are really tired (for I do not mean absolutely to deny that our climate has a tiring quality); but far more of us are not tired at all, or would not be tired at all unless we had got into a wretched trick of feeling tired, by following the prevalent habits of vocalization and expression. And if talking high and tired, and living excitedly and hurriedly, would only enable us to *do* more by the way, even while breaking us down in the end, it would be different. There would be some compensation, some excuse, for going on so. But the exact reverse is the case. It is your relaxed and easy worker, who is in no hurry, and quite thoughtless most of the while of consequences, who is your efficient worker; and tension and anxiety, and present and future, all mixed up together in our mind at once, are the surest drags upon steady progress and hindrances to our success. My colleague, Professor Münsterberg, an excellent observer, who came here recently, has written some notes on America to German papers. He says in substance that the appearance of unusual energy in America is superficial and illusory, being really due to nothing but the habits of jerkiness and bad co-ordination for which we have to thank the defective training of our people. I think myself that it is high time for old legends and traditional opinions to be changed; and that, if any one should begin to write about Yankee inefficiency and feebleness, and inability to do anything with time except to waste it, he would have a very pretty paradoxical little thesis to sustain, with a great many facts to quote, and a great deal of experience to appeal to in its proof.",
+          "zh": "例如，我们当中数量惊人的人，说话声音带着疲倦和哀怨。我们有些人的确疲倦（我并非要完全否认我们的气候有使人疲倦的一面）；但我们更多的人根本不疲倦，或者本不会疲倦，只是追随流行的发声和表情习惯，陷入了一种感觉疲倦的可悲习气。如果高声而疲惫地讲话、激动而匆忙地生活，能够在最终使我们垮掉之前，让我们沿途*做*得更多，情形就不一样了。这样做至少还能有些补偿、有些借口。但事实恰恰相反。放松自在的工作者，不匆不忙，并且大部分时候全然不去顾虑后果，才是高效的工作者。紧张、焦虑，把现在和未来一股脑混在头脑里，才是稳定前进最可靠的累赘，是成功的阻碍。我的同事明斯特伯格教授是一位出色的观察者，最近来到这里，曾向德国报纸写过一些有关美国的札记。他大意说，美国那种异乎寻常的精力旺盛的外观是表面的、虚幻的，实际上不过归因于动作急促、不协调的习惯，而这种习惯是我们人民训练不良的结果。我自己认为，改变陈旧的传说和传统意见早已是时候了。如果有人开始写美国人的低效、虚弱，以及除浪费时间之外不会利用时间的情形，他将得到一个相当漂亮、看似悖论的小论题来论证，有大量事实可以援引，也有大量经验可以求助以证明它。"
+        },
+        {
+          "original": "Well, my friends, if our dear American character is weakened by all this over-tension,—and I think, whatever reserves you may make, that you will agree as to the main facts,—where does the remedy lie? It lies, of course, where lay the origins of the disease. If a vicious fashion and taste are to blame for the thing, the fashion and taste must be changed. And, though it is no small thing to inoculate seventy millions of people with new standards, yet, if there is to be any relief, that will have to be done. We must change ourselves from a race that admires jerk and snap for their own sakes, and looks down upon low voices and quiet ways as dull, to one that, on the contrary, has calm for its ideal, and for their own sakes loves harmony, dignity, and ease.",
+          "zh": "那么，朋友们，如果我们亲爱的美国人的性格被这一切过度紧张削弱了——我想，不管各位有什么保留，你们对主要事实都会同意——补救的办法在哪里呢？当然，就在病症的起源所在之处。如果这种现象应归咎于不良的风尚和趣味，那么风尚和趣味就必须改变。虽然让七千万人接纳新的标准不是一桩小事，但如果要获得任何缓解，这件事就非做不可。我们必须将自己从一个为急促与利落本身而欣赏它们、将低声说话和安静举止看成乏味的民族，变成一个恰好相反、以平静为理想，并且因和谐、尊严和从容本身而爱这些品质的民族。"
+        },
+        {
+          "original": "So we go back to the psychology of imitation again. There is only one way to improve ourselves, and that is by some of us setting an example which the others may pick up and imitate till the new fashion spreads from east to west. Some of us are in more favorable positions than others to set new fashions. Some are much more striking personally and imitable, so to speak. But no living person is sunk so low as not to be imitated by somebody. Thackeray somewhere says of the Irish nation that there never was an Irishman so poor that he didn't have a still poorer Irishman living at his expense; and, surely, there is no human being whose example doesn't work contagiously in *some* particular. The very idiots at our public institutions imitate each other's peculiarities. And, if you should individually achieve calmness and harmony in your own person, you may depend upon it that a wave of imitation will spread from you, as surely as the circles spread outward when a stone is dropped into a lake.",
+          "zh": "于是我们又回到模仿的心理学。改善我们自身只有一条路：我们中有些人树立一个榜样，让其余人拾取并模仿，直到新风尚由东至西传开。我们中有些人所处的位置比别人更适合树立新风尚。有些人自身更惹人注目，可以说更容易被模仿。然而没有一个活人低微到没有任何人模仿他。萨克雷在某处谈到爱尔兰民族：从来没有一个爱尔兰人穷到没有一个比他更穷的爱尔兰人靠他养活。那么，无疑也没有一个人的榜样不会在*某个*方面产生感染的作用。连我们公共机构里的那些智力有障碍的人，也相互模仿彼此的特征。如果你个人能在自己身上实现平静和谐，你可以确信，一阵模仿的波浪将从你那里传播开去，就像一块石头投入湖里时涟漪一定会向外扩散。"
+        },
+        {
+          "original": "Fortunately, we shall not have to be absolute pioneers. Even now in New York they have formed a society for the improvement of our national vocalization, and one perceives its machinations already in the shape of various newspaper paragraphs intended to stir up dissatisfaction with the awful thing that it is. And, better still than that, because more radical and general, is the gospel of relaxation, as one may call it, preached by Miss Annie Payson Call, of Boston, in her admirable little volume called 'Power through Repose,' a book that ought to be in the hands of every teacher and student in America of either sex. You need only be followers, then, on a path already opened up by others. But of one thing be confident: others still will follow you.",
+          "zh": "所幸，我们并不必做完全的先驱。纽约甚至现在已经成立了一个改善我国国民发声方式的协会；我们已从报纸上各种旨在使人们对那种可怕的发声方式感到不满的短文中看到了它的活动。更好的是，因为更为根本、普遍，波士顿的安妮·佩森·考尔小姐在其令人钦佩的小书《由安宁获得力量》中宣讲的可称作放松的福音；这本书应该放在美国每一位教师和学生手中，无论男女。那么，你们只需在别人已经开辟的道路上做追随者便是了。不过有一件事尽管相信：仍会有人跟随你们。"
+        },
+        {
+          "original": "And this brings me to one more application of psychology to practical life, to which I will call attention briefly, and then close. If one's example of easy and calm ways is to be effectively contagious, one feels by instinct that the less voluntarily one aims at getting imitated, the more unconscious one keeps in the matter, the more likely one is to succeed. *Become the imitable thing*, and you may then discharge your minds of all responsibility for the imitation. The laws of social nature will take care of that result. Now the psychological principle on which this precept reposes is a law of very deep and wide-spread importance in the conduct of our lives, and at the same time a law which we Americans most grievously neglect. Stated technically, the law is this: that *strong feeling about one's self tends to arrest the free association of one's objective ideas and motor processes*. We get the extreme example of this in the mental disease called melancholia.",
+          "zh": "这让我想到心理学在实际生活中的又一项应用，我将简要提请各位注意，然后结束。如果一个人平易、平静的举止要真正起到感染作用，我们本能地感到，他愈少有意求别人模仿，愈在这件事上保持不自觉，便愈可能成功。*成为值得模仿的人*，然后就可以把一切关于别人是否模仿的责任从头脑中卸下。社会自然规律自会照顾这个结果。这条训诫所依据的心理学原理，在指导我们生活时具有极深远、极广泛的重要性，同时却是我们美国人严重忽视的一条规律。用技术术语来说，规律是：*对自身的强烈感情往往会妨碍指向客观事物的观念与运动过程的自由联想*。在被称作忧郁症的精神疾病中，我们可以看到它的极端例子。"
+        },
+        {
+          "original": "A melancholic patient is filled through and through with intensely painful emotion about himself. He is threatened, he is guilty, he is doomed, he is annihilated, he is lost. His mind is fixed as if in a cramp on these feelings of his own situation, and in all the books on insanity you may read that the usual varied flow of his thoughts has ceased. His associative processes, to use the technical phrase, are inhibited; and his ideas stand stock-still, shut up to their one monotonous function of reiterating inwardly the fact of the man's desperate estate. And this inhibitive influence is not due to the mere fact that his emotion is *painful*. Joyous emotions about the self also stop the association of our ideas. A saint in ecstasy is as motionless and irresponsive and one-idea'd as a melancholiac. And, without going as far as ecstatic saints, we know how in every one a great or sudden pleasure may paralyze the flow of thought. Ask young people returning from a party or a spectacle, and all excited about it, what it was. \"Oh, it was *fine*! it was *fine*! it was *fine*!\" is all the information you are likely to receive until the excitement has calmed down. Probably every one of my hearers has been made temporarily half-idiotic by some great success or piece of good fortune. \"*Good*! GOOD! GOOD!\" is all we can at such times say to ourselves until we smile at our own very foolishness.",
+          "zh": "忧郁症患者浑身上下都充满了关于自己的极度痛苦的情感。他感到受威胁，有罪，注定遭毁灭，被消灭了，无可救药了。他的心灵仿佛痉挛般被固定在对自己境遇的这些感受中。在一切关于精神疾病的书中，你都能看到，他平常多样的思绪之流已经停止。用技术术语来说，他的联想过程受到了抑制；他的思想僵立不动，被禁锢在一个单调的功能中：在内心一再重复这个人身处绝境的事实。这种抑制作用并不是仅仅由于他的情绪是*痛苦的*。关于自身的快乐情绪也会阻止观念的联想。狂喜中的圣徒就像忧郁症患者一样一动不动、没有反应，脑中只有一个念头。即使不谈狂喜的圣徒，我们也知道，一个人遇到巨大或突如其来的快乐时，思想之流是怎样可能陷于瘫痪的。问问刚从聚会或演出回来、对此激动不已的年轻人，那到底是什么样子。“哦，*好极了*！*好极了*！*好极了*！”在兴奋平息之前，你大概只能收到这么些信息。我的听众中每个人或许都有过这样的经验：因某项巨大成功或某件幸运之事，暂时变得近乎痴傻。“*太好了*！太好了！太好了！”在那样的时候，我们只能这样对自己说，直至为自己的愚蠢发笑。"
+        },
+        {
+          "original": "Now from all this we can draw an extremely practical conclusion. If, namely, we wish our trains of ideation and volition to be copious and varied and effective, we must form the habit of freeing them from the inhibitive influence of reflection upon them, of egoistic preoccupation about their results. Such a habit, like other habits, can be formed. Prudence and duty and self-regard, emotions of ambition and emotions of anxiety, have, of course, a needful part to play in our lives.",
+          "zh": "现在，从这一切中我们可以得出一个极其实际的结论。也就是说，如果希望我们的思想和意志活动丰富多样而有效，就必须养成一种习惯，让它们摆脱对其自身的反思、自我中心地关注其结果所造成的抑制作用。这个习惯和其他习惯一样，可以培养。谨慎、责任、自尊、抱负与焦虑等情感，在我们生活中当然都具有必要的作用。"
+        },
+        {
+          "original": "But confine them as far as possible to the occasions when you are making your general resolutions and deciding on your plans of campaign, and keep them out of the details. When once a decision is reached and execution is the order of the day, dismiss absolutely all responsibility and care about the outcome. *Unclamp*, in a word, your intellectual and practical machinery, and let it run free; and the service it will do you will be twice as good. Who are the scholars who get 'rattled' in the recitation-room? Those who think of the possibilities of failure and feel the great importance of the act. Who are those who do recite well? Often those who are most indifferent. *Their* ideas reel themselves out of their memory of their own accord. Why do we hear the complaint so often that social life in New England is either less rich and expressive or more fatiguing than it is in some other parts of the world? To what is the fact, if fact it be, due unless to the over-active conscience of the people, afraid of either saying something too trivial and obvious, or something insincere, or something unworthy of one's interlocutor, or something in some way or other not adequate to the occasion? How can conversation possibly steer itself through such a sea of responsibilities and inhibitions as this? On the other hand, conversation does flourish and society is refreshing, and neither dull on the one hand nor exhausting from its effort on the other, wherever people forget their scruples and take the brakes off their hearts, and let their tongues wag as automatically and irresponsibly as they will.",
+          "zh": "但是，尽可能把这些情感限制在你作出总体决心、决定总体行动方案的时候，不要使它们进入细节。一旦决定作出，执行成为当日任务，就彻底抛开一切对结果的责任感和操心。简言之，给你的思想和实践机器*松开夹具*，让它自由运转；它将给你的服务便会好上两倍。课堂背诵中哪些学生会慌乱失措？那些想着失败的可能，感到这件事极其重要的人。哪些人背诵得好？往往是最不在意的人。*他们的*思想自行从记忆中一一展开。为什么我们常听见人们抱怨，新英格兰的社交生活不是比世界其他地方少了丰富性和表现力，就是比那里更使人疲劳？假如这是事实，除了人们过于活跃的良心外还能归因于什么呢？他们害怕说出过于琐碎而显而易见的话，或不真诚的话，或不配同交谈对象说的话，或者在这样那样的方面不够适合当时情境的话。谈话怎么可能驾驭自己穿过这样一片责任和抑制的海洋呢？反过来，当人们忘掉种种顾忌，松开心灵的刹车，任由舌头自动而无拘无束地活动时，谈话就会兴旺，社交也就神清气爽，既不乏味，也不会因费力而令人疲惫。"
+        },
+        {
+          "original": "They talk much in pedagogic circles to-day about the duty of the teacher to prepare for every lesson in advance. To some extent this is useful. But we Yankees are assuredly not those to whom such a general doctrine should be preached. We are only too careful as it is. The advice I should give to most teachers would be in the words of one who is herself an admirable teacher. Prepare yourself in the *subject so well that it shall be always on tap*: then in the class-room trust your spontaneity and fling away all further care.",
+          "zh": "今天的教育界常常谈到教师有责任预备每一堂课。在一定程度上，这是有益的。但我们美国人确定不是应该被这样一种普遍主张训诲的人。我们原已过于小心。我想给多数教师的建议，借用一位她自己就是出色教师的话来说便是：让自己对*学科的准备如此充分，以至于随时都能取用*；然后在课堂里信任自己的自发性，把进一步的操心一概扔掉。"
+        },
+        {
+          "original": "My advice to students, especially to girl-students, would be somewhat similar. Just as a bicycle-chain may be too tight, so may one's carefulness and conscientiousness be so tense as to hinder the running of one's mind. Take, for example, periods when there are many successive days of examination impending. One ounce of good nervous tone in an examination is worth many pounds of anxious study for it in advance. If you want really to do your best in an examination, fling away the book the day before, say to yourself, \"I won't waste another minute on this miserable thing, and I don't care an iota whether I succeed or not.\" Say this sincerely, and feel it; and go out and play, or go to bed and sleep, and I am sure the results next day will encourage you to use the method permanently. I have heard this advice given to a student by Miss Call, whose book on muscular relaxation I quoted a moment ago. In her later book, entitled 'As a Matter of Course,' the gospel of moral relaxation, of dropping things from the mind, and not 'caring,' is preached with equal success. Not only our preachers, but our friends the theosophists and mind-curers of various religious sects are also harping on this string. And with the doctors, the Delsarteans, the various mind-curing sects, and such writers as Mr. Dresser, Prentice Mulford, Mr. Horace Fletcher, and Mr. Trine to help, and the whole band of schoolteachers and magazine-readers chiming in, it really looks as if a good start might be made in the direction of changing our American mental habit into something more indifferent and strong.",
+          "zh": "我给学生，尤其是女学生的建议，也大致如此。正像自行车链条可能绷得过紧一样，一个人的小心和尽责可能紧绷至妨碍头脑运转。举例来说，连续多日的考试即将来临的时期便是如此。考试时一盎司的良好神经状态，胜过考试之前好几磅的焦虑学习。如果你真想在考试中尽力发挥，就在前一天把书扔开，对自己说：“我不会在这件可怜的事情上多浪费一分钟，我一点不在乎成败。”真诚地这么说，也真切地这么感受；然后出去玩，或者上床睡觉。我确信次日的结果将鼓励你一直采用这种方法。我听见考尔小姐曾给一个学生这样的建议，我前面提到过她关于肌肉放松的书。她后来的书名为《理所当然》，有关精神放松、把事情从头脑中放下以及不去“在乎”的福音，在这本书中也同样成功地传讲出来。不仅是我们的传教士，那些信奉神智学、属于各种宗教派别的精神疗愈的朋友们也在不断倡说这个主张。有了医生、德尔萨特派、各种精神疗愈教派，以及德雷瑟先生、普伦蒂斯·马尔福德、霍勒斯·弗莱彻先生和特莱恩先生等作者助力，再加上所有的学校教师与杂志读者应和，看起来真有望在把我们美国的心理习惯变得较为超然和强健这一方向上，有一个良好的开端。"
+        },
+        {
+          "original": "Worry means always and invariably inhibition of associations and loss of effective power. Of course, the sovereign cure for worry is religious faith; and this, of course, you also know. The turbulent billows of the fretful surface leave the deep parts of the ocean undisturbed, and to him who has a hold on vaster and more permanent realities the hourly vicissitudes of his personal destiny seem relatively insignificant things. The really religious person is accordingly unshakable and full of equanimity, and calmly ready for any duty that the day may bring forth. This is charmingly illustrated by a little work with which I recently became acquainted, \"The Practice of the Presence of God, the Best Ruler of a Holy Life, by Brother Lawrence, being Conversations and Letters of Nicholas Herman of Lorraine, Translated from the French.\"[A] I extract a few passages, the conversations being given in indirect discourse. Brother Lawrence was a Carmelite friar, converted at Paris in 1666. \"He said that he had been footman to M. Fieubert, the Treasurer, and that he was a great awkward fellow, who broke everything. That he had desired to be received into a monastery, thinking that he would there be made to smart for his awkwardness and the faults he should commit, and so he should sacrifice to God his life, with its pleasures; but that God had disappointed him, he having met with nothing but satisfaction in that state....",
+          "zh": "忧虑总是、无一例外地意味着联想的抑制和有效力量的损失。当然，消除忧虑的至高方法是宗教信仰；这个你们当然也知道。焦躁的海面上汹涌的波涛不会搅动海洋的深处；对一个把握住了更广阔、更永久的实在的人而言，他每时每刻个人命运的起伏似乎是相对不要紧的事。因此，一个真正具有宗教信仰的人是不可动摇、充满平和的；不论一天会带来怎样的义务，他都平静地准备去承担。我最近读到一本小著作《与上帝同在的操练：圣洁生活的最佳准则》，作者为劳伦斯弟兄，书中收录洛林人尼古拉·赫尔曼的谈话和书信，由法语译出；这本书对此作了迷人的说明。[A] 我摘录几段，书中是以间接引语记录谈话的。劳伦斯弟兄是加尔默罗会修士，1666年在巴黎皈依。“他说，他曾是财政官菲厄贝尔先生的男仆，是个笨拙的大块头，样样东西到了他手里都会弄坏。他曾希望被收进修道院，以为他在那里会为自己的笨拙和将犯的过错付出苦痛的代价，从而把一生连同它的享乐献给上帝；然而上帝使他的期望落了空，因为在那个境况中，他只遇到了满足……"
+        },
+        {
+          "original": "[A] Fleming H. Revell Company, New York.",
+          "zh": "[A] 弗莱明·H. 雷维尔公司，纽约。"
+        },
+        {
+          "original": "\"That he had long been troubled in mind from a certain belief that he should be damned; that all the men in the world could not have persuaded him to the contrary; but that he had thus reasoned with himself about it: *I engaged in a religious life only for the love of God, and I have endeavored to act only for Him; whatever becomes of me, whether I be lost or saved, I will always continue to act purely for the love of God. I shall have this good at least, that till death I shall have done all that is in me to love Him*.... That since then he had passed his life in perfect liberty and continual joy.",
+          "zh": "“他说，长期以来，他由于确信自己将遭永罚而心神不宁；世上所有人都无法使他相信相反的事。然而他这样自我推究：*我投身宗教生活仅仅是为了爱上帝，而且我已竭力只为他行动；无论我最终如何，是沉沦还是得救，我总要继续纯粹地出于爱上帝而行动。至少我有这一件美事：直至死亡，我都已尽自己所能去爱他*……从此以后，他在完全的自由和持续的喜悦中度过了自己的人生。"
+        },
+        {
+          "original": "\"That when an occasion of practising some virtue offered, he addressed himself to God, saying, 'Lord, I cannot do this unless thou enablest me'; and that then he received strength more than sufficient. That, when he had failed in his duty, he only confessed his fault, saying to God, 'I shall never do otherwise, if You leave me to myself; it is You who must hinder my failing, and mend what is amiss.' That after this he gave himself no further uneasiness about it.",
+          "zh": "“他说，当有行践某种美德的机会时，他便向上帝祷告：‘主啊，除非你使我能够做到，否则我做不到。’于是，他便得到了绰绰有余的力量。当他未尽责任时，他只承认自己的过错，对上帝说：‘如果你任凭我自己，我永远不会有别样的表现；一定是你来阻止我失败，纠正任何不当之事。’此后，他不再为此烦恼。"
+        },
+        {
+          "original": "\"That he had been lately sent into Burgundy to buy the provision of wine for the society, which was a very unwelcome task for him, because he had no turn for business, and because he was lame, and could not go about the boat but by rolling himself over the casks. That, however, he gave himself no uneasiness about it, nor about the purchase of the wine. That he said to God, 'It was his business he was about,' and that he afterward found it well performed. That he had been sent into Auvergne, the year before, upon the same account; that he could not tell how the matter passed, but that it proved very well.",
+          "zh": "“他说，最近他被派到勃艮第去为团体采购葡萄酒，这对他是一桩很不愿意做的差事，因为他毫无经商才能，而且腿瘸，在船上只能翻过酒桶才能移动。然而，他没有为此不安，也没有为买酒的事不安。他对上帝说，他所经办的是上帝的事；后来他发现这事办得很好。前一年他曾为同样的事被派到奥弗涅，不知道事情是如何办成的，却办得十分顺利。"
+        },
+        {
+          "original": "\"So, likewise, in his business in the kitchen (to which he had naturally a great aversion), having accustomed himself to do everything there for the love of God, and with prayer upon all occasions, for his grace to do his work well, he had found everything easy during fifteen years that he had been employed there.",
+          "zh": "“同样，他在厨房里的工作（他天生很厌恶这种工作）中，既然习惯了出于爱上帝而在那里做一切事情，并随时祈求他的恩典以把工作做好，那么在受派在那里工作的十五年中，他觉得一切都很容易。"
+        },
+        {
+          "original": "\"That he was very well pleased with the post he was now in, but that he was as ready to quit that as the former, since he was always pleasing himself in every condition, by doing little things for the love of God.",
+          "zh": "“他说，他对自己现在的职位很满意，但也和准备离开原来职位一样准备离开它，因为在任何境况中，他总是出于爱上帝而做些小事，从中感到满足。"
+        },
+        {
+          "original": "\"That the goodness of God assured him he would not forsake him utterly, and that he would give him strength to bear whatever evil he permitted to happen to him; and, therefore, that he feared nothing, and had no occasion to consult with anybody about his state. That, when he had attempted to do it, he had always come away more perplexed.\"",
+          "zh": "“他说，上帝的仁慈使他确信，上帝不会完全抛弃他，并会给他力量承受上帝所容许落在他身上的一切灾难；因此，他不害怕任何事，也没有关于自己的状态请教任何人的必要。他曾尝试这么做，却总是变得更加困惑。”"
+        },
+        {
+          "original": "The simple-heartedness of the good Brother Lawrence, and the relaxation of all unnecessary solicitudes and anxieties in him, is a refreshing spectacle.",
+          "zh": "善良的劳伦斯弟兄那淳朴的心灵，以及他对于一切不必要的操心与焦虑的释然，是一幅令人耳目一新的景象。"
+        },
+        {
+          "original": "The need of feeling responsible all the livelong day has been preached long enough in our New England. Long enough exclusively, at any rate,—and long enough to the female sex. What our girl-students and woman-teachers most need nowadays is not the exacerbation, but rather the toning-down of their moral tensions. Even now I fear that some one of my fair hearers may be making an undying resolve to become strenuously relaxed, cost what it will, for the remainder of her life. It is needless to say that that is not the way to do it. The way to do it, paradoxical as it may seem, is genuinely not to care whether you are doing it or not. Then, possibly, by the grace of God, you may all at once find that you *are* doing it, and, having learned what the trick feels like, you may (again by the grace of God) be enabled to go on.",
+          "zh": "我们新英格兰宣讲一整天都要有责任感的必要性，已经讲得够久了。至少，它被排他性地讲得够久了，而且对女性讲得也够久了。现在的女生和女教师最需要的不是加剧，而是缓解精神上的紧张。此刻我甚至担心，我那些可爱的女听众中可能有人正在下一个永不动摇的决心，要在余生竭尽全力地放松下来，无论付出怎样的代价。毋庸置疑，这不是做到它的方法。真正的方法，尽管看似悖论，却是真心不在乎自己是否正在做到它。那么，或许承蒙上帝的恩典，你们会突然发现，自己*确实*正在做到它；既已体会到其中的诀窍，你们或许（再次凭借上帝的恩典）便能继续下去。"
+        },
+        {
+          "original": "And that something like this may be the happy experience of all my hearers is, in closing, my most earnest wish.",
+          "zh": "在结束时，我最恳切的愿望是：类似这样的幸福经验，能够属于我所有的听众。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "berrypicking-bates",
+    "title": "像采浆果一样寻找信息：重新设计搜索界面",
+    "original": "The Design of Browsing and Berrypicking Techniques for the Online Search Interface",
+    "date": "2027-01-01T12:00:00+08:00",
+    "byline": "Marcia J. Bates · Online Review，1989 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（作者公开 PDF）",
+        "url": "https://pages.gseis.ucla.edu/faculty/bates/articles/berrypicking.pdf"
+      },
+      {
+        "label": "作者 HTML 版本",
+        "url": "https://pages.gseis.ucla.edu/faculty/bates/berrypicking.html"
+      }
+    ],
+    "topics": [
+      "产品设计",
+      "认知",
+      "研究方法"
+    ],
+    "summary": "用户在检索中获得的新知识往往会改变最初的问题。Bates 将搜索描述为逐步收集信息、改变查询并搭配不同检索路径的过程。她归纳六种方法：向后追踪参考文献、向前寻找引用者、浏览核心期刊、浏览相邻主题、按主题检索，以及追踪作者作品。",
+    "caveat": "其论据主要来自学术检索，不能直接推论所有搜索都适合探索式设计；明确答案的检索与开放性研究有不同需求。",
+    "quickread": "重点阅读采浆果模型及六种搜索技术。",
+    "application": "研究工具应支持保存阶段性发现，以及在新问题出现后恢复原来的探索路径。"
+  },
+  {
+    "slug": "question-asking-in-childhood-ronfard",
+    "title": "儿童如何学会提问：从好奇到有效的信息搜索",
+    "original": "Question-asking in childhood: A review of the literature and a framework for understanding its development",
+    "date": "2027-01-01T14:00:00+08:00",
+    "byline": "Samuel Ronfard、Imac M. Zambrana、Tone K. Hermansen、Deborah Kelemen · Developmental Review，2018 · 约 40–50 分钟",
+    "links": [
+      {
+        "label": "读原文（作者实验室公开 PDF）",
+        "url": "https://www.bu.edu/cdl/files/2013/05/QuestionAskinginChildhood.pdf"
+      }
+    ],
+    "topics": [
+      "教育",
+      "亲子关系",
+      "心理学"
+    ],
+    "summary": "这篇综述分解了提问所需的能力：开始搜索信息、构造问题、向合适的对象表达问题，以及评估答案并追问。文章引述四把钥匙的实验来说明，较年幼儿童可能知道有未知信息，却未能找到最有效的提问对象和问题；知识基础和社交环境都影响信息搜索。",
+    "caveat": "综述涉及不同年龄、任务及文化背景，未进行统一纵向实验。提问少不一定缺乏好奇，也可能是在自行观察或探索。",
+    "quickread": "以四个提问组件为线索比较儿童的困难。",
+    "application": "孩子提出无法立即回答的问题时，可一起明确未知之处，并寻找能够核实答案的方法。"
+  },
+  {
+    "slug": "economic-possibilities-grandchildren-keynes",
+    "title": "我们孙辈的经济可能性：生产力提高之后，我们该如何生活？",
+    "original": "Economic Possibilities for our Grandchildren",
+    "date": "2027-01-01T16:00:00+08:00",
+    "byline": "John Maynard Keynes · The Nation and Athenaeum，1930 · 约 20–25 分钟",
+    "links": [
+      {
+        "label": "读原文（公开全文）",
+        "url": "https://www.economicsnetwork.ac.uk/archive/keynes_persuasion/Economic_Possibilities_for_our_Grandchildren.htm"
+      }
+    ],
+    "topics": [
+      "经济学",
+      "长期主义",
+      "人生"
+    ],
+    "summary": "凯恩斯在1930年预测资本积累与技术进步可能使一百年后的发达经济体生活水平提高至四到八倍。他指出技术节省劳动的速度可能超过新岗位吸纳的速度，并区分可满足的绝对需求和受相对地位影响的需求。当生存不再占据大部分时间，人将面临如何运用自由的问题。",
+    "caveat": "百年预测有特定前提，并未解决收益分配或相对需求持续增长的问题。提高生产效率不自动缩短劳动时间。",
+    "quickread": "比较第一部分的生产力预测与第二部分关于闲暇、价值和生活方式的讨论。",
+    "application": "评估自动化时，将真正释放的可支配时间列为指标，而不是只统计产出。",
+    "body": {
+      "language": "en",
+      "rights": "约翰·梅纳德·凯恩斯，《Economic Possibilities for our Grandchildren》（1930）。原作者1946年逝世；Economics Network 依据加拿大古登堡计划转录本发布，并注明本作品在保护期为作者终身加70年或更短的地区进入公版。英文原文保留，中文为本次译文。",
+      "rights_url": "https://www.economicsnetwork.ac.uk/archive/keynes_persuasion/",
+      "blocks": [
+        {
+          "original": "## 2. Economic Possibilities for our Grandchildren (1930)",
+          "zh": "## 2. 我们孙辈的经济可能性（1930）"
+        },
+        {
+          "original": "## I",
+          "zh": "## I"
+        },
+        {
+          "original": "We are suffering just now from a bad attack of economic pessimism. It is common to hear people say that the epoch of enormous economic progress which characterised the nineteenth century is over; that the rapid improvement in the standard of life is now going to slow down—at any rate in Great Britain; that a decline in prosperity is more likely than an improvement in the decade which lies ahead of us.",
+          "zh": "眼下，我们正遭受一场严重的经济悲观主义的侵袭。人们常说，以十九世纪为典型的经济大发展时代已经结束；生活水平的迅速改善即将放慢——至少在英国如此；在我们面前的十年里，繁荣衰退比繁荣增长更有可能发生。"
+        },
+        {
+          "original": "I believe that this is a wildly mistaken interpretation of what is happening to us. We are suffering, not from the rheumatics of old age, but from the growing-pains of over-rapid changes, from the painfulness of readjustment between one economic period and another. The increase of technical efficiency has been taking place faster than we can deal with the problem of labour absorption; the improvement in the standard of life has been a little too quick; the banking and monetary system of the world has been preventing the rate of interest from falling as fast as equilibrium requires. And even so, the waste and confusion which ensue relate to not more than 7½ per cent of the national income; we are muddling away one and sixpence in the £, and have only 18s. 6d., when we might, if we were more sensible, have £1; yet, nevertheless, the 18s. 6d. mounts up to as much as the £1 would have been five or six years ago. We forget that in 1929 the physical output of the industry of Great Britain was greater than ever before, and that the net surplus of our foreign balance available for new foreign investment, after paying for all our imports, was greater last year than that of any other country, being indeed 50 per cent greater than the corresponding surplus of the United States. Or again—if it is to be a matter of comparisons—suppose that we were to reduce our wages by a half, repudiate four-fifths of the national debt, and hoard our surplus wealth in barren gold instead of lending it at 6 per cent or more, we should resemble the now much-envied France. But would it be an improvement?",
+          "zh": "我认为，这完全误读了我们正在经历的事情。我们患的不是老年风湿病，而是变化过快引起的成长之痛，是从一个经济时期向另一个时期过渡所产生的调整之痛。技术效率提高的速度已经超过了我们解决劳动力吸纳问题的速度；生活水平的改善稍嫌过快；世界银行和货币体系一直阻碍利率以均衡所要求的速度下降。即使如此，由此引发的浪费和混乱也涉及不超过国民收入的7.5%；我们每一英镑白白糟蹋掉一先令六便士，仅剩十八先令六便士，而如果我们更明智一些，本可以拥有整整一英镑；不过，十八先令六便士的价值仍相当于五六年前的一英镑。我们忘了，1929年英国工业的实物产量超过了以往任何一年；在付清全部进口款项以后，去年我们的对外收支中可用于新的海外投资的净盈余，比其他任何国家都高，甚至比美国相应的盈余高出50%。再比如——既然要作比较——假如我们把工资减半，拒绝偿还五分之四的国债，并把多余的财富囤积成不能生息的黄金，而不是以6%甚至更高的利率贷出，那么我们就跟如今备受羡慕的法国差不多了。然而这样会更好吗？"
+        },
+        {
+          "original": "The prevailing world depression, the enormous anomaly of unemployment in a world full of wants, the disastrous mistakes we have made, blind us to what is going on under the surface—to the true interpretation of the trend of things. For I predict that both of the two opposed errors of pessimism which now make so much noise in the world will be proved wrong in our own time—the pessimism of the revolutionaries who think that things are so bad that nothing can save us but violent change, and the pessimism of the reactionaries who consider the balance of our economic and social life so precarious that we must risk no experiments.",
+          "zh": "当前席卷全球的经济萧条，一个充满需求的世界却出现大规模失业的反常现象，以及我们已经犯下的灾难性错误，让我们无法看清表象之下正在发生什么，无法准确理解事态的走向。我预言，眼下在世界上喧嚣不已的两种彼此对立的悲观主义，终将在我们这一代人有生之年被证明是错误的：一种是革命者的悲观主义，认为情况糟到了只有剧烈变革才能拯救我们的程度；另一种是反动者的悲观主义，认为经济和社会生活的平衡如此脆弱，以至于我们绝不能冒险进行任何试验。"
+        },
+        {
+          "original": "My purpose in this essay, however, is not to examine the present or the near future, but to disembarrass myself of short views and take wings into the future. What can we reasonably expect the level of our economic life to be a hundred years hence? What are the economic possibilities for our grandchildren?",
+          "zh": "不过，本文的目的并不是考察现在或不久的将来，而是摆脱短期眼光的束缚，展翅飞向未来。我们可以合理地期待一百年后的经济生活达到什么水平？我们的孙辈将拥有怎样的经济可能性？"
+        },
+        {
+          "original": "From the earliest times of which we have record—back, say, to two thousand years before Christ—down to the beginning of the eighteenth century, there was no very great change in the standard of life of the average man living in the civilised centres of the earth. Ups and downs certainly. Visitations of plague, famine, and war. Golden intervals. But no progressive, violent change. Some periods perhaps 50 per cent better than others—at the utmost 100 per cent better—in the four thousand years which ended (say) in A.D. 1700.",
+          "zh": "从有史可考的最早时期——姑且追溯到公元前两千年——直到十八世纪初，在世界各文明中心生活的普通人，其生活水平并未发生多大变化。当然有升降起伏，也有瘟疫、饥荒和战争的侵袭，还有黄金般的岁月。但是没有持续发展的剧烈变化。在截至公元1700年左右的四千年间，有些时期的生活可能比其他时期好50%，至多好100%。"
+        },
+        {
+          "original": "This slow rate of progress, or lack of progress, was due to two reasons—to the remarkable absence of important technical improvements and to the failure of capital to accumulate.",
+          "zh": "这种发展缓慢，乃至停滞不前，归因于两个原因：重要技术改进的惊人匮乏，以及资本未能积累。"
+        },
+        {
+          "original": "The absence of important technical inventions between the prehistoric age and comparatively modern times is truly remarkable. Almost everything which really matters and which the world possessed at the commencement of the modern age was already known to man at the dawn of history. Language, fire, the same domestic animals which we have to-day, wheat, barley, the vine and the olive, the plough, the wheel, the oar, the sail, leather, linen and cloth, bricks and pots, gold and silver, copper, tin, and lead—and iron was added to the list before 1000 B.C.—banking, statecraft, mathematics, astronomy, and religion. There is no record of when we first possessed these things.",
+          "zh": "从史前时代到相对近代的时期，重大技术发明少得着实令人惊讶。近代伊始，世界已经掌握的真正重要的东西，几乎全都在人类历史的黎明时分为人所知。语言、火、与今天相同的家畜、小麦、大麦、葡萄藤和橄榄树、犁、轮子、桨、帆、皮革、亚麻和布料、砖和陶器、金银、铜、锡和铅——公元前1000年以前，铁也加入了这个行列——银行业、治国术、数学、天文学和宗教。我们究竟从何时开始拥有这些东西，已经无从考证。"
+        },
+        {
+          "original": "At some epoch before the dawn of history—perhaps even in one of the comfortable intervals before the last ice age—there must have been an era of progress and invention comparable to that in which we live to-day. But through the greater part of recorded history there was nothing of the kind.",
+          "zh": "在历史黎明之前的某个时期——甚至可能是末次冰期前某个舒适的间歇期——一定曾经有过一个与我们今天的时代相媲美的进步和发明时代。但是在有文字记载的历史中，绝大部分时间并没有这类事情发生。"
+        },
+        {
+          "original": "The modern age opened, I think, with the accumulation of capital which began in the sixteenth century. I believe—for reasons with which I must not encumber the present argument—that this was initially due to the rise of prices, and the profits to which that led, which resulted from the treasure of gold and silver which Spain brought from the New World into the Old. From that time until to-day the power of accumulation by compound interest, which seems to have been sleeping for many generations, was re-born and renewed its strength. And the power of compound interest over two hundred years is such as to stagger the imagination.",
+          "zh": "我认为，近代始于十六世纪开始的资本积累。我相信——其理由不宜在本文中赘述——资本积累最初源自物价上涨及其带来的利润，而上涨又是西班牙从新大陆带到旧大陆的金银财宝所导致的。从那时起直至今日，似乎沉睡了许多世代的复利积累之力重新苏醒，再度焕发力量。复利在二百年里积蓄的威力，足以令人难以想象。"
+        },
+        {
+          "original": "Let me give in illustration of this a sum which I have worked out. The value of Great Britain's foreign investments to-day is estimated at about £4,000,000,000. This yields us an income at the rate of about 6½ per cent. Half of this we bring home and enjoy; the other half, namely, 3¼ per cent, we leave to accumulate abroad at compound interest. Something of this sort has now been going on for about 250 years.",
+          "zh": "让我用一笔亲自算过的账来说明这一点。据估计，英国今日的海外投资价值约为40亿英镑。这为我们带来约6.5%的年收益。我们将其中一半取回国内享用；另一半即3.25%，则留在国外按复利继续积累。类似的事情已进行了约250年。"
+        },
+        {
+          "original": "For I trace the beginnings of British foreign investment to the treasure which Drake stole from Spain in 1580. In that year he returned to England bringing with him the prodigious spoils of the *Golden Hind*. Queen Elizabeth was a considerable shareholder in the syndicate which had financed the expedition. Out of her share she paid off the whole of England's foreign debt, balanced her Budget, and found herself with about £40,000 in hand. This she invested in the Levant Company—which prospered. Out of the profits of the Levant Company, the East India Company was founded; and the profits of this great enterprise were the foundation of England's subsequent foreign investment. Now it happens that £40,000 accumulating at 3¼ per cent compound interest approximately corresponds to the actual volume of England's foreign investments at various dates, and would actually amount to-day to the total of £4,000,000,000 which I have already quoted as being what our foreign investments now are. Thus, every £1 which Drake brought home in 1580 has now become £100,000. Such is the power of compound interest!",
+          "zh": "我将英国海外投资的开端追溯到1580年德雷克从西班牙夺取的财宝。那一年，他驾驶金鹿号返回英国，带回数量惊人的战利品。伊丽莎白女王是为这次远征融资的财团的一位重要股东。她用自己分得的那部分钱还清了英格兰的所有外债，平衡了财政预算，而且手里还剩约4万英镑。她将这笔钱投进了黎凡特公司，而这家公司经营得十分兴旺。东印度公司用黎凡特公司的利润建立起来；这一大企业的利润成为英格兰后来海外投资的基础。巧合的是，4万英镑以3.25%的复利积累，大体上相当于英格兰各个时期海外投资的实际规模，到今天恰好会达到我刚才提到的海外投资总额——40亿英镑。如此看来，德雷克在1580年带回的每一英镑如今已成为10万英镑。这就是复利的力量！"
+        },
+        {
+          "original": "From the sixteenth century, with a cumulative crescendo after the eighteenth, the great age of science and technical inventions began, which since the beginning of the nineteenth century has been in full flood—coal, steam, electricity, petrol, steel, rubber, cotton, the chemical industries, automatic machinery and the methods of mass production, wireless, printing, Newton, Darwin, and Einstein, and thousands of other things and men too famous and familiar to catalogue.",
+          "zh": "从十六世纪开始，科学和技术发明的伟大时代拉开序幕，十八世纪以后日益加速，十九世纪初以来更是汹涌澎湃：煤、蒸汽、电、汽油、钢、橡胶、棉花、化学工业、自动机械和大规模生产方法、无线电、印刷，牛顿、达尔文、爱因斯坦，以及成千上万过于著名、太为人熟知而无需一一列举的事物和人物。"
+        },
+        {
+          "original": "What is the result? In spite of an enormous growth in the population of the world, which it has been necessary to equip with houses and machines, the average standard of life in Europe and the United States has been raised, I think, about fourfold. The growth of capital has been on a scale which is far beyond a hundred-fold of what any previous age had known. And from now on we need not expect so great an increase of population.",
+          "zh": "结果如何？尽管世界人口大幅增长，必须为新增的人口提供住房和机器，我认为欧洲和美国的平均生活水平仍然提高到了原来的约四倍。资本增长的规模远远超过此前任何时代所知规模的一百倍。从今往后，我们无须再预期如此巨大的人口增长。"
+        },
+        {
+          "original": "If capital increases, say, 2 per cent per annum, the capital equipment of the world will have increased by a half in twenty years, and seven and a half times in a hundred years. Think of this in terms of material things—houses, transport, and the like.",
+          "zh": "假定资本每年增加2%，那么二十年后世界的资本设备将增加一半，一百年后将增加到原来的七倍半。请从住房、交通运输之类有形事物的角度想一想这一结果。"
+        },
+        {
+          "original": "At the same time technical improvements in manufacture and transport have been proceeding at a greater rate in the last ten years than ever before in history. In the United States factory output per head was 40 per cent greater in 1925 than in 1919. In Europe we are held back by temporary obstacles, but even so it is safe to say that technical efficiency is increasing by more than 1 per cent per annum compound. There is evidence that the revolutionary technical changes, which have so far chiefly affected industry, may soon be attacking agriculture. We may be on the eve of improvements in the efficiency of food production as great as those which have already taken place in mining, manufacture, and transport. In quite a few years—in our own lifetimes I mean—we may be able to perform all the operations of agriculture, mining, and manufacture with a quarter of the human effort to which we have been accustomed.",
+          "zh": "与此同时，在过去十年间制造业和运输业的技术改进速度超过历史上任何时期。在美国，1925年工厂人均产出比1919年高40%。我们欧洲暂时受到一些障碍的束缚，但即便如此，仍可以有把握地说，技术效率正以每年超过1%的复合增长率提高。有迹象表明，到目前为止主要影响工业的革命性技术变化，很可能很快就会席卷农业。我们也许正处于粮食生产效率获得巨大提升的前夜，其提升程度将不亚于采矿、制造和运输领域已经发生的变化。再过若干年——我的意思是，在我们有生之年——我们也许便能用以往习惯投入的四分之一的劳动力，完成农业、采矿和制造业的全部作业。"
+        },
+        {
+          "original": "For the moment the very rapidity of these changes is hurting us and bringing difficult problems to solve. Those countries are suffering relatively which are not in the vanguard of progress. We are being afflicted with a new disease of which some readers may not yet have heard the name, but of which they will hear a great deal in the years to come—namely, *technological unemployment*. This means unemployment due to our discovery of means of economising the use of labour outrunning the pace at which we can find new uses for labour.",
+          "zh": "眼下，恰恰是这些变化的迅疾速度给我们带来了痛苦，制造了许多难以解决的问题。没有站在进步前沿的国家受到的相对损害更大。我们正受到一种新病症的困扰，有些读者也许还没有听过它的名字，但在今后几年里他们会经常听到——即技术性失业。它指的是，我们发现节省劳动力的方法的速度，超过了我们为劳动力找到新用途的速度，进而造成失业。"
+        },
+        {
+          "original": "But this is only a temporary phase of maladjustment. All this means in the long run *that mankind is solving its economic problem*. I would predict that the standard of life in progressive countries one hundred years hence will be between four and eight times as high as it is to-day. There would be nothing surprising in this even in the light of our present knowledge. It would not be foolish to contemplate the possibility of a far greater progress still.",
+          "zh": "但这只是一个暂时的调整失衡阶段。从长远看来，这一切意味着*人类正在解决自身的经济问题*。我预言，一百年后的发达国家，生活水平将是今天的四倍到八倍。即使依据我们现在掌握的知识，这也毫不令人惊讶。设想未来还可能取得远为巨大的进步，并不是愚蠢的想法。"
+        },
+        {
+          "original": "## II",
+          "zh": "## II"
+        },
+        {
+          "original": "Let us, for the sake of argument, suppose that a hundred years hence we are all of us, on the average, eight times better off in the economic sense than we are to-day. Assuredly there need be nothing here to surprise us.",
+          "zh": "为了论证的方便，让我们假定一百年后，我们所有人平均在经济上都比今天富裕八倍。这当然没有什么值得大惊小怪的。"
+        },
+        {
+          "original": "Now it is true that the needs of human beings may seem to be insatiable. But they fall into two classes—those needs which are absolute in the sense that we feel them whatever the situation of our fellow human beings may be, and those which are relative in the sense that we feel them only if their satisfaction lifts us above, makes us feel superior to, our fellows. Needs of the second class, those which satisfy the desire for superiority, may indeed be insatiable; for the higher the general level, the higher still are they. But this is not so true of the absolute needs—a point may soon be reached, much sooner perhaps than we are all of us aware of, when these needs are satisfied in the sense that we prefer to devote our further energies to non-economic purposes.",
+          "zh": "诚然，人类的需求似乎无法得到满足。但这些需求分为两类：一类是绝对需求，意指无论我们的同胞处于何种境遇，我们都能感觉到的需求；另一类是相对需求，意指只有当满足它们能让我们凌驾于他人之上，令我们自觉优于同胞时，我们才能感受到的需求。第二类需求，即满足优越感的需求，确实可能永远无法满足，因为社会的总体水平越高，这些需求也会随之提高。但是绝对需求并不如此——也许用不了多久，甚至比我们所有人意识到的还要早，这些需求就会得到满足，使我们愿意把此后的精力用于非经济目的。"
+        },
+        {
+          "original": "Now for my conclusion, which you will find, I think, to become more and more startling to the imagination the longer you think about it.",
+          "zh": "现在我要说出我的结论。我想，你考虑得越久，就越会发现它如何令人的想象力感到惊愕。"
+        },
+        {
+          "original": "I draw the conclusion that, assuming no important wars and no important increase in population, the *economic problem* may be solved, or be at least within sight of solution, within a hundred years. This means that the economic problem is not—if we look into the future—*the permanent problem of the human race*.",
+          "zh": "我得出的结论是：假定没有重大的战争、人口也没有大幅增加，*经济问题*在一百年内就可能得到解决，或者至少已能看到解决的前景。这意味着，如果我们展望未来，经济问题并非*人类永恒的问题*。"
+        },
+        {
+          "original": "Why, you may ask, is this so startling? It is startling because—if, instead of looking into the future, we look into the past—we find that the economic problem, the struggle for subsistence, always has been hitherto the primary, most pressing problem of the human race—not only of the human race, but of the whole of the biological kingdom from the beginnings of life in its most primitive forms.",
+          "zh": "你也许会问，这又有什么让人如此惊愕的呢？原因在于，如果我们不是展望未来，而是回顾过去，就会发现经济问题，即为生存而奋斗，迄今为止一直是人类首要的、最紧迫的问题；不仅仅是人类，从生命以最原始的形式出现起，整个生物界都是如此。"
+        },
+        {
+          "original": "Thus we have been expressly evolved by nature—with all our impulses and deepest instincts—for the purpose of solving the economic problem. If the economic problem is solved, mankind will be deprived of its traditional purpose.",
+          "zh": "因此，为了解决经济问题，大自然特意使我们进化成现在的样子，包括我们的所有冲动和最深层的本能。如果经济问题得到解决，人类就将失去原有的传统目标。"
+        },
+        {
+          "original": "Will this be a benefit? If one believes at all in the real values of life, the prospect at least opens up the possibility of benefit. Yet I think with dread of the readjustment of the habits and instincts of the ordinary man, bred into him for countless generations, which he may be asked to discard within a few decades.",
+          "zh": "这会是一件好事吗？只要相信生活确有真正的价值，这一前景至少为益处打开了可能性。然而想到普通人可能被要求在短短几十年之内调整那些经过无数世代养成的习性与本能，我不免感到害怕。"
+        },
+        {
+          "original": "To use the language of to-day—must we not expect a general \"nervous breakdown\"? We already have a little experience of what I mean—a nervous breakdown of the sort which is already common enough in England and the United States amongst the wives of the well-to-do classes, unfortunate women, many of them, who have been deprived by their wealth of their traditional tasks and occupations—who cannot find it sufficiently amusing, when deprived of the spur of economic necessity, to cook and clean and mend, yet are quite unable to find anything more amusing.",
+          "zh": "用今天的语言来说，我们难道不应该预见一场普遍的“神经崩溃”吗？我们已经对我所说的问题有过一点经验：在英美富裕阶层的妻子中，这种神经崩溃已经十分常见。她们中的许多人是不幸的女人，财富使她们失去传统的事务和职业；一旦不再受到经济必需的驱策，做饭、打扫和缝补便无法令她们感到足够有趣，可她们又完全找不到更有趣的事情。"
+        },
+        {
+          "original": "To those who sweat for their daily bread leisure is a longed-for sweet—until they get it.",
+          "zh": "对于那些为每日口粮而挥汗如雨的人来说，闲暇是梦寐以求的甘甜——直到他们真正得到它。"
+        },
+        {
+          "original": "There is the traditional epitaph written for herself by the old charwoman:—",
+          "zh": "有一则传统的墓志铭，是一位老女清洁工为自己写的："
+        },
+        {
+          "original": "Don't mourn for me, friends, don't weep for me never, For I'm going to do nothing for ever and ever.",
+          "zh": "朋友们，莫为我哀伤，莫为我落泪，因为我要永永远远无所事事。"
+        },
+        {
+          "original": "This was her heaven. Like others who look forward to leisure, she conceived how nice it would be to spend her time listening-in—for there was another couplet which occurred in her poem:—",
+          "zh": "这就是她心目中的天堂。和其他盼望闲暇的人一样，她想象着，如果把时间花在收听广播上，该有多么美好——因为她的诗中还有这样两行："
+        },
+        {
+          "original": "With psalms and sweet music the heavens'll be ringing, But I shall have nothing to do with the singing.",
+          "zh": "天堂响彻圣歌与美妙的乐声，但我却不必参与歌唱。"
+        },
+        {
+          "original": "Yet it will only be for those who have to do with the singing that life will be tolerable—and how few of us can sing!",
+          "zh": "然而，只有那些参与歌唱的人才能过得下去——可我们中间又有几个人会唱歌呢！"
+        },
+        {
+          "original": "Thus for the first time since his creation man will be faced with his real, his permanent problem—how to use his freedom from pressing economic cares, how to occupy the leisure, which science and compound interest will have won for him, to live wisely and agreeably and well.",
+          "zh": "因此，自人类诞生以来，人类将首次面对真正的、永恒的问题：如何利用从紧迫经济忧虑中解脱出来的自由，如何支配科学和复利为自己赢得的闲暇，从而明智地、愉快地、美好地生活。"
+        },
+        {
+          "original": "The strenuous purposeful money-makers may carry all of us along with them into the lap of economic abundance. But it will be those peoples, who can keep alive, and cultivate into a fuller perfection, the art of life itself and do not sell themselves for the means of life, who will be able to enjoy the abundance when it comes.",
+          "zh": "那些孜孜不倦、目标明确的赚钱者，也许会把我们所有人带进经济充裕的怀抱。但能够在财富充裕到来时享受它的，将是那些能够保持生命艺术本身的活力，并将它培育得更加完善，而不为了谋生手段出卖自己的人。"
+        },
+        {
+          "original": "Yet there is no country and no people, I think, who can look forward to the age of leisure and of abundance without a dread. For we have been trained too long to strive and not to enjoy. It is a fearful problem for the ordinary person, with no special talents, to occupy himself, especially if he no longer has roots in the soil or in custom or in the beloved conventions of a traditional society. To judge from the behaviour and the achievements of the wealthy classes to-day in any quarter of the world, the outlook is very depressing! For these are, so to speak, our advance guard—those who are spying out the promised land for the rest of us and pitching their camp there. For they have most of them failed disastrously, so it seems to me—those who have an independent income but no associations or duties or ties—to solve the problem which has been set them.",
+          "zh": "但我想，没有一个国家，没有一个民族，能够对闲暇与充裕的时代毫无畏惧地翘首以待。我们长期以来受到的训练，是如何奋斗而不是如何享受。对一个没有特殊才能的普通人而言，如何打发自己的时间，是一个令人畏惧的问题，尤其是当他不再植根于土地、习俗或传统社会中人们钟爱的惯例时。如果依据今天世界各地富裕阶层的行为与成就来评估这一前景，它真叫人沮丧！因为可以说，他们正是我们的先头部队，那些替我们探查应许之地并在那里扎营的人。在我看来，他们中大多数人——那些有独立收入，却没有社会联系、职责或牵挂的人——在解决摆在面前的问题时已经惨败。"
+        },
+        {
+          "original": "I feel sure that with a little more experience we shall use the new-found bounty of nature quite differently from the way in which the rich use it to-day, and will map out for ourselves a plan of life quite otherwise than theirs.",
+          "zh": "我确信，稍微积攒一些经验以后，我们将以完全不同于今天富裕人群的方式利用新近获得的大自然的慷慨馈赠，也会为自己制定完全不同的生活规划。"
+        },
+        {
+          "original": "For many ages to come the old Adam will be so strong in us that everybody will need to do *some* work if he is to be contented. We shall do more things for ourselves than is usual with the rich to-day, only too glad to have small duties and tasks and routines. But beyond this, we shall endeavour to spread the bread thin on the butter—to make what work there is still to be done to be as widely shared as possible. Three-hour shifts or a fifteen-hour week may put off the problem for a great while. For three hours a day is quite enough to satisfy the old Adam in most of us!",
+          "zh": "在未来很长的年代里，我们身上古老的亚当本性依然根深蒂固，以至于每个人都需要做*一些*工作才能心满意足。与今日富人通常的做法相比，我们将亲手做更多事情，并且十分乐意承担一些小职责、小任务和日常事务。除此之外，我们还将尽量把面包薄薄地铺在黄油上——让仍然需要完成的工作由尽可能多的人分担。三小时轮班制或每周十五小时工作制，或许可以让这一难题推迟很久。因为每天工作三个小时，就足以满足我们大多数人身上那古老的亚当本性了！"
+        },
+        {
+          "original": "There are changes in other spheres too which we must expect to come. When the accumulation of wealth is no longer of high social importance, there will be great changes in the code of morals. We shall be able to rid ourselves of many of the pseudo-moral principles which have hag-ridden us for two hundred years, by which we have exalted some of the most distasteful of human qualities into the position of the highest virtues. We shall be able to afford to dare to assess the money-motive at its true value. The love of money as a possession—as distinguished from the love of money as a means to the enjoyments and realities of life—will be recognised for what it is, a somewhat disgusting morbidity, one of those semi-criminal, semi-pathological propensities which one hands over with a shudder to the specialists in mental disease. All kinds of social customs and economic practices, affecting the distribution of wealth and of economic rewards and penalties, which we now maintain at all costs, however distasteful and unjust they may be in themselves, because they are tremendously useful in promoting the accumulation of capital, we shall then be free, at last, to discard.",
+          "zh": "我们还必须预见其他领域的变化。当财富积累不再具有高度的社会重要性时，道德准则将会发生巨大改变。我们可以摆脱许多两个世纪来一直纠缠着我们的伪道德原则；通过这些原则，我们曾把某些最令人反感的人类品质抬升到最高美德的地位。我们将有条件大胆地按照金钱动机的真实价值评价它。把金钱作为占有物而喜爱——不同于将金钱作为享受生活、实现生活真实价值的手段而喜爱——将被认清其本来面目：一种颇为令人厌恶的病态，一种半犯罪、半病理性的癖好，让人不寒而栗，只好将它交给精神疾病专家处理。各种影响财富分配和经济奖惩分配的社会习俗与经济实践，无论其本身多么令人厌恶和不公正，眼下我们都不惜一切代价维持它们，因为它们对于促进资本积累十分有用；届时我们终于可以自由地将它们抛弃。"
+        },
+        {
+          "original": "Of course there will still be many people with intense, unsatisfied purposiveness who will blindly pursue wealth—unless they can find some plausible substitute. But the rest of us will no longer be under any obligation to applaud and encourage them. For we shall inquire more curiously than is safe to-day into the true character of this \"purposiveness\" with which in varying degrees Nature has endowed almost all of us. For purposiveness means that we are more concerned with the remote future results of our actions than with their own quality or their immediate effects on our own environment. The \"purposive\" man is always trying to secure a spurious and delusive immortality for his acts by pushing his interest in them forward into time. He does not love his cat, but his cat's kittens; nor, in truth, the kittens, but only the kittens' kittens, and so on forward for ever to the end of cat-dom. For him jam is not jam unless it is a case of jam to-morrow and never jam to-day. Thus by pushing his jam always forward into the future, he strives to secure for his act of boiling it an immortality.",
+          "zh": "当然，仍会有许多人怀有强烈而得不到满足的目的性，盲目追求财富——除非他们找到某种似乎可信的替代品。但我们其他人将再也没有义务赞扬和鼓励他们。因为我们会以比今天所允许的更加好奇的态度，探究大自然以不同程度赋予几乎所有人的这种“目的性”究竟为何物。所谓目的性，就是我们更关心自己行为在遥远未来的结果，而不是行为本身的品质，或它对我们周遭环境的即时影响。“目的性强”的人总是试图将自己对行为的兴趣不断推向未来，借此令自己的行为获得一种虚假而迷惑人的永恒。他爱的并不是自己的猫，而是它的小猫；实际上，他甚至不爱这些小猫，只爱小猫的小猫，如此永远推演下去，直到猫的世界终结为止。对他而言，除非果酱属于明天、永远不属于今天，否则果酱便不是果酱。他总是把享用果酱的时间推到未来，力图让自己熬制果酱的行动永垂不朽。"
+        },
+        {
+          "original": "Let me remind you of the Professor in *Sylvie and Bruno*:—",
+          "zh": "让我提醒大家想想《西尔维与布鲁诺》中的那位教授："
+        },
+        {
+          "original": "> \"Only the tailor, sir, with your little bill,\" said a meek voice outside the door.",
+          "zh": "> “是裁缝，先生，给您送来账单。”门外传来一个温和的声音。"
+        },
+        {
+          "original": "> \"Ah, well, I can soon settle *his* business,\" the Professor said to the children, \"if you'll just wait a minute. How much is it, this year, my man?\" The tailor had come in while he was speaking.",
+          "zh": "> 教授对孩子们说：“啊，好吧，我很快就能把他的事处理完，你们等一下。今年是多少，我的伙计？”他说话的时候，裁缝已经走了进来。"
+        },
+        {
+          "original": "> \"Well, it's been a-doubling so many years, you see,\" the tailor replied, a little gruffly, \"and I think I'd like the money now. It's two thousand pound, it is!\"",
+          "zh": "> “嗯，您知道的，已经连着翻了这么多年了，”裁缝有点粗声粗气地回答，“我想现在就把钱拿走。一共两千镑！”"
+        },
+        {
+          "original": "> \"Oh, that's nothing!\" the Professor carelessly remarked, feeling in his pocket, as if he always carried at least *that* amount about with him. \"But wouldn't you like to wait just another year and make it *four* thousand? Just think how rich you'd be! Why, you might be a *king*, if you liked!\"",
+          "zh": "> “噢，那算不了什么！”教授随意地说，摸了摸自己的口袋，好像他随时至少带着这么多钱似的。“可是你不想再等一年，让它变成*四千*镑吗？想想你会多么富有！你要愿意，都可以当个*国王*了！”"
+        },
+        {
+          "original": "> \"I don't know as I'd care about being a king,\" the man said thoughtfully. \"But it *dew* sound a powerful sight o' money! Well, I think I'll wait——\"",
+          "zh": "> “我倒不觉得我想当国王，”那人若有所思地说，“不过这钱听上去*真*是一大笔！好吧，我想我还是等等吧——”"
+        },
+        {
+          "original": "> \"Of course you will!\" said the Professor. \"There's good sense in *you*, I see. Good-day to you, my man!\"",
+          "zh": "> “那当然！”教授说，“我看你挺有头脑的。再会，我的伙计！”"
+        },
+        {
+          "original": "> \"Will you ever have to pay him that four thousand pounds?\" Sylvie asked as the door closed on the departing creditor.",
+          "zh": "> 当门在离去的债主身后关上时，西尔维问：“您将来真的会把那四千镑付给他吗？”"
+        },
+        {
+          "original": "> \"*Never*, my child!\" the Professor replied emphatically. \"He'll go on doubling it till he dies. You see, it's *always* worth while waiting another year to get twice as much money!\"",
+          "zh": "> “*永远不会*，我的孩子！”教授斩钉截铁地回答，“他会一直翻倍，直到死去。你瞧，多等一年就能拿到双倍的钱，那是*永远*值得的啊！”"
+        },
+        {
+          "original": "Perhaps it is not an accident that the race which did most to bring the promise of immortality into the heart and essence of our religions has also done most for the principle of compound interest and particularly loves this most purposive of human institutions.",
+          "zh": "有一个族群，把永生的承诺带入我们的宗教核心与本质，贡献最大；同时，它对复利原则的贡献也最大，并且尤其热爱这一人类制度中目的性最强的制度。这也许并非偶然。"
+        },
+        {
+          "original": "I see us free, therefore, to return to some of the most sure and certain principles of religion and traditional virtue—that avarice is a vice, that the exaction of usury is a misdemeanour, and the love of money is detestable, that those walk most truly in the paths of virtue and sane wisdom who take least thought for the morrow. We shall once more value ends above means and prefer the good to the useful. We shall honour those who can teach us how to pluck the hour and the day virtuously and well, the delightful people who are capable of taking direct enjoyment in things, the lilies of the field who toil not, neither do they spin.",
+          "zh": "因此，我看到我们可以自由地回归某些最确凿的宗教原则和传统美德：贪婪是一种罪恶，索取高利贷利息是一种不端行为，爱钱令人厌恶；那些最少为明日忧虑的人，才最真诚地走在美德与健全智慧的道路上。我们将再次把目的置于手段之上，以好的东西优先于有用的东西。我们将尊敬那些能教导我们如何善良而美好地把握此时此日的人，那些能够直接从事物中获得乐趣的可爱的人，那些野地里的百合——既不劳苦，也不纺线。"
+        },
+        {
+          "original": "But beware! The time for all this is not yet. For at least another hundred years we must pretend to ourselves and to every one that fair is foul and foul is fair; for foul is useful and fair is not. Avarice and usury and precaution must be our gods for a little longer still. For only they can lead us out of the tunnel of economic necessity into daylight.",
+          "zh": "但要当心！这一切的时机还没有到来。在至少此后的一百年里，我们仍必须对自己和每一个人假称美即是丑，丑即是美；因为丑有用，而美无用。贪婪、高利贷与谨慎还必须在此后一小段时间里充当我们的神祇。因为只有它们才能带领我们走出经济必需的隧道，步入日光之中。"
+        },
+        {
+          "original": "I look forward, therefore, in days not so very remote, to the greatest change which has ever occurred in the material environment of life for human beings in the aggregate. But, of course, it will all happen gradually, not as a catastrophe. Indeed, it has already begun. The course of affairs will simply be that there will be ever larger and larger classes and groups of people from whom problems of economic necessity have been practically removed. The critical difference will be realised when this condition has become so general that the nature of one's duty to one's neighbour is changed. For it will remain reasonable to be economically purposive for others after it has ceased to be reasonable for oneself.",
+          "zh": "因此，在并不十分遥远的将来，我期待全体人类生活的物质环境将发生有史以来最巨大的变化。当然，这一切将逐渐发生，而非以剧变的方式发生。事实上，这一过程已经开始。事态的发展只不过是：经济必需的问题在越来越多、越来越广泛的人群和阶层中实际上被消除了。当这种状态变得普遍到使人们对邻人的责任的性质因此改变时，关键的区别便会显现。因为即使为自己设定经济目标已经不再合理，为他人设定经济目标仍然是合理的。"
+        },
+        {
+          "original": "The *pace* at which we can reach our destination of economic bliss will be governed by four things—our power to control population, our determination to avoid wars and civil dissensions, our willingness to entrust to science the direction of those matters which are properly the concern of science, and the rate of accumulation as fixed by the margin between our production and our consumption; of which the last will easily look after itself, given the first three.",
+          "zh": "我们到达经济幸福之境的*速度*取决于四个方面：我们控制人口的能力；我们避免战争和内乱的决心；我们是否愿意把本来就应由科学掌管的事务交给科学处理；以及由生产与消费之差所决定的积累速度。只要具备前三项，最后一项便自然不成问题。"
+        },
+        {
+          "original": "Meanwhile there will be no harm in making mild preparations for our destiny, in encouraging, and experimenting in, the arts of life as well as the activities of purpose.",
+          "zh": "与此同时，为迎接我们的命运略作准备，并无害处；除了目的性的活动之外，也可以鼓励并尝试生活的艺术。"
+        },
+        {
+          "original": "But, chiefly, do not let us overestimate the importance of the economic problem, or sacrifice to its supposed necessities other matters of greater and more permanent significance. It should be a matter for specialists—like dentistry. If economists could manage to get themselves thought of as humble, competent people, on a level with dentists, that would be splendid!",
+          "zh": "不过最重要的是，不要高估经济问题的重要性，也不要为了所谓的经济必需而牺牲其他更重要、更恒久的事情。它应该成为专家们的事务，就像牙科学一样。如果经济学家能让自己被看成谦逊而能干的人，与牙医处同一地位，那就太好了！"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "case-for-learned-index-structures",
+    "title": "学习型索引：不完美的模型，如何构建可靠的系统？",
+    "original": "The Case for Learned Index Structures",
+    "date": "2027-01-01T18:00:00+08:00",
+    "byline": "Tim Kraska、Alex Beutel、Ed H. Chi、Jeffrey Dean、Neoklis Polyzotis · SIGMOD，2018 · 约 45–60 分钟",
+    "links": [
+      {
+        "label": "读原文（作者预印本 PDF）",
+        "url": "https://arxiv.org/pdf/1712.01208"
+      }
+    ],
+    "topics": [
+      "AI",
+      "软件开发",
+      "机器学习",
+      "实验与证据"
+    ],
+    "summary": "作者将索引视为从键到记录位置的预测问题。机器学习利用数据分布给出候选位置，传统算法负责精确校验。论文的学习型布隆过滤器实验以170万个URL为例，单独的模型漏判率达55%，经备用布隆过滤器保障已知集合零漏判，在目标误报率1%的条件下用量从2.04 MB降至1.31 MB。",
+    "caveat": "优势取决于数据分布、查询方式和模型推理成本。分布移位、频繁更新及未知查询的实际误报率均需要额外验证。",
+    "quickread": "关注位置预测后的校验，以及学习型布隆过滤器的备用结构。",
+    "application": "在模型负责提出候选、确定性程序负责校验的系统中，分别衡量候选质量和端到端正确性。"
+  },
+  {
+    "slug": "regret-temporal-pattern-replication",
+    "title": "做错的事，还是没做的事？重新检验后悔的时间规律",
+    "original": "A very public replication of the temporal pattern to people's regrets",
+    "date": "2027-01-01T20:00:00+08:00",
+    "byline": "Jerry Richardson、Thomas Gilovich · Royal Society Open Science，2023 · 约 12–15 分钟",
+    "links": [
+      {
+        "label": "读出版社原文（可能受访问限制）",
+        "url": "https://doi.org/10.1098/rsos.221574"
+      },
+      {
+        "label": "公开出版版 PDF",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/A_very_public_replication_of_the_temporal_pattern_to_people%27s_regrets.pdf"
+      },
+      {
+        "label": "康奈尔大学开放存档",
+        "url": "https://ecommons.cornell.edu/entities/publication/0cb2eb5b-f492-43c4-aaf4-513b1db7179a"
+      }
+    ],
+    "topics": [
+      "心理学",
+      "决策",
+      "实验与证据"
+    ],
+    "summary": "研究者在芝加哥心理科学博物馆比较人们对短期行为和回顾一生时的后悔。短期组58%更后悔做过的事；长期组49%更后悔没做的事，未显著超过半数。此前32人的研究中，84%更后悔长期的不行动。本次报告样本为2600，支持后悔类型的相对权重随时间视角变化，但仅部分复现旧结果。",
+    "caveat": "博物馆访客并非随机样本，参与者年龄未知，可能看见他人的选择，样本排除说明与人数也值得核对。后悔程度并不等同于原决策的合理性。",
+    "quickread": "对照结果与讨论，理解部分复现不同于否定全部原始结论。",
+    "application": "面对可逆选择时，先设计小规模试验，以真实反馈代替想象中的后悔。",
+    "body": {
+      "language": "en",
+      "rights": "© 2023 Jerry Richardson、Thomas Gilovich；Royal Society Open Science 原文采用 CC BY 4.0 许可（https://creativecommons.org/licenses/by/4.0/）。原文按公开出版版本整理，参考文献、表格与脚注转为 Markdown；中文为本栏目译文，非作者官方译本。",
+      "rights_url": "https://ecommons.cornell.edu/entities/publication/0cb2eb5b-f492-43c4-aaf4-513b1db7179a",
+      "blocks": [
+        {
+          "original": "## A very public replication of the temporal pattern to people's regrets",
+          "zh": "## 对后悔的时间规律进行公开现场复现"
+        },
+        {
+          "original": "Jerry Richardson and Thomas Gilovich — Department of Psychology, Cornell University, Ithaca, NY 14850, USA",
+          "zh": "Jerry Richardson 与 Thomas Gilovich —— 美国纽约州伊萨卡康奈尔大学心理学系，邮编 14850"
+        },
+        {
+          "original": "Richardson J, Gilovich T. 2023. *R. Soc. Open Sci.* 10: 221574. [https://doi.org/10.1098/rsos.221574](https://doi.org/10.1098/rsos.221574)",
+          "zh": "Richardson J，Gilovich T，2023 年，《Royal Society Open Science》10：221574。[DOI](https://doi.org/10.1098/rsos.221574)"
+        },
+        {
+          "original": "## Abstract",
+          "zh": "## 摘要"
+        },
+        {
+          "original": "Most people recognize that mistaken actions generally sting more than equally mistaken and consequential failures to act (Gleicher *et al.* 1990 *Pers. Soc. Psychol. Bull.* **16**, 284–295 (doi:10.1177/0146167290162009); Kruger *et al.* 2005 *J. Pers. Soc. Psychol.* **88**, 725–735 (doi:10.1037/0022-3514.88.5.725); Landman 1987 *Pers. Soc. Psychol. Bull.* **13**, 524–536 (doi:10.1177/0146167287134009)). At the same time, most people have some intuitive appreciation of Whittier's claim that ‘For all sad words of tongue and pen, the saddest are these, “It might have been”’. As a result, few are surprised to learn that when people look back on their lives and identify what they regret most, they mention regrets of inaction significantly more often than regrets of action. Gilovich and Medvec (Gilovich & Medvec 1994 *J. Pers. Soc. Psychol.* **67**, 357–365 (doi:10.1037/0022-3514.67.3.357); Gilovich & Medvec 1995 *Psychol. Rev.* **102**, 379–395 (doi:10.1037/0033-295X.102.2.379)) identified the overarching pattern that incorporates both intuitions: regrets of recent vintage tend to centre on mistakes of action, but long-term regrets tend to involve failures to act. We conducted a replication of Gilovich and Medvec in the field using a unique source: a new museum in Chicago devoted to psychological science. We replicated the significant interaction between action/inaction and temporal perspective, but the precise pattern of that interaction diverged from that reported earlier.",
+          "zh": "大多数人都认识到，错误的行动通常比同样错误且后果相当的不行动更令人痛苦（Gleicher 等，1990，Pers. Soc. Psychol. Bull. 16, 284–295，doi:10.1177/0146167290162009；Kruger 等，2005，J. Pers. Soc. Psychol. 88, 725–735，doi:10.1037/0022-3514.88.5.725；Landman，1987，Pers. Soc. Psychol. Bull. 13, 524–536，doi:10.1177/0146167287134009）。与此同时，大多数人也能直观理解惠蒂尔的感慨：“在所有悲伤的口头和书面言语中，最悲伤的是‘本来可以如此’。”因此，当人们回首一生，指出自己最后悔的事情时，他们显著更常提到不行动的遗憾，而非行动的遗憾，这并不令人意外。Gilovich 与 Medvec（Gilovich & Medvec，1994，J. Pers. Soc. Psychol. 67, 357–365，doi:10.1037/0022-3514.67.3.357；Gilovich & Medvec，1995，Psychol. Rev. 102, 379–395，doi:10.1037/0033-295X.102.2.379）发现了一个兼容这两种直觉的总体规律：近期遗憾往往集中于错误的行动，而长期遗憾往往涉及未采取行动。我们利用一个独特的数据来源——芝加哥一座以心理科学为主题的新博物馆——在实地复现了 Gilovich 和 Medvec 的研究。我们复现了行动/不行动与时间视角之间的显著交互作用，但这一交互作用的具体模式与之前报告的结果不同。"
+        },
+        {
+          "original": "**Keywords:** replication, regret, judgement and decision-making",
+          "zh": "关键词：复现、后悔、判断与决策"
+        },
+        {
+          "original": "## 1. Introduction",
+          "zh": "## 1. 引言"
+        },
+        {
+          "original": "There are two common but competing intuitions about what people regret most in life. Most people recognize that mistaken actions generally sting more than equally mistaken and consequential failures to act. Suffering that results from changing jobs, switching sections of a class or altering a travel itinerary is generally more intense than when it results from sticking with the status quo [1–5]. At the same time, most people have some intuitive appreciation of Whittier's claim that ‘For all sad words of tongue and pen, the saddest are these, “It might have been”’. As a result, few are surprised to learn that when people are asked to look back on their lives and identify what they regret most, they mention regrets of inaction significantly more often than regrets of action [2,6–9].",
+          "zh": "人们对人生中最后悔的事情有两种常见却相互竞争的直觉。大多数人都认识到，错误的行动通常比同样错误且后果相当的不行动更令人痛苦。更换工作、调换课程班级或改变旅行行程所带来的痛苦，通常比维持现状所带来的痛苦更强烈 [1–5]。与此同时，大多数人也能直观理解惠蒂尔的感慨：“在所有悲伤的口头和书面言语中，最悲伤的是‘本来可以如此’。”因此，当人们被要求回顾一生并指出自己最后悔的事情时，他们提到不行动的遗憾显著多于行动的遗憾，这并不使人意外 [2,6–9]。"
+        },
+        {
+          "original": "Gilovich & Medvec [8,9] identified the overarching structure that incorporates both intuitions: recent regrets tend to centre on mistakes of action, but long-term regrets tend to involve failures to act. Gilovich and colleagues found support for this temporal pattern in people's reports of their biggest regrets in the near term and long term, in forced-choice assessments of what they regret most in the two time frames, and in the regrets implied by people's assessments of what they would do differently with the benefit of hindsight [1,2,8,9]. Their findings are echoed in studies that show greater regret over actions in the short term *or* greater regret over inaction in the long term [10–13] and in a recent report of a series of replication efforts involving four of the five paradigms used by Gilovich & Medvec [14].",
+          "zh": "Gilovich 和 Medvec [8,9] 发现了兼容这两种直觉的总体结构：近期的遗憾往往集中于错误的行动，而长期遗憾往往涉及未采取行动。Gilovich 及其同事在以下方面发现了支持这一时间规律的证据：人们对短期和长期最大遗憾的报告、被要求在两种时间跨度内强制选择自己最后悔的事情，以及通过事后回顾评估自己会采取哪些不同做法时隐含的遗憾 [1,2,8,9]。他们的发现也与其他研究相呼应：短期内人们对行动更加后悔，或长期内对不行动更加后悔 [10–13]；近期还有一项系列复现研究的报告，该研究采用了 Gilovich 和 Medvec 所用五种研究范式中的四种 [14]。"
+        },
+        {
+          "original": "Gilovich & Medvec [9] also provided evidence for the psychological processes responsible for this temporal pattern. People make more behavioural changes to deal with regrets of action than regrets of inaction, and they engage in more psychological work to deal with those regrettable actions that are not amenable to behavioural change. In addition, regrets of inaction do not diminish with the passage of time as much as regrets of action do because: (i) people often romanticize and exaggerate all the good things that would have happened on the road not taken and (ii) the worries and concerns they had that prevented them from acting at the critical time period seem less compelling with the passage of time, making their earlier inaction seem less justified.",
+          "zh": "Gilovich 和 Medvec [9] 还提供了产生这一时间规律的心理过程的证据。为处理行动带来的遗憾，人们比处理不行动带来的遗憾更倾向于改变自己的行为；对于那些无法借助行为改变来弥补的令人遗憾的行动，他们也投入更多心理努力。此外，不行动的遗憾不会像行动的遗憾那样随时间推移而减轻，原因有二：(i) 人们往往会美化和夸大未曾走过的道路上本可以发生的一切好事；(ii) 当初在关键时刻阻止他们采取行动的忧虑，随着时间推移似乎不再那么有说服力，使得先前的不行动看起来更缺乏正当理由。"
+        },
+        {
+          "original": "Other studies of regret have examined the relative magnitude of regrets of action and inaction [15], the intensity of long- and short-term regrets operationalized as more or less than 1 year in the past [6], or they have altered the wording of the stimuli and dependent variable used by Gilovich & Medvec [9] to investigate how responsible respondents feel for their regrets [14].",
+          "zh": "其他关于后悔的研究考察了行动与不行动造成遗憾的相对程度 [15]，考察了将长期和短期分别操作化为一年以前或一年以内时遗憾的强度 [6]，或者改变了 Gilovich 和 Medvec [9] 所用刺激材料和因变量的措辞，来调查受访者对自己的遗憾有多少责任感 [14]。"
+        },
+        {
+          "original": "To further explore the temporal pattern to regrets of action and inaction, we conducted a replication of Study 5 from Gilovich & Medvec [8]. Interestingly, Yeung & Feldman [14] replicated the temporal pattern reported by Gilovich and Medvec in three of the four paradigms they used in their series of replications, the one exception being Gilovich and Medvec's Study 5, making it an especially inviting target for the present replication effort. In that original study, adult participants from around town (Yeung and Feldman used MTurk respondents) were asked to think of (but not write down) their biggest regret of action and biggest regret of inaction from the past week, as well as the biggest regrets of both types over their entire lives, with the order of the time period counterbalanced across participants. Participants were then asked, for each time period, which they regretted more, the action or inaction regret. Gilovich and Medvec found that a significantly greater number of participants reported regretting their long-term inactions more than their long-term actions, but there was no significant difference in the number reporting one type of short-term regret or the other.",
+          "zh": "为了进一步探索行动与不行动遗憾的时间规律，我们复现了 Gilovich 和 Medvec [8] 的研究 5。有趣的是，Yeung 和 Feldman [14] 在系列复现中所采用的四种范式中，有三种复现了 Gilovich 和 Medvec 报告的时间规律；唯一的例外是 Gilovich 和 Medvec 的研究 5，这使它成为本次复现特别值得研究的目标。在原始研究中，研究者请当地的成年参与者（Yeung 和 Feldman 则使用了 MTurk 的受访者）想一想（但不写下）他们过去一周中最大的行动遗憾与最大的未行动遗憾，以及迄今为止一生中这两种类型各自最大的遗憾，并在参与者之间平衡时间段的呈现顺序。随后，研究者要求参与者在每个时间段内指出他们更后悔哪一种遗憾：行动还是不行动。Gilovich 和 Medvec 发现，报告长期不行动遗憾更大的参与者显著多于报告长期行动遗憾更大的人，但报告这两种短期遗憾的人数之间没有显著差异。"
+        },
+        {
+          "original": "To test the reliability of this frequently cited result, we analysed data from an unusual (and, we believe, an unusually interesting) source. *Mindworks: The Science of Thinking* is an interactive science museum devoted to expanding the public's understanding of, well, thinking. Located right on ‘the Miracle Mile’ of Michigan Avenue in downtown Chicago, the museum has quickly become a popular destination for both local residents and tourists. Visitors can participate in a number of classic experiments in judgement, decision-making and psychological science more broadly. One exhibit invites participants to consider their biggest regrets.",
+          "zh": "为了检验这一频繁被引用的结果的可靠性，我们分析了一个非同寻常（而我们认为也格外有趣）的来源的数据。Mindworks: The Science of Thinking（思考的科学）是一座互动科学博物馆，致力于提高公众对——没错——思考本身的理解。该博物馆位于芝加哥市中心密歇根大道的“华丽一英里”，迅速成为当地居民和游客都喜爱的去处。访客可以参加许多有关判断、决策及更广泛心理科学的经典实验。其中一个展览邀请参与者思考自己最大的遗憾。"
+        },
+        {
+          "original": "## 2. Method",
+          "zh": "## 2. 方法"
+        },
+        {
+          "original": "Anyone who participates in the regret exhibit is handed either a blue or red card. Those given a blue card are asked ‘When you look back on the last few days, what are your biggest regrets?’ They are then further asked to write down ‘something you DID that you now wish you had not done’ and ‘something you DID NOT do that you now wish you had done’. Those given a red card answer the same questions, but not about their biggest regrets of the last few days, but their biggest regrets in their ‘life to this point’. Both groups of visitors are then asked which they regret more, what they did or what they did not do, and to indicate their choice by placing their (blue or red) card on one of two pegs on the museum wall. Visitors can therefore see whether one colour, representing the short-term or long-term time frame (the independent variable), is more often placed on the regrettable action or regrettable inaction peg (the dependent measure). The cards are taken down each day, so visitors are not exposed to a substantial set of responses.",
+          "zh": "每位参加遗憾展览的人都会获得一张蓝色或红色卡片。获得蓝色卡片的人会被问到：“回顾过去几天，你最大的遗憾是什么？”随后他们被要求写下“一件你做过、而现在希望自己没做过的事情”和“一件你没做、而现在希望自己做过的事情”。获得红色卡片的人回答相同的问题，但不再针对过去几天的最大遗憾，而针对他们“迄今为止的人生”中最大的遗憾。接着，两组访客都要回答自己更后悔哪一类——做过的事还是没做的事，并将自己的蓝色或红色卡片放在博物馆墙上的两个挂钩之一，以表明自己的选择。因此，访客可以看到，代表短期或长期时间跨度（自变量）的某一种颜色的卡片，在行动遗憾或不行动遗憾的挂钩上（因变量）出现得是否更多。卡片每天都会被取下，因此访客不会看到大量的回答。"
+        },
+        {
+          "original": "A description of this exhibit in the museum is posted on the *Mindworks* website, making it possible that some participants had visited the website and were aware of the purpose of the investigation beforehand. Note, however, that anyone who arrives at the *Mindworks* website has to click on at least two additional links to get to the description of the regret exhibit. The museum's director, furthermore, assured us that the ‘vast majority’ of museum visitors ‘come off the street’ and are ‘unfamiliar with behavioural science’. Although we cannot rule out the possibility that some volunteers' responses could have been influenced by the description of the exhibit posted on the website, considering the unplanned nature of most museum visits, the visitors’ unfamiliarity with behavioural science and the number of clicks necessary to find the hypotheses on the museum website, we believe it is unlikely.",
+          "zh": "博物馆的 Mindworks 网站发布了该展览的介绍，因此部分参与者可能此前浏览过网站，事先了解调查目的。不过请注意，任何进入 Mindworks 网站的人都必须再点击至少两个链接才能访问遗憾展览的介绍。此外，博物馆馆长向我们保证，“绝大多数”博物馆访客是“从街上走进来的”，且“不熟悉行为科学”。虽然我们无法排除部分志愿者的回答受到网站展览介绍影响的可能性，但考虑到大多数博物馆参观行为并非事先计划、访客对行为科学的陌生程度，以及要找到网站上研究假设所需的点击次数，我们认为这种可能性很小。"
+        },
+        {
+          "original": "Our replication adhered closely to the original study's stimuli, dependent variable (the forced-choice response) and data analysis. It differed from the original study in (i) sample size (to power the replication sufficiently); (ii) location (although both our study and the original involve US volunteers in the field); (iii) within-subjects versus between-subjects design (participants in the original study were asked about their regrets in both the short term and long term, whereas those in the replication were asked about one or the other); and (iv) the format of responses (participants in the original study responded orally whereas those in our replication wrote their responses on a card, which they hung—anonymously—on a wall). The within-subjects nature of the original study increased its power, but the vastly greater number of respondents in the replication (*n* = 2600 versus 32) more than compensated for that feature of the two designs. Methodological similarities and differences between [8], Study 5, and our replication are outlined in table 1.",
+          "zh": "我们的复现严格沿用了原始研究的刺激材料、因变量（强制选择回答）和数据分析方法。与原始研究不同的方面包括：(i) 样本量（为复现提供足够的统计功效）；(ii) 地点（尽管我们的研究与原始研究都涉及美国实地志愿者）；(iii) 被试内设计与被试间设计（原始研究的参与者同时被问及短期和长期遗憾，而复现研究的参与者只被问及其中之一）；(iv) 回答形式（原始研究的参与者口头回答，而我们的复现研究参与者将回答写在卡片上，并匿名挂在墙上）。原始研究的被试内设计提高了其统计功效，但复现研究远大于原始研究的受访者人数（n = 2600 对 32）充分补偿了两种设计的这一差异。表 1 概述了文献 [8] 中研究 5 与本复现在方法上的相同和不同之处。"
+        },
+        {
+          "original": "Table 1. Differences and similarities between Gilovich & Medvec [8], Study 5 (the original study) and the replication study. Comparisons between the two studies are categorized as either different, close or exact.\n\ncomparison between original and replication studies\n\n| study | [8] | current replication | comparison |\n| --- | --- | --- | --- |\n| sample size | *n* = 32 | *n* = 2600 | different |\n| participants | locals in Ithaca, NY | anyone from anywhere in the world visiting the *Mindwise* museum in Chicago, IL | different |\n| study location | in the field (bus stops and laundromats in Ithaca, NY) | in the field (visitors to *Mindwise* museum, Chicago, IL) | close |\n| design | within-subjects | between-subjects | different |\n| response format | oral | written | different |\n| time period | looking back on life to this point (long term) versus the past week (short term) | looking back on life to this point (long term) versus the last few days (short term) | close |\n| forced-choice response | more regret for either an action or a failure to act | more regret for either an action or a failure to act | exact |\n| analysis | given the within-subjects design, a *z-*test on the difference in the number of participants who reported regretting their action more in the short term and their inaction more in the long term, and the number reporting the opposite pattern | given the between-subjects design, a *χ*² test on the responses of all participants | close |",
+          "zh": "表 1. Gilovich 与 Medvec [8] 的研究 5（原始研究）与本复现之间的差异和相同之处。二者的比较分为不同、接近或完全相同三类。\n\n原始研究与复现研究的比较\n\n| 研究项目 | 文献 [8] | 当前复现 | 比较 |\n| --- | --- | --- | --- |\n| 样本量 | n = 32 | n = 2600 | 不同 |\n| 参与者 | 纽约州伊萨卡当地居民 | 世界各地前往伊利诺伊州芝加哥 Mindwise 博物馆的访客 | 不同 |\n| 研究地点 | 实地（纽约州伊萨卡的公交站和自助洗衣店） | 实地（芝加哥 Mindwise 博物馆访客） | 接近 |\n| 设计 | 被试内 | 被试间 | 不同 |\n| 回答形式 | 口头 | 书面 | 不同 |\n| 时间跨度 | 回顾迄今为止的一生（长期）或过去一周（短期） | 回顾迄今为止的一生（长期）或过去几天（短期） | 接近 |\n| 强制选择回答 | 在采取行动与未采取行动中选择更后悔的一项 | 在采取行动与未采取行动中选择更后悔的一项 | 完全相同 |\n| 分析 | 鉴于被试内设计，对报告短期内更后悔行动而长期内更后悔不行动的参与者人数与报告相反模式的人数之差进行 z 检验 | 鉴于被试间设计，对所有参与者的回答进行 χ² 检验 | 接近 |"
+        },
+        {
+          "original": "The museum shared the responses of all the visitors who participated in this exhibit during its first year of operation (minus a trial period during the first few weeks when the cards were not collected or labelled as action or inaction)—2600 in all. Data collection began in mid-July 2021 and lasted until the end of July 2022. Eighty-four cards from the long-term condition and 77 cards from the short-term condition were not labelled as to whether they represented a greater regret of action or inaction and were therefore excluded from the data. The original study asked 32 respondents about both their biggest short-term and long-term regrets and found that, when considering their biggest short-term regrets, 53% (*n* = 17) said they most regretted an action they had taken and 47% (*n* = 15) said they most regretted an inaction. In the long term, in contrast, only 16% (*n* = 5) reported greater regret over an action taken and 84% (*n* = 27) reported greater regret over an inaction. We ran a *χ*² sensitivity analysis for our replication based on our sample size (*n* = 2600 between-subjects participants) with a conservative estimate of assumed power (1 – *β* = 0.95) and found that we could reliably detect an effect size as small as *w* = 0.07 assuming *α* = 0.05. The code for this analysis can be found at [https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97](https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97). A typical recommendation for replications is to use a sample size 2.5 times bigger than that used in the original study [16]. At over 80 times the sample size of the original, our replication is sensitive enough to detect quite small effects.",
+          "zh": "博物馆提供了其开始运营第一年参加该展览的所有访客的回答（除去最初几周的试运行期，当时卡片尚未被收集或标明行动或不行动），总计 2600 份。数据收集始于 2021 年 7 月中旬，持续到 2022 年 7 月底。长期条件下的 84 张卡片和短期条件下的 77 张卡片没有标明它们是否代表更大的行动或不行动遗憾，因此被排除在数据之外。原始研究要求 32 名受访者同时回答短期与长期最大的遗憾，发现考虑最大的短期遗憾时，53%（n = 17）表示最后悔采取过的行动，47%（n = 15）表示最后悔未采取的行动。相比之下，从长期来看，仅 16%（n = 5）报告对采取过的行动更后悔，而 84%（n = 27）报告对不行动更后悔。我们基于复现的样本量（被试间参与者 n = 2600）进行 χ² 敏感性分析，采用保守的假设统计功效估计（1 – β = 0.95）；假设 α = 0.05，我们发现能可靠检测小至 w = 0.07 的效应量。该分析的代码见 [https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97](https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97)。复现研究常见的建议是采用原始研究 2.5 倍的样本量 [16]。我们的复现拥有原始研究 80 倍以上的样本量，足够敏感，能够检测相当小的效应。"
+        },
+        {
+          "original": "## 3. Results",
+          "zh": "## 3. 结果"
+        },
+        {
+          "original": "A *χ*² contingency test revealed a significant temporal pattern to respondents' reports of regrets of action and inaction in the long term and short term, *χ*² (1, *n* = 2600) = 11.07, *p* < 0.001, *w* = 0.065, 95% CI [0.03, 0.10], replicating the main results reported by Gilovich & Medvec [8]. When asked to think about their biggest regrets over the past few days, significantly more participants (58%) (*n* = 743) said they were more troubled by their most regrettable action than their most regrettable inaction (42%) (*n* = 541), *z* = 5.67, *p* < 0.0001, 95% CI [0.55, 0.61]. But when asked to think about their biggest regrets in their ‘life to this point’, only 51% (*n* = 675) said they were more troubled by their most regrettable action, a percentage not significantly different from the null (*z* = 0.94, *p* = 0.35, 95% CI [0.49, 0.54]), whereas 49% (*n* = 641) indicated that they were more troubled by their most regrettable inaction.",
+          "zh": "χ² 列联表检验显示，受访者报告的长期和短期行动及不行动遗憾存在显著的时间规律：χ² (1, n = 2600) = 11.07，p < 0.001，w = 0.065，95% CI [0.03, 0.10]，复现了 Gilovich 和 Medvec [8] 报告的主要结果。当被要求思考过去几天的最大遗憾时，显著更多的参与者（58%，n = 743）表示自己更为最大的行动遗憾所困扰，而不是最大的未行动遗憾（42%，n = 541），z = 5.67，p < 0.0001，95% CI [0.55, 0.61]。但当被要求思考“迄今为止的人生”中最大的遗憾时，只有 51%（n = 675）表示更为其最大行动遗憾所困扰，这一比例与零假设的比例无显著差异（z = 0.94，p = 0.35，95% CI [0.49, 0.54]），而 49%（n = 641）表示更为其最大未行动遗憾所困扰。"
+        },
+        {
+          "original": "This article received results-blind in-principle acceptance (IPA) at *Royal Society Open Science*. Following IPA, the accepted Stage 1 version of the manuscript, not including results and discussion, was registered on the OSF ([https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374](https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374)). This registration was performed after data analysis. All conditions run and measures collected in the study are reported in this analysis. All data and code can be found at [https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97](https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97).",
+          "zh": "本文获得 Royal Society Open Science 不考虑研究结果的原则性接受（IPA）。在 IPA 之后，论文获接受的第一阶段稿件版本（不包括结果和讨论）在 OSF 上注册（[https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374](https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374)）。这一注册是在数据分析之后完成的。研究运行的所有条件和收集的所有测量数据均在本分析中报告。所有数据和代码可见 [https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97](https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97)。"
+        },
+        {
+          "original": "## 4. Discussion and conclusion",
+          "zh": "## 4. 讨论与结论"
+        },
+        {
+          "original": "Our study replicated the core finding reported by Gilovich & Medvec [8]—the extent to which people are troubled more by regrets of action or inaction varies predictably as a function of temporal perspective. In the present study, although the museum's visitors reported being more troubled by their biggest regrets of action in the short term, in the long term, there was no significant difference in the number reporting being more troubled by one type of regret or the other. Interestingly, the simple effects tests in the two studies yielded different patterns of significance underlying the reported interaction. Gilovich & Medvec's participants did not ‘favour’ one type of regret over the other in the short term, but a significant majority reported being more troubled by their biggest regret of inaction in the long term. By contrast, a significant majority of our participants were more troubled by their biggest regret of action in the short term, but as noted, there was no significant difference in the most troublesome type of regret in the long term. The present results, then, can be considered a successful replication in the sense that action regrets loom larger in people's minds in the short term than with the passage of time (or, alternatively, that inaction regrets loom larger with the passage of time). At the same time, the difference in the simple effects obtained by Gilovich and Medvec and in the present study means that the present effort should be viewed as a partial replication.",
+          "zh": "我们的研究复现了 Gilovich 和 Medvec [8] 报告的核心发现：人们更为行动遗憾还是不行动遗憾所困扰的程度，会随时间视角发生可预测的变化。本研究中，尽管博物馆访客报告自己在短期内更为最大行动遗憾所困扰，但在长期内，报告更为其中一种遗憾所困扰的人数与报告另一种的人数没有显著差异。有趣的是，两项研究的简单效应检验得到了不同的显著性模式，而这些模式构成所报告交互作用的基础。Gilovich 和 Medvec 的参与者在短期内并不“偏向”其中一种遗憾，但在长期内，显著多数的人报告自己更为最大不行动遗憾所困扰。相比之下，我们的参与者中有显著多数在短期内更为最大行动遗憾所困扰，但如前所述，长期内最令人困扰的遗憾类型没有显著差异。因此，本研究结果就以下意义而言可被视为一次成功的复现：行动遗憾在短期内在人们的心中比随时间推移更突出（或者反过来说，不行动的遗憾随着时间推移变得更加突出）。与此同时，Gilovich 和 Medvec 的研究与本研究所取得的简单效应之间的差异意味着，应当把本次研究视为部分复现。"
+        },
+        {
+          "original": "Why might the precise pattern of results differ across the two studies? It is impossible to know, but one obvious possibility is the inherent noise involved in conducting a study in a science museum, where the respondents read the instructions themselves rather than having them delivered to them by an experimenter, and where some did so by themselves and others in the company of who knows how many others. The greater noise involved in the present study may also be reflected in the smaller effect size of the observed interaction in the present study (*w* = 0.07) than in Gilovich and Medvec's study (*w* = 0.15).",
+          "zh": "为什么两项研究结果的具体模式可能不同？我们无法知道，但一种明显的可能性是科学博物馆中开展研究所固有的噪声：受访者自己阅读说明，而非由实验人员向他们讲解；一些人独自完成，另一些人又不知道有多少人陪在身旁。本研究中较大的噪声也可能体现在所观察到的交互作用效应量较小（w = 0.07），相较于 Gilovich 和 Medvec 的研究（w = 0.15）。"
+        },
+        {
+          "original": "Beyond that, what may have been responsible for the very substantial difference in the number of participants who said they were more troubled by their biggest regret of inaction in the long term in the present study (49%) and in the study reported by Gilovich and Medvec (84% of their 32 participants)? Here too we can only speculate, but one very plausible possibility centres on the likely age of most people who took part in the *Mindworks* exhibit.¹ *Mindworks* is a family-friendly museum and parents want their children to learn from the visit and so they strive to get them to actively engage with the exhibits (Jamal, here's one I think you'll like!). The long term not being so long for younger respondents, there is less time for the processes that lead to greater regret over inaction to take hold. This leads to fewer lifelong reports of regrettable inactions among younger respondents (see [8, footnote 4]).",
+          "zh": "除此之外，本研究中表示长期来看更为最大不行动遗憾所困扰的参与者人数比例（49%），与 Gilovich 和 Medvec 报告的研究中的相应比例（32 名参与者中 84%）存在如此巨大的差异，又可能是什么造成的呢？对此我们也只能推测，但一种很有可能的解释与参加 Mindworks 展览的大多数人的年龄有关。¹ Mindworks 是一座适合家庭参观的博物馆，家长想让孩子从参观中学到东西，因此他们努力让孩子积极参与展览（Jamal，这个你应该会喜欢！）。对于较年轻的受访者，长期本身并没有那么长，那些使得不行动的遗憾变得更深的心理过程也就没有那么多时间发挥作用。因此，较年轻的受访者一生中对不行动的遗憾报告更少（参见 [8]，脚注 4）。"
+        },
+        {
+          "original": "*Mindworks* is an outreach effort that strives to ‘give psychology away’ and inspire both critical thinking and greater knowledge of psychology on the part of the public. As the present results illustrate, the benefits of such public engagement efforts flow in both directions: They advance psychological science by enhancing the public's understanding of scientific psychology and they can provide useful data. In this case, the data support the central claim by Gilovich & Medvec [8] that whether people tend to regret mistakes of action or inaction depends on the time frame from which they are viewed.",
+          "zh": "Mindworks 是一项面向公众的外展计划，力求将心理学分享给公众，激发他们的批判性思维，并增长其心理学知识。正如本研究结果所说明，这类公众参与活动的益处是双向的：既通过增进公众对科学心理学的理解来推动心理科学发展，又能够提供有用的数据。在本例中，数据支持 Gilovich 和 Medvec [8] 的核心论点：人们更倾向于后悔错误行动还是不行动，取决于他们所采用的时间视角。"
+        },
+        {
+          "original": "## Ethics",
+          "zh": "## 伦理"
+        },
+        {
+          "original": "The authors’ University Institutional Review Board has advised that because (i) our data were collected by a third party for their own educational purposes, (ii) because data collection by the museum was not designed with input from our research team and (iii) because these de-identified data cannot be connected to living persons, this replication does not meet the criteria for requiring approval regarding the ethical considerations inherent in research with human subjects. The original study that is the target of our replication was approved by the Cornell University Institutional Review Board.",
+          "zh": "作者所在大学的机构审查委员会（IRB）指出，由于 (i) 我们的数据由第三方出于自身教育目的收集；(ii) 博物馆的数据收集设计并未征求我们研究团队的意见；(iii) 这些去标识化的数据无法与在世个人关联，本次复现并不符合涉及人类参与者研究内在伦理考虑的须经审批标准。本次复现所针对的原始研究已获得康奈尔大学机构审查委员会的批准。"
+        },
+        {
+          "original": "## Data accessibility",
+          "zh": "## 数据可获取性"
+        },
+        {
+          "original": "All data and R code used for analysis can be found on the Open Science Framework link here: [https://osf.io/86nwp/?view_only=2cdadcc09abb49e49182a3df391c8b8a](https://osf.io/86nwp/?view_only=2cdadcc09abb49e49182a3df391c8b8a).",
+          "zh": "用于分析的所有数据和 R 代码均可在开放科学框架找到：[https://osf.io/86nwp/?view_only=2cdadcc09abb49e49182a3df391c8b8a](https://osf.io/86nwp/?view_only=2cdadcc09abb49e49182a3df391c8b8a)。"
+        },
+        {
+          "original": "This article received results-blind IPA at *Royal Society Open Science*.",
+          "zh": "本文获得 Royal Society Open Science 不考虑研究结果的原则性接受（IPA）。"
+        },
+        {
+          "original": "Following IPA, the accepted Stage 1 version of the manuscript, not including results and discussion, was registered on the OSF ([https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374](https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374)). This registration was performed after data analysis. All conditions run and measures collected in the study are reported in this analysis. All data and code can be found here: [https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97](https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97).",
+          "zh": "在 IPA 之后，论文获接受的第一阶段稿件（不包括结果和讨论）在 OSF 注册（[https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374](https://osf.io/q9gfa/?view_only=205a60ca92d1489fbe2eb1d51a38a374)）。此项注册是在数据分析之后完成的。研究运行的所有条件和收集的所有测量数据均在此次分析中报告。所有数据和代码均可在此找到：[https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97](https://osf.io/86nwp/?view_only=3d6c206971a94294b2a4445a1ec4dd97)。"
+        },
+        {
+          "original": "## Authors' contributions",
+          "zh": "## 作者贡献"
+        },
+        {
+          "original": "J.R.: formal analysis and writing—review and editing; T.G.: supervision and writing—original draft.",
+          "zh": "J.R.：正式分析、撰写（审阅和编辑）；T.G.：监督、撰写（初稿）。"
+        },
+        {
+          "original": "Both authors gave final approval for publication and agreed to be held accountable for the work performed therein.",
+          "zh": "两位作者均最终批准发表，并同意对本文开展的工作负责。"
+        },
+        {
+          "original": "## Conflict of interest declaration",
+          "zh": "## 利益冲突声明"
+        },
+        {
+          "original": "We declare we have no competing interests.",
+          "zh": "我们声明不存在竞争性利益。"
+        },
+        {
+          "original": "## Funding",
+          "zh": "## 经费"
+        },
+        {
+          "original": "This work was supported by a gift to Cornell University from Dan and Lisa Zelson.",
+          "zh": "本研究获得 Dan 和 Lisa Zelson 向康奈尔大学提供的一笔捐赠资助。"
+        },
+        {
+          "original": "## Acknowledgements",
+          "zh": "## 致谢"
+        },
+        {
+          "original": "We thank Nick Epley and Jasmine Kwong for making the *Mindworks* regret data available to us.",
+          "zh": "感谢 Nick Epley 和 Jasmine Kwong 向我们提供 Mindworks 的遗憾数据。"
+        },
+        {
+          "original": "## References",
+          "zh": "## 参考文献"
+        },
+        {
+          "original": "1. Gleicher F, Kost KA, Baker SM, Strathman AJ, Richman SA, Sherman SJ. 1990. The role of counterfactual thinking in judgments of affect. Pers. Soc. Psychol. Bull. 16, 284-295. ([doi:10.1177/0146167290162009](https://doi.org/10.1177/0146167290162009))",
+          "zh": "1. Gleicher F, Kost KA, Baker SM, Strathman AJ, Richman SA, Sherman SJ. 1990. 反事实思维在情感判断中的作用. Pers. Soc. Psychol. Bull. 16, 284-295. ([doi:10.1177/0146167290162009](https://doi.org/10.1177/0146167290162009))"
+        },
+        {
+          "original": "2. Hattiangadi N, Medvec VH, Gilovich T. 1995. Failing to act: regrets of Terman's geniuses. Int. J. Aging Hum. Dev. 40, 175-185. ([doi:10.2190/4U4E-N77B-PKJ2-CJXM](https://doi.org/10.2190/4U4E-N77B-PKJ2-CJXM))",
+          "zh": "2. Hattiangadi N, Medvec VH, Gilovich T. 1995. 未采取行动：特曼天才群体的遗憾. Int. J. Aging Hum. Dev. 40, 175-185. ([doi:10.2190/4U4E-N77B-PKJ2-CJXM](https://doi.org/10.2190/4U4E-N77B-PKJ2-CJXM))"
+        },
+        {
+          "original": "3. Kim G, Adams I, Diaw M, Celly M, Nelson LD, Jung MH. 2022. Prosocial spending encourages happiness: a replication of the only experiment reported in Dunn, Aknin, and Norton (2008). PLoS ONE 17, e0272434. ([doi:10.1371/journal.pone.0272434](https://doi.org/10.1371/journal.pone.0272434))",
+          "zh": "3. Kim G, Adams I, Diaw M, Celly M, Nelson LD, Jung MH. 2022. 亲社会支出促进幸福感：复现 Dunn、Aknin 与 Norton（2008）报告的唯一实验. PLoS ONE 17, e0272434. ([doi:10.1371/journal.pone.0272434](https://doi.org/10.1371/journal.pone.0272434))"
+        },
+        {
+          "original": "4. Kruger J, Wirtz D, Miller DT. 2005. Counterfactual thinking and the first instinct fallacy. J. Pers. Soc. Psychol. 88, 725-735. ([doi:10.1037/0022-3514.88.5.725](https://doi.org/10.1037/0022-3514.88.5.725))",
+          "zh": "4. Kruger J, Wirtz D, Miller DT. 2005. 反事实思维与第一直觉谬误. J. Pers. Soc. Psychol. 88, 725-735. ([doi:10.1037/0022-3514.88.5.725](https://doi.org/10.1037/0022-3514.88.5.725))"
+        },
+        {
+          "original": "5. Landman J. 1987. Regret and elation following action and inaction: affective responses to positive versus negative outcomes. Pers. Soc. Psychol. Bull. 13, 524-536. ([doi:10.1177/0146167287134009](https://doi.org/10.1177/0146167287134009))",
+          "zh": "5. Landman J. 1987. 行动和不行动后的遗憾与欣喜：对正面与负面结果的情感反应. Pers. Soc. Psychol. Bull. 13, 524-536. ([doi:10.1177/0146167287134009](https://doi.org/10.1177/0146167287134009))"
+        },
+        {
+          "original": "6. Bonnefon JF, Zhang J. 2008. The intensity of recent and distant life regrets: an integrated model and a large scale survey. Appl. Cogn. Psychol. 22, 653-662.",
+          "zh": "6. Bonnefon JF, Zhang J. 2008. 近期与久远人生遗憾的强度：整合模型与大规模调查. Appl. Cogn. Psychol. 22, 653-662."
+        },
+        {
+          "original": "7. Feldman J, Miyamoto J, Loftus EF. 1999. Are actions regretted more than inactions? Org. Behav. Hum. Decision Processes 78, 232-255. ([doi:10.1006/obhd.1999.2833](https://doi.org/10.1006/obhd.1999.2833))",
+          "zh": "7. Feldman J, Miyamoto J, Loftus EF. 1999. 行动比不行动更令人后悔吗？ Org. Behav. Hum. Decision Processes 78, 232-255. ([doi:10.1006/obhd.1999.2833](https://doi.org/10.1006/obhd.1999.2833))"
+        },
+        {
+          "original": "8. Gilovich T, Medvec VH. 1994. The temporal pattern to the experience of regret. J. Pers. Soc. Psychol. 67, 357-365. ([doi:10.1037/0022-3514.67.3.357](https://doi.org/10.1037/0022-3514.67.3.357))",
+          "zh": "8. Gilovich T, Medvec VH. 1994. 后悔体验的时间规律. J. Pers. Soc. Psychol. 67, 357-365. ([doi:10.1037/0022-3514.67.3.357](https://doi.org/10.1037/0022-3514.67.3.357))"
+        },
+        {
+          "original": "9. Gilovich T, Medvec VH. 1995. The experience of regret: what, when, and why. Psychol. Rev. 102, 379-395. ([doi:10.1037/0033-295X.102.2.379](https://doi.org/10.1037/0033-295X.102.2.379))",
+          "zh": "9. Gilovich T, Medvec VH. 1995. 后悔的体验：是什么、何时以及为什么. Psychol. Rev. 102, 379-395. ([doi:10.1037/0033-295X.102.2.379](https://doi.org/10.1037/0033-295X.102.2.379))"
+        },
+        {
+          "original": "10. Feldman G, Chen J. 2019. Regret-action effect: action-inaction asymmetries in inferences drawn from perceived regret. J. Exp. Soc. Psychol. 84, 103821. ([doi:10.1016/j.jesp.2019.103821](https://doi.org/10.1016/j.jesp.2019.103821))",
+          "zh": "10. Feldman G, Chen J. 2019. 后悔—行动效应：基于感知到的后悔所作推断中的行动与不行动不对称性. J. Exp. Soc. Psychol. 84, 103821. ([doi:10.1016/j.jesp.2019.103821](https://doi.org/10.1016/j.jesp.2019.103821))"
+        },
+        {
+          "original": "11. Feldman G. 2020. What is normal? Dimensions of action-inaction normality and their impact on regret in the action-effect. Cogn. Emot. 34, 728-742. ([doi:10.1080/02699931.2019.1675598](https://doi.org/10.1080/02699931.2019.1675598))",
+          "zh": "11. Feldman G. 2020. 何谓正常？行动与不行动的正常性维度及其对行动效应中后悔的影响. Cogn. Emot. 34, 728-742. ([doi:10.1080/02699931.2019.1675598](https://doi.org/10.1080/02699931.2019.1675598))"
+        },
+        {
+          "original": "12. Morrison M, Roese NJ. 2011. Regrets of the typical American: findings from a nationally representative sample. Soc. Psychol. Pers. Sci. 2, 576-583. ([doi:10.1177/1948550611401756](https://doi.org/10.1177/1948550611401756))",
+          "zh": "12. Morrison M, Roese NJ. 2011. 典型美国人的遗憾：来自全国代表性样本的发现. Soc. Psychol. Pers. Sci. 2, 576-583. ([doi:10.1177/1948550611401756](https://doi.org/10.1177/1948550611401756))"
+        },
+        {
+          "original": "13. Davison IM, Feeney A. 2008. Regret as autobiographical memory. Cognit. Psychol. 57, 385-403. ([doi:10.1016/j.cogpsych.2008.03.001](https://doi.org/10.1016/j.cogpsych.2008.03.001))",
+          "zh": "13. Davison IM, Feeney A. 2008. 作为自传体记忆的后悔. Cognit. Psychol. 57, 385-403. ([doi:10.1016/j.cogpsych.2008.03.001](https://doi.org/10.1016/j.cogpsych.2008.03.001))"
+        },
+        {
+          "original": "14. Yeung SK, Feldman G. 2022. Revisiting the temporal pattern of regret in action versus inaction: replication of Gilovich and Medvec (1994) with extensions examining responsibility. Collabra: Psychol. 8, 37122. ([doi:10.1525/collabra.37122](https://doi.org/10.1525/collabra.37122))",
+          "zh": "14. Yeung SK, Feldman G. 2022. 重新考察行动与不行动遗憾的时间规律：复现 Gilovich 和 Medvec（1994）并扩展研究责任因素. Collabra: Psychol. 8, 37122. ([doi:10.1525/collabra.37122](https://doi.org/10.1525/collabra.37122))"
+        },
+        {
+          "original": "15. Towers A, Williams MN, Hill SR, Philipp MC, Flett R. 2016. What makes for the most intense regrets? Comparing the effects of several theoretical predictors of regret intensity. Front. Psychol. 7, 1941. ([doi:10.3389/fpsyg.2016.01941](https://doi.org/10.3389/fpsyg.2016.01941))",
+          "zh": "15. Towers A, Williams MN, Hill SR, Philipp MC, Flett R. 2016. 什么导致最强烈的遗憾？比较几个遗憾强度理论预测因素的效应. Front. Psychol. 7, 1941. ([doi:10.3389/fpsyg.2016.01941](https://doi.org/10.3389/fpsyg.2016.01941))"
+        },
+        {
+          "original": "16. Simonsohn U. 2015. Small telescopes: detectability and the evaluation of replication results. Psychol. Sci. 26, 559-569. ([doi:10.1177/0956797614567341](https://doi.org/10.1177/0956797614567341))",
+          "zh": "16. Simonsohn U. 2015. 小望远镜：可检测性与复现结果的评估. Psychol. Sci. 26, 559-569. ([doi:10.1177/0956797614567341](https://doi.org/10.1177/0956797614567341))"
+        },
+        {
+          "original": "## Footnotes",
+          "zh": "## 脚注"
+        },
+        {
+          "original": "1. Understandably, *Mindworks* did not have visitors who participated in this exhibit provide demographic information so we could not break down the results by age or any other demographic category.",
+          "zh": "1. 可以理解，Mindworks 并未要求参加该展览的访客提供人口统计学信息，因此我们无法按年龄或任何其他人口统计类别分解研究结果。"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "epistemology-of-democracy-anderson",
+    "title": "民主的认识论：为什么好的决策需要允许异议存在？",
+    "original": "The Epistemology of Democracy",
+    "date": "2027-01-01T22:00:00+08:00",
+    "byline": "Elizabeth Anderson · Episteme，2006 · 约 30–40 分钟",
+    "links": [
+      {
+        "label": "读原文（作者公开 PDF）",
+        "url": "https://public.websites.umich.edu/eandersn/EpistemeAnderson.pdf"
+      }
+    ],
+    "topics": [
+      "哲学",
+      "决策",
+      "独立思考"
+    ],
+    "summary": "Anderson 比较孔多塞陪审团定理、认知多样性定理和杜威实验主义。她认为，分散知识的汇聚需要讨论、广泛参与和实施后的反馈。南亚社区森林治理案例显示：恢复林地的政策可能增加女性拾柴时间；掌握本地采集知识的女性却缺少决策机会。持续异议既能改进结果，也能改进程序。",
+    "caveat": "论文主要是哲学论证与案例分析，并不证明参与者越多越好；信息质量、反馈成本、决策速度和异议能否被接纳仍需考虑。",
+    "quickread": "读三种认识论模型，以及南亚森林治理案例。",
+    "application": "在组织决策中记录尚未解决的反对意见，并指定何种新证据会触发重新评估。"
+  }
+]
